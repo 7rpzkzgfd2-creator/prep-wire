@@ -1,0 +1,459 @@
+{
+  "exams": [
+    {
+      "id": "snap",
+      "name": "SNAP 2026 (Symbiosis)",
+      "date": "13, 19 and 26 December 2026 (results 12 January 2027)",
+      "pattern": "60 MCQs in 60 min: General English 10, Analytical & Logical Reasoning 20, Quant/DI/DS 20, Ethics, Morality & Values 10 (new). +1 / -0.25. Best of up to 3 attempts.",
+      "caWeight": "None in the written test. The GK/general awareness section was dropped in 2020. current affairs matters only at the Symbiosis GE-PI, where the composite is SNAP 50 + GE 10 + PI 40.",
+      "whatGetsAsked": [
+        "No GK or current affairs questions in the test since 2020",
+        "New Ethics, Morality & Values section (10 Qs), about values, not news",
+        "GE: business cases (hybrid work and promotions, incentive pay, recession, energy crisis)",
+        "PI: Union Budget opinion, recent M&A (e.g. Netflix), company business models (e.g. Swiggy)",
+        "PI: news from your own degree or sector"
+      ],
+      "strategy": [
+        "Before the test, spend zero time on news and practise English, LR, Quant and Ethics",
+        "Take more than one SNAP slot if you can, since the best score counts",
+        "After the test, read business and economy news daily for the GE-PI in Feb-Mar",
+        "Prepare 3 to 5 recent deals and business models you can explain",
+        "Have a view on the Union Budget of 1 Feb 2027"
+      ],
+      "timeframe": "Test: none. GE-PI: last 6 months of business and economy news plus Budget 2027.",
+      "sampleQuestions": [
+        {
+          "q": "What recent M&A involving Netflix are you aware of?",
+          "year": "2026",
+          "note": "SIBM online PI (InsideIIM)"
+        },
+        {
+          "q": "What is your opinion on the Union Budget?",
+          "year": "2026",
+          "note": "SIBM Bangalore PI (InsideIIM)"
+        },
+        {
+          "q": "GE: Employees avoid hybrid work fearing slower promotions. Pick and rank three of four fixes.",
+          "year": "2026",
+          "note": "SIBM online GE (InsideIIM)"
+        }
+      ]
+    },
+    {
+      "id": "xat",
+      "name": "XAT 2027 (XLRI)",
+      "date": "3 January 2027, 2-5 pm",
+      "pattern": "Part 1: VALR, Decision Making, QA-DI (sets percentile). Part 2: GK, about 20 Qs in about 10 min, no negative marking (25 Qs in 2023-24, 20 in 2025-26).",
+      "caWeight": "GK is not counted in the percentile. XLRI uses it at final selection inside a ~15% bucket with academics, essay, video and work-ex (XAT ~60%, WAT/GD/PI ~25%). Approximate: XLRI publishes no official split. Small but free marks.",
+      "whatGetsAsked": [
+        "Awards: Nobel, Booker, Pulitzer winners almost every year",
+        "Sports finals and winners (Wimbledon, World Cups, chess, WPL)",
+        "Science, space and AI (ISRO launches, chips, AI products)",
+        "Business and brands (acquisitions, renames, ad campaigns, startup jargon)",
+        "International (BRICS, NATO, COP, treaties, crises)",
+        "Books and authors match-the-following",
+        "Static: history chronology, geography, culture, odd trivia (7-12 Qs)"
+      ],
+      "strategy": [
+        "Attempt all ~20: no negative marking",
+        "Revise Jan-Dec 2026 awards, sports results, ISRO/AI launches and big deals",
+        "Do one static GK pass on history, geography and art & culture",
+        "Practise past XAT GK papers 2023-2026 to get the style",
+        "Don't let GK eat time from Part 1, which decides the percentile"
+      ],
+      "timeframe": "January to December 2026, weighted to July-December 2026, plus static GK.",
+      "sampleQuestions": [
+        {
+          "q": "Which GST slab was abolished during GST rationalisation in September 2025?",
+          "year": "2026",
+          "note": "Answer: 12% (MBAUniverse)"
+        },
+        {
+          "q": "India recently launched its first indigenous 64-bit dual-core microprocessor. What is it named?",
+          "year": "2026",
+          "note": "Answer: DHRUV64"
+        },
+        {
+          "q": "Who was the runner-up in the 2025 Wimbledon Gentlemen's Singles Championship?",
+          "year": "2026",
+          "note": "Answer: Carlos Alcaraz"
+        },
+        {
+          "q": "Which of the following is the Oxford Word of the Year 2025?",
+          "year": "2026",
+          "note": "Answer: rage bait"
+        },
+        {
+          "q": "Who was the player of the tournament in the ICC Women's World Cup 2025?",
+          "year": "2026",
+          "note": "Answer: Deepti Sharma"
+        },
+        {
+          "q": "Which shipyard built INS Tushil, commissioned on Dec 9, 2024?",
+          "year": "2025",
+          "note": "Answer: Yantar Shipyard, Russia (2IIM)"
+        },
+        {
+          "q": "As of December 31 2024, which of the following countries is not a NATO member?",
+          "year": "2025",
+          "note": "Answer: Ukraine"
+        },
+        {
+          "q": "Which term describes firms reducing product size or quality while keeping the same price?",
+          "year": "2025",
+          "note": "Answer: Shrinkflation"
+        },
+        {
+          "q": "Which country was not invited to join BRICS in the 2024 expansion?",
+          "year": "2024",
+          "note": "Answer: Pakistan (2IIM)"
+        },
+        {
+          "q": "Which rocket launched Aditya-L1?",
+          "year": "2024",
+          "note": "Answer: PSLV-C57"
+        },
+        {
+          "q": "Which governor-general introduced the doctrine of lapse?",
+          "year": "2024",
+          "note": "Answer: Lord Dalhousie (static)"
+        },
+        {
+          "q": "Which price index is used by RBI to measure inflation?",
+          "year": "2023",
+          "note": "Answer: CPI (2IIM)"
+        },
+        {
+          "q": "What was the breakthrough decision at COP 27?",
+          "year": "2023",
+          "note": "Answer: loss and damage fund"
+        },
+        {
+          "q": "Which body penalised Alphabet in October 2022 for antitrust violations in India?",
+          "year": "2023",
+          "note": "Answer: Competition Commission of India"
+        }
+      ]
+    },
+    {
+      "id": "interview",
+      "name": "MBA interviews, GD and WAT (IIMs, XLRI, SIBM etc.)",
+      "date": "February to April 2027",
+      "pattern": "PI of 10-25 min with 2-3 panelists; WAT/AWT/AEW of ~20-30 min at many IIMs and XLRI; GD or GE at some schools (SIBM GE, XLRI GD in some cycles).",
+      "caWeight": "Moderate. Many 2026 transcripts were mostly about profile and academics, with 0-2 news questions. When news comes up, panels test reasoning on economy, business and your sector, not trivia.",
+      "whatGetsAsked": [
+        "RBI: repo rate, inflation, how policy moves the economy",
+        "Union Budget highlights and what it does for your sector",
+        "Geopolitics: US-Iran, Russia oil cap, G20, trade",
+        "Business: recent M&A, startup business models, big corporate controversies",
+        "Tech and AI: AI and jobs, space missions, crypto stance",
+        "Your sector or degree linked to recent developments",
+        "Tell me three national and international business news items"
+      ],
+      "strategy": [
+        "Keep a one-page note on 10-12 big themes with numbers and your view",
+        "Know the current repo rate, CPI inflation, GDP growth and Budget 2027 headlines on the day",
+        "Track your own industry and home state news for 6 months",
+        "Read the paper on interview week mornings: 'what is today's news' is common",
+        "For WAT, practise 250-word essays with a clear stance on economy, tech and social topics"
+      ],
+      "timeframe": "Last 6-12 months for themes; your sector in depth; Budget (1 Feb 2027) and latest RBI policy; news of the interview week.",
+      "sampleQuestions": [
+        {
+          "q": "Current affairs: the US-Iran issue",
+          "year": "2026",
+          "note": "IIM Udaipur PI, 12 Feb 2026 (InsideIIM)"
+        },
+        {
+          "q": "What is repo rate? How does it affect the economy? Is inflation bad or good for the economy?",
+          "year": "2026",
+          "note": "IIM Nagpur PI transcript, 9 Apr 2026 (iQuanta)"
+        },
+        {
+          "q": "What recent M&A involving Netflix are you aware of? Explain Swiggy's business model.",
+          "year": "2026",
+          "note": "SIBM online PI (InsideIIM)"
+        },
+        {
+          "q": "Price cap on Russian oil: is it effective, how does Russia evade it, how does India benefit? Is OPEC a cartel?",
+          "year": "2023",
+          "note": "IIM Kozhikode PI, 23 Feb 2023 (CATKing)"
+        },
+        {
+          "q": "WAT: Technology transition: good or bad for demographic dividend",
+          "year": "2023",
+          "note": "IIM Kozhikode WAT (CATKing)"
+        },
+        {
+          "q": "What do you expect from budget wrt Pharma industry?",
+          "year": "2022",
+          "note": "IIM Kozhikode PI (CATKing)"
+        },
+        {
+          "q": "WAT: What do you understand by the term Globalization?",
+          "year": "2026-28 cycle list",
+          "note": "IIM Calcutta (Careers360)"
+        }
+      ]
+    },
+    {
+      "id": "upsc",
+      "name": "UPSC Civil Services",
+      "date": "Prelims 2026 was held on 24 May 2026. 2027 dates: check upsc.gov.in (Prelims is usually late May)",
+      "pattern": "Prelims: GS1 (100 Qs, 200 marks) + CSAT (qualifying). Mains: Essay + GS1-GS4, 250 marks each, plus optional papers. Then interview.",
+      "caWeight": "High. Pure current affairs questions in Prelims: 15 (2022), 16 (2023), 13 (2024), 12 (2025) per Testbook. Vision IAS tagged 22 in 2025 and called 2026 'nearly one-third' current affairs-linked. Most questions use news as a hook for static concepts. Mains GS2/GS3 are framed around recent issues.",
+      "whatGetsAsked": [
+        "Static concept behind a news event (e.g. Port Blair renaming led to a Srivijaya question)",
+        "International relations, groupings, UN bodies and summits (rising: 9-13 Qs in 2026)",
+        "Science and tech: AI, quantum mission, space, fintech, EVs",
+        "Environment: species, protected areas, climate tech (falling: 15, 10, 9 in 2024-26)",
+        "Economy: digital rupee vs UPI, AIFs, markets, schemes",
+        "Places in news on maps (Strait of Hormuz, INSTC)",
+        "Schemes, missions, defence, awards"
+      ],
+      "strategy": [
+        "Read one daily paper (The Hindu or Indian Express) plus PIB",
+        "Use only one monthly compilation (Vision, Drishti, Insights or ForumIAS)",
+        "Tie every news item back to a syllabus topic in your notes",
+        "Map places in news and keep a species and protected-area list",
+        "Use Yojana, the Economic Survey and the Budget for economy and schemes"
+      ],
+      "timeframe": "Prelims: 12-18 months before the exam, big themes from the last 2-3 years. Mains: 1-2 years.",
+      "sampleQuestions": [
+        {
+          "q": "Question on Rajendra I's Srivijaya campaign, linked to Port Blair being renamed Sri Vijaya Puram",
+          "year": "2025",
+          "note": "Topic paraphrased, not verbatim (Vision IAS analysis)"
+        },
+        {
+          "q": "Strait of Hormuz (geography question)",
+          "year": "2026",
+          "note": "Topic only, Q40 Set D (Drishti analysis)"
+        },
+        {
+          "q": "Digital Rupee versus UPI",
+          "year": "2026",
+          "note": "Topic only, Q55 Set D (Drishti analysis)"
+        },
+        {
+          "q": "Amur falcon conservation",
+          "year": "2026",
+          "note": "Topic only (InsightsIAS analysis)"
+        },
+        {
+          "q": "Direct Air Capture; artificial rainfall; INSTC",
+          "year": "2025",
+          "note": "Topics only (Vision IAS analysis)"
+        }
+      ]
+    }
+  ],
+  "priority": {
+    "economy": {
+      "snap": 1,
+      "xat": 2,
+      "interview": 3,
+      "upsc": 3
+    },
+    "business": {
+      "snap": 1,
+      "xat": 2,
+      "interview": 3,
+      "upsc": 1
+    },
+    "banking": {
+      "snap": 0,
+      "xat": 1,
+      "interview": 2,
+      "upsc": 2
+    },
+    "polity": {
+      "snap": 0,
+      "xat": 1,
+      "interview": 2,
+      "upsc": 3
+    },
+    "schemes": {
+      "snap": 0,
+      "xat": 1,
+      "interview": 1,
+      "upsc": 3
+    },
+    "international": {
+      "snap": 0,
+      "xat": 2,
+      "interview": 3,
+      "upsc": 3
+    },
+    "defence": {
+      "snap": 0,
+      "xat": 1,
+      "interview": 1,
+      "upsc": 2
+    },
+    "scitech": {
+      "snap": 0,
+      "xat": 3,
+      "interview": 2,
+      "upsc": 3
+    },
+    "environment": {
+      "snap": 0,
+      "xat": 1,
+      "interview": 2,
+      "upsc": 3
+    },
+    "sports": {
+      "snap": 0,
+      "xat": 3,
+      "interview": 1,
+      "upsc": 1
+    },
+    "awards": {
+      "snap": 0,
+      "xat": 3,
+      "interview": 0,
+      "upsc": 1
+    },
+    "appointments": {
+      "snap": 0,
+      "xat": 1,
+      "interview": 1,
+      "upsc": 1
+    },
+    "books": {
+      "snap": 0,
+      "xat": 2,
+      "interview": 1,
+      "upsc": 0
+    },
+    "indices": {
+      "snap": 0,
+      "xat": 0,
+      "interview": 1,
+      "upsc": 2
+    },
+    "places": {
+      "snap": 0,
+      "xat": 2,
+      "interview": 0,
+      "upsc": 3
+    },
+    "static": {
+      "snap": 0,
+      "xat": 3,
+      "interview": 1,
+      "upsc": 3
+    }
+  },
+  "sources": [
+    {
+      "name": "SNAP official site",
+      "url": "https://www.snaptest.org/"
+    },
+    {
+      "name": "SNAP official test structure",
+      "url": "https://www.snaptest.org/test-structure"
+    },
+    {
+      "name": "Careers360: SNAP 2026 new Ethics section",
+      "url": "https://news.careers360.com/snap-2026-symbiosis-university-introduces-early-bird-benefits-new-ethics-value-section-exam-pattern-selection-mba-admission/amp"
+    },
+    {
+      "name": "Careers360: SNAP 2026 vs 2025 pattern",
+      "url": "https://www.careers360.com/mba/articles/snap-exam-pattern-2026-changed-new-section-added"
+    },
+    {
+      "name": "Careers360: SNAP 2020 pattern change",
+      "url": "https://news.careers360.com/snap-2020-exam-pattern-undergoes-major-changes-test-be-held-thrice"
+    },
+    {
+      "name": "Shiksha: XAT 2027 date",
+      "url": "https://www.shiksha.com/mba/articles/xat-2027-exam-date-application-form-syllabus-preparation-blogId-218044"
+    },
+    {
+      "name": "MBAUniverse: XAT 2026 GK questions",
+      "url": "https://www.mbauniverse.com/gk-for-xat"
+    },
+    {
+      "name": "2IIM: XAT 2025 GK paper",
+      "url": "https://online.2iim.com/XAT-question-paper/XAT-2025-Question-Paper-GK/"
+    },
+    {
+      "name": "2IIM: XAT 2024 GK paper",
+      "url": "https://online.2iim.com/XAT-question-paper/XAT-2024-Question-Paper-GK/"
+    },
+    {
+      "name": "2IIM: XAT 2023 GK paper",
+      "url": "https://online.2iim.com/XAT-question-paper/XAT-2023-Question-Paper-GK/"
+    },
+    {
+      "name": "PW: XAT GK",
+      "url": "https://www.pw.live/mba/exams/xat-general-knowledge"
+    },
+    {
+      "name": "Careers360: XAT 2026 analysis",
+      "url": "https://news.careers360.com/xat-2026-exam-analysis-question-paper-moderately-difficult-section-wise-topics-marking-scheme-answer-key-result-date"
+    },
+    {
+      "name": "Hitbullseye: XAT 2026 analysis",
+      "url": "https://mba.hitbullseye.com/xat/xat-2026-analysis.php?amp=1"
+    },
+    {
+      "name": "CATmock: XLRI selection process",
+      "url": "https://www.catmock.com/blog/xlri-selection-process-2026/"
+    },
+    {
+      "name": "InsideIIM: SIBM online 2026",
+      "url": "https://insideiim.com/sibm-online-interview-experience-2026"
+    },
+    {
+      "name": "InsideIIM: SIBM Bangalore 2026",
+      "url": "https://insideiim.com/sibm-bangalore-interview-experience-2026"
+    },
+    {
+      "name": "InsideIIM: IIM Udaipur 2026",
+      "url": "https://insideiim.com/iim-udaipur-interview-transcript-2026"
+    },
+    {
+      "name": "iQuanta: IIM Nagpur PI 2026",
+      "url": "https://www.iquanta.in/dashboard/groups/6977a179c9c89877e761e42d/post-details/6b12877852ce05a9a6241b25/iim_nagpur_pi_transcript_9_april_2026"
+    },
+    {
+      "name": "CATKing: IIM Kozhikode WAT-PI",
+      "url": "https://catking.in/iim-kozhikode-wat-pi-experiences"
+    },
+    {
+      "name": "Careers360: IIM interview questions",
+      "url": "https://www.careers360.com/mba/articles/iim-interview-questions-2026-28-mba-admission-pi-questions-btech-commers-economics-grads-gk-topics"
+    },
+    {
+      "name": "Cracku: IIM Ahmedabad experiences",
+      "url": "https://cracku.in/iim-ahmedabad-interview-experiences"
+    },
+    {
+      "name": "Vision IAS: Prelims 2025 analysis",
+      "url": "https://visionias.in/blog/prelims-pyqs/detailed-analysis-of-upsc-paper-1-gs-prelims-2025"
+    },
+    {
+      "name": "Vision IAS: Prelims 2026 analysis",
+      "url": "https://visionias.in/blog/prelims-pyqs/upsc-prelims-2026-detailed-analysis-of-gs1-with-answer-key"
+    },
+    {
+      "name": "InsightsIAS: Prelims 2026 analysis",
+      "url": "https://www.insightsonindia.com/2026/05/26/upsc-prelims-2026-analysis-a-lengthy-tough-and-current-affairs-heavy-paper/"
+    },
+    {
+      "name": "Drishti: Prelims 2026 analysis",
+      "url": "https://www.drishtiias.com/blog/upsc-prelims-2026-question-paper-analysis"
+    },
+    {
+      "name": "PW: Prelims 2026 analysis",
+      "url": "https://www.pw.live/upsc/exams/upsc-prelims-exam-analysis-2026"
+    },
+    {
+      "name": "Testbook: Prelims subject weightage 2015-2025",
+      "url": "https://testbook.com/ias-preparation/upsc-prelims-subject-wise-weightage"
+    }
+  ]
+}

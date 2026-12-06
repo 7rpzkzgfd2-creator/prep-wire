@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prep Wire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=202612062116">
+</head>
+<body>
+<header class="bar" id="bar">
+  <a class="mark" href="#today" aria-label="Prep Wire home"><span class="mark-dot"></span>Prep Wire</a>
+  <nav class="tabs scroll" id="tabs" aria-label="Sections">
+    <a href="#today" data-v="today">Today</a>
+    <a href="#week" data-v="week">This week</a>
+    <a href="#month" data-v="month">This month</a>
+    <a href="#year" data-v="year">2026</a>
+    <a href="#upsc" data-v="upsc">UPSC</a>
+    <a href="#exams" data-v="exams">Exam guide</a>
+    <a href="#quiz" data-v="quiz">Quiz</a>
+  </nav>
+  <div class="progress" id="progress" title="Stories you have marked as revised">
+    <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="ring-bg"/><circle cx="18" cy="18" r="15" class="ring" id="ringFill"/></svg>
+    <span id="progressText">0 revised</span>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="globe-wrap" id="globeWrap" aria-hidden="true"><canvas id="globe"></canvas></div>
+  <div class="hero-copy">
+    <p class="dateline" id="dateline">Loading today's edition</p>
+    <h1 class="lead-h" id="leadH">Reading the papers so you don't have to start from zero.</h1>
+    <ul class="lead-pts" id="leadPts"></ul>
+    <div class="hero-actions">
+      <button class="btn primary" id="leadOpen" type="button">Read the brief</button>
+      <a class="btn ghost" href="#quiz" id="leadQuiz">Quiz me on today</a>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by exam">
+      <button type="button" data-x="all" class="on">All exams</button>
+      <button type="button" data-x="snap"><i class="dot snap"></i>SNAP</button>
+      <button type="button" data-x="xat"><i class="dot xat"></i>XAT</button>
+      <button type="button" data-x="interview"><i class="dot interview"></i>Interview</button>
+      <button type="button" data-x="upsc"><i class="dot upsc"></i>UPSC</button>
+    </div>
+  </div>
+  <div class="placeline" id="placeline" aria-live="polite"></div>
+</section>
+
+<div class="wire" id="wire" aria-label="Latest headlines from the papers">
+  <div class="wire-label"><span class="pulse"></span><span id="wireLabel">Wire</span></div>
+  <div class="wire-track" id="wireTrack"></div>
+</div>
+
+<main id="main">
+  <section class="view" id="v-today"></section>
+  <section class="view" id="v-week" hidden></section>
+  <section class="view" id="v-month" hidden></section>
+  <section class="view" id="v-year" hidden></section>
+  <section class="view" id="v-upsc" hidden></section>
+  <section class="view" id="v-exams" hidden></section>
+  <section class="view" id="v-quiz" hidden></section>
+</main>
+
+<footer class="foot band">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-h">How this works</p>
+      <p id="footHow">Every morning a job reads The Hindu, Indian Express, Times of India, Mint, Economic Times and PIB, writes up the stories worth knowing for SNAP, XAT, interviews and UPSC, and republishes this page. The wire strip shows raw headlines straight from those papers.</p>
+    </div>
+    <div>
+      <p class="foot-h">Last refresh</p>
+      <p id="footBuilt">Not loaded yet</p>
+      <p class="mute" id="footSources"></p>
+    </div>
+    <div>
+      <p class="foot-h">Keyboard</p>
+      <p class="mute">J and K move through stories. Enter opens one. R marks it revised. Esc closes.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="sheet" id="sheet" aria-modal="true" role="dialog" aria-labelledby="sheetH" hidden>
+  <div class="sheet-top">
+    <button class="icon-btn" id="sheetPrev" type="button" aria-label="Previous story">&#8592;</button>
+    <button class="icon-btn" id="sheetNext" type="button" aria-label="Next story">&#8594;</button>
+    <span class="sheet-pos" id="sheetPos"></span>
+    <button class="icon-btn" id="sheetClose" type="button" aria-label="Close">&#10005;</button>
+  </div>
+  <div class="sheet-body" id="sheetBody"></div>
+</aside>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="app.js?v=202612062116"></script>
+</body>
+</html>

@@ -1,0 +1,644 @@
+{
+/* ---------- helpers ---------- */
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pad = n => String(n).padStart(2, '0');
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const parse = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const nice = s => { const d = parse(s); return `${d.getDate()} ${MON[d.getMonth()]}`; };
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const TODAY = ymd(new Date());
+
+const GROUP = {
+  money: { l: 'Money', c: '--c-money' }, india: { l: 'India', c: '--c-india' }, world: { l: 'World', c: '--c-world' },
+  sci: { l: 'Science and tech', c: '--c-sci' }, earth: { l: 'Environment', c: '--c-earth' }, sport: { l: 'Sport', c: '--c-sport' },
+  people: { l: 'People and awards', c: '--c-people' }, num: { l: 'Reports and indices', c: '--c-num' }
+};
+const CAT = {
+  economy: ['Economy', 'money'], business: ['Business', 'money'], banking: ['Banking', 'money'],
+  polity: ['Polity', 'india'], schemes: ['Schemes', 'india'], defence: ['Defence', 'india'],
+  international: ['World', 'world'], scitech: ['Science and tech', 'sci'], environment: ['Environment', 'earth'],
+  places: ['Places in news', 'earth'], sports: ['Sport', 'sport'], awards: ['Awards', 'people'],
+  appointments: ['Appointments', 'people'], books: ['Books', 'people'], indices: ['Reports and indices', 'num']
+};
+const EXN = { snap: 'SNAP GE-PI', xat: 'XAT', interview: 'Interview', upsc: 'UPSC' };
+const catOf = s => CAT[s.category] || ['News', 'money'];
+const colOf = s => `var(${GROUP[catOf(s)[1]].c})`;
+
+/* ---------- saved progress (this browser only) ---------- */
+const store = (() => {
+  let d = {};
+  try { d = JSON.parse(localStorage.getItem('prepwire') || '{}'); } catch (e) { }
+  d.rev = d.rev || {}; d.xp = d.xp || 0; d.streak = d.streak || { last: null, n: 0 }; d.best = d.best || 0;
+  const save = () => { try { localStorage.setItem('prepwire', JSON.stringify(d)); } catch (e) { } };
+  return { d, save };
+})();
+const isRev = s => !!store.d.rev[s.headline];
+function touchStreak() {
+  const st = store.d.streak;
+  if (st.last === TODAY) return;
+  st.n = st.last === ymd(addDays(new Date(), -1)) ? st.n + 1 : 1;
+  st.last = TODAY;
+}
+function addXP(n, msg) { store.d.xp += n; touchStreak(); store.save(); updateProgress(); if (msg) toast(msg); }
+
+/* ---------- state ---------- */
+let ALL = [], META = {}, EXAMS = null, WIRE = null;
+const st = { view: 'today', exam: 'all', list: [], idx: -1, sel: -1 };
+const VIEWS = ['today', 'week', 'month', 'year', 'upsc', 'exams', 'quiz'];
+const pool = () => st.exam === 'all' ? ALL : ALL.filter(s => s.exams.includes(st.exam));
+const byRank = (a, b) => b.importance - a.importance || b.exams.length - a.exams.length;
+
+/* edition = today's stories, or the latest day that has any */
+function edition() {
+  const p = pool().filter(s => s.date <= TODAY);
+  if (!p.length) return { date: null, list: [] };
+  const date = p.some(s => s.date === TODAY) ? TODAY : p.reduce((m, s) => s.date > m ? s.date : m, '0');
+  return { date, list: p.filter(s => s.date === date).sort(byRank) };
+}
+const inRange = days => { const from = ymd(addDays(new Date(), -(days - 1))); return pool().filter(s => s.date >= from && s.date <= TODAY); };
+
+/* ---------- small renderers ---------- */
+const exDots = s => `<span class="exdots" title="${esc(s.exams.map(e => EXN[e]).join(', '))}">${s.exams.map(e => `<i class="dot ${esc(e)}"></i>`).join('')}</span>`;
+const srcLine = s => { const n = [...new Set(s.sources.map(x => x.name))]; return n.length ? `<span>${esc(n.slice(0, 2).join(', '))}${n.length > 2 ? ` +${n.length - 2}` : ''}</span>` : ''; };
+const chip = s => `<span class="chip" style="--cc:${colOf(s)}">${esc(catOf(s)[0])}</span>`;
+function storyCard(s, i, big) {
+  const pts = (s.pointers || []).slice(0, big ? 4 : 2);
+  return `<article class="story${big ? ' big' : ''}${isRev(s) ? ' done' : ''}" tabindex="0" data-i="${i}">
+    <div class="meta">${s.importance === 3 ? '<span class="chip must">Must know</span>' : ''}${chip(s)}${exDots(s)}<span>${esc(nice(s.date))}</span>${srcLine(s)}</div>
+    <h3>${esc(s.headline)}</h3>
+    ${big ? `<p>${esc(s.summary)}</p>` : ''}
+    ${pts.length ? `<ul>${pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
+    <button class="tick" type="button" data-tick="${i}" aria-label="Mark as revised">&#10003;</button>
+  </article>`;
+}
+function paper(list) {
+  if (!list.length) return emptyMsg();
+  const L = [], R = [];
+  list.forEach((s, i) => (i === 0 || i % 2 === 1 ? L : R).push(storyCard(s, i, i === 0)));
+  return list.length === 1 ? `<div class="paper single"><div class="col">${L.join('')}</div></div>` : `<div class="paper"><div class="col">${L.join('')}</div><div class="col">${R.join('')}</div></div>`;
+}
+const emptyMsg = () => `<div class="empty">Nothing here for ${st.exam === 'all' ? 'this period' : esc(EXN[st.exam])} yet. Try another exam filter, or check back after tomorrow morning's refresh.</div>`;
+function bars(list) {
+  const c = {};
+  list.forEach(s => { const g = catOf(s)[1]; c[g] = (c[g] || 0) + 1; });
+  const rows = Object.entries(c).sort((a, b) => b[1] - a[1]);
+  const max = Math.max(1, ...rows.map(r => r[1]));
+  return `<div class="bars">${rows.map(([g, n]) => `<div class="barrow"><span>${esc(GROUP[g].l)}</span><div class="track"><div class="fill" style="width:${(n / max) * 100}%;--cc:var(${GROUP[g].c})"></div></div><span>${n}</span></div>`).join('')}</div>`;
+}
+
+/* ---------- views ---------- */
+function vToday() {
+  const ed = edition();
+  st.list = ed.list;
+  const label = !ed.date ? 'No stories yet' : ed.date === TODAY ? "Today's edition" : `Latest edition, ${nice(ed.date)}`;
+  const note = ed.date && ed.date !== TODAY ? `Today's write-up isn't in yet. The morning refresh adds it; until then here's ${nice(ed.date)}.` : 'Ranked by how likely each story is to come up. Tick a story once you can explain it without looking.';
+  $('#v-today').innerHTML = `<div class="vh"><div><h2>${esc(label)}</h2><p>${esc(note)}</p></div></div>${paper(ed.list)}
+    ${ed.list.length < 6 ? `<div class="vh" style="margin-top:40px"><div><h2>Earlier this week</h2></div></div>${paper(inRange(7).filter(s => s.date !== ed.date).sort(byRank).slice(0, 8))}` : ''}`;
+  if (ed.list.length < 6) st.list = st.list.concat(inRange(7).filter(s => s.date !== ed.date).sort(byRank).slice(0, 8));
+}
+function vWeek() {
+  const list = inRange(7);
+  st.list = [];
+  const days = [];
+  for (let k = 6; k >= 0; k--) {
+    const d = addDays(new Date(), -k), key = ymd(d);
+    const items = list.filter(s => s.date === key).sort(byRank);
+    days.push(`<div class="day${key === TODAY ? ' today' : ''}"><div class="day-h"><span>${WD[d.getDay()].slice(0, 3)}</span><b>${d.getDate()}</b></div>
+      ${items.length ? items.map(s => { st.list.push(s); return `<div class="mini story-lite" tabindex="0" data-i="${st.list.length - 1}"><div class="meta">${chip(s)}${exDots(s)}</div>${esc(s.headline)}</div>`; }).join('') : '<span class="mute" style="font-size:14px">Nothing filed</span>'}</div>`);
+  }
+  const top = [...list].sort(byRank).slice(0, 6);
+  const base = st.list.length;
+  st.list = st.list.concat(top);
+  $('#v-week').innerHTML = `<div class="vh"><div><h2>The last seven days</h2><p>${list.length} stories from ${nice(ymd(addDays(new Date(), -6)))} to ${nice(TODAY)}. On smaller screens the days scroll sideways.</p></div></div>
+    <div class="days">${days.join('')}</div>
+    <div class="vh" style="margin-top:44px"><div><h2>What the week was about</h2></div></div>${bars(list)}
+    <div class="vh"><div><h2>Six to know cold</h2></div></div>${top.length ? `<div class="paper"><div class="col">${top.filter((_, i) => i % 2 === 0).map((s) => storyCard(s, base + top.indexOf(s), false)).join('')}</div><div class="col">${top.filter((_, i) => i % 2 === 1).map(s => storyCard(s, base + top.indexOf(s), false)).join('')}</div></div>` : emptyMsg()}`;
+}
+let monthDay = null, monthGroup = 'all';
+function vMonth() {
+  const list = inRange(30);
+  const start = addDays(new Date(), -29);
+  const counts = {};
+  list.forEach(s => counts[s.date] = (counts[s.date] || 0) + 1);
+  const max = Math.max(1, ...Object.values(counts));
+  let cells = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(w => `<div class="wd">${w}</div>`).join('');
+  const lead = (start.getDay() + 6) % 7;
+  for (let i = 0; i < lead; i++) cells += '<div></div>';
+  for (let k = 0; k < 30; k++) {
+    const d = addDays(start, k), key = ymd(d), n = counts[key] || 0;
+    cells += `<button type="button" class="cell${monthDay === key ? ' on' : ''}" data-day="${key}" data-n="${n}" style="background:color-mix(in oklab,var(--sec) ${n ? 28 + (n / max) * 72 : 0}%,var(--bg2));${n / max > .55 ? 'color:#14110a' : ''}" aria-label="${nice(key)}, ${n} stories">${d.getDate()}${n ? `<small>${n}</small>` : ''}</button>`;
+  }
+  let shown = monthDay ? list.filter(s => s.date === monthDay) : list;
+  if (monthGroup !== 'all') shown = shown.filter(s => catOf(s)[1] === monthGroup);
+  shown = [...shown].sort(monthDay ? byRank : (a, b) => b.importance - a.importance || (b.date > a.date ? 1 : -1)).slice(0, monthDay ? 40 : 24);
+  st.list = shown;
+  const groups = [...new Set(list.map(s => catOf(s)[1]))];
+  const must = list.filter(s => s.importance === 3).length;
+  $('#v-month').innerHTML = `<div class="vh"><div><h2>Thirty days at a glance</h2><p>${nice(ymd(start))} to ${nice(TODAY)}. Darker days had more worth knowing. Tap a day to see just that day.</p></div></div>
+    <div class="month-wrap"><div class="cal">${cells}</div>
+      <div class="month-side"><div class="stat"><b>${list.length}</b><span class="mute">stories filed in 30 days</span></div><div class="stat"><b>${must}</b><span class="mute">marked must know</span></div><div class="stat"><b>${list.filter(isRev).length}</b><span class="mute">of them revised by you</span></div></div></div>
+    <div class="vh"><div><h2>${monthDay ? `Stories from ${nice(monthDay)}` : 'Biggest of the month'}</h2></div>
+      <div class="seg" id="mseg"><button type="button" data-g="all" class="${monthGroup === 'all' ? 'on' : ''}">All</button>${groups.map(g => `<button type="button" data-g="${g}" class="${monthGroup === g ? 'on' : ''}">${esc(GROUP[g].l)}</button>`).join('')}${monthDay ? '<button type="button" data-clear="1">Whole month</button>' : ''}</div></div>
+    ${paper(shown)}`;
+}
+function vYear() {
+  const yr = pool().filter(s => s.date.startsWith('2026'));
+  const ids = new Set(META.year || []);
+  let big = yr.filter(s => ids.has(s.id));
+  if (big.length < 8) big = big.concat([...yr].sort(byRank).filter(s => !ids.has(s.id)).slice(0, 12 - big.length));
+  big.sort((a, b) => a.date < b.date ? -1 : 1);
+  st.list = big.slice();
+  const byM = {};
+  yr.forEach(s => (byM[+s.date.slice(5, 7) - 1] ||= []).push(s));
+  const months = Object.keys(byM).map(Number).sort((a, b) => b - a).map(m => {
+    const top = byM[m].sort(byRank).slice(0, 7);
+    return `<div class="mcol"><h4>${MONTHS[m]}</h4>${top.map(s => { st.list.push(s); return `<div class="mline" tabindex="0" data-i="${st.list.length - 1}"><time>${parse(s.date).getDate()}</time><span>${esc(s.headline)}</span></div>`; }).join('')}</div>`;
+  }).join('');
+  $('#v-year').innerHTML = `<div class="vh"><div><h2>2026, the stories that defined it</h2><p>${yr.length} stories plotted across the year. Each dot is one story, bigger means more likely to be asked. Hover to read, click to open.</p></div></div>
+    <div class="timeline" id="tl"><svg id="tlsvg"></svg></div>
+    <div class="vh"><div><h2>The big ones</h2><p>If you only revise one list before the exam, make it this.</p></div><div class="reel-nav"><button class="icon-btn" type="button" id="reelPrev" aria-label="Previous">&#8592;</button><button class="icon-btn" type="button" id="reelNext" aria-label="Next">&#8594;</button></div></div>
+    <div class="big-reel" id="reel">${big.map((s, i) => `<article class="big-card" style="--cc:${colOf(s)}" tabindex="0" data-i="${i}"><div><div class="num">${i + 1}</div></div><div style="display:grid;gap:10px"><div class="meta">${chip(s)}${exDots(s)}<span>${esc(nice(s.date))}</span></div><h3>${esc(s.headline)}</h3><p>${esc((s.pointers || [])[0] || s.summary)}</p></div></article>`).join('')}</div>
+    <div class="months">${months}</div>`;
+  drawTimeline(yr);
+}
+let tlRO;
+function drawTimeline(yr) {
+  const box = $('#tl'), svg = $('#tlsvg');
+  const groups = Object.keys(GROUP);
+  const draw = () => {
+    const W = box.clientWidth, H = box.clientHeight, L = W < 520 ? 12 : 150, R = 16, T = 18, B = 30;
+    const x = d => { const t = parse(d); return L + ((t - new Date(2026, 0, 1)) / (new Date(2027, 0, 1) - new Date(2026, 0, 1))) * (W - L - R); };
+    const lane = (H - T - B) / groups.length;
+    let out = '';
+    groups.forEach((g, i) => {
+      const y = T + lane * (i + .5);
+      out += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="var(--line)"/>`;
+      if (W >= 520) out += `<text x="12" y="${y + 4}">${esc(GROUP[g].l)}</text>`;
+    });
+    MON.forEach((m, i) => { if (W < 520 && i % 2) return; const xx = x(`2026-${pad(i + 1)}-01`); out += `<text x="${xx + 2}" y="${H - 10}">${m}</text><line x1="${xx}" x2="${xx}" y1="${T}" y2="${H - B}" stroke="var(--line)" stroke-dasharray="2 4"/>`; });
+    const tx = x(TODAY);
+    out += `<line x1="${tx}" x2="${tx}" y1="${T - 8}" y2="${H - B}" stroke="var(--sec)" stroke-width="2"/>`;
+    const seen = {};
+    yr.forEach(s => {
+      const g = catOf(s)[1], gi = groups.indexOf(g), k = g + s.date.slice(0, 8) + Math.round(parse(s.date).getDate() / 4);
+      const j = (seen[k] = (seen[k] || 0) + 1) - 1;
+      const y = T + lane * (gi + .5) + (j % 2 ? 1 : -1) * Math.min(lane * .3, j * 5);
+      const r = W < 520 ? 2 + s.importance * 1.4 : 3 + s.importance * 2.2;
+      const i = ALL.indexOf(s);
+      out += `<circle class="tl-dot" data-g="${i}" cx="${x(s.date)}" cy="${y}" r="${r}" fill="var(${GROUP[g].c})" fill-opacity="${.45 + s.importance * .18}"><title>${esc(nice(s.date) + ': ' + s.headline)}</title></circle>`;
+    });
+    svg.innerHTML = out;
+  };
+  tlRO?.disconnect();
+  tlRO = new ResizeObserver(draw); tlRO.observe(box);
+}
+let gsTab = 'all';
+function gsOf(s) {
+  const u = (s.upsc || '').toUpperCase();
+  if (/GS ?-?(4|IV)|ETHIC|ESSAY/.test(u)) return 'gs4';
+  if (/GS ?-?(3|III)/.test(u)) return 'gs3';
+  if (/GS ?-?(2|II)\b/.test(u)) return 'gs2';
+  if (/GS ?-?(1|I)\b/.test(u)) return 'gs1';
+  return 'pre';
+}
+function vUpsc() {
+  const up = ALL.filter(s => s.exams.includes('upsc') || s.upsc);
+  const ex = EXAMS?.exams?.find(e => e.id === 'upsc');
+  const tabs = { all: 'Everything', pre: 'Prelims facts', gs1: 'GS1 society, history, geography', gs2: 'GS2 polity and IR', gs3: 'GS3 economy, environment, S&T', gs4: 'GS4 ethics and essay' };
+  const counts = {}; up.forEach(s => counts[gsOf(s)] = (counts[gsOf(s)] || 0) + 1);
+  const shown = (gsTab === 'all' ? up : up.filter(s => gsOf(s) === gsTab)).sort((a, b) => b.importance - a.importance || (b.date > a.date ? 1 : -1)).slice(0, 40);
+  st.list = shown;
+  $('#v-upsc').innerHTML = `<div class="vh"><div><h2>UPSC: news, mapped to the syllabus</h2><p>${esc(ex ? ex.caWeight.replace(/\bCA\b/g, 'current affairs') : 'Current affairs feeds both Prelims and Mains.')}</p></div></div>
+    <div class="facts">
+      <div class="fact"><b>12-16</b><span>pure current affairs questions in each Prelims paper, 2022 to 2025 (Testbook count)</span></div>
+      <div class="fact"><b>~1/3</b><span>of Prelims 2026 linked to the news in some way, by Vision IAS's reading</span></div>
+      <div class="fact"><b>${up.length}</b><span>stories here tagged for UPSC, each with its GS paper</span></div>
+      <div class="fact"><b>12-18</b><span>months of news worth covering before Prelims; Mains rewards the issue, not the date</span></div>
+    </div>
+    ${ex ? `<div class="exam-grid"><div class="exam" style="--cc:var(--upsc)"><h4>What gets asked</h4><ul>${ex.whatGetsAsked.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div class="exam" style="--cc:var(--upsc)"><h4>How to use this section</h4><ul>${ex.strategy.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>` : ''}
+    <div class="vh"><div><h2>By paper</h2></div><div class="seg" id="gseg">${Object.entries(tabs).map(([k, v]) => `<button type="button" data-gs="${k}" class="${gsTab === k ? 'on' : ''}">${esc(v)}${k !== 'all' ? ` (${counts[k] || 0})` : ''}</button>`).join('')}</div></div>
+    ${shown.length ? `<div class="paper"><div class="col">${shown.filter((_, i) => i % 2 === 0).map((s, k) => upCard(s, k * 2)).join('')}</div><div class="col">${shown.filter((_, i) => i % 2 === 1).map((s, k) => upCard(s, k * 2 + 1)).join('')}</div></div>` : emptyMsg()}`;
+}
+const upCard = (s, i) => storyCard(s, i, false).replace('</h3>', `</h3>${s.upsc ? `<p style="color:var(--upsc);font-weight:600;font-size:14px">${esc(s.upsc)}</p>` : ''}`);
+function vExams() {
+  st.list = [];
+  if (!EXAMS) { $('#v-exams').innerHTML = '<div class="empty">The exam guide failed to load.</div>'; return; }
+  const col = { snap: '--snap', xat: '--xat', interview: '--interview', upsc: '--upsc' };
+  const cats = Object.keys(EXAMS.priority);
+  const lab = { economy: 'Economy', business: 'Business', banking: 'Banking and finance', polity: 'Polity', schemes: 'Schemes', international: 'International', defence: 'Defence', scitech: 'Science and tech', environment: 'Environment', sports: 'Sport', awards: 'Awards', appointments: 'Appointments', books: 'Books and authors', indices: 'Reports and indices', places: 'Places in news', static: 'Static GK' };
+  const fix = t => String(t).replace(/\bCA\b/g, 'current affairs');
+  $('#v-exams').innerHTML = `<div class="vh"><div><h2>What each exam actually asks</h2><p>Researched from official notices, past papers and coaching analyses. The short version: SNAP's written test has no GK at all, XAT has a 20-question GK section, interviews test whether you can reason about the news, and UPSC leans on it hardest.</p></div></div>
+    <div class="exam-grid">${EXAMS.exams.map(e => `<div class="exam" style="--cc:var(${col[e.id]})">
+      <div class="exam-top"><h3>${esc(e.id === 'interview' ? 'Interviews' : e.id.toUpperCase())}</h3>
+      <div class="when">${esc(fix(e.date || ''))}</div>
+      <p style="margin:0;font-size:15px">${esc(fix(e.pattern))}</p></div>
+      <h4>How much the news counts</h4><p style="margin:0;font-size:15px">${esc(fix(e.caWeight))}</p>
+      <h4>What gets asked</h4><ul>${e.whatGetsAsked.map(x => `<li>${esc(fix(x))}</li>`).join('')}</ul>
+      <h4>Plan</h4><ul>${e.strategy.map(x => `<li>${esc(fix(x))}</li>`).join('')}</ul>
+      ${e.sampleQuestions?.length ? `<details><summary>Real past questions (${e.sampleQuestions.length})</summary><ul style="margin-top:8px">${e.sampleQuestions.map(q => `<li>${esc(fix(q.q))} <span class="mute">${esc([q.year, fix(q.note || '')].filter(Boolean).join(', '))}</span></li>`).join('')}</ul></details>` : ''}
+    </div>`).join('')}</div>
+    <div class="vh"><div><h2>Where to spend your time</h2><p>0 means skip it for that exam, 3 means it comes up every year.</p></div></div>
+    <div class="matrix"><table><thead><tr><th>Topic</th><th>SNAP GE-PI</th><th>XAT</th><th>Interview</th><th>UPSC</th></tr></thead><tbody>
+      ${cats.map(c => `<tr><td>${esc(lab[c] || c)}</td>${['snap', 'xat', 'interview', 'upsc'].map(x => `<td style="--cc:var(${col[x]});--v:${EXAMS.priority[c][x]}">${EXAMS.priority[c][x]}</td>`).join('')}</tr>`).join('')}
+    </tbody></table></div>
+    <p class="mute" style="margin-top:20px;font-size:14px">Sources: ${EXAMS.sources.slice(0, 14).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}${EXAMS.sources.length > 14 ? ` and ${EXAMS.sources.length - 14} more` : ''}.</p>`;
+}
+
+/* ---------- quiz + flashcards ---------- */
+const qs = { mode: 'mcq', range: 'week', deck: [], i: 0, right: 0, done: 0, combo: 0, answered: false };
+function quizPool() {
+  const p = qs.range === 'today' ? edition().list : qs.range === 'week' ? inRange(7) : qs.range === 'month' ? inRange(30) : pool();
+  return qs.mode === 'mcq' ? p.filter(s => s.quiz) : p;
+}
+function newDeck() {
+  const p = quizPool().slice();
+  for (let i = p.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [p[i], p[j]] = [p[j], p[i]]; }
+  if (qs.mode === 'flash') p.sort((a, b) => isRev(a) - isRev(b));
+  Object.assign(qs, { deck: p, i: 0, right: 0, done: 0, combo: 0, answered: false });
+}
+function vQuiz() {
+  if (!qs.deck.length) newDeck();
+  st.list = qs.deck;
+  const s = qs.deck[qs.i];
+  const ranges = { today: 'Today', week: 'This week', month: 'This month', all: 'All of 2026' };
+  const head = `<div class="vh"><div><h2>${qs.mode === 'mcq' ? 'Rapid fire' : 'Flashcards'}</h2><p>${qs.mode === 'mcq' ? 'Every question comes from a story on this site. Streaks of right answers build a combo.' : 'Tap the card to flip it. Swipe right if you knew it (it gets marked revised), left to see it again later.'}</p></div>
+    <div class="qctl"><div class="seg" id="qmode"><button type="button" data-m="mcq" class="${qs.mode === 'mcq' ? 'on' : ''}">Rapid fire</button><button type="button" data-m="flash" class="${qs.mode === 'flash' ? 'on' : ''}">Flashcards</button></div>
+    <div class="seg" id="qrange">${Object.entries(ranges).map(([k, v]) => `<button type="button" data-r="${k}" class="${qs.range === k ? 'on' : ''}">${v}</button>`).join('')}</div></div></div>`;
+  const side = `<div class="qside"><div class="qstats"><div class="stat"><b>${qs.right}/${qs.done}</b><span class="mute">this round</span></div><div class="stat"><b>${store.d.best}</b><span class="mute">best combo</span></div><div class="stat"><b>${store.d.xp}</b><span class="mute">XP earned</span></div><div class="stat"><b>${store.d.streak.n}</b><span class="mute">day streak</span></div></div>
+    <p class="mute" style="margin:0;font-size:14px">${qs.deck.length} ${qs.mode === 'mcq' ? 'questions' : 'cards'} in this deck. XP and streaks are saved in this browser only.</p></div>`;
+  let card;
+  if (!s) card = `<div class="qcard"><h3>${qs.done ? `Round done: ${qs.right} out of ${qs.done}.` : 'No questions for this range yet.'}</h3><p class="mute" style="margin:0">${qs.done ? 'Shuffle a new deck or widen the range.' : 'Pick a wider range above.'}</p><div><button class="btn primary" type="button" id="qnew">New deck</button></div></div>`;
+  else if (qs.mode === 'mcq') {
+    const q = s.quiz;
+    card = `<div class="qcard" id="qcard"><div class="meta">${chip(s)}${exDots(s)}<span>Question ${qs.i + 1} of ${qs.deck.length}</span></div><h3>${esc(q.q)}</h3>
+      <div class="opts">${q.options.map((o, k) => `<button type="button" class="opt" data-o="${k}">${esc(o)}</button>`).join('')}</div>
+      <div id="qexp"></div>
+      <div class="qfoot"><span class="combo" id="combo">${qs.combo > 1 ? `Combo x${qs.combo}` : ''}</span><button class="btn ghost" type="button" id="qskip">${qs.answered ? 'Next' : 'Skip'}</button></div></div>`;
+  } else {
+    card = `<div class="flash" id="flash"><div class="flip" id="flip">
+      <div class="face"><div class="meta">${chip(s)}${exDots(s)}<span>${esc(nice(s.date))}</span><span>Card ${qs.i + 1} of ${qs.deck.length}</span></div><h3>${esc(s.headline)}</h3><p class="mute" style="margin:0">What do you remember? Tap to check.</p></div>
+      <div class="face b"><h3 style="font-size:26px">${esc(s.headline)}</h3><ul>${(s.pointers || []).map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>
+    </div></div>
+    <div class="qfoot" style="margin-top:14px"><button class="btn ghost" type="button" id="fAgain">See again</button><button class="btn ghost" type="button" id="fOpen">Full story</button><button class="btn primary" type="button" id="fKnew">Knew it</button></div>`;
+  }
+  $('#v-quiz').innerHTML = `${head}<div class="quiz"><div>${card}</div>${side}</div>`;
+}
+function answer(k) {
+  const s = qs.deck[qs.i]; if (!s || qs.answered) return;
+  qs.answered = true; qs.done++;
+  const ok = k === s.quiz.answer;
+  $$('#qcard .opt').forEach((b, j) => { b.disabled = true; if (j === s.quiz.answer) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); });
+  if (ok) { qs.right++; qs.combo++; store.d.best = Math.max(store.d.best, qs.combo); addXP(10 + (qs.combo > 1 ? qs.combo * 2 : 0)); burst($$('#qcard .opt')[k]); }
+  else { qs.combo = 0; touchStreak(); store.save(); }
+  $('#qexp').innerHTML = `<div class="box"><p>${ok ? 'Right. ' : 'Not quite. '}${esc(s.quiz.explain || '')} <a href="#" data-openq="1">Read the story</a></p></div>`;
+  $('#combo').textContent = qs.combo > 1 ? `Combo x${qs.combo}` : '';
+  $('#qskip').textContent = 'Next';
+  const stat = $('.qstats .stat b'); if (stat) stat.textContent = `${qs.right}/${qs.done}`;
+}
+function nextCard(knew) {
+  const s = qs.deck[qs.i];
+  if (qs.mode === 'flash' && s) {
+    if (knew) { if (!isRev(s)) { store.d.rev[s.headline] = TODAY; addXP(5); } qs.right++; }
+    else qs.deck.push(s);
+    qs.done++;
+  }
+  qs.i++; qs.answered = false;
+  const go = () => { vQuiz(); bindQuiz(); };
+  const el = $('#flip') || $('#qcard');
+  if (el && !reduce && window.gsap) gsap.to(el, { x: knew === false ? -260 : 260, rotate: knew === false ? -8 : 8, opacity: 0, duration: .32, ease: 'power2.in', onComplete: go });
+  else go();
+}
+function bindQuiz() {
+  const flash = $('#flash');
+  if (!flash) return;
+  let x0 = null, dx = 0;
+  const flip = $('#flip');
+  flash.addEventListener('pointerdown', e => { x0 = e.clientX; dx = 0; flash.setPointerCapture(e.pointerId); });
+  flash.addEventListener('pointermove', e => { if (x0 === null) return; dx = e.clientX - x0; flip.style.transition = 'none'; flip.style.translate = `${dx}px 0`; flip.style.rotate = `${dx / 30}deg`; });
+  flash.addEventListener('pointerup', () => {
+    flip.style.transition = ''; flip.style.translate = ''; flip.style.rotate = '';
+    if (Math.abs(dx) > 90) nextCard(dx > 0); else if (Math.abs(dx) < 6) flip.classList.toggle('back');
+    x0 = null;
+  });
+}
+function burst(el) {
+  if (reduce || !el) return;
+  const r = el.getBoundingClientRect();
+  const cols = ['--snap', '--xat', '--interview', '--upsc', '--c-sport'];
+  for (let i = 0; i < 18; i++) {
+    const b = document.createElement('i');
+    b.className = 'burst';
+    b.style.cssText = `left:${r.left + r.width * Math.random()}px;top:${r.top + r.height / 2}px;background:var(${cols[i % 5]})`;
+    document.body.appendChild(b);
+    const a = Math.random() * Math.PI * 2, d = 60 + Math.random() * 90;
+    b.animate([{ transform: 'translate(0,0) rotate(0)', opacity: 1 }, { transform: `translate(${Math.cos(a) * d}px,${Math.sin(a) * d - 40}px) rotate(${Math.random() * 540}deg)`, opacity: 0 }], { duration: 700 + Math.random() * 400, easing: 'cubic-bezier(.2,.8,.3,1)' }).onfinish = () => b.remove();
+  }
+}
+
+/* ---------- hero ---------- */
+function heroSet() {
+  const v = st.view, ed = edition();
+  if (v === 'week') { const l = inRange(7).sort(byRank); return { list: l, label: `${l.length} stories this week` }; }
+  if (v === 'month') { const l = inRange(30).sort(byRank); return { list: l, label: `${l.length} stories in 30 days` }; }
+  if (v === 'year') { const ids = new Set(META.year || []); const l = pool().filter(s => ids.has(s.id)).sort(byRank); return { list: l.length ? l : pool().slice().sort(byRank), label: 'Biggest of 2026' }; }
+  if (v === 'upsc') { const l = ALL.filter(s => s.exams.includes('upsc')).sort((a, b) => b.importance - a.importance || (b.date > a.date ? 1 : -1)); return { list: l, label: `${l.length} UPSC stories` }; }
+  return { list: ed.list.concat(inRange(7).filter(s => s.date !== ed.date).sort(byRank).slice(0, 10)), label: ed.date ? `${ed.list.length} ${ed.list.length === 1 ? 'story' : 'stories'}${ed.date !== TODAY ? ` from ${nice(ed.date)}` : ' today'}` : '' };
+}
+function renderHero() {
+  const ed = edition(), hs = heroSet();
+  const lead = hs.list[0];
+  const d = new Date();
+  const must = ed.list.filter(s => s.importance === 3).length;
+  const streak = store.d.streak.n && store.d.streak.last >= ymd(addDays(d, -1)) ? `<span class="chip" style="--cc:var(--ink)">${store.d.streak.n}-day streak</span>` : '';
+  $('#dateline').innerHTML = `<span>${WD[d.getDay()]}, ${d.getDate()} ${MONTHS[d.getMonth()]}</span>${hs.label ? `<span class="chip" style="--cc:var(--ink)">${esc(hs.label)}</span>` : ''}${must && st.view === 'today' ? `<span class="chip must">${must} must know</span>` : ''}${streak}`;
+  if (!lead) { $('#leadH').textContent = 'No stories match this filter yet.'; $('#leadPts').innerHTML = ''; return; }
+  $('#leadH').textContent = lead.headline;
+  $('#leadPts').innerHTML = (lead.pointers || []).slice(0, 3).map(p => `<li>${esc(p)}</li>`).join('');
+  globe?.setArcs(inRange(7).filter(s => s.geo));
+}
+function updateProgress() {
+  const total = ALL.length, n = ALL.filter(isRev).length;
+  $('#progressText').innerHTML = `<b>${n}</b>/${total} revised`;
+  $('#ringFill').style.strokeDashoffset = 94.25 * (1 - (total ? n / total : 0));
+}
+function renderWire() {
+  const tr = $('#wireTrack');
+  if (!WIRE?.items?.length) { $('#wireLabel').textContent = 'Wire offline'; $('.pulse').classList.add('stale'); tr.innerHTML = '<span class="mute">Headlines could not be loaded.</span>'; return; }
+  const t = new Date(WIRE.fetched), hrs = (Date.now() - t) / 36e5;
+  const time = t.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+  $('#wireLabel').textContent = hrs < 30 ? `Wire, ${time}` : `Wire, ${t.getDate()} ${MON[t.getMonth()]}`;
+  if (hrs >= 30) $('.pulse').classList.add('stale');
+  const items = WIRE.items.slice(0, 60).map(it => `<a href="${esc(it.url)}" target="_blank" rel="noopener"><span class="ws">${esc(it.source)}</span><span class="wt">${esc(it.title)}</span></a>`).join('');
+  tr.innerHTML = items + items;
+  tr.style.setProperty('--dur', `${Math.max(120, WIRE.items.slice(0, 60).length * 5)}s`);
+}
+
+/* ---------- reading sheet ---------- */
+let lastFocus = null;
+function openSheet(list, i) {
+  if (!list[i]) return;
+  st.list = list; st.idx = i; lastFocus = document.activeElement;
+  const s = list[i];
+  const q = s.quiz;
+  $('#sheet').style.setProperty('--cc', colOf(s));
+  $('#sheetPos').textContent = `${i + 1} of ${list.length}`;
+  $('#sheetBody').innerHTML = `<div class="meta">${s.importance === 3 ? '<span class="chip must">Must know</span>' : ''}${chip(s)}<span>${esc(nice(s.date))}</span>${s.exams.map(e => `<span class="chip" style="--cc:var(--${esc(e)})">${esc(EXN[e])}</span>`).join('')}</div>
+    <h2 id="sheetH">${esc(s.headline)}</h2>
+    <p class="sum">${esc(s.summary)}</p>
+    ${s.pointers?.length ? `<div><h4>Pointers to remember</h4><ol class="ptlist">${s.pointers.map(p => `<li>${esc(p)}</li>`).join('')}</ol></div>` : ''}
+    ${s.examAngle ? `<div class="box"><h4>How it could be asked</h4><p>${esc(s.examAngle)}</p></div>` : ''}
+    ${s.interviewQ ? `<div class="box ask"><h4>Interview or GD question</h4><p>${esc(s.interviewQ)}</p></div>` : ''}
+    ${s.upsc ? `<div class="box up"><h4>UPSC link</h4><p>${esc(s.upsc)}</p></div>` : ''}
+    ${s.keyTerms?.length ? `<div><h4>Terms</h4><div class="terms">${s.keyTerms.map(t => `<div><b>${esc(t.term)}</b>: ${esc(t.meaning)}</div>`).join('')}</div></div>` : ''}
+    ${q ? `<div><h4>Check yourself</h4><p style="margin:0 0 10px;font-weight:600">${esc(q.q)}</p><div class="opts" id="sq">${q.options.map((o, k) => `<button type="button" class="opt" data-so="${k}">${esc(o)}</button>`).join('')}</div><p id="sqx" class="mute" style="margin:10px 0 0"></p></div>` : ''}
+    <div><h4>${s.sources.length > 1 ? `Reported by ${s.sources.length} sources` : 'Source'}</h4><div class="srcs">${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} &#8599;</a>`).join('') || '<span class="mute">No link saved</span>'}</div></div>
+    <div><button class="btn ${isRev(s) ? 'ghost' : 'primary'}" type="button" id="sRev">${isRev(s) ? 'Revised. Undo' : 'Mark as revised (+5 XP)'}</button></div>`;
+  const sh = $('#sheet'), sc = $('#scrim');
+  if (sh.hidden) { sh.hidden = false; sc.hidden = false; requestAnimationFrame(() => { sh.classList.add('on'); sc.classList.add('on'); }); }
+  $('#sheetBody').scrollTop = 0;
+  $('#sheetClose').focus({ preventScroll: true });
+  if (s.geo) globe?.focus(s.geo[0], s.geo[1], s);
+}
+function closeSheet() {
+  const sh = $('#sheet'), sc = $('#scrim');
+  sh.classList.remove('on'); sc.classList.remove('on');
+  setTimeout(() => { sh.hidden = true; sc.hidden = true; }, reduce ? 0 : 450);
+  lastFocus?.focus?.({ preventScroll: true });
+}
+function toggleRev(s) {
+  if (isRev(s)) { delete store.d.rev[s.headline]; store.save(); updateProgress(); }
+  else { store.d.rev[s.headline] = TODAY; addXP(5, `Revised. +5 XP`); }
+}
+let toastT;
+function toast(m) { const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 1800); }
+
+/* ---------- routing ---------- */
+const RENDER = { today: vToday, week: vWeek, month: vMonth, year: vYear, upsc: vUpsc, exams: vExams, quiz: () => { vQuiz(); bindQuiz(); } };
+function show(v, scroll) {
+  if (!VIEWS.includes(v)) v = 'today';
+  st.view = v; st.sel = -1;
+  document.documentElement.dataset.v = v;
+  VIEWS.forEach(k => $('#v-' + k).hidden = k !== v);
+  $$('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
+  $('#tabs a.on')?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: reduce ? 'auto' : 'smooth' });
+  RENDER[v]();
+  if (ALL.length) renderHero();
+  globe?.recolor();
+  if (scroll) $('#main').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+}
+function rerender() { renderHero(); RENDER[st.view](); updateProgress(); }
+
+/* ---------- events ---------- */
+document.addEventListener('click', e => {
+  const t = e.target;
+  const tick = t.closest('[data-tick]');
+  if (tick) { e.stopPropagation(); const s = st.list[+tick.dataset.tick]; if (s) { toggleRev(s); tick.closest('.story').classList.toggle('done', isRev(s)); } return; }
+  const card = t.closest('#main [data-i]');
+  if (card && !t.closest('a')) { openSheet(st.list, +card.dataset.i); return; }
+  const dot = t.closest('.tl-dot');
+  if (dot) { const s = ALL[+dot.dataset.g]; openSheet([s], 0); return; }
+  if (t.closest('#leadOpen') || t.closest('#leadH')) { openSheet(heroSet().list, 0); return; }
+  const fb = t.closest('#filters button');
+  if (fb) { st.exam = fb.dataset.x; $$('#filters button').forEach(b => b.classList.toggle('on', b === fb)); qs.deck = []; rerender(); return; }
+  const day = t.closest('.cell[data-day]');
+  if (day && day.dataset.n !== '0') { monthDay = monthDay === day.dataset.day ? null : day.dataset.day; vMonth(); return; }
+  const mg = t.closest('#mseg button');
+  if (mg) { if (mg.dataset.clear) monthDay = null; else monthGroup = mg.dataset.g; vMonth(); return; }
+  const gs = t.closest('#gseg button');
+  if (gs) { gsTab = gs.dataset.gs; vUpsc(); return; }
+  if (t.closest('#reelPrev') || t.closest('#reelNext')) { const r = $('#reel'); r.scrollBy({ left: (t.closest('#reelNext') ? 1 : -1) * Math.min(436, r.clientWidth * .85), behavior: reduce ? 'auto' : 'smooth' }); return; }
+  const qm = t.closest('#qmode button'); if (qm) { qs.mode = qm.dataset.m; qs.deck = []; RENDER.quiz(); return; }
+  const qr = t.closest('#qrange button'); if (qr) { qs.range = qr.dataset.r; qs.deck = []; RENDER.quiz(); return; }
+  const op = t.closest('#qcard .opt'); if (op) { answer(+op.dataset.o); return; }
+  if (t.closest('#qskip')) { if (!qs.answered) { qs.combo = 0; } nextCard(); return; }
+  if (t.closest('#qnew')) { qs.deck = []; RENDER.quiz(); return; }
+  if (t.closest('[data-openq]')) { e.preventDefault(); openSheet([qs.deck[qs.i]], 0); return; }
+  if (t.closest('#fKnew')) { nextCard(true); return; }
+  if (t.closest('#fAgain')) { nextCard(false); return; }
+  if (t.closest('#fOpen')) { openSheet([qs.deck[qs.i]], 0); return; }
+  if (t.closest('#sheetClose') || t === $('#scrim')) { closeSheet(); return; }
+  if (t.closest('#sheetNext')) { openSheet(st.list, Math.min(st.list.length - 1, st.idx + 1)); return; }
+  if (t.closest('#sheetPrev')) { openSheet(st.list, Math.max(0, st.idx - 1)); return; }
+  if (t.closest('#sRev')) { const s = st.list[st.idx]; toggleRev(s); openSheet(st.list, st.idx); $$(`#main [data-i="${st.idx}"]`).forEach(c => c.classList.toggle('done', isRev(s))); return; }
+  const so = t.closest('#sq .opt');
+  if (so) {
+    const s = st.list[st.idx], k = +so.dataset.so, ok = k === s.quiz.answer;
+    $$('#sq .opt').forEach((b, j) => { b.disabled = true; if (j === s.quiz.answer) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); });
+    $('#sqx').textContent = (ok ? 'Right. ' : 'Not quite. ') + (s.quiz.explain || '');
+    if (ok) { addXP(10, '+10 XP'); burst(so); }
+  }
+});
+document.addEventListener('mouseover', e => {
+  const c = e.target.closest('#main [data-i]');
+  if (!c || c === hoverEl) return;
+  hoverEl = c;
+  const s = st.list[+c.dataset.i];
+  if (s?.geo) globe?.focus(s.geo[0], s.geo[1], s);
+});
+let hoverEl = null;
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input,textarea')) return;
+  const open = !$('#sheet').hidden;
+  if (e.key === 'Escape' && open) { closeSheet(); return; }
+  if (open) {
+    if (e.key === 'ArrowRight') openSheet(st.list, Math.min(st.list.length - 1, st.idx + 1));
+    if (e.key === 'ArrowLeft') openSheet(st.list, Math.max(0, st.idx - 1));
+    if (e.key === 'Tab') { const f = $$('#sheet button, #sheet a'); if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f.at(-1).focus(); } else if (!e.shiftKey && document.activeElement === f.at(-1)) { e.preventDefault(); f[0].focus(); } }
+    if (e.key.toLowerCase() === 'r' && !e.metaKey && !e.ctrlKey) $('#sRev')?.click();
+    return;
+  }
+  if (st.view === 'quiz' && qs.mode === 'mcq' && /^[1-4]$/.test(e.key)) { answer(+e.key - 1); return; }
+  const cards = $$(`#v-${st.view} [data-i]`);
+  if (!cards.length) return;
+  if (e.key === 'j' || e.key === 'k') {
+    st.sel = Math.max(0, Math.min(cards.length - 1, st.sel + (e.key === 'j' ? 1 : -1)));
+    cards.forEach((c, i) => c.classList.toggle('sel', i === st.sel));
+    cards[st.sel].focus({ preventScroll: true });
+    cards[st.sel].scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
+  }
+  if (e.key === 'Enter' && document.activeElement?.dataset?.i !== undefined) openSheet(st.list, +document.activeElement.dataset.i);
+  if (e.key.toLowerCase() === 'r' && document.activeElement?.dataset?.i !== undefined) { const c = document.activeElement, s = st.list[+c.dataset.i]; toggleRev(s); c.classList.toggle('done', isRev(s)); }
+});
+addEventListener('hashchange', () => show(location.hash.slice(1), true));
+
+/* ---------- globe ---------- */
+let globe = null;
+function makeGlobe(points) {
+  if (!window.THREE || !points?.length) return null;
+  const wrap = $('#globeWrap'), canvas = $('#globe');
+  let renderer;
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { return null; }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const scene = new THREE.Scene();
+  const cam = new THREE.PerspectiveCamera(30, 1, .1, 50);
+  cam.position.z = 4.3;
+  const world = new THREE.Group();
+  scene.add(world);
+  const probe = document.createElement('i'); probe.style.display = 'none'; document.body.appendChild(probe);
+  const css = v => { probe.style.color = `var(${v})`; return new THREE.Color(getComputedStyle(probe).color); };
+  const xyz = (lat, lon, r = 1) => { const p = (90 - lat) * Math.PI / 180, t = (lon + 180) * Math.PI / 180; return new THREE.Vector3(-r * Math.sin(p) * Math.cos(t), r * Math.cos(p), r * Math.sin(p) * Math.sin(t)); };
+
+  const n = points.length, pos = new Float32Array(n * 3), col = new Float32Array(n * 3), india = new Uint8Array(n);
+  points.forEach(([la, lo], i) => {
+    const v = xyz(la, lo); pos.set([v.x, v.y, v.z], i * 3);
+    india[i] = (la > 7 && la < 36 && lo > 68 && lo < 97.5 && !(la > 28 && lo > 81 && lo < 88.5 && la > 27.5) && !(lo > 92 && la < 21) && !(lo < 74 && la > 32) && !(lo > 88.5 && lo < 92 && la < 25.5 && la > 21)) ? 1 : 0;
+  });
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const mat = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false,
+    uniforms: { uSize: { value: 9 }, uPix: { value: 1 } },
+    vertexShader: `uniform float uSize;uniform float uPix;varying vec3 vC;varying float vF;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vec3 nn=normalize(normalMatrix*position);vF=dot(nn,normalize(-mv.xyz));vC=color;gl_PointSize=uSize*uPix/-mv.z;gl_Position=projectionMatrix*mv;}`,
+    fragmentShader: `varying vec3 vC;varying float vF;void main(){vec2 c=gl_PointCoord-.5;if(length(c)>.5)discard;float a=smoothstep(-.1,.45,vF);gl_FragColor=vec4(vC,.07+a*.88);}`,
+    vertexColors: true
+  });
+  world.add(new THREE.Points(geo, mat));
+  const ringMat = new THREE.MeshBasicMaterial({ transparent: true, opacity: .12, side: THREE.DoubleSide });
+  const halo = new THREE.Mesh(new THREE.RingGeometry(1.005, 1.02, 128), ringMat);
+  scene.add(halo);
+
+  const arcs = new THREE.Group(); world.add(arcs);
+  let tokens = [];
+  const HOME = [28.6, 77.2];
+  function setArcs(list) {
+    arcs.clear(); tokens = [];
+    const seen = new Set();
+    list.forEach(s => {
+      const k = s.geo.join(','); if (seen.has(k) || seen.size > 10) return; seen.add(k);
+      const a = xyz(...HOME), b = xyz(...s.geo);
+      const mid = a.clone().add(b).multiplyScalar(.5);
+      const lift = 1 + a.distanceTo(b) * .42;
+      mid.normalize().multiplyScalar(lift);
+      const curve = new THREE.QuadraticBezierCurve3(a, mid, b);
+      const c = css(GROUP[catOf(s)[1]].c);
+      const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 64, .0045, 6, false), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: .85 }));
+      const tok = new THREE.Mesh(new THREE.SphereGeometry(.017, 12, 12), new THREE.MeshBasicMaterial({ color: c }));
+      const pin = new THREE.Mesh(new THREE.RingGeometry(.018, .03, 24), new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide, transparent: true }));
+      pin.position.copy(b.clone().multiplyScalar(1.002)); pin.lookAt(b.clone().multiplyScalar(2));
+      arcs.add(tube, tok, pin);
+      tokens.push({ curve, tok, pin, off: Math.random() });
+    });
+    draw();
+  }
+  function recolor() {
+    const ink = css('--ink'), sec = css('--sec');
+    for (let i = 0; i < n; i++) { const c = india[i] ? sec : ink; col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; }
+    geo.attributes.color.needsUpdate = true;
+    ringMat.color = ink;
+    draw();
+  }
+  // rotation state: start facing India
+  let rx = 20 * Math.PI / 180, ry = 0, vx = 0, vy = 0, drag = null, target = null;
+  const faceRy = (lat, lon) => { const v = xyz(lat, lon); return -Math.atan2(v.x, v.z); };
+  ry = faceRy(...HOME) - .35;
+  function focus(lat, lon, s) {
+    let t = faceRy(lat, lon);
+    while (t - ry > Math.PI) t -= Math.PI * 2;
+    while (t - ry < -Math.PI) t += Math.PI * 2;
+    target = { rx: Math.max(-.6, Math.min(.8, lat * Math.PI / 180)), ry: t };
+    const pl = $('#placeline');
+    if (s) { pl.textContent = `${s.headline.slice(0, 70)}${s.headline.length > 70 ? '...' : ''}`; pl.classList.add('on'); clearTimeout(focus.t); focus.t = setTimeout(() => pl.classList.remove('on'), 2600); }
+    wake();
+  }
+  wrap.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY }; target = null; wrap.setPointerCapture(e.pointerId); wake(); });
+  wrap.addEventListener('pointermove', e => { if (!drag) return; vy = (e.clientX - drag.x) * .005; vx = (e.clientY - drag.y) * .005; ry += vy; rx = Math.max(-1, Math.min(1, rx + vx)); drag = { x: e.clientX, y: e.clientY }; });
+  const end = () => drag = null;
+  wrap.addEventListener('pointerup', end); wrap.addEventListener('pointercancel', end);
+
+  function size() {
+    const w = wrap.clientWidth, h = wrap.clientHeight;
+    renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix();
+    mat.uniforms.uPix.value = Math.min(devicePixelRatio, 2) * (h / 800);
+    mat.uniforms.uSize.value = 9 * Math.max(.8, Math.min(1.3, 900 / h));
+    draw();
+  }
+  new ResizeObserver(size).observe(wrap);
+  let visible = true, raf = 0, t0 = performance.now();
+  new IntersectionObserver(([en]) => { visible = en.isIntersecting; if (visible) wake(); }).observe(wrap);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) wake(); });
+  function draw() { world.rotation.set(rx, ry, 0); renderer.render(scene, cam); }
+  function frame(now) {
+    raf = 0;
+    const dt = Math.min(50, now - t0) / 1000; t0 = now;
+    if (target) {
+      rx += (target.rx - rx) * Math.min(1, dt * 4); ry += (target.ry - ry) * Math.min(1, dt * 4);
+      if (Math.abs(target.ry - ry) < .001 && Math.abs(target.rx - rx) < .001) target = null;
+    } else if (!drag) {
+      vx *= .94; vy *= .94; ry += vy; rx = Math.max(-1, Math.min(1, rx + vx));
+      if (!reduce) ry += dt * .06;
+    }
+    const tt = now / 2600;
+    tokens.forEach(k => { const p = (tt + k.off) % 1; k.tok.position.copy(k.curve.getPoint(p)); const s = 1 + ((tt * 1.3 + k.off) % 1) * 1.6; k.pin.scale.set(s, s, s); k.pin.material.opacity = 1 - ((tt * 1.3 + k.off) % 1); });
+    draw();
+    if (visible && !document.hidden && (!reduce || target || drag || Math.abs(vy) > 1e-4)) raf = requestAnimationFrame(frame);
+  }
+  function wake() { if (!raf) { t0 = performance.now(); raf = requestAnimationFrame(frame); } }
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => setTimeout(recolor, 50));
+  new MutationObserver(() => setTimeout(recolor, 50)).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  recolor(); size(); wake();
+  return { setArcs, recolor, focus };
+}
+
+/* ---------- boot ---------- */
+const load = u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+Promise.allSettled([load('data/stories.json'), load('data/exams.json'), load('data/wire.json'), load('data/globe.json')]).then(([a, b, c, d]) => {
+  if (a.status === 'fulfilled') { ALL = a.value.stories; META = a.value.meta; }
+  if (b.status === 'fulfilled') EXAMS = b.value;
+  if (c.status === 'fulfilled') WIRE = c.value;
+  try { globe = makeGlobe(d.status === 'fulfilled' ? d.value : null); } catch (e) { console.warn('globe off', e); }
+  if (!globe) $('#globeWrap').style.display = 'none';
+  if (a.status !== 'fulfilled') { $('#leadH').textContent = 'The stories file did not load.'; $('#dateline').textContent = 'Try reloading the page.'; }
+  const built = META.built ? new Date(META.built) : null;
+  $('#footBuilt').textContent = built ? `${built.getDate()} ${MONTHS[built.getMonth()]} at ${built.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}. ${ALL.length} stories on file, newest from ${META.latest ? nice(META.latest) : 'unknown'}.` : 'Unknown';
+  if (WIRE?.feeds_ok) $('#footSources').textContent = `Wire reads ${WIRE.feeds_ok.length} feeds from ${[...new Set(WIRE.items.map(i => i.source))].join(', ')}.`;
+  renderWire(); renderHero(); updateProgress();
+  show(location.hash.slice(1) || 'today', false);
+});
+}
