@@ -1,0 +1,2053 @@
+{
+ "stories": [
+  {
+   "id": "rec-001",
+   "date": "2026-11-30",
+   "headline": "GDP grows 7.9% in July-September quarter, beats forecasts",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Official data released on November 30 showed India's real GDP grew 7.9% in Q2 of FY27 (July-September 2026), well above the RBI's projection and most economists' estimates. Manufacturing, construction and financial services carried the quarter, while government spending shrank.",
+   "pointers": [
+    "Real GDP: Rs 81.39 lakh crore vs Rs 75.41 lakh crore a year earlier",
+    "Nominal GDP growth: 12.5% (Rs 89.84 lakh crore)",
+    "Same quarter last year: 8.1%; H1 FY27 growth: 7.9% vs 7.5%",
+    "Private consumption up 7.1%; government final consumption down 0.9%",
+    "Financial, real estate and professional services grew 11.8%"
+   ],
+   "examAngle": "Expect a direct question on the Q2 FY27 growth figure or on the gap between nominal and real growth.",
+   "interviewQ": "India is growing near 8% but inflation is above 6%. Is this growth overheating or healthy?",
+   "upsc": "GS3: Indian economy, growth and development",
+   "keyTerms": [
+    {
+     "term": "Nominal GDP",
+     "meaning": "GDP at current prices, before adjusting for inflation"
+    },
+    {
+     "term": "GDP deflator",
+     "meaning": "Ratio of nominal to real GDP; a broad measure of price change"
+    }
+   ],
+   "quiz": {
+    "q": "What was India's real GDP growth in Q2 FY27 (July-September 2026)?",
+    "options": [
+     "7.2%",
+     "7.5%",
+     "7.9%",
+     "8.2%"
+    ],
+    "answer": 2,
+    "explain": "MoSPI data released on November 30, 2026 put Q2 FY27 growth at 7.9%."
+   },
+   "sources": [
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-gdp-gross-domestic-product-q2-fy27-rate-economy-growth-west-asia-crisis-126113000710_1.html"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/indias-7-9-gdp-growth-in-q2-fy-2026-27-is-testament-to-its-rising-economic-momentum-ib-minister-ashwini-vaishnaw/"
+    }
+   ]
+  },
+  {
+   "id": "rec-002",
+   "date": "2026-12-04",
+   "headline": "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The RBI's Monetary Policy Committee voted 6-0 on December 4 to raise the repo rate by 50 basis points to 6%, its second hike in a row after a 25 bps move in October. Retail inflation had climbed to 6.09% in October, above the upper end of the RBI's 2-6% tolerance band, while growth stayed strong.",
+   "pointers": [
+    "Repo rate: 5.50% to 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%",
+    "Unanimous 6-0 vote; stance kept at 'calibrated tightening'",
+    "First 50 bps move since September 2022; 75 bps of hikes over two meetings",
+    "FY27 GDP forecast raised to 7.5% (from 7.1%); FY27 CPI forecast 5.3%",
+    "Governor: Sanjay Malhotra; next MPC meeting 3-5 February 2027"
+   ],
+   "examAngle": "Questions may ask the new repo, SDF or MSF rates, or how the corridor around the repo rate works.",
+   "interviewQ": "Should the RBI raise rates to fight food-driven inflation, or does that hurt growth more than it helps?",
+   "upsc": "GS3: Monetary policy, inflation and growth",
+   "keyTerms": [
+    {
+     "term": "Standing Deposit Facility (SDF)",
+     "meaning": "Floor of the RBI's policy corridor; banks park surplus funds here without collateral"
+    },
+    {
+     "term": "Marginal Standing Facility (MSF)",
+     "meaning": "Ceiling of the corridor; banks borrow overnight from the RBI at this rate"
+    }
+   ],
+   "quiz": {
+    "q": "After the December 2026 policy, what is the RBI's Marginal Standing Facility rate?",
+    "options": [
+     "5.75%",
+     "6.00%",
+     "6.25%",
+     "6.50%"
+    ],
+    "answer": 2,
+    "explain": "MSF sits 25 bps above the 6% repo rate, at 6.25%."
+   },
+   "sources": [
+    {
+     "name": "Angel One Research",
+     "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-003",
+   "date": "2026-12-03",
+   "headline": "Rajya Sabha clears 132nd Amendment: bigger Lok Sabha, women's quota",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Rajya Sabha passed the Constitution (132nd Amendment) Bill, 2026 by 177 votes to 65 after about 16 hours of debate, two days after the Lok Sabha. The package expands the Lok Sabha and state Assemblies by 50% and uses the enlarged houses to bring in one-third reservation for women.",
+   "pointers": [
+    "Rajya Sabha vote: 177-65, no abstentions, on December 3",
+    "Outlook reports the Lok Sabha going from 543 to 850 seats; other summaries frame it as 550 (constitutional maximum) to 850",
+    "One-third of seats in Lok Sabha and Assemblies reserved for women",
+    "Companion bills: Delimitation (Second) Bill and Union Territories Laws (Amendment) Second Bill, 2026",
+    "Earlier attempt, the 131st Amendment Bill, failed in the Lok Sabha in April (298-230)"
+   ],
+   "examAngle": "Likely asked: the amendment number, the new Lok Sabha ceiling, or the ratification requirement under Article 368(2).",
+   "interviewQ": "Is expanding the Lok Sabha the right way to deliver women's reservation, or does it create new federal problems?",
+   "upsc": "GS2: Parliament, constitutional amendments, representation of women",
+   "keyTerms": [
+    {
+     "term": "Special majority",
+     "meaning": "Majority of total membership plus two-thirds of members present and voting, needed for most constitutional amendments"
+    }
+   ],
+   "quiz": {
+    "q": "By what margin did the Rajya Sabha pass the Constitution (132nd Amendment) Bill, 2026?",
+    "options": [
+     "177-65",
+     "363-166",
+     "298-230",
+     "215-0"
+    ],
+    "answer": 0,
+    "explain": "363-166 was the Lok Sabha vote; 298-230 was the failed 131st Amendment vote in April."
+   },
+   "sources": [
+    {
+     "name": "Outlook",
+     "url": "https://www.outlookindia.com/national/delimitation-bill-passed-rajya-sabha-177-65-lok-sabha-850-seats-womens-reservation-amit-shah"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/hm-amit-shah-seeks-unanimous-support-for-womens-reservation-and-delimitation-bills-in-rajya-sabha/"
+    }
+   ]
+  },
+  {
+   "id": "rec-004",
+   "date": "2026-12-01",
+   "headline": "Lok Sabha passes delimitation and women's reservation package 363-166",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Lok Sabha passed the Constitution (132nd Amendment) Bill on December 1 with 363 votes in favour, 166 against and one abstention, along with two companion bills. The bill inserts new provisions for women's reservation that kick in from the first delimitation after the amendment, with rotation of reserved seats.",
+   "pointers": [
+    "Vote: 363 for, 166 against, 1 abstention",
+    "New Articles proposed include 330A, 332A and 334A",
+    "Reservation to apply from the first delimitation after the amendment",
+    "Every state and UT gets the same 50% seat increase, so relative shares stay frozen",
+    "SC and ST reserved seats also rise by 50%, per Home Minister Amit Shah"
+   ],
+   "examAngle": "A statement-based question could test which Articles deal with reservation in the Lok Sabha (330) and Assemblies (332).",
+   "interviewQ": null,
+   "upsc": "GS2: Constitutional amendments, delimitation",
+   "keyTerms": [
+    {
+     "term": "Delimitation",
+     "meaning": "Redrawing boundaries and number of constituencies based on census data, done by a Delimitation Commission"
+    }
+   ],
+   "quiz": {
+    "q": "Article 330 of the Constitution deals with reservation of seats for SCs and STs in:",
+    "options": [
+     "State Legislative Assemblies",
+     "The House of the People (Lok Sabha)",
+     "Panchayats",
+     "Municipalities"
+    ],
+    "answer": 1,
+    "explain": "Article 330 covers the Lok Sabha; Article 332 covers state Assemblies."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://business-standard.com/india-news/delimitation-bill-addresses-injustice-to-scs-sts-ljp-mp-arun-bharti-126120101440_1.html"
+    },
+    {
+     "name": "Outlook",
+     "url": "https://www.outlookindia.com/national/delimitation-bill-passed-rajya-sabha-177-65-lok-sabha-850-seats-womens-reservation-amit-shah"
+    }
+   ]
+  },
+  {
+   "id": "rec-005",
+   "date": "2026-12-05",
+   "headline": "At least 13 states line up sessions to ratify 132nd Amendment",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Because the 132nd Amendment touches representation of states in Parliament, it needs ratification by at least half the state legislatures before the President can sign it. At least 13 states, including Uttar Pradesh, Andhra Pradesh, Bihar and Rajasthan, are calling special sessions or advancing sittings to do so.",
+   "pointers": [
+    "Ratification needed from at least 14 of 28 state legislatures",
+    "Requirement comes from the proviso to Article 368(2)",
+    "NDA governs about 20 states, so ratification is expected",
+    "Opposition leaders, including Mallikarjun Kharge, say the bills passed without consensus",
+    "TMC chief Mamata Banerjee warned INDIA bloc allies against taking back MPs who cross-voted"
+   ],
+   "examAngle": "Tests whether you know which amendments need state ratification and the 'half of the states' rule.",
+   "interviewQ": "Should amendments that change seat allocation need approval from more than half the states?",
+   "upsc": "GS2: Federalism, amendment procedure (Article 368)",
+   "keyTerms": [
+    {
+     "term": "Ratification",
+     "meaning": "Approval by state legislatures, required for amendments affecting federal provisions"
+    }
+   ],
+   "quiz": {
+    "q": "Ratification of certain constitutional amendments requires approval by:",
+    "options": [
+     "Two-thirds of states",
+     "All states",
+     "At least half of the states",
+     "States with over 50% of population"
+    ],
+    "answer": 2,
+    "explain": "The proviso to Article 368(2) requires ratification by legislatures of not less than half the states."
+   },
+   "sources": [
+    {
+     "name": "Outlook",
+     "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"
+    }
+   ]
+  },
+  {
+   "id": "rec-006",
+   "date": "2026-12-04",
+   "headline": "Winter Session to run December 21-30, opposition calls it too short",
+   "category": "polity",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "Parliamentary Affairs Minister Kiren Rijiju announced that the Winter Session will sit from December 21 to 30, with a break around Christmas. Congress said that leaves only about seven working days and asked for wider consultation on the FCRA Amendment Bill, whose JPC report is due in the session's first week.",
+   "pointers": [
+    "Dates: December 21-30, 2026",
+    "Announced by Kiren Rijiju",
+    "Congress's K C Venugopal: only seven working days if Dec 25-27 are excluded",
+    "FCRA Amendment Bill is with a 31-member JPC chaired by Sanjay Jaiswal",
+    "JPC report due by the last day of the session's first week"
+   ],
+   "examAngle": "May appear as a question on who summons Parliament (the President, on Cabinet advice) or on JPC composition.",
+   "interviewQ": null,
+   "upsc": "GS2: Parliament, sessions and committees",
+   "keyTerms": [
+    {
+     "term": "Joint Parliamentary Committee",
+     "meaning": "Ad hoc committee of members from both Houses set up to examine a specific bill or issue"
+    }
+   ],
+   "quiz": {
+    "q": "Under which Article does the President summon each House of Parliament?",
+    "options": [
+     "Article 79",
+     "Article 85",
+     "Article 108",
+     "Article 123"
+    ],
+    "answer": 1,
+    "explain": "Article 85 covers sessions, prorogation and dissolution."
+   },
+   "sources": [
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/parliaments-winter-session-to-be-held-from-december-21-to-30/"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/fcra-amendment-bill-referred-to-joint-parliamentary-committee/"
+    }
+   ]
+  },
+  {
+   "id": "rec-007",
+   "date": "2026-11-30",
+   "headline": "Industrial output jumps 13.2% in October, fastest in 31 months",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Index of Industrial Production rose 13.2% in October 2026, helped by a low base and strong manufacturing. The same day, MoSPI's trial Index of Services Production showed services growth slowing to 8.6% in September from 11.8% in August.",
+   "pointers": [
+    "IIP level 126.3 vs 111.6 a year earlier (base 2022-23)",
+    "Manufacturing up 14.3%; electricity up about 21%",
+    "All 23 manufacturing groups grew; motor vehicles and electrical equipment led",
+    "April-October IIP growth: 7.6% vs 3.7%",
+    "Services index (ISP) now covers 22 sub-sectors, about 78.4% of services GVA"
+   ],
+   "examAngle": "Watch for the new IIP base year (2022-23) and the launch of the Index of Services Production.",
+   "interviewQ": null,
+   "upsc": "GS3: Industrial growth, economic indicators",
+   "keyTerms": [
+    {
+     "term": "Base effect",
+     "meaning": "When growth looks high or low mainly because the comparison period was unusually weak or strong"
+    }
+   ],
+   "quiz": {
+    "q": "What is the base year of India's current IIP series?",
+    "options": [
+     "2011-12",
+     "2017-18",
+     "2022-23",
+     "2024-25"
+    ],
+    "answer": 2,
+    "explain": "The revised IIP uses 2022-23 as base; the services index uses 2024-25."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343772&reg=48&lang=2"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/indias-industrial-production-growth-surges-to-13-2-in-october-2026-manufacturing-expands-14-3/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-13-2-in-october-manufacturing-up-14-3-126113000726_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-008",
+   "date": "2026-11-20",
+   "headline": "Core sector grows 10.9% in October, led by iron ore and coal",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "Output of India's core industries grew 10.9% in October 2026, a 31-month high, up from 8.2% in September. The revised series now has nine industries after iron ore was added to the old eight.",
+   "pointers": [
+    "Index of Core Industries: 123.1 vs 111.0 (base 2022-23)",
+    "Iron ore +26.4%, coal +23.1%, electricity +21.6%, cement +15.4%",
+    "Natural gas -7.6%, crude oil -4.1%, fertilisers -12.2%",
+    "April-October growth: 6.0% vs 2.3%",
+    "Basket expanded from eight to nine sectors with iron ore",
+    "DD News still calls it the 'eight core industries'; Business Standard notes the revised series has nine"
+   ],
+   "examAngle": "A question may ask which industry was newly added to the core index, or which carries the highest weight.",
+   "interviewQ": null,
+   "upsc": "GS3: Infrastructure, economic indicators",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which industry was added to India's Index of Core Industries in the revised 2022-23 series?",
+    "options": [
+     "Steel",
+     "Iron ore",
+     "Natural gas",
+     "Cement"
+    ],
+    "answer": 1,
+    "explain": "Iron ore was added, taking the basket from eight to nine industries."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339126&reg=48&lang=2"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/indias-core-industries-output-grows-10-9-in-october-led-by-iron-ore-coal-and-electricity/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/core-sectors-growth-rises-to-10-9-in-oct-coal-iron-ore-key-drivers-126112000852_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-009",
+   "date": "2026-12-01",
+   "headline": "Gross GST collections rise 27.2% to Rs 2.16 lakh crore in November",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Gross GST collections for November 2026 rose 27.2% year on year to about Rs 2.16 lakh crore, driven by a 40.7% jump in import-related revenue. Refunds more than doubled, so net collections grew a slower 16.8%.",
+   "pointers": [
+    "Gross GST: Rs 2.16 lakh crore (+27.2%)",
+    "Import revenue up 40.7%",
+    "Refunds up 113.6% to Rs 38,865 crore",
+    "Net GST: Rs 1,77,682 crore (+16.8%)",
+    "April-November gross: Rs 16.94 lakh crore (+14.8%)",
+    "DD News and AIR put gross GST at Rs 2.16 lakh crore; Business Standard reports Rs 2.17 trillion (rounding)"
+   ],
+   "examAngle": "Numbers on gross vs net GST and the role of refunds are common in quant-flavoured GK.",
+   "interviewQ": null,
+   "upsc": "GS3: Indirect taxation, fiscal policy",
+   "keyTerms": [],
+   "quiz": {
+    "q": "November 2026 gross GST collections grew by roughly how much year on year?",
+    "options": [
+     "8.5%",
+     "16.8%",
+     "27.2%",
+     "40.7%"
+    ],
+    "answer": 2,
+    "explain": "16.8% was net growth; 40.7% was import-related revenue."
+   },
+   "sources": [
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/indias-gross-gst-collections-rise-27-2-to-rs-2-16-lakh-crore-in-november-net-revenue-up-16-8/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/net-gst-mop-up-rises-16-8-in-november-despite-doubling-of-refunds-126120100285_1.html"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/indias-gross-gst-collections-rise-over-27-to-%E2%82%B92-16-lakh-crore-in-november/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/gst-collection-rises-27-2-year-on-year-to-2-17-trillion-in-november-126120100218_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-010",
+   "date": "2026-12-01",
+   "headline": "Manufacturing PMI hits nine-month high of 55.7 in November",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "The HSBC India Manufacturing PMI rose to 55.7 in November from 54.7 in October, with new orders growing at the fastest pace since February. Input cost inflation eased to an 11-month low.",
+   "pointers": [
+    "Final November reading: 55.7 (flash was 56.0)",
+    "October: 54.7",
+    "Output growth at a six-month high",
+    "Selling price inflation weakest in over six years",
+    "Compiled by S&P Global from about 400 manufacturers"
+   ],
+   "examAngle": "Know that a PMI above 50 means expansion and who compiles India's PMI.",
+   "interviewQ": null,
+   "upsc": "GS3: Economic indicators",
+   "keyTerms": [
+    {
+     "term": "PMI",
+     "meaning": "Purchasing Managers' Index; survey-based gauge where 50 separates expansion from contraction"
+    }
+   ],
+   "quiz": {
+    "q": "A PMI reading of 55.7 indicates:",
+    "options": [
+     "Contraction",
+     "No change",
+     "Expansion",
+     "Recession"
+    ],
+    "answer": 2,
+    "explain": "Any reading above 50 signals expansion."
+   },
+   "sources": [
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/indias-manufacturing-pmi-climbs-to-55-7-in-november-as-factory-output-hits-six-month-high/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-manufacturing-pmi-november-2026-orders-output-hiring-126120100230_1.html"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/indias-manufacturing-activity-reaches-nine-month-high-in-november/"
+    }
+   ]
+  },
+  {
+   "id": "rec-011",
+   "date": "2026-12-03",
+   "headline": "Services PMI rises to five-month high of 56 as exports recover",
+   "category": "economy",
+   "exams": [
+    "snap"
+   ],
+   "importance": 1,
+   "summary": "The HSBC India Services PMI rose to 56.0 in November from 55.8, the highest since June, as new orders and export business picked up. Hiring stalled, ending a ten-month run of job gains.",
+   "pointers": [
+    "Services PMI: 56.0 (flash estimate was 55.3)",
+    "Composite PMI output index: 56.6, a five-month high",
+    "Export orders recovered from a 44-month low in October",
+    "Services hiring stalled for the first time in ten months"
+   ],
+   "examAngle": "Could pair with the manufacturing PMI in a data-interpretation set.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "India's composite PMI output index for November 2026 stood at:",
+    "options": [
+     "55.7",
+     "56.0",
+     "56.6",
+     "57.4"
+    ],
+    "answer": 2,
+    "explain": "55.7 was manufacturing and 56.0 was services."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-services-pmi-november-2026-business-activity-new-orders-exports-126120300242_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-012",
+   "date": "2026-12-01",
+   "headline": "Current account deficit widens to $19.2 billion in September quarter",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "RBI data showed India's current account deficit at $19.2 billion, or 2% of GDP, in July-September 2026, up from $18.8 billion a year earlier. Higher outgo on investment income offset a slightly smaller goods trade gap.",
+   "pointers": [
+    "Q2 FY27 CAD: $19.2 bn (2.0% of GDP) vs $18.8 bn (2.1%)",
+    "Merchandise trade deficit: $88.6 bn vs $89 bn",
+    "Net primary income outgo rose to $21.7 bn from $17 bn",
+    "Governor Malhotra expects BoP surplus in FY27",
+    "Lower crude prices and an India-US trade deal seen as positives"
+   ],
+   "examAngle": "Tests the components of the current account and how CAD is expressed as a share of GDP.",
+   "interviewQ": "Is a CAD of 2% of GDP a worry for India?",
+   "upsc": "GS3: Balance of payments, external sector",
+   "keyTerms": [
+    {
+     "term": "Primary income",
+     "meaning": "Part of the current account covering interest, dividends and wages paid to or received from abroad"
+    }
+   ],
+   "quiz": {
+    "q": "India's CAD in Q2 FY27 was what share of GDP?",
+    "options": [
+     "1.4%",
+     "2.0%",
+     "2.1%",
+     "2.6%"
+    ],
+    "answer": 1,
+    "explain": "2.1% was the share a year earlier; 1.4% was H1 FY27."
+   },
+   "sources": [
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/indias-current-account-deficit-rises-to-19-2-billion-dollars-in-q2-of-2026-27/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/india-s-current-account-deficit-at-19-2-bn-in-sept-quarter-rbi-data-126120100938_1.html"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/us-trade-deal-lower-crude-oil-prices-to-aid-cad-says-rbi-governor/"
+    }
+   ]
+  },
+  {
+   "id": "rec-013",
+   "date": "2026-12-04",
+   "headline": "Forex reserves slip below $700 billion, a four-month low",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "India's foreign exchange reserves fell about $1.5 billion to $699.4 billion in the week ended November 27, mostly because of lower gold valuations. Governor Sanjay Malhotra said the RBI was 'not at all concerned' about the level.",
+   "pointers": [
+    "Reserves: about $699.4 bn, lowest since July 31",
+    "Gold holdings down about $3.3 bn",
+    "Foreign currency assets up $1.8 bn to about $585 bn",
+    "Previous week: about $700.9 bn",
+    "Rupee traded near 92.8 per dollar in the first week of December",
+    "AIR puts reserves at $699.39 bn; Business Standard (Reuters) reports $699.40 bn"
+   ],
+   "examAngle": "Components of forex reserves (FCA, gold, SDRs, IMF reserve tranche) are a standard question.",
+   "interviewQ": null,
+   "upsc": "GS3: External sector, RBI",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which is the largest component of India's forex reserves?",
+    "options": [
+     "Gold",
+     "Special Drawing Rights",
+     "Foreign currency assets",
+     "IMF reserve tranche"
+    ],
+    "answer": 2,
+    "explain": "Foreign currency assets made up about $585 bn of the $699 bn total."
+   },
+   "sources": [
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rbi-governor-says-forex-buffers-adequate-as-reserves-fall-below-700-bn-126120401113_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/india-s-forex-reserves-fall-below-700-billion-lowest-in-four-months-126120400251_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-014",
+   "date": "2026-12-04",
+   "headline": "Sensex snaps three-day slide, gains 430 points after RBI hike",
+   "category": "business",
+   "exams": [
+    "snap",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Markets rose on December 4 after the RBI's rate decision, with the Sensex up about 430 points to near 83,800 and the Nifty at 25,693. Earlier in the week the Sensex had dropped 852 points on December 2 as crude oil climbed.",
+   "pointers": [
+    "Sensex up about 430 points on December 4 to near 83,800",
+    "Nifty closed at 25,693",
+    "Sensex fell 852 points on December 2 amid high oil prices",
+    "Banks and IT led Friday's gains",
+    "Analysts flag 26,000 as Nifty resistance"
+   ],
+   "examAngle": "Interview panels may ask why markets sometimes rise after a rate hike (removal of uncertainty).",
+   "interviewQ": "Why might stock markets rise on the day a central bank raises rates?",
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which index is the benchmark of the National Stock Exchange?",
+    "options": [
+     "Sensex",
+     "Nifty 50",
+     "Bankex",
+     "MSCI India"
+    ],
+    "answer": 1,
+    "explain": "Sensex is BSE's benchmark; Nifty 50 is NSE's."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-015",
+   "date": "2026-12-01",
+   "headline": "India enters 'high human development' group for the first time",
+   "category": "indices",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "UNDP's Human Development Report 2026, released on December 1, put India's HDI at 0.700 for 2025, exactly the threshold for the high human development category. India ranks 127th of 193, but inequality cuts its adjusted score by 30%.",
+   "pointers": [
+    "HDI: 0.700; rank 127 of 193. Up from 130th in the 2025 report, though Business Standard notes the revised series also puts India at 127th for 2024",
+    "Life expectancy: 72.5 years; expected schooling 13 years; mean schooling 7.3 years",
+    "Inequality-adjusted HDI: 0.490, a 30% loss vs 21.5% global average",
+    "HDI up 60.6% since 1990 (0.436)",
+    "Iceland tops the index at 0.975"
+   ],
+   "examAngle": "Expect questions on India's rank, the 0.700 cut-off, and the three HDI dimensions.",
+   "interviewQ": "India is now 'high human development' but loses 30% of its score to inequality. Which matters more?",
+   "upsc": "GS2: Human resources, health, education; GS3: inclusive growth",
+   "keyTerms": [
+    {
+     "term": "IHDI",
+     "meaning": "Inequality-adjusted HDI; discounts the HDI for unequal distribution of health, education and income"
+    }
+   ],
+   "quiz": {
+    "q": "What is India's rank in UNDP's Human Development Report 2026?",
+    "options": [
+     "120",
+     "127",
+     "130",
+     "134"
+    ],
+    "answer": 1,
+    "explain": "India ranked 127th with an HDI of 0.700."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344817&reg=22&lang=1"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/india-news/india-breaks-into-high-human-development-league-for-the-first-time-126120101256_1.html"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/india-enters-high-human-development-category-for-first-time-with-its-human-development-index-rising-11-to-0-700/"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/india-enters-high-human-development-category-for-the-first-time-understanding-the-undp-report-and-its-significance/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/opinion/editorial/india-reaches-high-human-development-but-progress-is-slowing-and-unequal-126120301492_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-016",
+   "date": "2026-12-03",
+   "headline": "RBI sets Rs 50,000 crore asset floor for SFBs seeking universal licence",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The RBI said small finance banks applying to become universal banks must have average total assets of at least Rs 50,000 crore over the previous four quarters, on top of a Rs 1,000 crore net worth. Governor Sanjay Malhotra called it clarity rather than tightening.",
+   "pointers": [
+    "New test: average assets of Rs 50,000 crore over four quarters",
+    "Existing net worth floor: Rs 1,000 crore",
+    "Other 2024 criteria stay: listing, five-year record, GNPA under 3%, NNPA under 1%",
+    "Only Equitas met the asset test across all four quarters",
+    "AU SFB already approved; Ujjivan and Jana applications were returned"
+   ],
+   "examAngle": "A question may ask the new asset threshold or which SFB has already turned universal.",
+   "interviewQ": "Should small finance banks be allowed to graduate to universal banks quickly, or does that defeat their purpose?",
+   "upsc": "GS3: Banking sector reforms",
+   "keyTerms": [
+    {
+     "term": "Small Finance Bank",
+     "meaning": "Niche bank focused on small borrowers and unbanked areas, with priority-sector lending requirements"
+    }
+   ],
+   "quiz": {
+    "q": "Which small finance bank has received RBI approval to become a universal bank?",
+    "options": [
+     "Ujjivan SFB",
+     "Jana SFB",
+     "AU SFB",
+     "Equitas SFB"
+    ],
+    "answer": 2,
+    "explain": "AU Small Finance Bank got approval; Ujjivan and Jana applications were returned."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/size-matters-rbi-tightens-norms-for-sfbs-seeking-universal-bank-status-126120301319_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/new-sfb-norms-will-not-exclude-suitable-universal-bank-applicants-rbi-guv-126120400825_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-017",
+   "date": "2026-12-02",
+   "headline": "SEBI clears BSE to launch derivatives on MSCI BSE India index",
+   "category": "business",
+   "exams": [
+    "snap"
+   ],
+   "importance": 1,
+   "summary": "BSE said it has received SEBI approval to launch cash-settled monthly futures and options on the MSCI BSE India Index. The move adds a new product as BSE competes with NSE in equity derivatives.",
+   "pointers": [
+    "Approval announced on December 2, 2026",
+    "Products: monthly index futures and options",
+    "Contracts are cash-settled",
+    "Underlying: MSCI BSE India Index"
+   ],
+   "examAngle": "Could be asked as a one-liner on new market products or SEBI's role.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Cash-settled derivative",
+     "meaning": "Contract settled by paying the price difference in cash rather than delivering the underlying"
+    }
+   ],
+   "quiz": {
+    "q": "Which exchange got SEBI approval in December 2026 for derivatives on the MSCI BSE India Index?",
+    "options": [
+     "NSE",
+     "BSE",
+     "MCX",
+     "NSE IX"
+    ],
+    "answer": 1,
+    "explain": "BSE announced the approval on December 2."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-018",
+   "date": "2026-11-30",
+   "headline": "Tata Sons board backs listing; Noel Tata opposes",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "After a six-hour meeting on November 30, the Tata Sons board approved a proposal to list the group holding company, as the RBI requires of upper-layer NBFCs. Noel Tata, who chairs Tata Trusts, opposed it; the plan now goes to the RBI.",
+   "pointers": [
+    "RBI rejected Tata Sons' bid to surrender its CIC registration on September 11, 2026",
+    "Tata Trusts own about 66%; Shapoor Pallonji group about 18% and backs listing",
+    "Board rejected Noel Tata's alternative restructuring plan",
+    "Bombay HC allowed the meeting, but decisions are subject to the pending suit",
+    "Reports say listing is targeted for the second half of 2027"
+   ],
+   "examAngle": "Good GD material: family control vs public listing, and the RBI's scale-based NBFC rules.",
+   "interviewQ": "Should a holding company owned mostly by charitable trusts be forced to list?",
+   "upsc": "GS3: Corporate governance, NBFC regulation",
+   "keyTerms": [
+    {
+     "term": "Upper-layer NBFC",
+     "meaning": "Large NBFCs under the RBI's scale-based framework that must list within three years of being identified"
+    }
+   ],
+   "quiz": {
+    "q": "Roughly what share of Tata Sons is held by Tata Trusts?",
+    "options": [
+     "18%",
+     "33%",
+     "51%",
+     "66%"
+    ],
+    "answer": 3,
+    "explain": "Tata Trusts hold about 66%; the SP group about 18%."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/tata-sons-board-approves-proposal-to-list-holding-company-report-126113000818_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/companies/news/tata-sons-board-meets-today-as-court-defers-noel-tata-dispute-to-january-126113000141_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-019",
+   "date": "2026-11-30",
+   "headline": "Zydus to buy Swiss injectables maker Sintetica for about Rs 2,100 crore",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Zydus Lifesciences, through its UK arm, agreed to buy 100% of Swiss drugmaker Sintetica from private equity firm Ardian and others for an enterprise value of CHF 190 million. The deal gives Zydus a direct base in Germany, Austria and Switzerland for hospital injectables.",
+   "pointers": [
+    "Enterprise value: CHF 190 mn (about Rs 2,100 crore / $227 mn)",
+    "All-cash deal; seller led by Ardian",
+    "Sintetica 2025 revenue: CHF 77.9 mn",
+    "Plants at Mendrisio and Couvet, Switzerland",
+    "Closing expected in early 2027"
+   ],
+   "examAngle": "Acquirer-target pairs are frequent in SNAP/XAT GK.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "Sintetica, acquired by Zydus Lifesciences, is based in which country?",
+    "options": [
+     "Germany",
+     "Austria",
+     "Switzerland",
+     "Italy"
+    ],
+    "answer": 2,
+    "explain": "Sintetica runs plants at Mendrisio and Couvet in Switzerland."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/zydus-to-acquire-swiss-drugmaker-sintetica-for-rs-2100-crore-126113000618_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-020",
+   "date": "2026-12-04",
+   "headline": "Cash-strapped SpiceJet suspends scheduled flights from December 5 to 10",
+   "category": "business",
+   "exams": [
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "SpiceJet said it would halt all scheduled flights from December 5 to 10 after operating none on December 3, as unpaid salaries and grounded planes left it with about six working aircraft. It plans to keep running charters and resume a revised schedule from December 11.",
+   "pointers": [
+    "Suspension: December 5-10; resumption planned from December 11",
+    "About six operational aircraft left",
+    "DGCA issued a show-cause notice on November 17",
+    "Travel agents' body CTI asked the government to stop fresh bookings",
+    "Airline says it is talking to investors to raise funds"
+   ],
+   "examAngle": "Useful for questions on aviation sector stress and the role of DGCA.",
+   "interviewQ": "Eleven Indian airlines have shut in ten years. Why is Indian aviation so hard to make money in?",
+   "upsc": "GS3: Infrastructure, civil aviation",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which body regulates civil aviation safety in India?",
+    "options": [
+     "AAI",
+     "DGCA",
+     "BCAS",
+     "AERA"
+    ],
+    "answer": 1,
+    "explain": "The Directorate General of Civil Aviation issued the show-cause notice to SpiceJet."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/aviation/cash-strapped-spicejet-to-suspend-scheduled-flights-for-six-days-from-dec-5-126120401371_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-woes-deepen-126120301293_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/industry/aviation/cti-asks-govt-to-halt-fresh-spicejet-bookings-amid-flight-disruptions-126120500812_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-021",
+   "date": "2026-12-06",
+   "headline": "SpiceJet auditor flags accounting irregularities, doubts survival",
+   "category": "business",
+   "exams": [
+    "snap"
+   ],
+   "importance": 1,
+   "summary": "SpiceJet's statutory auditor flagged four major accounting issues in its FY26 results, including related-party transactions and the recoverability of advances, and raised doubts about whether the airline can continue. The airline reported a Rs 705 crore loss for the March quarter and Rs 1,843 crore for FY26.",
+   "pointers": [
+    "Q4 FY26 loss: Rs 705 crore",
+    "FY26 loss: Rs 1,843 crore",
+    "Auditor raised four major issues, including related-party deals",
+    "'Going concern' doubt raised",
+    "Comes as scheduled flights stay suspended until December 10"
+   ],
+   "examAngle": "A 'going concern' qualification is a handy term for finance-flavoured interviews.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Going concern",
+     "meaning": "Accounting assumption that a firm will keep operating; an auditor's doubt signals serious risk of failure"
+    }
+   ],
+   "quiz": {
+    "q": "An auditor raising 'going concern' doubts means:",
+    "options": [
+     "The company will be delisted",
+     "The company may not be able to keep operating",
+     "The accounts are fraudulent",
+     "Taxes are unpaid"
+    ],
+    "answer": 1,
+    "explain": "It flags material uncertainty about the firm's ability to continue."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/spicejet-auditor-flags-four-major-accounting-irregularities-in-fy26-results-126120600445_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/quarterly-results/spicejet-posts-705-crore-q4-loss-as-full-year-loss-widens-to-1-843-crore-126120600135_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-022",
+   "date": "2026-12-02",
+   "headline": "Warren Buffett dies at 96",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Berkshire Hathaway announced the death of Warren Buffett at 96. He had handed the CEO role to Greg Abel on January 1, 2026, and his son Howard succeeded him as chairman in September.",
+   "pointers": [
+    "Age 96; Berkshire chairman emeritus at death",
+    "Greg Abel became CEO on January 1, 2026",
+    "Held about 12.9% of Berkshire; fortune about $157.5 bn",
+    "Pledged to give away over 99% of his wealth",
+    "Abel called him the greatest investor of all time",
+    "Reports differ on the exact day: some date the death to December 1, others say he died on Tuesday and the news broke Wednesday"
+   ],
+   "examAngle": "Interviews may ask about value investing or Buffett's influence on philanthropy (the Giving Pledge).",
+   "interviewQ": "What is one investing or management lesson you take from Warren Buffett?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Value investing",
+     "meaning": "Buying shares priced below their intrinsic worth and holding them for the long term"
+    }
+   ],
+   "quiz": {
+    "q": "Who succeeded Warren Buffett as CEO of Berkshire Hathaway?",
+    "options": [
+     "Ajit Jain",
+     "Howard Buffett",
+     "Greg Abel",
+     "Todd Combs"
+    ],
+    "answer": 2,
+    "explain": "Greg Abel took over as CEO on January 1, 2026; Howard Buffett became chairman."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/buffett-dies-at-96-read-berkshire-s-full-statement-and-greg-abel-s-tribute-126120200130_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/world-remembers-warren-buffett-for-biz-acumen-generosity-after-death-at-96-126120200087_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/from-38-stocks-to-billions-the-remarkable-journey-of-warren-buffett-126120200100_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-023",
+   "date": "2026-12-05",
+   "headline": "WEF board picks Christine Lagarde as its next chair",
+   "category": "appointments",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The World Economic Forum's board voted unanimously to offer its chair to Christine Lagarde, the outgoing European Central Bank president. She is expected to start in late March, subject to clearance by the ECB's ethics committee and governing council.",
+   "pointers": [
+    "Lagarde, 70, former IMF managing director",
+    "Plans to leave the ECB on February 7, 2027",
+    "WEF run by interim co-chairs Larry Fink and Andre Hoffmann since Klaus Schwab stepped down",
+    "WEF is headquartered in Geneva; hosts the Davos annual meeting"
+   ],
+   "examAngle": "A matching question could pair Lagarde with WEF, ECB and IMF roles.",
+   "interviewQ": null,
+   "upsc": "GS2: International institutions",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Christine Lagarde has been named chair of which organisation?",
+    "options": [
+     "IMF",
+     "World Economic Forum",
+     "OECD",
+     "BIS"
+    ],
+    "answer": 1,
+    "explain": "The WEF board picked her on December 5, 2026."
+   },
+   "sources": [
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/world-economic-forum-board-names-christine-lagarde-as-new-chief/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/world-news/ecb-chief-christine-lagarde-set-to-take-over-as-world-economic-forum-chair-126120100602_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-024",
+   "date": "2026-12-02",
+   "headline": "Missile scientist Jagannath Nayak takes over as DRDO chairman",
+   "category": "appointments",
+   "exams": [
+    "snap",
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Dr Jagannath Nayak, director general of Missiles and Strategic Systems, took charge as DRDO chairman on December 2, filling a post vacant since May. For the first time in over four decades, the DRDO chief will not also be Secretary of the Department of Defence R&D, which stays with the Defence Secretary.",
+   "pointers": [
+    "Appointed by the Appointments Committee of the Cabinet on December 1",
+    "Took charge on December 2, 2026",
+    "Succeeds Samir V Kamat, whose extended term ended in May",
+    "Defence Secretary Rajesh Kumar Singh keeps DDR&D Secretary charge till October 31, 2027",
+    "Nayak was DG (Missiles and Strategic Systems), Hyderabad"
+   ],
+   "examAngle": "Watch for the split between DRDO chairman and DDR&D Secretary posts.",
+   "interviewQ": null,
+   "upsc": "GS3: Defence technology, indigenisation",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Who became DRDO chairman in December 2026?",
+    "options": [
+     "Samir V Kamat",
+     "Jagannath Nayak",
+     "Rajesh Kumar Singh",
+     "V Narayanan"
+    ],
+    "answer": 1,
+    "explain": "Kamat was his predecessor; Singh is Defence Secretary; Narayanan heads ISRO."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344846&reg=48&lang=1"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/india-news/centre-appoints-missile-systems-chief-jagannath-nayak-as-new-drdo-chairman-126120200005_1.html"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/scientist-jagannath-nayak-appointed-as-drdo-chairman/"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/scientist-jagannath-nayak-appointed-as-new-drdo-chairman/"
+    }
+   ]
+  },
+  {
+   "id": "rec-025",
+   "date": "2026-12-02",
+   "headline": "Navy plans 230-ship fleet, no Indian Ocean command for now",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "At the annual pre-Navy Day press conference, Navy chief Admiral Krishna Swaminathan said the force aims for 230 warships and about 500 aircraft, and that there is no immediate plan for an Indian Ocean theatre command. About 20 warships are deployed in the western Arabian Sea because of the West Asia conflict.",
+   "pointers": [
+    "Target: 230 ships, about 500 aircraft (now about 154 ships, 269 aircraft)",
+    "No immediate Indian Ocean theatre command; CCS has final say",
+    "About 20 warships in the western Arabian Sea",
+    "Navy Day, December 4: first ceremonial divisions at the new Nausena Bhawan, Delhi; operational demo in Kochi on December 3",
+    "Swaminathan took over on May 31, 2026; PIB calls him the 27th Chief of Naval Staff, one DD News report says 26th"
+   ],
+   "examAngle": "Navy Day (December 4) commemorates Operation Trident in the 1971 war; a common one-liner.",
+   "interviewQ": "Does India need theatre commands, and should the Indian Ocean get one first?",
+   "upsc": "GS3: Security, defence reforms",
+   "keyTerms": [
+    {
+     "term": "Theatre command",
+     "meaning": "Unified command placing army, navy and air force units in a region under one commander"
+    }
+   ],
+   "quiz": {
+    "q": "Navy Day on December 4 marks which operation?",
+    "options": [
+     "Operation Vijay",
+     "Operation Trident",
+     "Operation Cactus",
+     "Operation Meghdoot"
+    ],
+    "answer": 1,
+    "explain": "Operation Trident was the 1971 missile-boat attack on Karachi."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/external-affairs-defence-security/news/no-immediate-plan-to-form-an-indian-ocean-command-says-navy-chief-126120201155_1.html"
+    },
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345844&reg=48&lang=2"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/external-affairs-defence-security/news/indian-navy-plans-230-warship-fleet-with-over-500-aircraft-says-navy-chief-126120200452_1.html"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/20-indian-warships-deployed-in-western-arabian-sea-amid-west-asia-conflict-navy-chief/"
+    }
+   ]
+  },
+  {
+   "id": "rec-026",
+   "date": "2026-12-05",
+   "headline": "Indian tanker MT Desh Viraat hit by projectile off Fujairah",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Indian-flagged crude tanker MT Desh Viraat was struck by an unidentified projectile at Fujairah Anchorage in the UAE on December 5. Shipping Minister Sarbananda Sonowal said all 33 Indian crew were safe and unhurt.",
+   "pointers": [
+    "Vessel: MT Desh Viraat, Indian-flagged crude carrier",
+    "Location: Fujairah Anchorage, UAE, outside the Strait of Hormuz",
+    "All 33 Indian crew safe",
+    "Comes days after Iran said several tankers hit mines in the Strait of Hormuz",
+    "Navy has about 20 warships in the western Arabian Sea"
+   ],
+   "examAngle": "Map questions on Fujairah, the Gulf of Oman and the Strait of Hormuz follow such incidents.",
+   "interviewQ": "How should India protect its shipping and energy imports during a Gulf war it is not part of?",
+   "upsc": "GS3: Maritime security; GS2: India and West Asia",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Fujairah, where MT Desh Viraat was hit, belongs to which country?",
+    "options": [
+     "Oman",
+     "Iran",
+     "UAE",
+     "Qatar"
+    ],
+    "answer": 2,
+    "explain": "Fujairah is a UAE emirate on the Gulf of Oman."
+   },
+   "sources": [
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/indian-flagged-tanker-mt-desh-viraat-targeted-at-fujairah-anchorage-all-33-indian-crew-safe/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/external-affairs-defence-security/news/indian-flagged-oil-tanker-targeted-in-projectile-attack-near-uae-s-fujairah-126120500431_1.html"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/crude-oil-tanker-carrying-indian-crew-hit-near-uae-all-seafarers-safe/"
+    }
+   ]
+  },
+  {
+   "id": "rec-027",
+   "date": "2026-12-01",
+   "headline": "Brent jumps 5% as tankers hit mines in Strait of Hormuz",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Iran's Revolutionary Guards said several tankers struck naval mines on December 1 while leaving the Strait of Hormuz by routes Tehran calls unauthorised. Brent crude rose about 5% to settle at $94.79 a barrel.",
+   "pointers": [
+    "Initial count of three tankers later raised to five by the Guards",
+    "Brent settled at $94.79; WTI at $86.41",
+    "Iran says ships used routes it has not approved",
+    "Talks with Iran continue through Oman and Qatar",
+    "Independent agencies report fewer incidents than Iran claims"
+   ],
+   "examAngle": "Oil shocks link to India's CAD, inflation and rupee; a likely GD or essay angle.",
+   "interviewQ": "How exposed is India's economy to a long closure of the Strait of Hormuz?",
+   "upsc": "GS2: International relations; GS3: energy security",
+   "keyTerms": [
+    {
+     "term": "Brent crude",
+     "meaning": "Global oil price benchmark based on North Sea crude"
+    }
+   ],
+   "quiz": {
+    "q": "The Strait of Hormuz connects the Persian Gulf with:",
+    "options": [
+     "Red Sea",
+     "Gulf of Oman",
+     "Gulf of Aden",
+     "Caspian Sea"
+    ],
+    "answer": 1,
+    "explain": "Hormuz links the Persian Gulf to the Gulf of Oman and the Arabian Sea."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/commodities/oil-rises-nearly-5-as-demand-rebounds-middle-east-supply-disrupted-126120200045_1.html"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-028",
+   "date": "2026-11-22",
+   "headline": "COP31 in Antalya ends without an overarching deal",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The UN climate summit in Antalya closed on November 22, nearly 50 hours late, after at least 32 countries rejected the proposed 'Antalya pact' cover text for saying nothing on fossil fuels and adaptation finance. It was the first COP since Copenhagen in 2009 to end without an overarching political agreement.",
+   "pointers": [
+    "Host: Turkey (president Murat Kurum); Australia's Chris Bowen led negotiations",
+    "Longest COP on record",
+    "$120 bn adaptation-finance tripling target dropped",
+    "Agreed: climate finance work programme to 2028, Article 6.2/6.4 decisions, adaptation indicators taskforce",
+    "COP32: Ethiopia, November 2027"
+   ],
+   "examAngle": "Expect questions on the COP31 venue, the shared Turkey-Australia presidency and the COP32 host.",
+   "interviewQ": "After Antalya, is the COP process still useful for countries like India?",
+   "upsc": "GS3: Environment, climate change negotiations",
+   "keyTerms": [
+    {
+     "term": "Article 6 (Paris Agreement)",
+     "meaning": "Rules for international carbon markets and cooperative climate action between countries"
+    }
+   ],
+   "quiz": {
+    "q": "Which country will host COP32 in 2027?",
+    "options": [
+     "Brazil",
+     "Australia",
+     "Ethiopia",
+     "India"
+    ],
+    "answer": 2,
+    "explain": "Ethiopia hosts COP32 in November 2027."
+   },
+   "sources": [
+    {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya"
+    }
+   ]
+  },
+  {
+   "id": "rec-029",
+   "date": "2026-11-23",
+   "headline": "India offers Nepal Rs 15,000 crore package during PM Balendra Shah's visit",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "Nepal's Prime Minister Balendra Shah made his first state visit to India on November 22-23. The two sides signed eight MoUs, India announced Rs 15,000 crore in grants and credit, and both agreed that older pacts, including the 1950 Treaty of Peace and Friendship, could be reviewed by mutual consent.",
+   "pointers": [
+    "Package: Rs 3,500 crore grant + Rs 11,500 crore line of credit for energy",
+    "Eight MoUs: health, traditional medicine, satellite communication, training, urban development",
+    "Nepal gets access to Deendayal (Gujarat) and Paradip (Odisha) ports",
+    "Sarayu-Kamala Express launched between Ayodhya and Janakpur",
+    "Joint vision: 'Viksit Bharat and Samunnat Nepal'",
+    "Package size reported differently: PIB says Rs 15,000 crore; a Business Standard editorial cites about $1.6 bn; pre-visit reports said about $2 bn"
+   ],
+   "examAngle": "Questions may ask the new ports opened to Nepal or the rail link between Ayodhya and Janakpur.",
+   "interviewQ": "Should India agree to review the 1950 Treaty with Nepal?",
+   "upsc": "GS2: India and its neighbourhood",
+   "keyTerms": [
+    {
+     "term": "Line of credit",
+     "meaning": "Soft loan that a country can draw on for projects, usually tied to goods and services from the lender"
+    }
+   ],
+   "quiz": {
+    "q": "Which two Indian ports were opened to Nepal's third-country trade in November 2026?",
+    "options": [
+     "Kolkata and Haldia",
+     "Deendayal and Paradip",
+     "Visakhapatnam and Chennai",
+     "Mundra and Kandla"
+    ],
+    "answer": 1,
+    "explain": "Deendayal (Gujarat) and Paradip (Odisha) were added."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340389&amp=&lang=1&amp=&reg=3"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/india-and-nepal-announce-major-connectivity-energy-and-development-projects-during-pm-balendra-shahs-visit/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/opinion/editorial/nepal-pm-s-india-visit-signals-a-thaw-but-key-demands-remain-unmet-126112401095_1.html"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/nepals-foreign-minister-describes-pm-balendra-shahs-india-visit-as-a-historic-milestone/"
+    }
+   ]
+  },
+  {
+   "id": "rec-030",
+   "date": "2026-11-27",
+   "headline": "India-US trade deal 'close to culmination', says Goyal",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Commerce Minister Piyush Goyal said on November 27 that the first tranche of the India-US trade deal was close to done. The US Trade Representative has proposed Section 301 tariffs of up to 25% on Indian goods, which would be capped at 17% if a deal is signed.",
+   "pointers": [
+    "Framework for an interim deal announced February 7, 2026",
+    "US Supreme Court later struck down the legal basis for the reciprocal tariffs",
+    "Proposed Section 301 tariff: up to 25%, capped at 17% with a deal",
+    "No signing date fixed yet, per Commerce Secretary Rajesh Agrawal"
+   ],
+   "examAngle": "Section 301 and tariff negotiations make good economy GD material.",
+   "interviewQ": "Should India sign a trade deal with the US quickly, even if it opens farm markets?",
+   "upsc": "GS2: Bilateral relations; GS3: trade policy",
+   "keyTerms": [
+    {
+     "term": "Section 301",
+     "meaning": "US trade law letting the USTR impose tariffs on countries it finds using unfair trade practices"
+    }
+   ],
+   "quiz": {
+    "q": "Under the USTR proposal, Section 301 tariffs on India would be capped at what level if a deal is reached?",
+    "options": [
+     "10%",
+     "15%",
+     "17%",
+     "25%"
+    ],
+    "answer": 2,
+    "explain": "Up to 25% without a deal, capped at 17% with one."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-us-trade-deal-close-to-culmination-piyush-goyal-ustr-tariff-126112700570_1.html"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/india-us-trade-deal-is-close-to-culmination-goyal/"
+    }
+   ]
+  },
+  {
+   "id": "rec-031",
+   "date": "2026-12-03",
+   "headline": "Ethiopia switches to presidential system; Abiy to become president",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "snap"
+   ],
+   "importance": 1,
+   "summary": "Ethiopia's parliament approved constitutional changes replacing the parliamentary system of the 1995 constitution with a presidential one. Prime Minister Abiy Ahmed is set to be sworn in as president on April 9, 2027, for a six-year term with one possible re-election.",
+   "pointers": [
+    "Approved by legislators on December 3, 2026",
+    "Presidential term: six years, one re-election allowed",
+    "Abiy to take office as president on April 9, 2027",
+    "Reforms also partly liberalise land ownership and add official working languages",
+    "Ethiopia hosts COP32 in 2027"
+   ],
+   "examAngle": "Could appear as a world-polity one-liner or alongside the COP32 host question.",
+   "interviewQ": null,
+   "upsc": "GS2: Comparative constitutions",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Ethiopia's new constitution gives the president a term of:",
+    "options": [
+     "Four years",
+     "Five years",
+     "Six years",
+     "Seven years"
+    ],
+    "answer": 2,
+    "explain": "Six years, with one re-election allowed."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
+    }
+   ]
+  },
+  {
+   "id": "rec-032",
+   "date": "2026-12-02",
+   "headline": "Eisenkot nears coalition deal that could end Netanyahu era",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Gadi Eisenkot, the former army chief leading the Yashar party, signed a coalition deal with Naftali Bennett's party, adding to earlier pacts, but his bloc holds only 48 of 120 Knesset seats. His deadline to form a government was December 6, with a possible 14-day extension.",
+   "pointers": [
+    "October 27 election left no bloc with a majority",
+    "Eisenkot bloc: 48 seats; Netanyahu's bloc: 53; majority: 61",
+    "Arab-led parties hold 19 seats and earlier backed Eisenkot for PM",
+    "Ultra-Orthodox UTJ (7 seats) remains the main hurdle",
+    "Netanyahu is caretaker prime minister"
+   ],
+   "examAngle": "Could be asked as who challenged Netanyahu or how many seats the Knesset has.",
+   "interviewQ": null,
+   "upsc": "GS2: International relations, West Asia",
+   "keyTerms": [
+    {
+     "term": "Knesset",
+     "meaning": "Israel's 120-member unicameral parliament"
+    }
+   ],
+   "quiz": {
+    "q": "How many seats does Israel's Knesset have?",
+    "options": [
+     "100",
+     "120",
+     "150",
+     "180"
+    ],
+    "answer": 1,
+    "explain": "A majority needs 61 of 120 seats."
+   },
+   "sources": [
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/israels-eisenkot-nears-government-deal-that-could-oust-netanyahu/"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/israel-arab-parties-agree-to-back-yashar-party-leader-gadi-eisenkot-as-pm/"
+    }
+   ]
+  },
+  {
+   "id": "rec-033",
+   "date": "2026-12-04",
+   "headline": "Rubio doubts Putin wants peace as Ukraine pushes Black Sea truce",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "US Secretary of State Marco Rubio questioned whether Vladimir Putin intends to end the war and urged Europe to keep arming Kyiv. Ukraine has offered Russia a Black Sea ceasefire to protect food exports and says it is waiting for an answer, after November talks in Abu Dhabi made little headway.",
+   "pointers": [
+    "Abu Dhabi talks in November were the first direct Russia-Ukraine meeting with US mediators since February",
+    "Ukraine's Black Sea truce offer reported on November 27",
+    "Russia wants a broader European security framework first, per Sergei Lavrov",
+    "Putin skips the G20 summit in Miami (December 14-15), sending Lavrov"
+   ],
+   "examAngle": "Black Sea grain routes link to global food prices, a frequent essay theme.",
+   "interviewQ": null,
+   "upsc": "GS2: Effect of policies of other countries on India",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Where will the 2026 G20 leaders' summit be held?",
+    "options": [
+     "Johannesburg",
+     "Miami",
+     "New Delhi",
+     "Rio de Janeiro"
+    ],
+    "answer": 1,
+    "explain": "The US hosts the summit at Doral, Miami, on December 14-15, 2026."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/rubio-doubts-putin-s-intent-to-end-ukraine-war-urges-europe-to-arm-kyiv-126120400042_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/world-news/ukraine-submits-black-sea-truce-offer-waits-for-russian-response-minister-126112701458_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-034",
+   "date": "2026-11-26",
+   "headline": "Supreme Court quashes Anand Mohan's early release, strikes Bihar rule",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "A bench of Justices Dipankar Datta and Sheel Nagu set aside Bihar's 2023 remission for former MP Anand Mohan, convicted for the 1994 killing of Gopalganj DM G Krishnaiah, and ordered him to surrender within a month. It struck down Bihar's amendment that removed the bar on remission for those who murder public servants.",
+   "pointers": [
+    "Judgment on November 26, 2026, on a plea by the slain officer's widow, Uma Krishnaiah",
+    "2023 amendment held to violate Articles 14 and 21",
+    "Mohan was released in April 2023 after about 14 years in jail",
+    "State may restart remission only after hearing the victim's family",
+    "Victim's objection must be heard but is not a veto"
+   ],
+   "examAngle": "Tests remission powers (Articles 72 and 161, and state remission policies) and victims' rights.",
+   "interviewQ": "Should victims' families have a say in whether a convict gets early release?",
+   "upsc": "GS2: Judiciary, criminal justice",
+   "keyTerms": [
+    {
+     "term": "Remission",
+     "meaning": "Reduction of a sentence's length without changing its nature"
+    }
+   ],
+   "quiz": {
+    "q": "Which Article empowers a Governor to grant pardons and remissions?",
+    "options": [
+     "Article 72",
+     "Article 161",
+     "Article 213",
+     "Article 32"
+    ],
+    "answer": 1,
+    "explain": "Article 72 covers the President; Article 161 covers Governors."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-quashes-bihar-govts-remission-granted-to-ex-mp-anand-mohan-in-ias-officers-murder-case-560057"
+    },
+    {
+     "name": "Verdictum",
+     "url": "https://www.verdictum.in/supreme-court/quashes-premature-release-former-mp-anand-mohan-strikes-bihar-2023-prison-manual-amendment-1626493"
+    }
+   ]
+  },
+  {
+   "id": "rec-035",
+   "date": "2026-11-25",
+   "headline": "Cabinet clears Rs 4,288 crore container terminal at Kamarajar Port",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap"
+   ],
+   "importance": 1,
+   "summary": "The Union Cabinet approved a second container terminal at Kamarajar Port near Chennai at a cost of Rs 4,288 crore. It will be built in two phases with capacity of 2 million TEUs a year.",
+   "pointers": [
+    "Cost: Rs 4,288 crore",
+    "Capacity: 2 million TEUs a year",
+    "Built in two phases",
+    "Kamarajar Port (formerly Ennore) is in Tamil Nadu",
+    "It is India's first corporatised major port"
+   ],
+   "examAngle": "Port names and states are standard static-plus-current GK.",
+   "interviewQ": null,
+   "upsc": "GS3: Infrastructure, ports",
+   "keyTerms": [
+    {
+     "term": "TEU",
+     "meaning": "Twenty-foot equivalent unit; standard measure of container capacity"
+    }
+   ],
+   "quiz": {
+    "q": "Kamarajar Port is located in which state?",
+    "options": [
+     "Andhra Pradesh",
+     "Tamil Nadu",
+     "Kerala",
+     "Odisha"
+    ],
+    "answer": 1,
+    "explain": "Kamarajar (Ennore) Port is north of Chennai, Tamil Nadu."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/cabinet-approves-4-288-crore-container-terminal-project-at-kamarajar-port-126112501148_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-036",
+   "date": "2026-12-01",
+   "headline": "Tamil Nadu launches cashless health cover for all seniors over 70",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Chief Minister Joseph Vijay launched the Chief Minister's Senior Citizens Health Insurance Scheme (CMEHIS) in Tiruchirappalli, covering about 38 lakh residents aged 70 and above with no income ceiling. The state pays the full premium.",
+   "pointers": [
+    "Beneficiaries: about 38 lakh people aged 70+",
+    "No income ceiling; premium fully paid by the state",
+    "Covers 2,054 procedures, including cancer care, cardiac surgery, transplants, dialysis",
+    "2,168 empanelled government and private hospitals",
+    "Runs alongside the Centre's Ayushman Vay Vandana for 70+ citizens"
+   ],
+   "examAngle": "Compare with Ayushman Vay Vandana (Rs 5 lakh cover for all citizens aged 70+).",
+   "interviewQ": "Should health cover for the elderly be universal rather than income-tested?",
+   "upsc": "GS2: Welfare schemes for vulnerable sections, health",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Tamil Nadu's CMEHIS covers residents above what age?",
+    "options": [
+     "60",
+     "65",
+     "70",
+     "75"
+    ],
+    "answer": 2,
+    "explain": "It covers seniors aged 70 and above, with no income limit."
+   },
+   "sources": [
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/tamil-nadu-cm-launches-cashless-health-insurance-scheme-for-senior-citizens/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/personal-finance/ayushman-vaya-vandana-free-health-care-for-citizens-who-are-70-or-older-124103000380_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-037",
+   "date": "2026-12-05",
+   "headline": "PM Modi joins 61st DGP-IGP conference at IISER Tirupati",
+   "category": "polity",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "The annual conference of police chiefs ran at IISER Tirupati from December 4 to 6, inaugurated by Home Minister Amit Shah, with PM Modi attending on December 5 and 6. Sessions covered counter-terrorism, the post-Left Wing Extremism transition, cyber threats, narcotics and coastal security.",
+   "pointers": [
+    "61st All India Conference of DGsP/IGsP, December 4-6, 2026",
+    "Venue: IISER Tirupati, Andhra Pradesh",
+    "Theme: 'Atmanirbhar Bharat: Strength, Security and Justice'",
+    "Agenda included Vision Document 2047 for policing and a narcotics control vision for 2026-29",
+    "President's Police Medals for Distinguished Service conferred"
+   ],
+   "examAngle": "Venue and edition of the DGP conference are frequent one-liners.",
+   "interviewQ": null,
+   "upsc": "GS3: Internal security",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Where was the 61st DGP-IGP conference held in December 2026?",
+    "options": [
+     "Raipur",
+     "Bhubaneswar",
+     "Tirupati",
+     "Jaipur"
+    ],
+    "answer": 2,
+    "explain": "It was held at IISER Tirupati, Andhra Pradesh."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345865&reg=48&lang=2"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/pm-modi-to-attend-61st-dgsp-igsp-conference-in-tirupati-today/"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/pm-modi-to-attend-61st-dgp-igp-conference-in-tirupati/"
+    }
+   ]
+  },
+  {
+   "id": "rec-038",
+   "date": "2026-11-28",
+   "headline": "Portuguese film 'Aqui' wins Golden Peacock at 57th IFFI Goa",
+   "category": "awards",
+   "exams": [
+    "snap",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The 57th International Film Festival of India closed in Goa on November 28. Tiago Guedes's 'Aqui', a French-Portuguese co-production, won the Golden Peacock for best film, and Rishab Shetty won best actor for 'Kantara: A Legend - Chapter 1'.",
+   "pointers": [
+    "IFFI ran November 20-28, 2026, in Goa",
+    "Golden Peacock: 'Aqui', directed by Tiago Guedes",
+    "Best Director: Volker Schlondorff for 'Visitation'",
+    "Best Actor (Male): Rishab Shetty; Best Actor (Female): Maya O'Rourke for 'The Meltdown'",
+    "Best Debut Director: Berenger Thouin for 'The Golden Age'"
+   ],
+   "examAngle": "Golden Peacock winner and best actor are classic awards questions.",
+   "interviewQ": null,
+   "upsc": "GS1: Art and culture (prelims)",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which film won the Golden Peacock at IFFI 2026?",
+    "options": [
+     "Visitation",
+     "The Golden Age",
+     "Aqui",
+     "Skin of Youth"
+    ],
+    "answer": 2,
+    "explain": "'Skin of Youth' won in 2025; 'Aqui' won in 2026."
+   },
+   "sources": [
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/"
+    },
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343308&reg=48&lang=2"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/iffi-2026-concludes-in-goa-celebrating-global-cinema-and-emerging-filmmaking-talent/"
+    }
+   ]
+  },
+  {
+   "id": "rec-039",
+   "date": "2026-11-29",
+   "headline": "Italy beats Spain to win fourth straight Davis Cup",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Italy beat Spain 2-1 in the Davis Cup final in Bologna, winning the decisive doubles after Carlos Alcaraz levelled the tie. It is Italy's fifth title and the first run of four in a row since the United States in 1971.",
+   "pointers": [
+    "Venue: BolognaFiere, Bologna, November 24-29",
+    "Musetti beat Rafael Jodar; Alcaraz beat Flavio Cobolli",
+    "Musetti and Andrea Vavassori won the doubles 6-2, 7-5",
+    "Lorenzo Musetti named MVP",
+    "Rematch of the 2025 final, which Italy won 2-0"
+   ],
+   "examAngle": "Davis Cup winner and venue are routine sports GK.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "Who won the 2026 Davis Cup?",
+    "options": [
+     "Spain",
+     "Italy",
+     "Czechia",
+     "Australia"
+    ],
+    "answer": 1,
+    "explain": "Italy beat Spain 2-1 in Bologna."
+   },
+   "sources": [
+    {
+     "name": "Davis Cup",
+     "url": "https://www.daviscup.com/en/news/italy-v-spain-finals-recap"
+    },
+    {
+     "name": "ATP Tour",
+     "url": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles"
+    }
+   ]
+  },
+  {
+   "id": "rec-040",
+   "date": "2026-11-28",
+   "headline": "India beat China 3-1 for record fourth Women's Asian Champions Trophy",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's women came from a goal down to beat China 3-1 in the Asian Champions Trophy final in Bhopal, winning the title a record fourth time. Deepika scored twice from penalty corners and was the tournament's top scorer.",
+   "pointers": [
+    "Venue: Bhopal, Madhya Pradesh",
+    "Scorers: Deepika (2), Ishika; Chen Yujun for China",
+    "India now ahead of South Korea (three titles)",
+    "Deepika top scorer with 10 goals",
+    "Japan took bronze, beating Malaysia 5-2"
+   ],
+   "examAngle": "Host city and number of titles are the likely questions.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "Where was the 2026 Women's Asian Champions Trophy final played?",
+    "options": [
+     "Rajgir",
+     "Ranchi",
+     "Bhopal",
+     "Bhubaneswar"
+    ],
+    "answer": 2,
+    "explain": "Rajgir hosted the 2024 edition; Bhopal hosted 2026."
+   },
+   "sources": [
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/india-beat-china-3-1-to-clinch-record-fourth-womens-asian-champions-trophy-2026-title/"
+    }
+   ]
+  },
+  {
+   "id": "rec-041",
+   "date": "2026-12-04",
+   "headline": "Sindarov leads Gukesh by two points after nine World Championship games",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Defending world champion D Gukesh trails Uzbekistan's Javokhir Sindarov by two points after nine games of their 14-game title match in Geneva. Sindarov won Games 5 and 6; Game 9 was drawn after he missed a winning chance in time trouble.",
+   "pointers": [
+    "Venue: Geneva; 14 games; first to 7.5 points wins",
+    "Sindarov won Game 5 and Game 6 (with Black, rook sacrifice)",
+    "Game 9 drawn; Sindarov leads by two",
+    "Game 10 on December 6; match runs until December 12",
+    "Gukesh became the youngest undisputed world champion in 2024"
+   ],
+   "examAngle": "Watch for the final result after December 12; challenger's name and venue are likely questions.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "Who is D Gukesh's challenger in the 2026 World Chess Championship?",
+    "options": [
+     "Fabiano Caruana",
+     "Javokhir Sindarov",
+     "Nodirbek Abdusattorov",
+     "Ding Liren"
+    ],
+    "answer": 1,
+    "explain": "Uzbekistan's Javokhir Sindarov is the challenger in Geneva."
+   },
+   "sources": [
+    {
+     "name": "Chess.com",
+     "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/sports/other-sports-news/gukesh-vs-sindarov-world-chess-championship-2026-timings-live-streaming-126112400509_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rec-042",
+   "date": "2026-12-03",
+   "headline": "Ukraine's Kyiv hit as Germany summons Russian envoy over embassy damage",
+   "category": "international",
+   "exams": [
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "A Russian ballistic missile struck a shopping centre in Kyiv on December 3, killing four and wounding 26. Germany summoned Russia's ambassador after a Russian drone damaged the German embassy in Kyiv; Defence Minister Boris Pistorius called it part of a hybrid campaign against Europe.",
+   "pointers": [
+    "Kyiv mall strike: 4 killed, 26 wounded",
+    "German embassy in Kyiv damaged by a drone",
+    "Berlin summoned Russia's ambassador",
+    "Same day, Denmark agreed to join France's nuclear deterrence arrangement"
+   ],
+   "examAngle": "Background for questions on European security and the Russia-Ukraine war.",
+   "interviewQ": null,
+   "upsc": "GS2: International relations",
+   "keyTerms": [
+    {
+     "term": "Hybrid warfare",
+     "meaning": "Mix of military, cyber, sabotage and information tactics short of open war"
+    }
+   ],
+   "quiz": {
+    "q": "In December 2026, Denmark agreed to join which country's nuclear deterrence arrangement?",
+    "options": [
+     "United Kingdom",
+     "United States",
+     "France",
+     "Germany"
+    ],
+    "answer": 2,
+    "explain": "Denmark joined France's arrangement while keeping its own nuclear policy."
+   },
+   "sources": [
+    {
+     "name": "Wikipedia Current Events",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3"
+    }
+   ]
+  }
+ ]
+}

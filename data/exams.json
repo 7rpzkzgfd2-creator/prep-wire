@@ -5,9 +5,9 @@
       "name": "SNAP 2026 (Symbiosis)",
       "date": "13, 19 and 26 December 2026 (results 12 January 2027)",
       "pattern": "60 MCQs in 60 min: General English 10, Analytical & Logical Reasoning 20, Quant/DI/DS 20, Ethics, Morality & Values 10 (new). +1 / -0.25. Best of up to 3 attempts.",
-      "caWeight": "None in the written test. The GK/general awareness section was dropped in 2020. current affairs matters only at the Symbiosis GE-PI, where the composite is SNAP 50 + GE 10 + PI 40.",
+      "caWeight": "None in the written test. The GK/general awareness section was dropped in 2020. CA matters only at the Symbiosis GE-PI, where the composite is SNAP 50 + GE 10 + PI 40.",
       "whatGetsAsked": [
-        "No GK or current affairs questions in the test since 2020",
+        "No GK or CA questions in the test since 2020",
         "New Ethics, Morality & Values section (10 Qs), about values, not news",
         "GE: business cases (hybrid work and promotions, incentive pay, recession, energy crisis)",
         "PI: Union Budget opinion, recent M&A (e.g. Netflix), company business models (e.g. Swiggy)",
@@ -201,7 +201,7 @@
       "name": "UPSC Civil Services",
       "date": "Prelims 2026 was held on 24 May 2026. 2027 dates: check upsc.gov.in (Prelims is usually late May)",
       "pattern": "Prelims: GS1 (100 Qs, 200 marks) + CSAT (qualifying). Mains: Essay + GS1-GS4, 250 marks each, plus optional papers. Then interview.",
-      "caWeight": "High. Pure current affairs questions in Prelims: 15 (2022), 16 (2023), 13 (2024), 12 (2025) per Testbook. Vision IAS tagged 22 in 2025 and called 2026 'nearly one-third' current affairs-linked. Most questions use news as a hook for static concepts. Mains GS2/GS3 are framed around recent issues.",
+      "caWeight": "High. Pure CA questions in Prelims: 15 (2022), 16 (2023), 13 (2024), 12 (2025) per Testbook. Vision IAS tagged 22 in 2025 and called 2026 'nearly one-third' CA-linked. Most questions use news as a hook for static concepts. Mains GS2/GS3 are framed around recent issues.",
       "whatGetsAsked": [
         "Static concept behind a news event (e.g. Port Blair renaming led to a Srivijaya question)",
         "International relations, groupings, UN bodies and summits (rising: 9-13 Qs in 2026)",

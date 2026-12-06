@@ -1,0 +1,787 @@
+{
+ "stories": [
+  {
+   "id": "d-001",
+   "date": "2026-12-06",
+   "headline": "Goyal says first tranche of India-US trade pact will be finalised soon",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Commerce Minister Piyush Goyal said on December 6 that India and the US will soon finalise a first tranche of their bilateral trade agreement, after a US team led by chief negotiator Brendan Lynch held three days of talks in New Delhi. He also said a trade pact with Canada was moving ahead ahead of PM Modi's visit there on December 11-12.",
+   "pointers": [
+    "USTR team led by Brendan Lynch was in India from November 30 to December 2",
+    "Commerce Ministry called the talks 'positive and forward-looking'",
+    "Talks build on the February 7 joint statement that set a framework for an interim deal",
+    "Goyal: dairy has not been opened; farmers' interests protected",
+    "India and Canada are negotiating a Comprehensive Economic Partnership Agreement (CEPA); Modi visits Canada December 11-12"
+   ],
+   "examAngle": "Expect questions on the difference between an interim deal, a BTA and an FTA, and on sectors India keeps out, like dairy.",
+   "interviewQ": "Should India accept lower tariffs on US farm goods to close a trade deal quickly?",
+   "upsc": "GS2: Bilateral relations - India-US; GS3: External sector and trade agreements",
+   "keyTerms": [
+    {
+     "term": "BTA",
+     "meaning": "Bilateral Trade Agreement: a trade pact between two countries covering tariffs and market access"
+    },
+    {
+     "term": "CEPA",
+     "meaning": "Comprehensive Economic Partnership Agreement: covers goods, services and investment, wider than a basic FTA"
+    }
+   ],
+   "quiz": {
+    "q": "Who led the US negotiating team for the India-US trade talks in New Delhi in early December 2026?",
+    "options": [
+     "Jamieson Greer",
+     "Brendan Lynch",
+     "Howard Lutnick",
+     "Scott Bessent"
+    ],
+    "answer": 1,
+    "explain": "Chief negotiator Brendan Lynch led the USTR team from November 30 to December 2."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/business/economy/india-us-trade-talks-forward-looking-deliberations-10989873/"
+    }
+   ]
+  },
+  {
+   "id": "d-002",
+   "date": "2026-12-06",
+   "headline": "Tata Sons sets up IPO team, eyes June-August 2027 listing",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Tata Sons has formed an internal team under group CFO Saurabh Agrawal and strategy chief Ankur Verma to prepare for a stock market listing, targeting June to August 2027. The listing is forced by RBI rules for upper-layer NBFCs, and Tata Sons must send the RBI a listing roadmap by December 11 while Tata Trusts, which own 66%, fight the plan in court.",
+   "pointers": [
+    "Listing roadmap due to RBI by December 11",
+    "Target window: June-August 2027; timeline may shift",
+    "RBI classifies Tata Sons as an upper-layer NBFC (NBFC-UL), which must list",
+    "RBI rejected its bid to surrender core investment company registration in September 2026",
+    "A Tata Trusts court filing implies a valuation of about Rs 12 lakh crore (about $130 billion)"
+   ],
+   "examAngle": "Good for questions on RBI's scale-based regulation of NBFCs and on holding company structures.",
+   "interviewQ": "Should a regulator be able to force a private group holding company to list?",
+   "upsc": "GS3: Indian economy - NBFC regulation, capital markets",
+   "keyTerms": [
+    {
+     "term": "NBFC-UL",
+     "meaning": "Upper-layer NBFC under RBI's scale-based framework; must list within a set time"
+    },
+    {
+     "term": "Holding company discount",
+     "meaning": "When a holding firm trades below the combined value of the stakes it owns"
+    }
+   ],
+   "quiz": {
+    "q": "Why is Tata Sons required to list on the stock market?",
+    "options": [
+     "SEBI's minimum public shareholding rule",
+     "RBI's rule for upper-layer NBFCs",
+     "Companies Act rule for firms above Rs 1 lakh crore",
+     "A Supreme Court order"
+    ],
+    "answer": 1,
+    "explain": "RBI classifies Tata Sons as an upper-layer NBFC, which must list."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-creates-ipo-taskforce-to-list-in-the-second-half-of-2027-noel-tata-saurabh-agrawal-ankur-verma/articleshow/136422358.cms"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/explained/explained-economics/tata-sons-ipo-holding-company-discount-listing-valuation-10994003/"
+    }
+   ]
+  },
+  {
+   "id": "d-003",
+   "date": "2026-12-06",
+   "headline": "Five-judge Supreme Court bench to hear challenge to CEC appointment law",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "Petitions challenging the 2023 law on appointing the Chief Election Commissioner and Election Commissioners are listed before a five-judge Constitution Bench on December 8. The case went to a larger bench after a split verdict on September 23; the law replaced the Chief Justice of India on the selection panel with a Union minister.",
+   "pointers": [
+    "Hearing listed for December 8 before a five-judge Constitution Bench",
+    "Referred after a September 23 split verdict by Justices Dipankar Datta and S C Sharma",
+    "Anoop Baranwal case (March 2023): panel of PM, Leader of Opposition and CJI until Parliament made a law",
+    "The 2023 Act swapped the CJI for a Union Cabinet minister picked by the PM",
+    "Critics say this gives the executive a 2-1 majority on the panel; West Bengal CM Mamata Banerjee has sought to intervene"
+   ],
+   "examAngle": "Article 324, the Anoop Baranwal ruling and the composition of the selection panel are likely prelims and interview questions.",
+   "interviewQ": "Should the Chief Justice of India sit on the panel that picks the Chief Election Commissioner?",
+   "upsc": "GS2: Constitutional bodies - Election Commission, Article 324",
+   "keyTerms": [
+    {
+     "term": "Article 324",
+     "meaning": "Constitutional provision that vests superintendence of elections in the Election Commission"
+    }
+   ],
+   "quiz": {
+    "q": "Under the 2023 Act, who replaced the Chief Justice of India on the CEC selection panel?",
+    "options": [
+     "Speaker of Lok Sabha",
+     "A Union Cabinet minister nominated by the PM",
+     "Vice-President",
+     "Attorney General"
+    ],
+    "answer": 1,
+    "explain": "The Act put a Union minister picked by the PM in place of the CJI."
+   },
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-key-december-6-2026-cec-law-black-carbon-delimitation-10994069/"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-6-december-2026-vandalur-zoo-tiger-delimitation-bill-pm-modi-madurai-visit-tamil-nadu-weather-delhi-mumbai-10993551/"
+    }
+   ]
+  },
+  {
+   "id": "d-004",
+   "date": "2026-12-06",
+   "headline": "India challenges EU rules at WTO days before signing trade deal",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "snap",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "India is set to sign its free trade agreement with the EU in Brussels on December 16, yet it is also contesting several EU regulations at the WTO that sit outside the deal. Rules such as the carbon border tax (CBAM), the deforestation law (EUDR) and a proposed change to pesticide residue limits could hit Indian exports worth about $72 billion a year.",
+   "pointers": [
+    "India-EU FTA to be signed December 16 in Brussels during PM Modi's visit; implementation expected March-June 2027",
+    "About eight EU regulations take effect within months",
+    "On November 30 India joined 19 countries, including the US, Japan and Brazil, to flag concerns over EU Maximum Residue Level changes",
+    "EU is India's second-largest goods market after the US",
+    "Other rules in question: CBAM, EUDR, Extended Producer Responsibility"
+   ],
+   "examAngle": "Useful for questions on non-tariff barriers and why an FTA alone may not open a market.",
+   "interviewQ": "Are green rules like CBAM fair climate policy or protectionism?",
+   "upsc": "GS2: India-EU relations, WTO; GS3: External trade",
+   "keyTerms": [
+    {
+     "term": "CBAM",
+     "meaning": "EU Carbon Border Adjustment Mechanism: a charge on carbon emitted in making imported goods like steel and aluminium"
+    },
+    {
+     "term": "MRL",
+     "meaning": "Maximum Residue Level: highest legal pesticide residue allowed in food"
+    }
+   ],
+   "quiz": {
+    "q": "Where is the India-EU free trade agreement scheduled to be signed?",
+    "options": [
+     "New Delhi",
+     "Geneva",
+     "Brussels",
+     "Strasbourg"
+    ],
+    "answer": 2,
+    "explain": "It is due to be signed in Brussels on December 16."
+   },
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/explained/explained-economics/india-eu-trade-deal-wto-challenge-eu-regulations-cbam-10992970/"
+    }
+   ]
+  },
+  {
+   "id": "d-005",
+   "date": "2026-12-05",
+   "headline": "Sitharaman says LTCG and STT relief requests under study for Budget",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Finance Minister Nirmala Sitharaman said the government is studying industry requests to ease long-term capital gains tax and securities transaction tax before the 2027-28 Budget, without promising any cut. A day after the RBI's 50 bps hike, she said inflation was 'not a worry' but needed supply-side work, and said she would nudge companies to raise wages.",
+   "pointers": [
+    "No commitment on LTCG or STT rates; inputs 'taken on board'",
+    "Supply steps cited: buffer stock release of rice and wheat, easier pulse and edible oil imports, less sugar diverted to ethanol",
+    "Says growth momentum stays intact after RBI took repo to 6%",
+    "Public capex will not be cut; inward FDI cycle 'has commenced'",
+    "Wages should reflect stronger balance sheets since the 2019 corporate tax cut from 30% to 22%"
+   ],
+   "examAngle": "Links fiscal and monetary roles in fighting inflation; also a GD topic on corporate profits versus wages.",
+   "interviewQ": "Corporate profits have risen since the 2019 tax cut but wages have lagged. Should the government step in?",
+   "upsc": "GS3: Indian economy - fiscal policy, taxation, inflation",
+   "keyTerms": [
+    {
+     "term": "STT",
+     "meaning": "Securities Transaction Tax: a tax on each purchase or sale of listed securities"
+    }
+   ],
+   "quiz": {
+    "q": "In 2019 the base corporate tax rate for existing domestic companies was cut from 30% to:",
+    "options": [
+     "25%",
+     "22%",
+     "20%",
+     "15%"
+    ],
+    "answer": 1,
+    "explain": "Sitharaman referred to the cut to 22% from 30%."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/ltcg-stt-tax-relief-on-2027-budget-radar-govt-examining-industry-suggestions-says-fm-sitharaman/articleshow/136479475.cms"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/business/economy/nirmala-sitharaman-inflation-not-a-worry-remarks-10993197/"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-nudges-india-inc-on-wages-as-investment-fdi-cycle-gathers-pace/articleshow/136488189.cms"
+    }
+   ]
+  },
+  {
+   "id": "d-006",
+   "date": "2026-12-06",
+   "headline": "Congress wins 50 of 96 seats in Ladakh hill council polls",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Congress won 50 of the 96 seats counted in the Ladakh Autonomous Hill Development Council elections, taking Leh, Changthang, Drass and Sham. Independents won at least 22 and the BJP 20; the councils were expanded to eight districts and held with 33% reservation for women for the first time.",
+   "pointers": [
+    "Polling on December 4; turnout 71.85%",
+    "Congress 50, Independents at least 22, BJP 20, National Conference 4",
+    "Councils expanded with six new districts: Nubra, Sham, Changthang, Zanskar, Drass, Sankoo, plus Leh and Kargil",
+    "33% seats reserved for women; Congress won 19 of 36",
+    "BJP won only Zanskar; former MP Jamyang Tsering Namgyal lost his seat"
+   ],
+   "examAngle": "Ladakh's hill councils, its Union Territory status and Sixth Schedule demands are likely UPSC topics.",
+   "interviewQ": "Should Ladakh get Sixth Schedule protection?",
+   "upsc": "GS2: Local governance, Union Territories",
+   "keyTerms": [
+    {
+     "term": "LAHDC",
+     "meaning": "Ladakh Autonomous Hill Development Council: elected local bodies that run district-level affairs in Ladakh"
+    }
+   ],
+   "quiz": {
+    "q": "Which party won the most seats in the December 2026 Ladakh hill council elections?",
+    "options": [
+     "BJP",
+     "National Conference",
+     "Congress",
+     "Independents"
+    ],
+    "answer": 2,
+    "explain": "Congress won 50 of the 96 seats that went to polls."
+   },
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/india/ladakh-autonomous-hill-development-council-election-results-2026-congress-bjp-turnout-10993760/"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-rbi-inflation-ladakh-hill-council-poll-and-social-media-risk-10993023/"
+    }
+   ]
+  },
+  {
+   "id": "d-007",
+   "date": "2026-12-05",
+   "headline": "Adani Ports completes Rs 682 crore takeover of Karanja Terminal",
+   "category": "business",
+   "exams": [
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Adani Ports and SEZ completed its Rs 682 crore acquisition of Karanja Terminal near Mumbai under the insolvency process, after the NCLT Mumbai bench cleared its resolution plan on December 4. It plans to spend over Rs 2,000 crore in ten years to double capacity to 10 million tonnes a year.",
+   "pointers": [
+    "Deal value: Rs 682.01 crore for 100% of Karanja Terminal & Logistics",
+    "Acquired under the Corporate Insolvency Resolution Process; NCLT nod December 4, completed December 5",
+    "Located at Karanja Creek, Uran, Raigad district, about seven nautical miles from JNPA",
+    "Capacity to rise from 5 MMTPA to 10 MMTPA",
+    "Karanja is APSEZ's 17th domestic port; Canara Bank had filed the insolvency petition in September 2024"
+   ],
+   "examAngle": "A clean example of the IBC resolution route; port names and locations are quiz material.",
+   "interviewQ": "Is one private group owning many of India's ports good for trade?",
+   "upsc": "GS3: Infrastructure - ports; insolvency resolution",
+   "keyTerms": [
+    {
+     "term": "CIRP",
+     "meaning": "Corporate Insolvency Resolution Process under the IBC, where creditors pick a plan to revive a failed company"
+    }
+   ],
+   "quiz": {
+    "q": "Karanja Terminal, acquired by Adani Ports, is in which district?",
+    "options": [
+     "Thane",
+     "Raigad",
+     "Ratnagiri",
+     "Palghar"
+    ],
+    "answer": 1,
+    "explain": "It lies at Karanja Creek in Uran taluka, Raigad district, Maharashtra."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/adani-ports-sez-completes-682-cr-acquisition-of-karanja-terminal-near-mumbai-plans-2000-cr-expansion/article71783321.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html"
+    }
+   ]
+  },
+  {
+   "id": "d-008",
+   "date": "2026-12-05",
+   "headline": "Baloch militants attack Reko Diq mine; eight hostages killed",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Separatist militants attacked the Reko Diq copper-gold mine camp in Pakistan's Balochistan on December 5 with a car bomb packed with about 2,000 kg of explosives and took hostages. One Australian, two South Africans and five Pakistanis were killed; the army killed all seven attackers, and the Balochistan Liberation Front claimed the attack.",
+   "pointers": [
+    "Site: Reko Diq, Chagai district, Balochistan; Canada's Barrick owns 50%",
+    "Killed: 1 Australian, 2 South Africans, 5 Pakistanis, plus one soldier; all 7 attackers killed",
+    "Over 1,000 workers evacuated; Barrick has suspended operations",
+    "US Exim Bank approved $1.25 billion in financing for the project in December 2026",
+    "Pakistan blamed foreign sponsors; Indian government sources called the allegation propaganda"
+   ],
+   "examAngle": "Map questions on Chagai and Balochistan, and on Pakistan's mineral push with US backing.",
+   "interviewQ": null,
+   "upsc": "GS2: India and its neighbourhood - Pakistan",
+   "keyTerms": [],
+   "quiz": {
+    "q": "The Reko Diq copper-gold project is in which Pakistani province?",
+    "options": [
+     "Khyber Pakhtunkhwa",
+     "Sindh",
+     "Balochistan",
+     "Gilgit-Baltistan"
+    ],
+    "answer": 2,
+    "explain": "Reko Diq is in Chagai district of Balochistan."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/pakistan-gold-mine-was-attacked-using-massive-car-bomb-official-says/article71784068.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-8-killed-over-950-rescued-in-mine-attack-all-7-terrorists-neutralised/articleshow/136487450.cms"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/explained/explained-global/pakistan-reko-diq-mine-attack-what-next-10994089/"
+    }
+   ]
+  },
+  {
+   "id": "d-009",
+   "date": "2026-12-06",
+   "headline": "Iran says five tankers exploded in Strait of Hormuz",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "Iran's Revolutionary Guard Navy claimed five oil tankers exploded and caught fire during ship-to-ship crude transfers on 'unauthorised routes' in the Strait of Hormuz; the cause is unknown and AP could not verify the claim. At the Doha Forum, Iran's foreign minister Abbas Araghchi warned things 'can go out of control', while Qatar said mediation had reached a stalemate.",
+   "pointers": [
+    "Claim aired by Iranian state broadcaster IRIB; not independently verified",
+    "Oil still moves through the strait in US-escorted tankers, well below prewar levels",
+    "A US F-16 crashed near Oman; the pilot was rescued",
+    "The US-Iran war began on February 28; a Pakistan-brokered truce in June collapsed within weeks",
+    "Follows the hit on Indian tanker MT Desh Viraat off Fujairah on December 5"
+   ],
+   "examAngle": "Ties to India's oil import bill, inflation and the RBI's rate hikes.",
+   "interviewQ": "How exposed is India's economy to a long closure of the Strait of Hormuz?",
+   "upsc": "GS2: West Asia; GS3: Energy security",
+   "keyTerms": [],
+   "quiz": {
+    "q": "The Strait of Hormuz connects the Persian Gulf with which body of water?",
+    "options": [
+     "Red Sea",
+     "Gulf of Aden",
+     "Gulf of Oman",
+     "Caspian Sea"
+    ],
+    "answer": 2,
+    "explain": "Hormuz links the Persian Gulf to the Gulf of Oman and the Arabian Sea."
+   },
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/world/iran-five-oil-tankers-caught-fire-strait-of-hormuz-doha-forum-abbas-araghchi-10993699/"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-claims-5-oil-tankers-exploded-trying-to-transit-strait-of-hormuz/articleshow/136491837.cms"
+    }
+   ]
+  },
+  {
+   "id": "d-010",
+   "date": "2026-12-06",
+   "headline": "Israeli strike kills Hamas military chief Nafez Sabih in Gaza",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "An Israeli air strike on a Gaza City apartment building killed Nafez Sabih, head of Hamas' military wing, on December 6, both sides confirmed. He is the third military wing chief killed since Yahya Sinwar in October 2024, despite the US-brokered ceasefire of October 2025.",
+   "pointers": [
+    "Strike announced jointly by PM Netanyahu and Defence Minister Israel Katz",
+    "Six killed, eight wounded, per Shifa Hospital",
+    "Sabih had led the wing for about six months after Mohammed Odeh and Izz al-Din al-Haddad were killed",
+    "Gaza Health Ministry toll: over 74,800 dead, more than 1,700 since the ceasefire",
+    "Same day, Gadi Eisenkot faced a midnight deadline to form a government and unseat Netanyahu"
+   ],
+   "examAngle": "Keep track of the Gaza ceasefire and Israel's change of government.",
+   "interviewQ": null,
+   "upsc": "GS2: International relations - West Asia",
+   "keyTerms": [],
+   "quiz": {
+    "q": "When did the US-brokered Israel-Hamas ceasefire take effect?",
+    "options": [
+     "October 2024",
+     "January 2025",
+     "October 2025",
+     "June 2026"
+    ],
+    "answer": 2,
+    "explain": "Israel and Hamas agreed to the ceasefire in October 2025."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece"
+    }
+   ]
+  },
+  {
+   "id": "d-011",
+   "date": "2026-12-05",
+   "headline": "Bitcoin falls below $42,000 as quantum and AI fears grow",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Bitcoin fell as much as 22% to $41,985 on December 5, its lowest since January 2024, pushing its market value below $1 trillion. Traders cited worries that AI and quantum computing could break the encryption behind digital assets, after the US NSA on December 2 told national security system operators to 'immediately accelerate' a move to post-quantum cryptography.",
+   "pointers": [
+    "Low: $41,985; over $2 billion of bullish positions liquidated within an hour",
+    "Stablecoin Tether passed Ether as the No. 2 crypto by market value (about $172.5 billion)",
+    "NSA advisory followed academic papers by Anthropic questioning the maths behind current encryption",
+    "A weak US jobs report did not lift risk appetite",
+    "Standard Chartered cut its Bitcoin forecast"
+   ],
+   "examAngle": "Post-quantum cryptography and how quantum computers threaten RSA-type encryption are likely science questions.",
+   "interviewQ": "Is cryptocurrency an asset class or a speculative bet?",
+   "upsc": "GS3: Science and technology - quantum computing, cybersecurity",
+   "keyTerms": [
+    {
+     "term": "Post-quantum cryptography",
+     "meaning": "Encryption methods designed to resist attacks by future quantum computers"
+    }
+   ],
+   "quiz": {
+    "q": "Which agency told US national security systems to speed up adoption of post-quantum cryptography in December 2026?",
+    "options": [
+     "CISA",
+     "NIST",
+     "NSA",
+     "DARPA"
+    ],
+    "answer": 2,
+    "explain": "The National Security Agency issued the advisory on December 2."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-standard-chartered-cuts-forecast-for-2027-11796538439922.html"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece"
+    }
+   ]
+  },
+  {
+   "id": "d-012",
+   "date": "2026-12-05",
+   "headline": "IMO again delays decision on global carbon fee for shipping",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Countries at the International Maritime Organization in London put off, until next year, a decision on whether ships should pay a fee for every tonne of greenhouse gas emitted above set limits. It would be the first global carbon fee on any industry; Saudi Arabia has proposed an alternative, and the US had threatened sanctions on backers of the fee.",
+   "pointers": [
+    "No special session held on December 4 to adopt the rules",
+    "European and Pacific island states back a mandatory charge",
+    "Saudi Arabia proposes letting shipowners invest directly in emission-cutting projects",
+    "Tuvalu said it may take the fight to the International Court of Justice",
+    "Comes after COP31 in Antalya ended without a headline deal"
+   ],
+   "examAngle": "IMO, its Marine Environment Protection Committee and shipping emissions are UPSC environment favourites.",
+   "interviewQ": null,
+   "upsc": "GS3: Environment - climate change, international agreements",
+   "keyTerms": [
+    {
+     "term": "IMO",
+     "meaning": "International Maritime Organization: UN agency for shipping, headquartered in London"
+    }
+   ],
+   "quiz": {
+    "q": "Where is the International Maritime Organization headquartered?",
+    "options": [
+     "Geneva",
+     "London",
+     "Rotterdam",
+     "New York"
+    ],
+    "answer": 1,
+    "explain": "The IMO is based in London."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/countries-again-delay-decision-on-global-fee-for-shipping-emissions/article71780172.ece"
+    }
+   ]
+  },
+  {
+   "id": "d-013",
+   "date": "2026-12-06",
+   "headline": "NITI Aayog-WFP report calls for millets and pulses in PDS",
+   "category": "schemes",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "A NITI Aayog and World Food Programme compendium says India should widen the Public Distribution System beyond rice and wheat by buying and distributing more millets, pulses and other nutrient-rich food. It notes millet procurement jumped 170% in 2023-24 to about 1.3 million tonnes, the highest coarse-grain procurement in a decade.",
+   "pointers": [
+    "About 1.3 million tonnes of millets procured and distributed in 2023-24, up 170% on 2022-23",
+    "States expected to procure 1.9 million tonnes of coarse grains and millets in kharif marketing season 2024-25",
+    "Current PDS basket is heavy on cereals, light on protein",
+    "Pilot: 60 fair price shops turned into Jan Poshan Kendras in Ghaziabad, Jaipur, Ahmedabad and Hyderabad",
+    "Millets pitched as climate-resilient crops for small farmers"
+   ],
+   "examAngle": "Links food security, nutrition and climate resilience; useful for GS2 and GS3 answers.",
+   "interviewQ": "Should the PDS move from feeding people to nourishing them?",
+   "upsc": "GS3: Public Distribution System, food security; GS2: Welfare schemes",
+   "keyTerms": [
+    {
+     "term": "Jan Poshan Kendra",
+     "meaning": "A fair price shop upgraded to sell nutrient-rich items like millets, pulses and edible oil"
+    }
+   ],
+   "quiz": {
+    "q": "Which two bodies released the compendium on diversifying the PDS food basket?",
+    "options": [
+     "FCI and FAO",
+     "NITI Aayog and WFP",
+     "ICAR and IFPRI",
+     "NABARD and World Bank"
+    ],
+    "answer": 1,
+    "explain": "It is a NITI Aayog-World Food Programme compendium."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/india-needs-to-diversify-pds-food-basket-with-millets-and-pulses-niti-aayog-wfp-report/article71783117.ece"
+    }
+   ]
+  },
+  {
+   "id": "d-014",
+   "date": "2026-12-06",
+   "headline": "CBIC to overhaul customs warehousing with e-tracking from January 1",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap"
+   ],
+   "importance": 1,
+   "summary": "The Central Board of Indirect Taxes and Customs will bring in new customs warehousing rules from January 1, 2027, including electronic tracking of bonded cargo and tighter digital monitoring in place of physical checks. Public warehouse licensees will need a Rs 2 crore solvency certificate, and importers must insure duty exposure while goods are in transit.",
+   "pointers": [
+    "Electronic Cargo Tracking System for goods moving between warehouses",
+    "Minimum Rs 2 crore solvency certificate from a scheduled bank for public warehouses",
+    "Transit-risk insurance covering customs duty exposure",
+    "Geo-tagged photos and video records of some operations, kept at least six months",
+    "Revised licensing rules notified on December 4"
+   ],
+   "examAngle": "Shows how trade facilitation reforms back India's FTA push.",
+   "interviewQ": null,
+   "upsc": "GS3: Indian economy - indirect taxes, trade facilitation",
+   "keyTerms": [
+    {
+     "term": "Bonded warehouse",
+     "meaning": "A customs-licensed store where imported goods can be held without paying duty until cleared"
+    }
+   ],
+   "quiz": {
+    "q": "From when will CBIC's new customs warehousing framework apply?",
+    "options": [
+     "December 15, 2026",
+     "January 1, 2027",
+     "April 1, 2027",
+     "February 1, 2027"
+    ],
+    "answer": 1,
+    "explain": "The changes take effect from January 1 next year."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/cbic-set-for-major-customs-warehousing-overhaul-from-jan-1/articleshow/136496230.cms"
+    }
+   ]
+  },
+  {
+   "id": "d-015",
+   "date": "2026-12-05",
+   "headline": "Gagan Narang elected IOA president as body enters 100th year",
+   "category": "appointments",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Olympic shooting medallist Gagan Narang took charge as president of the Indian Olympic Association on December 5 for a four-year term, promising an athletes-first approach and a consultative push for the 2036 Olympics. Separately, former selector Ram Prakash Singh is the new Hockey India president.",
+   "pointers": [
+    "Narang, an Olympic medallist shooter, took office for a four-year term",
+    "Vice-president: Virender Sachdeva, who beat boxer Vijender Singh 59-5",
+    "Joint secretary: Amitabh Sharma",
+    "Anju Bobby George and Kamlesh Mehta are also on the IOA executive council",
+    "The IOA enters its 100th year; India wants to host the 2036 Olympics"
+   ],
+   "examAngle": "Appointments to sports bodies are standard SNAP and XAT general knowledge questions.",
+   "interviewQ": "Should former athletes run India's sports federations?",
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "Who became president of the Indian Olympic Association in December 2026?",
+    "options": [
+     "Abhinav Bindra",
+     "Gagan Narang",
+     "Anju Bobby George",
+     "Vijender Singh"
+    ],
+    "answer": 1,
+    "explain": "Shooter Gagan Narang was elected IOA president."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/new-ioa-chief-narang-vows-athletes-first-approach/article71781913.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/hockey/year-long-international-action-is-the-way-forward-says-new-hi-chief-ram-prakash/article71783704.ece"
+    }
+   ]
+  },
+  {
+   "id": "d-016",
+   "date": "2026-12-06",
+   "headline": "Modi asks states for 10-year road maps for modern policing",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Closing the 61st DGP-IGP conference in Tirupati, PM Modi asked every state to draw up a 10-year road map for modern policing. He flagged AI voice and face cloning in fraud, asked for training to trace digital payments and recover victims' money, and called for wider use of Special Tourist Police.",
+   "pointers": [
+    "Conference held December 5-6 at Tirupati",
+    "Called for a 'Whole-of-Government' and 'Whole-of-Nation' approach to cybercrime",
+    "Recovering victims' money to be treated as important as arrests",
+    "More than 15 states already have Special Tourist Police",
+    "Asked police to plan for traffic surges at pilgrim and tourist sites around December 25"
+   ],
+   "examAngle": "Police reform and cybercrime policing are recurring GS2 and GS3 themes.",
+   "interviewQ": "What is the biggest reform Indian policing needs?",
+   "upsc": "GS2: Police reforms; GS3: Cybersecurity",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Where was the 61st All India DGP-IGP conference held?",
+    "options": [
+     "Bhubaneswar",
+     "Tirupati",
+     "Raipur",
+     "Jaipur"
+    ],
+    "answer": 1,
+    "explain": "It was held in Tirupati on December 5-6, 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece"
+    }
+   ]
+  }
+ ]
+}

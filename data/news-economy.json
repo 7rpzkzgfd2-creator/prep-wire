@@ -1,0 +1,2062 @@
+{
+ "stories": [
+  {
+   "id": "eco-001",
+   "date": "2026-01-27",
+   "headline": "India and EU close free trade talks after 19 years",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India and the European Union announced the end of negotiations on a free trade agreement at the 16th India-EU Summit in New Delhi. Talks began in 2007, stalled in 2013 and restarted in 2022; US tariff pressure pushed both sides to finish. The pact still has to be signed, cleared by the European Parliament and ratified by India, and a signing in Brussels was being lined up for December 2026.",
+   "pointers": [
+    "Concluded 27 January 2026 at the 16th India-EU Summit, New Delhi",
+    "Trade liberalisation covers 96.6% of EU goods exports to India by value and 99.3% for India's exports to the EU",
+    "Covers about 2 billion people and roughly a quarter of world GDP",
+    "EU wine tariffs of up to 150% fall gradually to 30%; spirits to 40%, beer to 50%",
+    "India-EU trade in goods and services runs above EUR 180 billion a year",
+    "Entry into force targeted for 2027 after European Parliament consent"
+   ],
+   "examAngle": "MCQ on dates and coverage; GD topic on whether FTAs help Indian manufacturing or flood it with imports.",
+   "interviewQ": "The India-EU deal took 19 years. What finally changed, and which Indian sectors gain or lose?",
+   "upsc": "GS2: International relations — bilateral agreements; GS3: Indian economy — external trade",
+   "keyTerms": [
+    {
+     "term": "Legal scrubbing",
+     "meaning": "Lawyers' line-by-line review of an agreed trade text before it is signed"
+    },
+    {
+     "term": "FTA",
+     "meaning": "Free trade agreement: partners cut or remove tariffs on most goods traded between them"
+    }
+   ],
+   "quiz": {
+    "q": "When were India-EU FTA negotiations first launched?",
+    "options": [
+     "1999",
+     "2007",
+     "2013",
+     "2022"
+    ],
+    "answer": 1,
+    "explain": "Talks began in 2007, were suspended in 2013 and relaunched in 2022."
+   },
+   "sources": [
+    {
+     "name": "European Commission IP Helpdesk",
+     "url": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/eu-india-free-trade-agreement-concluded-major-global-trade-milestone-2026-01-29_en"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/india-concludes-biggest-free-trade-agreement-with-eu-says-pm-modi-126012700879_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-eu-free-trade-pact-likely-to-be-signed-on-dec-16-in-brussels-126112200436_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-002",
+   "date": "2026-01-29",
+   "headline": "Economic Survey pegs FY27 growth at 6.8-7.2%, potential at 7%",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Chief Economic Adviser V Anantha Nageswaran's Economic Survey 2025-26 projected FY27 growth of 6.8-7.2% and raised its estimate of India's potential growth to about 7% a year. It framed India as a pocket of macro stability in a fragile world and leaned on a self-reliance and strategic resilience theme. After the GDP base was revised in February, the CEA lifted the FY27 range to 7-7.4%.",
+   "pointers": [
+    "Tabled 29 January 2026, two days before the Budget",
+    "FY27 real GDP growth projected at 6.8-7.2%; FY26 estimated at 7.4% (old series)",
+    "Potential growth upgraded to about 7% per year",
+    "Range revised to 7-7.4% on 27 February under the new 2022-23 GDP base",
+    "CEA expected nominal GDP growth near 11% and the economy to cross $4 trillion in FY27"
+   ],
+   "examAngle": "Fact MCQ on the Survey's growth band and who prepares it; interview question on potential vs actual growth.",
+   "interviewQ": "What is potential growth, and why does it matter if India's is 7% rather than 8%?",
+   "upsc": "GS3: Indian economy — growth, development and planning",
+   "keyTerms": [
+    {
+     "term": "Potential growth",
+     "meaning": "The rate an economy can sustain without stoking inflation, given its labour, capital and productivity"
+    }
+   ],
+   "quiz": {
+    "q": "The Economic Survey 2025-26 projected India's FY27 real GDP growth at:",
+    "options": [
+     "6.3-6.8%",
+     "6.8-7.2%",
+     "7.5-8%",
+     "6-6.5%"
+    ],
+    "answer": 1,
+    "explain": "The Survey gave a 6.8-7.2% band, later revised to 7-7.4% under the new series."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/budget/news/india-is-indeed-an-oasis-of-macro-stability-cea-v-anantha-nageswaran-126012901879_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/eco-survey-gdp-growth-projection-for-fy27-revised-upwards-to-7-7-4-pc-cea-126022700885_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-003",
+   "date": "2026-02-01",
+   "headline": "Budget 2026-27 trims fiscal deficit to 4.3%, capex at ₹12.2 lakh crore",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Finance Minister Nirmala Sitharaman's Budget set the FY27 fiscal deficit at 4.3% of GDP, down from 4.4% in FY26, and shifted the anchor towards falling debt. Public capital expenditure rose to ₹12.2 lakh crore. Income tax rates and slabs were left alone.",
+   "pointers": [
+    "Fiscal deficit: 4.3% of GDP (BE 2026-27) vs 4.4% (RE 2025-26)",
+    "Central government debt-to-GDP: 55.6% (BE) vs 56.1% (RE)",
+    "Capex: ₹12.2 lakh crore, up from ₹11.2 lakh crore BE 2025-26",
+    "Gross market borrowing ₹17.2 lakh crore; net borrowing via dated securities ₹11.7 lakh crore",
+    "Total expenditure about ₹53.5 lakh crore; no change in income tax slabs",
+    "First Budget after the 16th Finance Commission report"
+   ],
+   "examAngle": "Classic MCQ on deficit and capex numbers; UPSC question on shifting the fiscal anchor from deficit to debt.",
+   "interviewQ": "Should India target the debt-to-GDP ratio instead of the fiscal deficit? What are the trade-offs?",
+   "upsc": "GS3: Indian economy — government budgeting, fiscal policy",
+   "keyTerms": [
+    {
+     "term": "Fiscal deficit",
+     "meaning": "Total government spending minus total receipts excluding borrowing; the amount the government must borrow"
+    },
+    {
+     "term": "Effective capex",
+     "meaning": "Capital spending plus grants to states for creating capital assets"
+    }
+   ],
+   "quiz": {
+    "q": "What fiscal deficit target did the Union Budget 2026-27 set?",
+    "options": [
+     "4.5% of GDP",
+     "4.4% of GDP",
+     "4.3% of GDP",
+     "4.0% of GDP"
+    ],
+    "answer": 2,
+    "explain": "BE 2026-27 is 4.3% of GDP, against 4.4% in RE 2025-26."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455&reg=3&lang=1"
+    },
+    {
+     "name": "Scroll",
+     "url": "https://scroll.in/latest/1090413/scroll_in"
+    }
+   ]
+  },
+  {
+   "id": "eco-004",
+   "date": "2026-02-01",
+   "headline": "Budget bets on factories: ₹40,000 crore for electronics components",
+   "category": "business",
+   "exams": [
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Beyond the deficit numbers, the Budget spread money across manufacturing. It raised the Electronics Components Manufacturing Scheme outlay to ₹40,000 crore, proposed a ₹10,000 crore SME Growth Fund and announced an Infrastructure Risk Guarantee Fund to draw private money into projects. It also planned dedicated REITs to monetise real estate held by central public sector enterprises.",
+   "pointers": [
+    "Electronics Components Manufacturing Scheme (ECMS) outlay raised to ₹40,000 crore",
+    "₹10,000 crore SME Growth Fund proposed",
+    "Infrastructure Risk Guarantee Fund to cover project risks for private lenders",
+    "Dedicated REITs for CPSE land and building assets",
+    "Defence allocation up about 21% year on year in BE"
+   ],
+   "examAngle": "Interview prompt on whether PLI-style schemes are building real manufacturing depth or just assembly.",
+   "interviewQ": "India has run production-linked schemes since 2020. Is manufacturing's share of GDP actually rising?",
+   "upsc": "GS3: Indian economy — industrial policy, infrastructure investment models",
+   "keyTerms": [
+    {
+     "term": "REIT",
+     "meaning": "Real estate investment trust: a listed vehicle that owns income-earning property and pays most of the rent to unitholders"
+    }
+   ],
+   "quiz": {
+    "q": "Budget 2026-27 raised the outlay for the Electronics Components Manufacturing Scheme to:",
+    "options": [
+     "₹22,919 crore",
+     "₹40,000 crore",
+     "₹76,000 crore",
+     "₹1.27 lakh crore"
+    ],
+    "answer": 1,
+    "explain": "ECMS was raised to ₹40,000 crore; ₹76,000 crore was ISM 1.0 and ₹1.27 lakh crore is ISM 2.0."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2221458&reg=3&lang=1"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/budget/news/union-budget-2026-live-finance-minister-nirmala-sitharaman-speech-income-tax-rates-slabs-budget-announcement-126020100060_1.html"
+    },
+    {
+     "name": "Outlook Business",
+     "url": "https://www.outlookbusiness.com/budget/budget-2026-fm-sitharaman-raises-capex-for-fy27-to-122-lakh-crore"
+    }
+   ]
+  },
+  {
+   "id": "eco-005",
+   "date": "2026-02-06",
+   "headline": "US cuts tariff on India to 18% under interim trade framework",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India and the US issued a joint statement on a framework for an interim trade agreement. Washington cut its reciprocal tariff on Indian goods from 25% to 18% and scrapped a separate 25% penalty linked to India's purchases of Russian oil. India promised tariff cuts on US industrial and farm goods and signalled purchases of over $500 billion of US goods; the interim deal itself was still unsigned in December 2026.",
+   "pointers": [
+    "Joint statement 6 February 2026; White House fact sheet 9 February",
+    "US reciprocal tariff on India: 25% to 18%",
+    "Extra 25% tariff tied to Russian oil purchases removed by executive order",
+    "India to buy over $500 billion of US energy, ICT, coal and other goods over five years",
+    "US Supreme Court struck down IEEPA tariffs on 20 February, which stalled signing",
+    "USTR talks in New Delhi on 30 Nov-2 Dec 2026 called 'positive'; deal still pending"
+   ],
+   "examAngle": "MCQ on the tariff cut; GD topic on whether India gave away too much on farm access and energy purchases.",
+   "interviewQ": "India agreed to buy $500 billion of US goods. Is that a sensible price for lower tariffs?",
+   "upsc": "GS2: India and its neighbourhood/US relations; GS3: external trade and tariffs",
+   "keyTerms": [
+    {
+     "term": "Reciprocal tariff",
+     "meaning": "Country-specific US import duty set in 2025 to match what Washington saw as other countries' barriers"
+    }
+   ],
+   "quiz": {
+    "q": "Under the February 2026 framework, the US reciprocal tariff on Indian goods was cut to:",
+    "options": [
+     "10%",
+     "15%",
+     "18%",
+     "25%"
+    ],
+    "answer": 2,
+    "explain": "It fell from 25% to 18%, and a separate 25% Russia-oil penalty was dropped."
+   },
+   "sources": [
+    {
+     "name": "The White House",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-us-trade-talks-positive-forward-looking-bta-ustr-tariffs-126120300539_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-006",
+   "date": "2026-02-12",
+   "headline": "New CPI series with 2024 base shows January inflation at 2.75%",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "MoSPI switched retail inflation to a 2024 base, replacing the 2012 series, with weights from the 2023-24 household consumption survey. Food and beverages now carry a smaller weight, so vegetable price spikes move the headline less than before. The first print, for January 2026, was 2.75%.",
+   "pointers": [
+    "Released 12 February 2026; base year 2024=100, replacing 2012",
+    "Weights from Household Consumption Expenditure Survey 2023-24",
+    "Food and beverages weight cut to 36.75% from 45.86%",
+    "12 divisions (COICOP 2018) instead of 6 groups; 358 items vs 299",
+    "January 2026 CPI inflation: 2.75%",
+    "New GDP series followed on 27 February; new IIP in May"
+   ],
+   "examAngle": "Factual MCQ on base year and food weight; UPSC link to how index design shapes the RBI's inflation target.",
+   "interviewQ": "If food has a lower weight in the new CPI, does that make the RBI's job easier or harder?",
+   "upsc": "GS3: Indian economy — inflation measurement",
+   "keyTerms": [
+    {
+     "term": "Base year",
+     "meaning": "The reference year whose prices are set to 100 when building an index"
+    },
+    {
+     "term": "COICOP",
+     "meaning": "UN Classification of Individual Consumption According to Purpose, used to group items in a CPI"
+    }
+   ],
+   "quiz": {
+    "q": "What is the base year of India's new Consumer Price Index launched in February 2026?",
+    "options": [
+     "2011-12",
+     "2012",
+     "2022-23",
+     "2024"
+    ],
+    "answer": 3,
+    "explain": "The new CPI uses 2024=100; the GDP series moved to 2022-23."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227012&reg=3&lang=1"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/economy-inflation-weight-food-beverages-cut-new-cpi-series-2024-base-126012901838_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-007",
+   "date": "2026-02-20",
+   "headline": "US Supreme Court strikes down Trump's IEEPA tariffs",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "In Learning Resources v. Trump, the US Supreme Court ruled 6-3 that the International Emergency Economic Powers Act does not let the president impose tariffs, because taxing power belongs to Congress. That voided the worldwide reciprocal tariffs and the fentanyl duties on Mexico, Canada and China. The White House responded with a 10% global tariff under Section 122 of the Trade Act of 1974, capped at 150 days.",
+   "pointers": [
+    "Decided 20 February 2026; vote 6-3; opinion by Chief Justice John Roberts",
+    "IEEPA (1977) held not to authorise tariffs",
+    "Section 232 (steel, aluminium, autos) and Section 301 tariffs untouched",
+    "Section 122 tariff of 10% on most imports from 24 February 2026 for 150 days",
+    "Refunds of IEEPA duties left to the Court of International Trade"
+   ],
+   "examAngle": "GD topic on rule of law and trade policy; MCQ on which US law was struck down.",
+   "interviewQ": "How did a US court ruling change the leverage in India's trade talks with Washington?",
+   "upsc": "GS2: Effect of policies of developed countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Section 122",
+     "meaning": "US Trade Act provision allowing tariffs of up to 15% for 150 days to address balance-of-payments problems"
+    }
+   ],
+   "quiz": {
+    "q": "Which US law did the Supreme Court hold does not authorise tariffs in February 2026?",
+    "options": [
+     "Section 232 of the Trade Expansion Act",
+     "IEEPA",
+     "Section 301 of the Trade Act",
+     "Smoot-Hawley Act"
+    ],
+    "answer": 1,
+    "explain": "The court ruled IEEPA gives no tariff power; 232 and 301 tariffs were unaffected."
+   },
+   "sources": [
+    {
+     "name": "DLA Piper",
+     "url": "https://www.dlapiper.com/en/insights/publications/2026/02/us-supreme-court-holds-ieepa-does-not-authorize-tariffs"
+    },
+    {
+     "name": "Thomson Reuters",
+     "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/february-20th/supreme-court-rejects-ieepa-as-a-tariff-statute"
+    }
+   ]
+  },
+  {
+   "id": "eco-008",
+   "date": "2026-02-21",
+   "headline": "Delhi AI Impact Summit draws $200-250 billion in investment pledges",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India hosted the AI Impact Summit at Bharat Mandapam, the fourth in the global series after Bletchley Park, Seoul and Paris and the first in the Global South. Companies lined up large data-centre and AI pledges, led by Reliance and Adani. The meeting closed with a non-binding New Delhi Declaration backed by about 90 countries and organisations, including the US and China.",
+   "pointers": [
+    "Held 16-21 February 2026 at Bharat Mandapam, New Delhi",
+    "Government put expected AI investment at over $200 billion (later $250 billion)",
+    "Reliance-Jio: $110 billion over seven years; Adani: $100 billion by 2035",
+    "Google's $15 billion AI hub in Visakhapatnam; Microsoft $50 billion for the Global South by 2030",
+    "Reports differ on Declaration support: PIB says 92 countries and organisations, Fortune and YourStory say 88",
+    "13 frontier model makers signed the New Delhi Frontier AI Impact Commitments"
+   ],
+   "examAngle": "Current affairs MCQ on venue and series order; interview question on India's AI strategy.",
+   "interviewQ": "India attracts AI data centres but few foundation models. Should the government fund a homegrown model?",
+   "upsc": "GS3: Science and technology — AI; investment models",
+   "keyTerms": [
+    {
+     "term": "Sovereign AI",
+     "meaning": "AI models and compute a country controls within its borders rather than renting from foreign firms"
+    }
+   ],
+   "quiz": {
+    "q": "The 2026 AI Impact Summit in New Delhi was the first in the series held in:",
+    "options": [
+     "Asia",
+     "The Global South",
+     "A G7 country",
+     "The Commonwealth"
+    ],
+    "answer": 1,
+    "explain": "After Bletchley Park, Seoul and Paris, Delhi was the first Global South host."
+   },
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/23/indias-ai-impact-summit-closes-with-the-new-delhi-declaration-and-a-200-billion-boost/"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2238195"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/amp/technology/story/india-has-got-200-billion-infra-interest-17-billion-vc-funding-commitments-ashwini-vaishnaw-at-ai-summit-2026-516560-2026-02-17"
+    }
+   ]
+  },
+  {
+   "id": "eco-009",
+   "date": "2026-02-27",
+   "headline": "GDP base shifts to 2022-23; FY26 growth revised to 7.6%",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "MoSPI moved the national accounts base year from 2011-12 to 2022-23 and added GST and Vahan data to its estimates. Under the new series, FY26 growth was put at 7.6% and October-December 2025 at 7.8%. The new series also shrank the size of nominal GDP by roughly 3-4%, which pushes up deficit and debt ratios.",
+   "pointers": [
+    "Released 27 February 2026; base year 2022-23 replaces 2011-12",
+    "FY26 real GDP growth (second advance estimate): 7.6%, vs 7.4% under old base",
+    "Q3 FY26 (Oct-Dec 2025): 7.8%",
+    "FY26 nominal growth estimated at 8.6%",
+    "New data sources include GST filings and e-Vahan vehicle registrations",
+    "Nominal GDP level lowered by about 3-4%"
+   ],
+   "examAngle": "MCQ on new base year; UPSC prompt on why base revisions are needed and how they change ratios.",
+   "interviewQ": "Critics say rebasing flatters growth. How would you judge whether a new GDP series is credible?",
+   "upsc": "GS3: Indian economy — measurement of growth, national income",
+   "keyTerms": [
+    {
+     "term": "Second advance estimate",
+     "meaning": "MoSPI's second pass at full-year GDP, released in February before the year ends"
+    }
+   ],
+   "quiz": {
+    "q": "India's new GDP series released in February 2026 uses which base year?",
+    "options": [
+     "2017-18",
+     "2020-21",
+     "2022-23",
+     "2024-25"
+    ],
+    "answer": 2,
+    "explain": "The base moved from 2011-12 to 2022-23."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/india-s-growth-outlook-raised-to-7-6-in-fy26-after-gdp-series-reset-126022701276_1.html"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/latest/economy/story/fy26-real-gdp-seen-at-rs32258-lakh-crore-as-new-base-year-projects-76-growth-518361-2026-02-27"
+    }
+   ]
+  },
+  {
+   "id": "eco-010",
+   "date": "2026-02-28",
+   "headline": "Iran war shuts Hormuz, sends Brent from $72 towards $120",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "US and Israeli strikes on Iran on 28 February set off a war that closed the Strait of Hormuz to most shipping from 2 March. Brent crude, around $72 before the strikes, neared $120 within days and stayed volatile through the year as ceasefires broke down. India, which ships about 35% of its crude and 42% of its LNG through Hormuz, took the hit through fuel prices, the rupee and inflation.",
+   "pointers": [
+    "War began 28 February 2026; Iran closed Hormuz to most traffic on 2 March",
+    "Brent about $72 on 27 February; near $120 on 9 March",
+    "Two-week ceasefire announced 7 April; Iran briefly declared the strait open on 17 April",
+    "India routes about 35% of crude and 42% of LNG imports via Hormuz",
+    "Brent traded around $92-96 in early December 2026"
+   ],
+   "examAngle": "GD topic on energy security; UPSC GS3 question on strategic petroleum reserves and import diversification.",
+   "interviewQ": "How should India cut its exposure to a single shipping chokepoint like Hormuz?",
+   "upsc": "GS3: Energy security; GS2: Effect of conflicts on India's interests",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "Narrow sea passage between Iran and Oman that carries about a fifth of world oil trade"
+    }
+   ],
+   "quiz": {
+    "q": "Which waterway did Iran close in March 2026, triggering an oil price spike?",
+    "options": [
+     "Bab-el-Mandeb",
+     "Strait of Malacca",
+     "Strait of Hormuz",
+     "Suez Canal"
+    ],
+    "answer": 2,
+    "explain": "Iran shut the Strait of Hormuz on 2 March after US-Israeli strikes."
+   },
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/04/21/oil-price-iran-war-middle-east.html"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/commodities/brent-crude-price-falls-below-93-as-rising-us-oil-inventories-and-recovering-gulf-supplies-weigh-on-prices/"
+    }
+   ]
+  },
+  {
+   "id": "eco-011",
+   "date": "2026-02-28",
+   "headline": "Micron's Sanand plant starts India's first commercial chip packaging",
+   "category": "business",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Prime Minister Narendra Modi opened Micron Technology's assembly, test, marking and packaging (ATMP) unit at Sanand in Gujarat, which began commercial output of DRAM and NAND memory products. It was the first project cleared under the ₹76,000 crore India Semiconductor Mission. It packages chips made elsewhere; India's first wafer fab, Tata-PSMC at Dholera, is still under construction.",
+   "pointers": [
+    "Inaugurated 28 February 2026 in Sanand, Gujarat",
+    "Micron investment ₹22,516 crore; total project about $2.7 billion with incentives",
+    "Makes DRAM, NAND and SSD products",
+    "First approval under ISM 1.0 (June 2023)",
+    "Kaynes Semicon's Sanand OSAT unit opened on 31 March 2026"
+   ],
+   "examAngle": "MCQ: difference between ATMP/OSAT and a fab; location-based questions.",
+   "interviewQ": "Is packaging a real step towards chip self-reliance or just the easy part of the value chain?",
+   "upsc": "GS3: Industrial policy — semiconductors, science and technology",
+   "keyTerms": [
+    {
+     "term": "ATMP/OSAT",
+     "meaning": "Assembly, testing, marking and packaging of chips that were made at a fab elsewhere"
+    }
+   ],
+   "quiz": {
+    "q": "Micron's Sanand facility inaugurated in February 2026 is a:",
+    "options": [
+     "Wafer fabrication plant",
+     "ATMP (assembly and test) unit",
+     "Display fab",
+     "Chip design centre"
+    ],
+    "answer": 1,
+    "explain": "It assembles and tests memory chips; India's first fab is Tata-PSMC at Dholera."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2233998&reg=3&lang=2"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/pm-modi-inaugurates-micron-atmp-unit-sanand-plant-starts-production-126022801029_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-012",
+   "date": "2026-03-16",
+   "headline": "War jitters push PhonePe, later Zepto, to shelve IPO plans",
+   "category": "business",
+   "exams": [
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Walmart-backed PhonePe put its SEBI-approved IPO on hold in March, citing the West Asia conflict and market volatility. Quick-commerce firm Zepto also deferred its listing in late July and raised pre-IPO money at about $4.5 billion, below its $7 billion valuation of late 2025. PhonePe restarted its IPO preparations in November.",
+   "pointers": [
+    "PhonePe got SEBI approval in January 2026 for an all-OFS issue",
+    "PhonePe deferral announced 16 March 2026",
+    "Zepto filed updated DRHP in June for a ₹8,010 crore fresh issue, then deferred",
+    "Zepto pre-IPO round at about $4.5 billion valuation vs $7 billion in 2025",
+    "PhonePe was reported in November to target ₹1.2-1.5 trillion valuation"
+   ],
+   "examAngle": "Interview opinion on whether loss-making startups should list in India.",
+   "interviewQ": "Why do Indian startups now prefer listing at home rather than on Nasdaq?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "OFS",
+     "meaning": "Offer for sale: existing shareholders sell shares in an IPO, so the company raises no new money"
+    }
+   ],
+   "quiz": {
+    "q": "PhonePe's planned IPO was structured as:",
+    "options": [
+     "Entirely fresh issue",
+     "Entirely offer for sale",
+     "Rights issue",
+     "Qualified institutional placement"
+    ],
+    "answer": 1,
+    "explain": "Existing investors such as Walmart and Tiger Global were to sell shares."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/ipo/phonepe-defers-ipo-plans-amid-west-asia-crisis-market-volatility-126031600596_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/zepto-seals-pre-ipo-fundraise-defers-listing-to-focus-on-execution-126080101115_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-013",
+   "date": "2026-04-27",
+   "headline": "Sun Pharma to buy Organon for $11.75 billion in all-cash deal",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Sun Pharmaceutical Industries agreed to buy New Jersey-based Organon, the women's health and biosimilars company spun out of Merck, at an enterprise value of $11.75 billion. It is the largest overseas purchase by an Indian drugmaker and puts the combined firm among the world's top 25 pharma companies. Sun will fund it with $2-2.5 billion of cash and the rest in debt, with closing expected in early 2027.",
+   "pointers": [
+    "Announced 27 April 2026 (26 April US time)",
+    "$14 per share, 24% premium; enterprise value $11.75 billion",
+    "Organon revenue $6.2 billion, debt $8.6 billion in 2025",
+    "Combined revenue about $12.4 billion; Sun becomes seventh-largest biosimilars player",
+    "Net debt to EBITDA to rise to about 2.3x; synergies of $350 million+",
+    "Gives Sun a ready commercial platform in China"
+   ],
+   "examAngle": "MCQ on acquirer-target pairs; interview question on outbound M&A by Indian firms.",
+   "interviewQ": "Sun is taking on $9 billion-plus of debt for a low-growth company. Good bet or overreach?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Enterprise value",
+     "meaning": "Equity value plus net debt; what it costs to buy a whole company including its borrowings"
+    }
+   ],
+   "quiz": {
+    "q": "Which Indian company agreed to acquire Organon in April 2026?",
+    "options": [
+     "Dr Reddy's",
+     "Cipla",
+     "Sun Pharma",
+     "Lupin"
+    ],
+    "answer": 2,
+    "explain": "Sun Pharma's $11.75 billion deal is the largest overseas buy by an Indian drugmaker."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/sun-pharma-to-buy-organon-for-11-75-bn-enter-top-25-global-pharma-list-126042700382_1.html"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/industry/pharma/story/sun-pharma-to-acquire-organon-in-usd-11-75-billion-all-cash-deal-527525-2026-04-27"
+    },
+    {
+     "name": "Fierce Pharma",
+     "url": "https://www.fiercepharma.com/pharma/sun-pharma-strikes-biopharmas-largest-deal-26-1175b-buyout-organon"
+    }
+   ]
+  },
+  {
+   "id": "eco-014",
+   "date": "2026-05-15",
+   "headline": "Petrol, diesel prices raised for first time in four years",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "State-run oil marketing companies raised petrol and diesel prices by ₹3 a litre on 15 May, the first revision in four years, after weeks of selling below cost with crude above $100. Three more increases followed within ten days. The government had cut excise duty by ₹10 a litre in March, which softened but did not close the losses.",
+   "pointers": [
+    "First hike on 15 May 2026: ₹3 per litre",
+    "Four hikes by 25 May: petrol up ₹7.38, diesel up ₹7.52 per litre",
+    "Delhi petrol crossed ₹100, reaching ₹102.12",
+    "Excise duty cut by ₹10 per litre in late March",
+    "OMC daily losses fell from about ₹1,000 crore to ₹750 crore after first hike",
+    "Petroleum Minister Hardeep Puri put Q1 FY27 under-recoveries at up to ₹2 trillion"
+   ],
+   "examAngle": "Interview question on fuel pricing, under-recoveries and the fiscal cost of shielding consumers.",
+   "interviewQ": "Should the government absorb oil shocks through tax cuts or pass them on to consumers?",
+   "upsc": "GS3: Indian economy — pricing of petroleum products, inflation",
+   "keyTerms": [
+    {
+     "term": "Under-recovery",
+     "meaning": "Gap between the cost of fuel and the price an oil company is allowed to charge"
+    }
+   ],
+   "quiz": {
+    "q": "By how much was excise duty on petrol and diesel cut in March 2026?",
+    "options": [
+     "₹2 per litre",
+     "₹5 per litre",
+     "₹8 per litre",
+     "₹10 per litre"
+    ],
+    "answer": 3,
+    "explain": "The Centre cut excise by ₹10 a litre after the Iran war pushed crude above $100."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/petrol-and-diesel-prices-hike-by-rs-3-per-litre-amid-mounting-losses-126051500337_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/petrol-diesel-prices-raised-for-fourth-time-in-less-than-two-weeks-126052500441_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-015",
+   "date": "2026-05-20",
+   "headline": "Rupee hits record low of 96.96 per dollar",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The rupee fell to an all-time low of 96.96 against the dollar on 20 May, hit by costlier oil, foreign outflows and high US bond yields. The RBI sold dollars to stop it breaching 97 and announced a $5 billion buy-sell swap. It was Asia's worst-performing currency for much of 2026 but recovered to around 92.3 by late November.",
+   "pointers": [
+    "First breached 95 on 30 March 2026 (intraday 95.22)",
+    "Record low 96.96 per dollar on 20 May 2026",
+    "RBI announced a $5 billion dollar-rupee buy-sell swap the same day",
+    "Down about 7.2% in 2026 at the low point",
+    "Recovered to 92.31 on 30 November, its best month in eight years"
+   ],
+   "examAngle": "MCQ on RBI tools to defend the rupee; GD on whether a weak rupee helps exports.",
+   "interviewQ": "Should the RBI spend reserves defending the rupee, or let it find its level?",
+   "upsc": "GS3: Indian economy — exchange rate management, balance of payments",
+   "keyTerms": [
+    {
+     "term": "Buy-sell swap",
+     "meaning": "RBI buys dollars from banks now and agrees to sell them back later, injecting rupee liquidity"
+    }
+   ],
+   "quiz": {
+    "q": "What was the rupee's record low against the US dollar in 2026?",
+    "options": [
+     "94.83",
+     "95.22",
+     "96.96",
+     "99.10"
+    ],
+    "answer": 2,
+    "explain": "It touched 96.96 on 20 May before RBI intervention."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/rupee-nears-97-as-rbi-unveils-5-bn-swap-to-infuse-rupee-liquidity-126052001778_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/rupee-posts-biggest-single-day-gain-in-seven-weeks-best-month-in-8-years-126113001157_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-016",
+   "date": "2026-05-22",
+   "headline": "Kevin Warsh sworn in as US Federal Reserve chair",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Kevin Warsh took over from Jerome Powell as chair of the US Federal Reserve after a party-line Senate confirmation. He inherited US inflation of 3.8%, driven by energy prices after the Iran war, and open pressure from President Trump for rate cuts. Powell stays on as a governor.",
+   "pointers": [
+    "Sworn in 22 May 2026 at the White House",
+    "Succeeds Jerome Powell, chair since 2018",
+    "Senate vote 54-45",
+    "US CPI inflation at 3.8% in April 2026, highest in three years",
+    "First FOMC meeting as chair: 16-17 June 2026"
+   ],
+   "examAngle": "Static-current MCQ on who heads the Fed; interview angle on central bank independence.",
+   "interviewQ": "What happens to emerging markets like India when central bank independence in the US is questioned?",
+   "upsc": "GS3: Effects of global monetary policy on India",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Who succeeded Jerome Powell as Fed chair in May 2026?",
+    "options": [
+     "Kevin Hassett",
+     "Christopher Waller",
+     "Kevin Warsh",
+     "Michelle Bowman"
+    ],
+    "answer": 2,
+    "explain": "Kevin Warsh was sworn in on 22 May 2026."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/5/22/kevin-warsh-sworn-in-as-new-us-fed-chair"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/kevin-warsh-sworn-in-federal-reserve-chair/"
+    }
+   ]
+  },
+  {
+   "id": "eco-017",
+   "date": "2026-06-05",
+   "headline": "India grew 7.7% in FY26 despite war shock in last quarter",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Provisional estimates put FY26 real GDP growth at 7.7%, up from 7.1% in FY25 and slightly above February's 7.6%. January-March growth came in at 7.8%, well above the 7% the RBI expected and economists' 7.2% median, even though the Iran war began in that quarter. Investment held up while farm growth lagged.",
+   "pointers": [
+    "Released 5 June 2026 (provisional estimates, 2022-23 base)",
+    "FY26 real GDP growth 7.7%; FY25 7.1%",
+    "Q4 FY26 (Jan-Mar 2026) growth 7.8%",
+    "FY26 nominal growth 8.9%",
+    "Q4 gross fixed capital formation up 10.8%; agriculture 3.6%"
+   ],
+   "examAngle": "MCQ on annual GDP figure; interview question on why low nominal growth matters for tax revenue.",
+   "interviewQ": "Real growth is 7.7% but nominal is under 9%. Why should the finance ministry worry?",
+   "upsc": "GS3: Indian economy — growth and national income",
+   "keyTerms": [
+    {
+     "term": "Provisional estimates",
+     "meaning": "MoSPI's first full-year GDP figure released at the end of May/early June after the year closes"
+    }
+   ],
+   "quiz": {
+    "q": "According to provisional estimates, India's real GDP growth in FY26 was:",
+    "options": [
+     "6.5%",
+     "7.1%",
+     "7.7%",
+     "8.2%"
+    ],
+    "answer": 2,
+    "explain": "MoSPI put FY26 growth at 7.7%, with Q4 at 7.8%."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269286&reg=48&lang=1"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-s-gdp-grows-7-8-in-q4-fy26-despite-ongoing-west-asia-crisis-126060501323_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-018",
+   "date": "2026-06-08",
+   "headline": "RBI's NRI deposit swap pulls in $127 billion, lifts reserves to record",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "To shore up dollars, the RBI opened a concessional swap window for fresh FCNR(B) deposits, letting banks swap NRI dollar deposits with it at par and exempting them from CRR and SLR. Banks raised about $127 billion by 31 August, nearly four times the $34 billion of the 2013 scheme. Forex reserves jumped a record $44.9 billion in one week to a lifetime high of $785.7 billion, then fell back as the RBI sold dollars.",
+   "pointers": [
+    "RBI circular dated 8 June 2026; 3-5 year FCNR(B) deposits eligible",
+    "Deposits exempt from CRR and SLR; swaps at par with the RBI",
+    "Banks raised about $127.2 billion by 31 August (RBI figure); some reports cite $133 billion",
+    "2013 scheme raised about $34 billion",
+    "Reserves hit $785.706 billion in the week ended 4 September 2026",
+    "Reserves fell to about $717-720 billion by early November"
+   ],
+   "examAngle": "MCQ comparing 2013 and 2026 schemes; UPSC question on tools for managing capital outflows.",
+   "interviewQ": "Borrowing dollars from NRIs props up reserves. What is the catch when those deposits mature?",
+   "upsc": "GS3: Indian economy — balance of payments, forex reserves, monetary policy tools",
+   "keyTerms": [
+    {
+     "term": "FCNR(B)",
+     "meaning": "Foreign Currency Non-Resident (Bank) deposit: NRI deposit held in foreign currency, so the depositor bears no rupee risk"
+    }
+   ],
+   "quiz": {
+    "q": "India's forex reserves touched a record of about how much in September 2026?",
+    "options": [
+     "$705 billion",
+     "$728 billion",
+     "$785.7 billion",
+     "$850 billion"
+    ],
+    "answer": 2,
+    "explain": "Reserves hit $785.706 billion in the week ended 4 September after the FCNR(B) inflows."
+   },
+   "sources": [
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13468"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/nearly-50-of-fcnr-b-deposits-under-rbi-swap-have-five-year-tenure-guv-126091101308_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/capital-market-news/india-s-forex-reserves-rise-to-new-lifetime-high-of-785-71-billion-126091500186_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-019",
+   "date": "2026-06-18",
+   "headline": "Emirates NBD takes 60% of RBL Bank in $2.75 billion deal",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Dubai's Emirates NBD completed its purchase of a 60% stake in RBL Bank through a primary capital infusion of about $2.75 billion. The RBI had allowed it to own up to 74%, but voting rights are capped at 26% under the Banking Regulation Act. It is one of the largest foreign investments in an Indian private bank, and Emirates NBD's Indian branches merge into RBL from 1 December 2026.",
+   "pointers": [
+    "Deal announced October 2025; RBI approval April 2026; completed 18 June 2026",
+    "Primary infusion about $2.75 billion (roughly ₹26,000 crore)",
+    "Holding 60% of expanded capital; RBI cap 74%",
+    "Voting rights capped at 26% (Banking Regulation Act, 1949)",
+    "Emirates NBD's India branches amalgamated with RBL from 1 December 2026"
+   ],
+   "examAngle": "MCQ on foreign ownership limits in Indian private banks and the voting cap.",
+   "interviewQ": "Foreign lenders now control RBL, Yes Bank stakes and soon IDBI. Should India worry?",
+   "upsc": "GS3: Indian economy — banking sector, FDI",
+   "keyTerms": [
+    {
+     "term": "Voting rights cap",
+     "meaning": "Limit on how much of a bank's votes one shareholder can exercise, regardless of shares held"
+    }
+   ],
+   "quiz": {
+    "q": "Under the Banking Regulation Act, Emirates NBD's voting rights in RBL Bank are capped at:",
+    "options": [
+     "10%",
+     "15%",
+     "26%",
+     "74%"
+    ],
+    "answer": 2,
+    "explain": "It owns 60% but can vote only 26%."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/emirates-nbd-completes-majority-stake-acquisition-in-rbl-bank-126061800500_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/banking/rbi-approves-amalgamation-of-emirates-nbd-s-indian-branches-with-rbl-bank-126101601072_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-020",
+   "date": "2026-06-19",
+   "headline": "SEBI brings back open-market share buybacks from August",
+   "category": "business",
+   "exams": [
+    "xat",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "SEBI's board reintroduced buybacks through the stock exchange route, effective 1 August 2026, after a change in how buybacks are taxed. It also let mutual funds borrow intraday to cover settlement timing gaps and derivatives margin payments, and aligned securitisation rules with the RBI's.",
+   "pointers": [
+    "214th SEBI board meeting, 19 June 2026",
+    "Open-market buybacks back from 1 August 2026",
+    "Buyback must finish within 66 working days; 40% of funds used in first half",
+    "Mutual funds allowed intraday borrowing for settlement gaps, forex and derivative MTM payments",
+    "Single-asset securitisation allowed for RBI-regulated entities"
+   ],
+   "examAngle": "MCQ on SEBI decisions; finance interview question on buybacks vs dividends.",
+   "interviewQ": "Why might a company prefer a buyback to a dividend?",
+   "upsc": "GS3: Capital markets — regulation",
+   "keyTerms": [
+    {
+     "term": "Buyback",
+     "meaning": "A company purchasing its own shares, reducing share count and returning cash to holders"
+    }
+   ],
+   "quiz": {
+    "q": "From when did SEBI allow open-market buybacks through stock exchanges again?",
+    "options": [
+     "1 April 2026",
+     "1 August 2026",
+     "1 October 2026",
+     "1 January 2027"
+    ],
+    "answer": 1,
+    "explain": "The June 2026 board decision took effect on 1 August 2026."
+   },
+   "sources": [
+    {
+     "name": "Legal500 / Mondaq",
+     "url": "https://www.legal500.com/intelligence/india/finance-and-banking/sebi-approves-open-market-buy-backs-utilization-of-intraday-borrowings-by-mutual-funds-and-amendments-to-sdi-regulations"
+    },
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1781871483886.pdf"
+    }
+   ]
+  },
+  {
+   "id": "eco-021",
+   "date": "2026-07-15",
+   "headline": "India-UK trade pact comes into force",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The India-UK Comprehensive Economic and Trade Agreement, signed on 24 July 2025, took effect after a last-minute row over UK steel duties was settled. It gives duty-free access to about 99% of Indian exports to Britain by tariff lines, with gains for textiles, footwear, leather, seafood and engineering goods. A social security pact, the Double Contributions Convention, started the same day.",
+   "pointers": [
+    "In force from 15 July 2026; signed 24 July 2025",
+    "Duty-free access for about 99% of Indian exports to the UK",
+    "India cuts tariffs on UK whisky and cars in phases (terms agreed at signing in 2025)",
+    "Double Contributions Convention spares Indian workers on short UK postings from paying UK social security",
+    "Exporters must meet rules of origin to claim lower duties"
+   ],
+   "examAngle": "MCQ on dates and the name 'CETA'; UPSC question on India's new wave of FTAs.",
+   "interviewQ": "India signed FTAs with the UK, EFTA and the EU in two years after avoiding them for a decade. Why the change?",
+   "upsc": "GS2: Bilateral agreements; GS3: External trade",
+   "keyTerms": [
+    {
+     "term": "Rules of origin",
+     "meaning": "Criteria that decide whether a product counts as made in a partner country and qualifies for FTA tariffs"
+    }
+   ],
+   "quiz": {
+    "q": "The India-UK CETA entered into force on:",
+    "options": [
+     "24 July 2025",
+     "1 April 2026",
+     "15 July 2026",
+     "1 October 2026"
+    ],
+    "answer": 2,
+    "explain": "Signed in July 2025, it took effect on 15 July 2026."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-uk-ceta-comprehensive-economic-and-trade-agreement-import-duty-tariffs-cut-july-15-exports-126071300485_1.html"
+    },
+    {
+     "name": "Menzies",
+     "url": "https://www.menzies.co.uk/uk-india-free-trade-agreement-comes-into-force-on-15-july-2026/"
+    }
+   ]
+  },
+  {
+   "id": "eco-022",
+   "date": "2026-07-15",
+   "headline": "Cabinet clears ₹1.27 lakh crore Semiconductor Mission 2.0",
+   "category": "business",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Union Cabinet approved the second phase of the India Semiconductor Mission with an outlay of ₹1,27,500 crore, following the ₹76,000 crore first phase. It covers six pillars from design to fabs, and the notified scheme offers 40% capital support for silicon wafer fabs. The same meeting cleared a ₹62,500 crore mobile phone manufacturing scheme.",
+   "pointers": [
+    "Approved 15 July 2026; outlay ₹1,27,500 crore",
+    "ISM 1.0 outlay was ₹76,000 crore",
+    "Six pillars: design, equipment and materials, fabs, advanced packaging, R&D, talent",
+    "40% fiscal support on eligible capex for silicon fabs",
+    "Mobile Phone Manufacturing Scheme of ₹62,500 crore cleared alongside",
+    "Proposals worth nearly $12 billion received, per Ashwini Vaishnaw"
+   ],
+   "examAngle": "MCQ on ISM 2.0 outlay; UPSC GS3 question on strategic sectors and subsidies.",
+   "interviewQ": "Is spending over ₹2 lakh crore on chips worth it for a country that mostly imports them?",
+   "upsc": "GS3: Industrial policy; science and technology",
+   "keyTerms": [
+    {
+     "term": "Fab",
+     "meaning": "Wafer fabrication plant where chips are etched onto silicon wafers"
+    }
+   ],
+   "quiz": {
+    "q": "What is the outlay of India Semiconductor Mission 2.0 approved in July 2026?",
+    "options": [
+     "₹76,000 crore",
+     "₹62,500 crore",
+     "₹1,27,500 crore",
+     "₹2,00,000 crore"
+    ],
+    "answer": 2,
+    "explain": "ISM 2.0 is ₹1.275 lakh crore; ₹62,500 crore is the mobile scheme."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2284784&amp=&reg=48&amp=&lang=1"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/cabinet-clears-india-semiconductor-mission-2-mobile-manufacturing-126071500754_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-023",
+   "date": "2026-07-23",
+   "headline": "US slaps extra 10% Section 301 duty on Indian goods",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "After the court loss on IEEPA, Washington turned to Section 301 of the Trade Act. The USTR's final measures in a forced-labour probe put an additional 10% duty on imports from India, down from 12.5% proposed in June; about 45% of India's US exports fall outside it. In November the USTR proposed a further tariff of up to 25% on India, or 17% if a trade deal is signed, with hearings on 25 January 2027.",
+   "pointers": [
+    "Section 301 probes on forced labour and industrial overcapacity launched March 2026",
+    "Final forced-labour measure on 23 July 2026: extra 10% ad valorem duty on India",
+    "June proposal had been 12.5%",
+    "About 45% of India's exports to the US are outside the 10% duty",
+    "November proposal: up to 25%, or 17% with a trade deal; hearings 25 January 2027"
+   ],
+   "examAngle": "Interview prompt on US trade tools after the IEEPA ruling and their effect on Indian exporters.",
+   "interviewQ": "With tariffs moving every few months, how should an Indian exporter plan?",
+   "upsc": "GS2: Effect of policies of developed countries on India",
+   "keyTerms": [
+    {
+     "term": "Section 301",
+     "meaning": "US trade law letting the USTR retaliate against foreign practices it deems unfair"
+    }
+   ],
+   "quiz": {
+    "q": "What additional duty did the final July 2026 Section 301 forced-labour measure impose on India?",
+    "options": [
+     "5%",
+     "10%",
+     "12.5%",
+     "25%"
+    ],
+    "answer": 1,
+    "explain": "The USTR cut the proposed 12.5% to 10% in its final measures."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289348&reg=3&lang=1"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/exporters-seek-early-trade-deal-with-us-cite-17-tariff-advantage-126112600601_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-024",
+   "date": "2026-08-05",
+   "headline": "RBI holds repo at 5.25% for fourth straight meeting",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Monetary Policy Committee kept the repo rate at 5.25% with a neutral stance, as it had in February, April and June. It raised its FY27 inflation forecast to 5% as oil prices fed through, while lifting its growth estimate to 6.7%. This was the last pause before the RBI turned to rate hikes in October.",
+   "pointers": [
+    "Repo 5.25% since December 2025; held in Feb, Apr, Jun and Aug 2026",
+    "SDF 5.00%, MSF and Bank Rate 5.50%",
+    "Stance: neutral",
+    "FY27 CPI forecast raised to 5%; GDP forecast raised to 6.7%",
+    "RBI cut rates by 125 bps in 2025, from 6.5% to 5.25%"
+   ],
+   "examAngle": "Rate-corridor MCQs (repo, SDF, MSF); trend questions on the 2025-26 rate cycle.",
+   "interviewQ": "Why did the RBI wait through the oil shock before raising rates?",
+   "upsc": "GS3: Indian economy — monetary policy",
+   "keyTerms": [
+    {
+     "term": "Standing Deposit Facility",
+     "meaning": "Floor of the RBI's rate corridor; banks park surplus funds at this rate without collateral"
+    }
+   ],
+   "quiz": {
+    "q": "At what level did the RBI keep the repo rate at its August 2026 meeting?",
+    "options": [
+     "5.00%",
+     "5.25%",
+     "5.50%",
+     "6.00%"
+    ],
+    "answer": 1,
+    "explain": "Repo stayed at 5.25% before hikes in October and December."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rbi-mpc-keeps-repo-rate-unchanged-at-5-25-maintains-neutral-stance-126080500231_1.html"
+    },
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/rbi-keeps-repo-rate-unchanged-at-5-25/"
+    }
+   ]
+  },
+  {
+   "id": "eco-025",
+   "date": "2026-08-12",
+   "headline": "Bank of America to buy up to 49.9% of Jio Credit",
+   "category": "banking",
+   "exams": [
+    "xat",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Bank of America's NB Holdings agreed to invest about ₹18,268 crore ($1.9 billion) in Jio Credit, the lending arm of Jio Financial Services. It takes 26.5% at first, rising to 49.9% when warrants are exercised, with equal board seats. It was the largest Indian M&A deal of the July-September quarter.",
+   "pointers": [
+    "Announced 12 August 2026",
+    "Investment about ₹18,268 crore ($1.9 billion) via shares and warrants",
+    "Initial stake 26.5%, up to 49.9% after warrants",
+    "Valued at about 2.5x Jio Credit's net worth of ₹7,259 crore",
+    "Jio Credit stays a subsidiary of Jio Financial Services"
+   ],
+   "examAngle": "Business quiz fact; interview question on foreign banks entering India via NBFCs.",
+   "interviewQ": "Why would a global bank enter India through an NBFC rather than its own branches?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "NBFC",
+     "meaning": "Non-banking financial company: lends like a bank but cannot take demand deposits"
+    }
+   ],
+   "quiz": {
+    "q": "Which global bank agreed to take up to 49.9% in Jio Credit in 2026?",
+    "options": [
+     "JPMorgan",
+     "Citigroup",
+     "Bank of America",
+     "HSBC"
+    ],
+    "answer": 2,
+    "explain": "BofA's NB Holdings invested about $1.9 billion."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/bank-of-america-arm-to-pick-up-49-9-stake-in-jio-credit-for-1-9-billion-126081201960_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/india-s-dealmaking-broadens-255-m-as-worth-13-2-bn-in-q3-of-2026-126100800628_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-026",
+   "date": "2026-08-31",
+   "headline": "April-June GDP grows 7.8%, beating forecasts despite war",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's economy grew 7.8% in the first quarter of FY27, well above the RBI's 7% estimate and a 7.1% Reuters poll. Services and investment did the lifting while agriculture and mining were weak. Real GDP for the quarter came to ₹81.36 lakh crore.",
+   "pointers": [
+    "Released 31 August 2026",
+    "Q1 FY27 real GDP growth 7.8%; year-ago quarter revised to 6.9%",
+    "Real GDP ₹81.36 lakh crore; nominal ₹88.27 lakh crore (up 10.3%)",
+    "Manufacturing GVA up 9.2%; gross fixed capital formation up 11.9%",
+    "RBI had projected 7%"
+   ],
+   "examAngle": "MCQ on quarterly GDP print; interview angle on resilience amid an oil shock.",
+   "interviewQ": "How did India post near-8% growth during an oil shock? What could reverse it?",
+   "upsc": "GS3: Indian economy — growth",
+   "keyTerms": [
+    {
+     "term": "GVA",
+     "meaning": "Gross value added: output minus inputs; GDP equals GVA plus product taxes minus subsidies"
+    }
+   ],
+   "quiz": {
+    "q": "India's real GDP growth for April-June 2026 (Q1 FY27) was:",
+    "options": [
+     "6.9%",
+     "7.1%",
+     "7.8%",
+     "8.2%"
+    ],
+    "answer": 2,
+    "explain": "It came in at 7.8%, above the RBI's 7% estimate."
+   },
+   "sources": [
+    {
+     "name": "Onmanorama",
+     "url": "https://www.onmanorama.com/news/business/2026/08/31/india-gdp-grows-in-q1-beats-expectations-despite-iran-war.html"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/latest/economy/story/reforms-are-bearing-results-fm-sitharaman-as-gdp-grows-7-8-in-q1-552329-2026-08-31"
+    }
+   ]
+  },
+  {
+   "id": "eco-027",
+   "date": "2026-09-16",
+   "headline": "US Fed raises rates for first time since 2023",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Federal Open Market Committee voted 12-0 to raise the federal funds target range by 25 bps to 3.75-4.00%, its first increase since 2023, as energy-driven inflation stayed sticky. Officials pencilled in one more hike for 2026. Higher US rates added to pressure on emerging-market currencies, including the rupee.",
+   "pointers": [
+    "Decision 16 September 2026; effective 17 September",
+    "Target range raised to 3.75-4.00%",
+    "Interest on reserve balances raised to 3.90%; primary credit rate 4.00%",
+    "Vote 12-0; first hike since 2023 and the first under chair Kevin Warsh",
+    "Median dot plot implied one more hike in 2026"
+   ],
+   "examAngle": "MCQ on Fed rate range; interview link between Fed hikes, FPI outflows and the rupee.",
+   "interviewQ": "Explain how a Fed hike in Washington can raise EMIs in Mumbai.",
+   "upsc": "GS3: Effects of global monetary policy on India",
+   "keyTerms": [
+    {
+     "term": "Dot plot",
+     "meaning": "Chart of each Fed official's projected interest rate path"
+    }
+   ],
+   "quiz": {
+    "q": "After its September 2026 hike, the US federal funds target range stood at:",
+    "options": [
+     "3.50-3.75%",
+     "3.75-4.00%",
+     "4.25-4.50%",
+     "5.25-5.50%"
+    ],
+    "answer": 1,
+    "explain": "The Fed raised rates by 25 bps to 3.75-4.00%."
+   },
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a1.htm"
+    },
+    {
+     "name": "Advisor Perspectives",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/09/16/feds-interest-rate-decision-september-16-2026"
+    }
+   ]
+  },
+  {
+   "id": "eco-028",
+   "date": "2026-09-24",
+   "headline": "NSE lists on BSE after decade-long wait, flat debut",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The National Stock Exchange finally listed after years of regulatory delays, with shares debuting on rival BSE because exchanges cannot list on their own platform. The stock opened at ₹1,800, a 0.84% premium to the ₹1,785 issue price, after the offer was subscribed 5.71 times. The issue was a pure offer for sale, so NSE raised no money itself.",
+   "pointers": [
+    "Listed 24 September 2026 on BSE; SEBI cleared DRHP on 4 September",
+    "Issue price ₹1,785; listed at ₹1,800 (0.84% premium)",
+    "Subscribed 5.71 times; entirely offer for sale",
+    "Market cap about ₹4.62 trillion on debut, entering BSE's top 10",
+    "Shares also tradable on Metropolitan Stock Exchange"
+   ],
+   "examAngle": "Trivia-style MCQ on where NSE listed and why; interview question on exchange governance.",
+   "interviewQ": "Why can't a stock exchange list its shares on its own platform?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Market infrastructure institution",
+     "meaning": "Exchanges, clearing corporations and depositories that SEBI regulates more tightly because markets depend on them"
+    }
+   ],
+   "quiz": {
+    "q": "On which exchange did NSE's shares list in September 2026?",
+    "options": [
+     "NSE",
+     "BSE",
+     "MSE only",
+     "Singapore Exchange"
+    ],
+    "answer": 1,
+    "explain": "Rules bar self-listing, so NSE listed on BSE (and also trades on MSE)."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/nse-s-big-bang-ipo-delivers-quiet-debut-shares-list-at-nearly-1-premium-126092400221_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/nse-breaks-into-top-10-bse-market-cap-league-on-debut-beats-hul-titan-126092400304_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-029",
+   "date": "2026-09-24",
+   "headline": "Startup funding up 7% to $10.3 billion, six new unicorns",
+   "category": "business",
+   "exams": [
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Indian tech startups raised $10.3 billion in January-September 2026, up 7% on a year earlier, according to Tracxn, though the number of rounds fell 38%. Six firms became unicorns, against four in the same period of 2025, with AI names such as Sarvam and Neysa among them. Investors wrote bigger cheques to fewer companies.",
+   "pointers": [
+    "Jan-Sep 2026 funding $10.3 billion, up 7% (Tracxn)",
+    "Funding rounds down 38%",
+    "Six new unicorns vs four a year earlier",
+    "H1 2026 unicorns included Neysa, Sarvam, KreditBee, Skyroot and Square Yards",
+    "Sarvam took 87% of Indic AI funding in 2026"
+   ],
+   "examAngle": "Interview question on funding winter vs selective investing; MCQ on new unicorn names.",
+   "interviewQ": "Funding is up but deal count is down. What does that tell you about Indian venture capital?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Unicorn",
+     "meaning": "Privately held startup valued at $1 billion or more"
+    }
+   ],
+   "quiz": {
+    "q": "Per Tracxn, how many new Indian unicorns emerged in January-September 2026?",
+    "options": [
+     "Two",
+     "Four",
+     "Six",
+     "Eleven"
+    ],
+    "answer": 2,
+    "explain": "Six, up from four in the same period of 2025."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/india-tech-funding-rises-7-per-cent-to-10-3-billion-in-first-nine-months-of-2026-126092400606_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/india-tech-startup-funding-rises-12-per-cent-in-h1-2026-126062500605_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-030",
+   "date": "2026-10-06",
+   "headline": "World Bank lifts India's FY27 growth forecast to 7.1%",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The World Bank's October India Development Update raised its FY27 growth forecast to 7.1% from 6.6%, citing strong domestic demand and exports that held up through the Middle East conflict. It flagged oil prices, El Nino and capital-flow swings as risks. The report's special focus was on how India can use artificial intelligence.",
+   "pointers": [
+    "India Development Update released 6 October 2026",
+    "FY27 growth forecast 7.1%, up from 6.6% in April",
+    "FY28 projected at 7.2%",
+    "Risks: oil prices, El Nino, stock market corrections",
+    "Theme: 'India and Artificial Intelligence: Seizing the Development Opportunity'"
+   ],
+   "examAngle": "MCQ on agency forecasts; useful for comparing World Bank, IMF and RBI numbers.",
+   "interviewQ": null,
+   "upsc": "GS3: Indian economy — growth outlook; international institutions",
+   "keyTerms": [],
+   "quiz": {
+    "q": "What FY27 growth forecast for India did the World Bank give in October 2026?",
+    "options": [
+     "6.5%",
+     "6.6%",
+     "7.1%",
+     "7.5%"
+    ],
+    "answer": 2,
+    "explain": "It raised the forecast from 6.6% to 7.1%."
+   },
+   "sources": [
+    {
+     "name": "World Bank",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/10/06/india-development-update-oct-2026"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/world-bank-lifts-india-fy27-growth-view-to-7-1-on-robust-domestic-demand-126100601110_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-031",
+   "date": "2026-10-07",
+   "headline": "RBI raises repo to 5.50%, first hike since 2023",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The MPC raised the repo rate by 25 bps to 5.50% and changed its stance from neutral to 'calibrated tightening'. Inflation had climbed to 5.5% in September and the committee expected it to average close to 5.8% over the next three quarters. The rate vote was unanimous; the stance change passed 4-2.",
+   "pointers": [
+    "63rd MPC meeting, 5-7 October 2026; Governor Sanjay Malhotra",
+    "Repo 5.25% to 5.50%; first hike since February 2023",
+    "SDF 5.25%; MSF and Bank Rate 5.75%",
+    "Stance changed to 'calibrated tightening' by 4-2 (Nagesh Kumar and Ram Singh wanted neutral); the rate vote itself was 6-0",
+    "FY27 CPI forecast raised to 5.2%",
+    "10-year G-sec yield hit a three-year high of 7.24%"
+   ],
+   "examAngle": "MCQ on new stance wording and rates; GD on hiking during strong growth.",
+   "interviewQ": "Growth is near 8%. Is that a reason to hike or a reason to hold?",
+   "upsc": "GS3: Indian economy — monetary policy, inflation targeting",
+   "keyTerms": [
+    {
+     "term": "Calibrated tightening",
+     "meaning": "RBI stance signalling rate hikes ahead, but in measured steps; cuts are off the table"
+    }
+   ],
+   "quiz": {
+    "q": "What stance did the RBI adopt in October 2026?",
+    "options": [
+     "Accommodative",
+     "Neutral",
+     "Withdrawal of accommodation",
+     "Calibrated tightening"
+    ],
+    "answer": 3,
+    "explain": "It moved from neutral to calibrated tightening with a 25 bps hike."
+   },
+   "sources": [
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/rbi-changes-stance-to-calibrated-tightening-here-s-what-it-means-126100700291_1.html"
+    },
+    {
+     "name": "SCC Online",
+     "url": "https://www.scconline.com/blog/post/2026/10/09/rbi-hikes-repo-rate-to-5-50-percent-october-2026/"
+    }
+   ]
+  },
+  {
+   "id": "eco-032",
+   "date": "2026-10-13",
+   "headline": "IMF sees world growth at 3.1%, India at 7% in FY27",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The IMF's October World Economic Outlook projected global growth of 3.1% in 2026 and 3.4% in 2027, with AI investment propping up activity while war and debt weigh on it. Global inflation is expected to rise to 4.7% in 2026. It raised India's FY27 forecast to 7% from 6.4% in July, keeping it the fastest-growing major economy.",
+   "pointers": [
+    "WEO released 13 October 2026, titled 'Resilience Under Strain, Urgent Choices'",
+    "World growth 3.1% (2026), 3.4% (2027)",
+    "Global headline inflation 4.7% in 2026, 4.1% in 2027",
+    "India FY27 forecast 7%, up from 6.4% in the July update",
+    "Risks: conflict escalation, an AI valuation reset, trade tensions, fiscal stress"
+   ],
+   "examAngle": "MCQ on IMF numbers and publication names (WEO vs GFSR).",
+   "interviewQ": null,
+   "upsc": "GS3: Global economy — international institutions",
+   "keyTerms": [
+    {
+     "term": "World Economic Outlook",
+     "meaning": "IMF's flagship forecast report, published every April and October with updates in January and July"
+    }
+   ],
+   "quiz": {
+    "q": "The IMF's October 2026 WEO projected global growth for 2026 at:",
+    "options": [
+     "2.5%",
+     "2.8%",
+     "3.1%",
+     "3.4%"
+    ],
+    "answer": 2,
+    "explain": "3.1% for 2026, rising to 3.4% in 2027."
+   },
+   "sources": [
+    {
+     "name": "IMF",
+     "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/imf-raises-india-s-growth-forecast-to-7-in-fy27-on-strong-domestic-demand-126101300098_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-033",
+   "date": "2026-10-14",
+   "headline": "Cabinet approves IDBI Bank sale to Fairfax for ₹52,878 crore",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Cabinet Committee on Economic Affairs approved the sale of 60.72% of IDBI Bank to a unit of Prem Watsa's Fairfax Financial Holdings at ₹81 a share. The government sells 30.48% and LIC 30.24%, keeping 15% and 19%. Once the RBI clears it, it becomes the biggest strategic disinvestment in banking and the largest FDI in India's financial sector.",
+   "pointers": [
+    "CCEA approval 14 October 2026; buyer 10955230 Canada Inc (Fairfax)",
+    "Stake 60.72% for ₹52,878 crore (about $5.5 billion)",
+    "Price ₹81 per share vs fair value ₹75.99",
+    "Government keeps 15%, LIC keeps 19%",
+    "Voting rights capped at 26%; Fairfax must cut holding to 26% within 15 years",
+    "Emirates NBD was the other bidder; closing expected by March 2027"
+   ],
+   "examAngle": "MCQ on buyer and stake; UPSC question on privatisation of public sector banks.",
+   "interviewQ": "Should the government sell its other public sector banks the way it sold IDBI?",
+   "upsc": "GS3: Indian economy — disinvestment, banking reforms",
+   "keyTerms": [
+    {
+     "term": "Strategic disinvestment",
+     "meaning": "Selling a controlling stake in a state-owned firm along with management control"
+    }
+   ],
+   "quiz": {
+    "q": "Which group won the bid for a controlling stake in IDBI Bank in 2026?",
+    "options": [
+     "Emirates NBD",
+     "SMBC",
+     "Fairfax Financial",
+     "Kotak Mahindra"
+    ],
+    "answer": 2,
+    "explain": "A Fairfax unit won 60.72% at ₹81 per share."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/banking/ccea-approves-sale-of-60-72-stake-in-idbi-bank-to-fairfax-for-52-878-cr-126101401052_1.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/15/india-canada-fairfax-idbi-fdi.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-034",
+   "date": "2026-10-19",
+   "headline": "China's economy grows 4.5% in third quarter on export surge",
+   "category": "economy",
+   "exams": [
+    "interview",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "China's GDP rose 4.5% year on year in July-September, up from 4.3% in the second quarter and slightly above forecasts. Exports did the work, with September shipments up 36% in value, while property investment fell 20.6% and retail sales grew just 1.1%. Nine-month growth of 4.6% kept Beijing's 4.5-5% annual target within reach.",
+   "pointers": [
+    "Q3 2026 GDP growth 4.5%; Q2 4.3%",
+    "January-September growth 4.6%",
+    "2026 target range: 4.5-5%",
+    "September exports up 36.3%; trade surplus $133.5 billion",
+    "Real estate investment down 20.6% year to date; youth unemployment 18.9% in August"
+   ],
+   "examAngle": "Comparative MCQ (India vs China growth); GD on China's export-led growth and dumping risk for India.",
+   "interviewQ": "China's weak home demand pushes cheap exports abroad. How should India respond?",
+   "upsc": "GS2/GS3: Global economy — China",
+   "keyTerms": [],
+   "quiz": {
+    "q": "China's official GDP growth target for 2026 is:",
+    "options": [
+     "Around 5%",
+     "4.5-5%",
+     "5-5.5%",
+     "Around 4%"
+    ],
+    "answer": 1,
+    "explain": "Beijing set a 4.5-5% range for 2026."
+   },
+   "sources": [
+    {
+     "name": "MERICS",
+     "url": "https://merics.org/en/tracker/chinas-economy-steadies-surging-exports-lift-q3-growth-above-forecasts"
+    },
+    {
+     "name": "US News / Reuters",
+     "url": "https://money.usnews.com/investing/news/articles/2026-10-18/chinas-economic-growth-accelerates-to-4-5-in-third-quarter"
+    }
+   ]
+  },
+  {
+   "id": "eco-035",
+   "date": "2026-10-28",
+   "headline": "Jio Platforms lists at 21% premium after India's biggest IPO",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Reliance's telecom and digital arm Jio Platforms debuted at ₹1,358, 21.35% above its ₹1,119 issue price, and closed the day at ₹1,417. The ₹30,213 crore issue, all fresh shares, was the largest IPO in Indian history and drew about $78 billion of bids. Jio became India's second most valuable listed company after Reliance itself, ending the Tata group's run as the most valuable business group.",
+   "pointers": [
+    "IPO 21-23 October 2026; listed 28 October",
+    "Issue size about ₹30,213 crore (about $3.1 billion), all fresh issue",
+    "Price band ₹1,065-1,119; subscribed 22.19 times (QIB 70.55x, retail 2.72x)",
+    "Listed at ₹1,358; day-one close ₹1,417.35 on BSE",
+    "Market cap about ₹12.5 lakh crore at listing, above HDFC Bank and Bharti Airtel",
+    "Reports differ on details: issue size ₹30,213 crore vs ₹30,188 crore, and Reliance's post-IPO stake from 64.4% to 66.4%"
+   ],
+   "examAngle": "Business quiz staple: biggest IPO, listing gain; interview question on mega-IPOs and retail investors.",
+   "interviewQ": "Retail demand was only 2.7 times. Why did institutions dominate India's biggest IPO?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Fresh issue",
+     "meaning": "New shares created and sold by the company, so the IPO money goes to the company"
+    }
+   ],
+   "quiz": {
+    "q": "At what premium did Jio Platforms list on 28 October 2026?",
+    "options": [
+     "About 5%",
+     "About 12%",
+     "About 21%",
+     "About 40%"
+    ],
+    "answer": 2,
+    "explain": "It listed at ₹1,358 against an issue price of ₹1,119, a 21.35% premium."
+   },
+   "sources": [
+    {
+     "name": "Forbes India",
+     "url": "https://www.forbesindia.com/article/business/markets/red-hot-market-debut-jio-platforms-lists-at-21-premium/2999905/1"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/jio-platforms-ipo-rides-institutional-demand-to-22-19-times-subscription-126102301595_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/jio-platforms-ipo-surge-ends-tata-s-reign-as-india-s-most-valuable-group-126102801600_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-036",
+   "date": "2026-11-12",
+   "headline": "Retail inflation breaches RBI's 6% ceiling at 6.09%",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "CPI inflation rose to 6.09% in October from 5.54% in September, crossing the upper edge of the RBI's 2-6% tolerance band. Food inflation jumped to 8.94%, with onions up 116%, and prices rose faster in 11 of 12 CPI divisions. The print set up the RBI's 50 bps hike in December.",
+   "pointers": [
+    "Released 12 November 2026 (new 2024-base series)",
+    "October CPI 6.09%; September 5.54%",
+    "Rural 6.63%, urban 5.41%",
+    "Food inflation (CFPI) 8.94%, up from 7.74%",
+    "Onion prices up 116%, garlic 61%, ginger 48% year on year",
+    "Core inflation rose to about 4.5% from 3.7% at the start of the year"
+   ],
+   "examAngle": "MCQ on inflation-targeting band (4% +/- 2%); interview on food vs core inflation.",
+   "interviewQ": "Food drives most of this inflation. Can rate hikes bring down onion prices?",
+   "upsc": "GS3: Indian economy — inflation, monetary policy framework",
+   "keyTerms": [
+    {
+     "term": "Flexible inflation targeting",
+     "meaning": "RBI's mandate to keep CPI inflation at 4% within a 2-6% band, set under the amended RBI Act"
+    }
+   ],
+   "quiz": {
+    "q": "India's CPI inflation in October 2026 was:",
+    "options": [
+     "4.8%",
+     "5.54%",
+     "6.09%",
+     "7.1%"
+    ],
+    "answer": 2,
+    "explain": "6.09%, above the RBI's 6% upper tolerance limit."
+   },
+   "sources": [
+    {
+     "name": "Finnovate",
+     "url": "https://www.finnovate.in/learn/blog/india-cpi-inflation-october-2026"
+    },
+    {
+     "name": "PIB",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=3&lang=1"
+    },
+    {
+     "name": "MoSPI",
+     "url": "https://mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf"
+    }
+   ]
+  },
+  {
+   "id": "eco-037",
+   "date": "2026-11-30",
+   "headline": "GDP grows 7.9% in July-September, first-half growth at 7.9%",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India's economy grew 7.9% in the second quarter of FY27, beating the 7.7% economists expected and the RBI's 7.2% projection. Manufacturing and construction led, and services grew 8.8%. Nominal GDP rose 12.5% on higher prices, and economists raised full-year forecasts to 7.3-7.7%.",
+   "pointers": [
+    "Released 30 November 2026",
+    "Q2 FY27 real GDP growth 7.9%; Q2 FY26 revised to 8.1%",
+    "H1 FY27 growth 7.9% vs 7.5% a year earlier",
+    "Real GVA up 7.8%; nominal GDP up 12.5%",
+    "Private consumption up 7.1%; tertiary sector up 8.8%",
+    "PM Modi called India a 'global bright spot'"
+   ],
+   "examAngle": "Latest GDP number is a near-certain MCQ; interview topic on growth with high inflation.",
+   "interviewQ": "Growth near 8% and inflation above 6%: is the Indian economy overheating?",
+   "upsc": "GS3: Indian economy — growth",
+   "keyTerms": [],
+   "quiz": {
+    "q": "India's real GDP growth for Q2 FY27 (July-September 2026) was:",
+    "options": [
+     "7.2%",
+     "7.5%",
+     "7.9%",
+     "8.2%"
+    ],
+    "answer": 2,
+    "explain": "MoSPI reported 7.9%, above forecasts."
+   },
+   "sources": [
+    {
+     "name": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/business/indias-gdp-grows-7-dot-9-percent-in-september-quarter-govt-data-enn26113005016"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/economists-turn-bullish-on-india-s-fy27-gdp-growth-after-q2fy27-data-126120101352_1.html"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"
+    }
+   ]
+  },
+  {
+   "id": "eco-038",
+   "date": "2026-12-01",
+   "headline": "November GST collections jump 27% to ₹2.16 lakh crore",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Gross GST collections for November rose 27.2% to ₹2,16,548 crore, the fastest growth in over four years. Import GST rose 40.7%, helped by costlier imports, while domestic collections grew 22.2%. Refunds more than doubled, so net collections grew a slower 16.8% to ₹1,77,682 crore.",
+   "pointers": [
+    "Gross GST ₹2,16,548 crore, up 27.2% from ₹1,70,276 crore",
+    "Domestic ₹1,51,850 crore (+22.2%); imports ₹64,697 crore (+40.7%)",
+    "Refunds ₹38,865 crore, up 113.6%",
+    "Net GST ₹1,77,682 crore, up 16.8%",
+    "April-November gross ₹16.94 lakh crore, up 14.8%"
+   ],
+   "examAngle": "MCQ on monthly GST figures; UPSC question on indirect tax buoyancy.",
+   "interviewQ": null,
+   "upsc": "GS3: Indian economy — taxation, GST",
+   "keyTerms": [
+    {
+     "term": "IGST",
+     "meaning": "Integrated GST levied by the Centre on inter-state supplies and imports, later shared with states"
+    }
+   ],
+   "quiz": {
+    "q": "Gross GST collections in November 2026 were about:",
+    "options": [
+     "₹1.70 lakh crore",
+     "₹1.87 lakh crore",
+     "₹2.16 lakh crore",
+     "₹2.50 lakh crore"
+    ],
+    "answer": 2,
+    "explain": "₹2,16,548 crore, up 27.2% year on year."
+   },
+   "sources": [
+    {
+     "name": "TaxGuru",
+     "url": "https://taxguru.in/goods-and-service-tax/november-2026-gross-gst-collections-rise-27-2-percent-rs-2-17-lakh-crore.html"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/tax/gst-collection-november-2026-indias-gross-gst-collections-jump-27-2-percent-to-2-16-lakh-crore/"
+    }
+   ]
+  },
+  {
+   "id": "eco-039",
+   "date": "2026-12-03",
+   "headline": "Flipkart names Rohit Bhagat CEO, Kalyan Krishnamurthy to exit",
+   "category": "business",
+   "exams": [
+    "snap",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Walmart-owned Flipkart appointed Rohit Bhagat, chair of PhonePe's board and a long-time Walmart insider, as executive chair and CEO from late February 2027. He succeeds Kalyan Krishnamurthy, who led Flipkart since 2017. The change comes as Flipkart, which moved its domicile from Singapore to India earlier in 2026, prepares for an IPO.",
+   "pointers": [
+    "Announced 3 December 2026",
+    "Rohit Bhagat becomes executive chair and CEO from February 2027",
+    "Succeeds Kalyan Krishnamurthy (CEO since 2017)",
+    "Balaji Thiagarajan leads in the interim",
+    "Flipkart completed re-domicile to India in 2026 ahead of a planned listing"
+   ],
+   "examAngle": "'Who heads which company' MCQ.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Reverse flipping",
+     "meaning": "Moving a startup's holding company back to India from abroad, usually before an Indian IPO"
+    }
+   ],
+   "quiz": {
+    "q": "Who was named Flipkart's CEO in December 2026?",
+    "options": [
+     "Kalyan Krishnamurthy",
+     "Sameer Nigam",
+     "Rohit Bhagat",
+     "Binny Bansal"
+    ],
+    "answer": 2,
+    "explain": "Rohit Bhagat takes over from Kalyan Krishnamurthy in February 2027."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/flipkart-rohit-bhagat-executive-chair-ceo-kalyan-krishnamurthy-126120300272_1.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/flipkart-s-incoming-ceo-rohit-bhagat-is-a-trusted-walmart-insider-execs-126120301191_1.html"
+    }
+   ]
+  },
+  {
+   "id": "eco-040",
+   "date": "2026-12-04",
+   "headline": "RBI hikes repo by 50 bps to 6% as inflation tops target band",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The RBI raised the repo rate by 50 bps to 6.00%, its biggest single move since September 2022, after October inflation crossed 6%. Most economists had expected 25 bps. The MPC kept its 'calibrated tightening' stance and raised both its inflation and growth forecasts for FY27.",
+   "pointers": [
+    "Decision 4 December 2026; repo 5.50% to 6.00%",
+    "SDF 5.75%; MSF and Bank Rate 6.25%",
+    "Cumulative 75 bps of hikes since October; reports differ on the vote (one Business Standard report says unanimous, another says split)",
+    "FY27 CPI forecast 5.3% (Q3 6.3%, Q4 6.1%)",
+    "FY27 GDP forecast raised to 7.5% from 7.1%",
+    "Next MPC meeting 3-5 February 2027"
+   ],
+   "examAngle": "The current repo rate is a near-certain MCQ; GD on rate hikes vs growth.",
+   "interviewQ": "The RBI hiked 50 bps with growth at 7.9%. Is it fighting inflation or defending the rupee?",
+   "upsc": "GS3: Indian economy — monetary policy",
+   "keyTerms": [
+    {
+     "term": "Repo rate",
+     "meaning": "Rate at which the RBI lends overnight to banks against government securities; its main policy rate"
+    },
+    {
+     "term": "Marginal Standing Facility",
+     "meaning": "Ceiling of the rate corridor; emergency overnight borrowing for banks, set 25 bps above repo"
+    }
+   ],
+   "quiz": {
+    "q": "What is the RBI's repo rate after the December 2026 policy?",
+    "options": [
+     "5.50%",
+     "5.75%",
+     "6.00%",
+     "6.25%"
+    ],
+    "answer": 2,
+    "explain": "A 50 bps hike took it to 6.00%; 6.25% is the MSF rate."
+   },
+   "sources": [
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+    }
+   ]
+  }
+ ]
+}
