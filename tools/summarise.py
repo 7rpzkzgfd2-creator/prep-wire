@@ -216,6 +216,137 @@ def covered_headlines(days=10):
     return seen
 
 
+# ---------- no-AI backup: built from the papers' own words ----------
+import re as _re
+
+STOP = set("the a an of to in on for and or is are was were be by with at from as that this it its after over into new says said will has have india indian".split())
+SKIP_WORDS = ("murder", "killed", "rape", "arrested", "accident", "dies", "dead", "police", "fire breaks",
+              "horoscope", "bollywood", "actor", "actress", "smartphone", "launched in india", "price in india",
+              "sensex", "nifty", "stock market today", "stocks to buy", "share price")
+CAT_WORDS = [
+    ("banking", ("rbi", "repo", "bank", "nbfc", "upi", "loan")),
+    ("economy", ("gdp", "inflation", "gst", "fiscal", "budget", "tariff", "trade", "export", "import", "economy", "rupee", "tax")),
+    ("business", ("ipo", "merger", "acquisition", "sebi", "ceo", "startup", "company", "deal", "revenue", "profit")),
+    ("polity", ("supreme court", "high court", "parliament", "lok sabha", "rajya sabha", "bill", "election", "minister", "governor")),
+    ("schemes", ("scheme", "yojana", "mission")),
+    ("international", ("us ", "china", "pakistan", "russia", "ukraine", "iran", "israel", "summit", "un ", "g20", "visit")),
+    ("defence", ("army", "navy", "air force", "defence", "missile", "drdo")),
+    ("scitech", ("isro", "space", " ai ", "artificial intelligence", "satellite", "research", "chip", "semiconductor")),
+    ("environment", ("climate", "pollution", "forest", "tiger", "cop3", "emission", "heatwave", "monsoon")),
+    ("sports", ("cricket", "match", "world cup", "olympic", "medal", "tournament", "test series", "fifa")),
+    ("appointments", ("appointed", "takes charge", "named as", "new chief")),
+    ("indices", ("index", "ranking", "ranked", "report")),
+]
+EXAMS_FOR = {"economy": ["xat", "interview", "upsc"], "banking": ["xat", "interview", "upsc"],
+             "business": ["snap", "xat", "interview"], "polity": ["interview", "upsc"],
+             "schemes": ["upsc", "interview"], "international": ["xat", "interview", "upsc"],
+             "defence": ["upsc", "xat"], "scitech": ["xat", "upsc", "interview"],
+             "environment": ["upsc", "interview"], "sports": ["snap", "xat"],
+             "appointments": ["snap", "xat"], "indices": ["upsc", "xat"]}
+
+
+def _words(t):
+    return {w for w in _re.findall(r"[a-z0-9]+", t.lower()) if w not in STOP and len(w) > 2}
+
+
+def _cat(text, beat):
+    t = f" {text.lower()} "
+    for cat, words in CAT_WORDS:
+        if any(w in t for w in words):
+            return cat
+    return {"economy": "economy", "business": "business", "companies": "business", "markets": "business",
+            "policy": "economy", "world": "international", "science": "scitech", "environment": "environment",
+            "sports": "sports", "government": "schemes"}.get(beat, "polity")
+
+
+def _sentences(text):
+    text = _re.sub(r"\((Reporting|Bloomberg|With assistance)[^)]*\)", " ", text or "")
+    return [x.strip() for x in _re.split(r"(?<=[.!?])\s+(?=[A-Z\"'])", text or "") if 40 <= len(x.strip()) <= 320]
+
+
+INDIA_WORDS = ("india", "indian", "rbi", "sebi", "centre", "union", "modi", "lok sabha", "rajya sabha",
+               "supreme court", "isro", "drdo", "rupee", "crore", "lakh", "delhi", "mumbai", "state", "gst",
+               "ministry", "minister", "pib", "niti", "iit", "iim")
+
+
+def auto_groups(pool):
+    """Cluster headlines from different papers about the same event; rank by coverage and topic."""
+    clusters = []
+    for i, it in enumerate(pool):
+        title = it["title"].lower()
+        text = f'{title} {it.get("desc", "").lower()}'
+        if any(w in title for w in SKIP_WORDS) or it.get("beat") == "markets" or "(bloomberg)" in text:
+            continue
+        if it.get("beat") not in ("world", "international") and not any(w in text for w in INDIA_WORDS):
+            continue
+        w = _words(it["title"] + " " + it.get("desc", "")[:120])
+        for c in clusters:
+            if len(w & c["w"]) / max(1, len(w | c["w"])) >= 0.22:
+                c["items"].append(i)
+                c["w"] |= w
+                break
+        else:
+            clusters.append({"items": [i], "w": w})
+    pri = {"banking": 9, "economy": 9, "business": 7, "polity": 7, "schemes": 6, "international": 6,
+           "defence": 5, "scitech": 5, "environment": 4, "indices": 4, "appointments": 3, "sports": 3}
+
+    def score(c):
+        papers = {pool[i]["source"] for i in c["items"]}
+        it = pool[c["items"][0]]
+        india = 4 if any(w in f'{it["title"]} {it.get("desc", "")}'.lower() for w in INDIA_WORDS) else 0
+        return len(papers) * 10 + pri.get(_cat(it["title"], it.get("beat", "")), 2) + india
+
+    clusters.sort(key=score, reverse=True)
+    out, used = [], set()
+    for c in clusters:
+        papers, idx = set(), []
+        for i in c["items"]:
+            if pool[i]["source"] not in papers:
+                papers.add(pool[i]["source"])
+                idx.append(i)
+        if idx:
+            out.append(idx[:4])
+        if len(out) >= 12:
+            break
+    return out
+
+
+def auto_story(g, pool, texts):
+    """A plain story made from the papers' headlines and opening paragraphs, no AI."""
+    main = pool[g[0]]
+    body = texts.get(g[0], ("", ""))[1]
+    sents = _sentences(body) or _sentences(main.get("desc", "")) or [main.get("desc", "") or main["title"]]
+    summary = " ".join(sents[:2])[:420]
+    pts = []
+    for i in g[1:]:
+        other = _sentences(texts.get(i, ("", ""))[1])[:1] or ([pool[i]["desc"]] if pool[i].get("desc") else [])
+        if other:
+            pts.append(f'{pool[i]["source"]}: {other[0][:260]}')
+    rest = [x for x in sents[2:] if any(ch.isdigit() for ch in x)] + sents[2:]
+    for x in rest:
+        if len(pts) >= 5:
+            break
+        if x not in pts:
+            pts.append(x[:260])
+    cat = _cat(main["title"] + " " + main.get("desc", ""), main.get("beat", ""))
+    return {
+        "date": min((parse_time(main.get("time", "")) or NOW).date().isoformat(), TODAY),
+        "headline": main["title"].strip()[:140],
+        "category": cat,
+        "exams": EXAMS_FOR.get(cat, ["interview"]),
+        "importance": 3 if len(g) >= 3 else 2 if len(g) == 2 else 1,
+        "summary": summary,
+        "pointers": pts[:5] or [main.get("desc", "")[:260]],
+        "examAngle": "",
+        "interviewQ": None,
+        "upsc": None,
+        "keyTerms": [],
+        "quiz": None,
+        "sources": [{"name": pool[i]["source"], "url": pool[i]["url"]} for i in g][:5],
+        "yearDefining": False,
+    }
+
+
 SKIP_BEATS = ("editorials", "opinion")
 
 
@@ -240,8 +371,10 @@ def main():
         + "\n\nWire items (number|paper|headline):\n" + "\n".join(lines),
         max_out=1500,
     )
-    if not picked or not isinstance(picked.get("groups"), list):
-        raise SystemExit("The AI did not return a story list")
+    ai = bool(picked and isinstance(picked.get("groups"), list))
+    if not ai:
+        print("  No AI available: building today's stories from the papers' own text")
+        picked = {"groups": [{"items": g} for g in auto_groups(pool)]}
     groups = []
     for g in picked["groups"]:
         idx = []
@@ -290,13 +423,15 @@ def main():
             parts.append(f'--- {it["source"]} | {published[:10] or it.get("time", "")[:10]}\n'
                          f'Headline: {it["title"]}\nBlurb: {it.get("desc", "")[:300]}\n'
                          f'Article: {body[:share] or "(not available; use the headline and blurb only)"}')
-        story = clean_story(ask(
+        story = None if not ai else clean_story(ask(
             AUDIENCE,
             f"Today is {TODAY} (IST).\n\n{WRITE_RULES}\n\n"
             f"Reply with one JSON object in exactly this shape:\n{STORY_SHAPE}\n\n"
             "Reports of the same event from different papers:\n\n" + "\n\n".join(parts),
         ))
-        if not story or story["headline"].lower() in have:
+        if not story:
+            story = auto_story(g, pool, texts)
+        if not story["summary"] or story["headline"].lower() in have:
             print(f"  story {n}: skipped")
             continue
         story["sources"] = [{"name": pool[i]["source"], "url": pool[i]["url"]}
