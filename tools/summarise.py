@@ -34,7 +34,7 @@ OUT = ROOT / "data" / "daily" / f"{TODAY}.json"
 if os.environ.get("GEMINI_API_KEY"):
     API = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
     KEY = os.environ["GEMINI_API_KEY"]
-    MODELS = [os.environ.get("PREPWIRE_MODEL", "gemini-2.5-flash"), "gemini-2.5-flash-lite"]
+    MODELS = []                   # filled by gemini_models() at start-up
     GAP = 7
     ARTICLE_CHARS = 40000         # Gemini takes long inputs: read whole articles
 else:
@@ -105,6 +105,37 @@ STORY_SHAPE = (
     '"sources":[{"name":"paper","url":"https://..."}],"yearDefining":false}'
 )
 
+def gemini_models():
+    """Ask Google which models this key can use; prefer the newest Flash, then Flash-Lite, then Pro."""
+    import re as _r
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={KEY}"
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            models = json.loads(r.read()).get("models", [])
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"Gemini key rejected when listing models: HTTP {e.code} {e.read()[:300]!r}")
+    names = [m["name"].removeprefix("models/") for m in models
+             if "generateContent" in m.get("supportedGenerationMethods", [])]
+    names = [n for n in names if n.startswith("gemini") and not _r.search(
+        r"image|tts|audio|live|embed|vision|thinking-exp|learnlm|computer|robotics|nano", n)]
+
+    def ver(n):
+        m = _r.search(r"gemini-(\d+(?:\.\d+)?)", n)
+        return float(m.group(1)) if m else 0
+
+    def rank(n):
+        kind = 0 if "flash" in n and "lite" not in n else 1 if "lite" in n else 2
+        stable = 0 if not _r.search(r"preview|exp|-\d{2}-\d{2}|\d{3}$", n) else 1
+        latest = 0 if n.endswith("-latest") else 1
+        return (kind, -ver(n), stable, latest, n)
+
+    names.sort(key=rank)
+    want = os.environ.get("PREPWIRE_MODEL")
+    picks = ([want] if want else []) + [n for n in names if n != want]
+    print(f"  Gemini models available: {', '.join(names[:8])}")
+    return picks[:4]
+
+
 _last = [0.0]
 _model = [0]
 
@@ -136,11 +167,11 @@ def ask(system, prompt, max_out=3500):
                 text = text.strip("`").removeprefix("json").strip()
             return json.loads(text)
         except urllib.error.HTTPError as e:
-            detail = e.read()[:300].decode("utf8", "ignore")
+            detail = e.read()[:600].decode("utf8", "ignore")
             print(f"  {model}: HTTP {e.code} {detail}")
             if e.code in (401, 403) and attempt == 0 and "GITHUB_TOKEN" not in os.environ and not os.environ.get("GEMINI_API_KEY"):
                 raise SystemExit("No GITHUB_TOKEN or GEMINI_API_KEY in the environment")
-            if e.code == 429 or e.code == 413:
+            if e.code in (404, 429, 413):
                 if _model[0] + 1 < len(MODELS):
                     _model[0] += 1
                     print(f"  switching to {MODELS[_model[0]]}")
@@ -379,6 +410,10 @@ def main():
     pool = [it for it in items if (parse_time(it.get("time", "")) or NOW) >= window][:180]
     if len(pool) < 15:
         raise SystemExit(f"Only {len(pool)} recent wire items; the RSS fetch probably failed")
+    if os.environ.get("GEMINI_API_KEY"):
+        MODELS[:] = gemini_models()
+        if not MODELS:
+            raise SystemExit("No usable Gemini model for this key")
     print(f"{len(pool)} wire items from the last 36 h; AI: {MODELS[0]}")
 
     lines = [f'{i}|{it["source"]}|{it["title"][:120]}' for i, it in enumerate(pool)]
