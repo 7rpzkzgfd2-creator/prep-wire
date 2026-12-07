@@ -1,0 +1,326 @@
+"""Write today's Prep Wire stories with a free AI model, inside GitHub Actions.
+
+Runs after tools/fetch_wire.py:
+  1. one call picks 10-16 stories from the last ~30 hours of wire headlines,
+     grouping items from different papers that report the same event;
+  2. for each story, read its articles (tools/read_article.py) and one call
+     writes it in the site's schema, citing every paper used.
+Output: data/daily/<IST date>.json (merged with the file if it already exists).
+
+Provider, both free and both OpenAI-style chat APIs called with urllib:
+  - GEMINI_API_KEY set  -> Google Gemini (free AI Studio key)
+  - otherwise           -> GitHub Models, using the Actions GITHUB_TOKEN
+Requests are kept under ~8k input tokens to fit GitHub Models' free tier.
+"""
+import datetime as dt
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+from read_article import read  # noqa: E402
+
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+NOW = dt.datetime.now(IST)
+TODAY = NOW.date().isoformat()
+OUT = ROOT / "data" / "daily" / f"{TODAY}.json"
+
+if os.environ.get("GEMINI_API_KEY"):
+    API = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+    KEY = os.environ["GEMINI_API_KEY"]
+    MODELS = [os.environ.get("PREPWIRE_MODEL", "gemini-2.5-flash"), "gemini-2.5-flash-lite"]
+    GAP = 7
+    ARTICLE_CHARS = 40000         # Gemini takes long inputs: read whole articles
+else:
+    API = "https://models.github.ai/inference/chat/completions"
+    KEY = os.environ.get("GITHUB_TOKEN", "")
+    MODELS = [os.environ.get("PREPWIRE_MODEL", "openai/gpt-4.1"), "openai/gpt-4.1-mini"]
+    GAP = 7
+    ARTICLE_CHARS = 11000         # free tier caps input near 8k tokens
+CATEGORIES = ["economy", "business", "banking", "polity", "schemes", "international", "defence",
+              "scitech", "environment", "sports", "awards", "appointments", "books", "indices", "places"]
+EXAMS = ["snap", "xat", "interview", "upsc"]
+
+AUDIENCE = (
+    "Prep Wire is a news study site for Indian students preparing for SNAP (only the Symbiosis GE-PI "
+    "uses news), XAT (about 20 GK questions, ~60% current affairs), MBA interviews and GD-PI-WAT at "
+    "IIMs and XLRI, and UPSC (12-16 current affairs questions in Prelims, plus Mains GS papers)."
+)
+
+PICK_RULES = """Pick 10 to 16 stories a SNAP GE-PI, XAT, MBA interview or UPSC candidate could be asked about.
+Favour, in this order: economy and RBI, budget, inflation, GDP, trade deals and tariffs; big business
+(M&A, IPOs, CEO changes, SEBI/RBI regulation); polity (Parliament, Supreme Court rulings, elections);
+government schemes; international relations and summits; defence, science, space and AI; environment;
+reports and indices with India's rank; awards, appointments and sport results.
+Skip crime and accidents, local civic news, celebrity news, gadget launches, market tick-by-tick and
+opinion pieces with no news in them. Skip anything already covered (list below) unless something new
+happened; then pick it as the new development.
+Group wire items from different papers that report the same event into one story (often 2-5 items).
+Only use items published in the last ~30 hours as the main item; older items may join a group as
+extra sources. Put the most informative item first in each group."""
+
+WRITE_RULES = f"""Write one story per group, using only facts the articles (or, where an article failed to load,
+the wire headline and blurb) support. Where papers differ on a number or detail, add one pointer that
+says so, e.g. "Mint puts the deal at Rs 2,100 crore; ET reports Rs 2,140 crore".
+
+Fields:
+- date: YYYY-MM-DD when it happened or was reported, never later than {TODAY}. An upcoming event is dated the day it was announced.
+- headline: sentence-case newspaper headline, at most ~12 words.
+- category: one of {", ".join(CATEGORIES)}.
+- exams: the subset of snap, xat, interview, upsc where the story is genuinely useful.
+- importance: 1 to 3; 3 means must know.
+- summary: 2-3 plain sentences: what happened and why it matters.
+- pointers: 4-6 crisp facts: numbers, names, dates, places.
+- examAngle: one sentence on how it could be asked.
+- interviewQ: a likely interview or GD question, or null.
+- upsc: GS paper and syllabus link, e.g. "GS3: Indian economy - monetary policy", or null.
+- keyTerms: 0-2 terms with a short meaning.
+- quiz: one MCQ with 4 options, answer index 0-3 and a one-line explanation. Vary the answer position.
+- sources: list the papers you drew on (the script fills in the links).
+- yearDefining: true only if this is clearly one of the biggest stories of the whole year (a war, a major election, a budget, a landmark law, a big RBI move, a World Cup win).
+
+Write like a sharp human editor: plain verbs, concrete numbers, Indian number style (Rs, crore, lakh).
+Never use "pivotal", "crucial", "landscape", "underscores", "testament", "delve", "boasts", or
+"not just X but Y". No emoji. Never write the abbreviation "CA"; say "current affairs"."""
+
+STORY_KEYS = ["date", "headline", "category", "exams", "importance", "summary", "pointers",
+              "examAngle", "interviewQ", "upsc", "keyTerms", "quiz", "sources", "yearDefining"]
+STORY_SHAPE = (
+    '{"date":"YYYY-MM-DD","headline":"...","category":"...","exams":["..."],"importance":2,'
+    '"summary":"...","pointers":["..."],"examAngle":"...","interviewQ":"... or null",'
+    '"upsc":"... or null","keyTerms":[{"term":"...","meaning":"..."}],'
+    '"quiz":{"q":"...","options":["a","b","c","d"],"answer":0,"explain":"..."},'
+    '"sources":[{"name":"paper","url":"https://..."}],"yearDefining":false}'
+)
+
+_last = [0.0]
+_model = [0]
+
+
+def ask(system, prompt, max_out=3500):
+    """One chat call returning parsed JSON. Paces requests and falls back to the smaller model."""
+    for attempt in range(6):
+        wait = _last[0] + GAP - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _last[0] = time.time()
+        model = MODELS[_model[0]]
+        body = {"model": model, "max_tokens": max_out, "temperature": 0.4,
+                "response_format": {"type": "json_object"},
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
+        req = urllib.request.Request(API, json.dumps(body).encode(), {
+            "Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = json.loads(r.read())
+            text = data["choices"][0]["message"]["content"].strip()
+            if text.startswith("```"):
+                text = text.strip("`").removeprefix("json").strip()
+            return json.loads(text)
+        except urllib.error.HTTPError as e:
+            detail = e.read()[:300].decode("utf8", "ignore")
+            print(f"  {model}: HTTP {e.code} {detail}")
+            if e.code in (401, 403) and attempt == 0 and "GITHUB_TOKEN" not in os.environ and not os.environ.get("GEMINI_API_KEY"):
+                raise SystemExit("No GITHUB_TOKEN or GEMINI_API_KEY in the environment")
+            if e.code == 429 or e.code == 413:
+                if _model[0] + 1 < len(MODELS):
+                    _model[0] += 1
+                    print(f"  switching to {MODELS[_model[0]]}")
+                else:
+                    time.sleep(30)
+            elif e.code >= 500:
+                time.sleep(10)
+            else:
+                raise
+        except (json.JSONDecodeError, KeyError, IndexError) as e:
+            print(f"  {model}: unreadable reply ({e}), retrying")
+        except Exception as e:
+            print(f"  {model}: {e}, retrying")
+            time.sleep(5)
+    return None
+
+
+def clean_story(s):
+    """Coerce one model reply into the site's schema, or return None."""
+    if not isinstance(s, dict) or "story" in s and isinstance(s["story"], dict):
+        s = s.get("story", s) if isinstance(s, dict) else None
+    if not isinstance(s, dict) or not s.get("headline") or not s.get("summary"):
+        return None
+    q = s.get("quiz") or {}
+    opts = [str(o) for o in (q.get("options") or [])][:4]
+    try:
+        ans = int(q.get("answer", 0))
+    except Exception:
+        ans = 0
+    quiz = {"q": str(q.get("q", "")), "options": opts, "answer": min(max(ans, 0), 3),
+            "explain": str(q.get("explain", ""))} if len(opts) == 4 and q.get("q") else None
+    try:
+        imp = min(max(int(s.get("importance", 2)), 1), 3)
+    except Exception:
+        imp = 2
+    cat = s.get("category") if s.get("category") in CATEGORIES else "economy"
+    nul = lambda v: None if v in (None, "", "null", "None") else str(v)
+    out = {
+        "date": min(str(s.get("date") or TODAY)[:10], TODAY),
+        "headline": str(s["headline"]).strip(),
+        "category": cat,
+        "exams": [e for e in (s.get("exams") or []) if e in EXAMS] or ["interview"],
+        "importance": imp,
+        "summary": str(s["summary"]).strip(),
+        "pointers": [str(p) for p in (s.get("pointers") or [])][:6],
+        "examAngle": str(s.get("examAngle") or ""),
+        "interviewQ": nul(s.get("interviewQ")),
+        "upsc": nul(s.get("upsc")),
+        "keyTerms": [{"term": str(k.get("term", "")), "meaning": str(k.get("meaning", ""))}
+                     for k in (s.get("keyTerms") or []) if isinstance(k, dict) and k.get("term")][:2],
+        "quiz": quiz,
+        "sources": [],
+        "yearDefining": bool(s.get("yearDefining")),
+    }
+    if len(out["pointers"]) < 3 or not quiz:
+        return None
+    return out
+
+
+def parse_time(s):
+    try:
+        t = dt.datetime.fromisoformat(s)
+        return t if t.tzinfo else t.replace(tzinfo=IST)
+    except Exception:
+        return None
+
+
+def covered_headlines(days=10):
+    """Headlines already on the site from the last few days, so they aren't repeated."""
+    cutoff = (NOW.date() - dt.timedelta(days=days)).isoformat()
+    seen = []
+    for f in sorted((ROOT / "data").glob("news-*.json")) + sorted((ROOT / "data" / "daily").glob("*.json")):
+        try:
+            for s in json.load(open(f)).get("stories", []):
+                if s.get("date", "") >= cutoff:
+                    seen.append(f'{s["date"]}: {s["headline"]}')
+        except Exception as e:
+            print(f"  skipped {f.name}: {e}")
+    return seen
+
+
+SKIP_BEATS = ("editorials", "opinion")
+
+
+def main():
+    wire = json.load(open(ROOT / "docs" / "data" / "wire.json"))
+    items = [it for it in wire.get("items", []) if it.get("beat") not in SKIP_BEATS]
+    window = NOW - dt.timedelta(hours=36)
+    pool = [it for it in items if (parse_time(it.get("time", "")) or NOW) >= window][:180]
+    if len(pool) < 15:
+        raise SystemExit(f"Only {len(pool)} recent wire items; the RSS fetch probably failed")
+    print(f"{len(pool)} wire items from the last 36 h; AI: {MODELS[0]}")
+
+    lines = [f'{i}|{it["source"]}|{it["title"][:120]}' for i, it in enumerate(pool)]
+    seen = covered_headlines(days=4)[-60:]
+
+    print("Picking stories...")
+    picked = ask(
+        AUDIENCE,
+        f"Now: {NOW:%Y-%m-%d %H:%M} IST.\n\n{PICK_RULES}\n\n"
+        'Reply with JSON: {"groups":[{"topic":"short label","items":[item numbers]}]}\n\n'
+        "Already covered:\n" + ("\n".join(h[:90] for h in seen) or "(nothing)")
+        + "\n\nWire items (number|paper|headline):\n" + "\n".join(lines),
+        max_out=1500,
+    )
+    if not picked or not isinstance(picked.get("groups"), list):
+        raise SystemExit("The AI did not return a story list")
+    groups = []
+    for g in picked["groups"]:
+        idx = []
+        for i in (g.get("items") or []) if isinstance(g, dict) else []:
+            try:
+                i = int(i)
+            except Exception:
+                continue
+            if 0 <= i < len(pool) and i not in idx:
+                idx.append(i)
+        if idx:
+            groups.append(idx[:4])
+    groups = groups[:16]
+    print(f"  {len(groups)} stories picked")
+
+    need = sorted({i for g in groups for i in g})
+
+    def fetch(i):
+        try:
+            _, published, body = read(pool[i]["url"])
+            return i, published, body
+        except Exception:
+            return i, "", ""
+
+    with ThreadPoolExecutor(8) as ex:
+        texts = {i: (p, b) for i, p, b in ex.map(fetch, need)}
+    print(f"  read {sum(1 for p, b in texts.values() if b)}/{len(need)} articles")
+
+    existing = []
+    if OUT.exists():
+        try:
+            existing = json.load(open(OUT)).get("stories", [])
+        except Exception:
+            pass
+    have = {s["headline"].lower() for s in existing}
+    stories = list(existing)
+    year_new = []
+
+    print("Writing stories...")
+    for n, g in enumerate(groups, 1):
+        share = ARTICLE_CHARS // len(g)
+        parts = []
+        for i in g:
+            it = pool[i]
+            published, body = texts[i]
+            parts.append(f'--- {it["source"]} | {published[:10] or it.get("time", "")[:10]}\n'
+                         f'Headline: {it["title"]}\nBlurb: {it.get("desc", "")[:300]}\n'
+                         f'Article: {body[:share] or "(not available; use the headline and blurb only)"}')
+        story = clean_story(ask(
+            AUDIENCE,
+            f"Today is {TODAY} (IST).\n\n{WRITE_RULES}\n\n"
+            f"Reply with one JSON object in exactly this shape:\n{STORY_SHAPE}\n\n"
+            "Reports of the same event from different papers:\n\n" + "\n\n".join(parts),
+        ))
+        if not story or story["headline"].lower() in have:
+            print(f"  story {n}: skipped")
+            continue
+        story["sources"] = [{"name": pool[i]["source"], "url": pool[i]["url"]}
+                            for i in g if texts[i][1] or len(g) == 1][:5] or \
+                           [{"name": pool[g[0]]["source"], "url": pool[g[0]]["url"]}]
+        if story.pop("yearDefining"):
+            year_new.append(story["headline"])
+        story["id"] = f"d{TODAY.replace('-', '')}-{len(stories) + 1:03d}"
+        stories.append(story)
+        have.add(story["headline"].lower())
+        print(f"  story {n}: {story['headline']}")
+
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=1))
+    added = len(stories) - len(existing)
+    print(f"Wrote {OUT.relative_to(ROOT)}: {added} new, {len(stories)} total")
+
+    if year_new:
+        yp = ROOT / "data" / "year.json"
+        year = json.load(open(yp))
+        heads = year.setdefault("headlines", [])
+        for h in year_new[:2]:
+            if h not in heads and len(heads) < 30:
+                heads.append(h)
+                print(f"  added to year list: {h}")
+        yp.write_text(json.dumps(year, ensure_ascii=False, indent=1))
+
+    if added == 0:
+        raise SystemExit("No new stories were written")
+
+
+if __name__ == "__main__":
+    main()

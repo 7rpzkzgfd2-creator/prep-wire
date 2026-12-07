@@ -36,7 +36,8 @@ def read(url):
     title = html.unescape(re.sub(r"<[^>]+>", "", (re.search(r"<title>(.*?)</title>", page, re.S) or [None, ""])[1])).strip()
     return title, "", " ".join(paras)
 
-for u in sys.argv[1:]:
+if __name__ == "__main__":
+  for u in sys.argv[1:]:
     try:
         h, d, b = read(u)
         print(f"== {h}\n   {d}\n   {u}\n{b[:4000]}\n")
