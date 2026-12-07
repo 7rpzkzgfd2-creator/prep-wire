@@ -2174,6 +2174,1485 @@
     }
    ],
    "id": "d20261207-045"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Assam, Bihar, MP, and Andhra Pradesh ratify 132nd Constitutional Amendment Bill",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "State assemblies in Assam, Bihar, Madhya Pradesh, and Andhra Pradesh ratified the Constitution (132nd Amendment) Bill, 2026, which links constituency delimitation with 33% reservation for women in legislative bodies. The measure requires ratification by at least half of India's state legislatures under Article 368 before receiving presidential assent. Opposition parties opposed the resolution, demanding sub-quotas for backward classes and raising concerns over seat increases in larger states.",
+   "pointers": [
+    "Assam, Bihar, Madhya Pradesh, and Andhra Pradesh ratified the bill on December 7, 2026.",
+    "The bill provides 33% reservation for women in the Lok Sabha and State Assemblies following constituency delimitation.",
+    "Article 368 requires ratification by resolutions from at least half of state legislatures for constitutional amendments affecting state representation.",
+    "Bihar Deputy CM Vijay Kumar Chaudhary stated Bihar's Lok Sabha seats will rise from 40 to 60 and assembly seats to 350.",
+    "The proposed changes are planned for implementation during the 2029 general elections.",
+    "Leader of Opposition in Bihar Tejashwi Yadav opposed the bill citing missing sub-quotas for OBCs, EBCs, Muslims, SCs, and STs."
+   ],
+   "examAngle": "Questions may test the constitutional amendment procedure under Article 368 and the legal framework linking delimitation with parliamentary quotas.",
+   "interviewQ": "Should constituency delimitation be linked to women's reservation, and what regional representation issues arise from population-based seat allocation?",
+   "upsc": "GS2: Indian Constitution - significant provisions and amendment procedures",
+   "keyTerms": [
+    {
+     "term": "Delimitation",
+     "meaning": "The statutory process of redrawing boundaries of parliamentary or assembly constituencies based on population data."
+    },
+    {
+     "term": "Article 368",
+     "meaning": "The constitutional provision setting out Parliament's power to amend the Constitution and the specific procedures required."
+    }
+   ],
+   "quiz": {
+    "q": "Under the proviso to Article 368(2) of the Indian Constitution, what minimum proportion of state legislatures must ratify certain constitutional amendments before presidential assent?",
+    "options": [
+     "At least half of the state legislatures",
+     "Two-thirds of all state legislatures",
+     "Three-fourths of state legislatures",
+     "No state ratification is required"
+    ],
+    "answer": 0,
+    "explain": "Amendments affecting parliamentary representation or election procedures require ratification by resolutions passed by at least half of state legislatures under Article 368."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/assam-bihar-become-first-states-to-ratify-delimitation-bill/articleshow/136517930.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/assam/assam-assembly-ratifies-delimitation-bills/article71786207.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/rohini-acharya-questions-double-standards-on-delimitation-bill-as-brother-tejashwi-denounces-it-101796630939223.html"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/tejashwi-opposes-132nd-amendment-ratification-says-no-one-can-question-rjd-s-anti-bjp-record-101796629618566.html"
+    }
+   ],
+   "id": "d20261207-046"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "HAL, BEL, and MDL feature in SIPRI top 100 global arms producers",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Hindustan Aeronautics Ltd, Bharat Electronics Ltd, and Mazagon Dock Shipbuilders featured in SIPRI's top 100 global arms producers list for 2025. The three state-owned firms recorded combined arms revenues of $8 billion, accounting for 1% of total revenues earned by the top 100 companies worldwide. China had eight firms in the top 100 with $98 billion in revenue, while US companies generated 46% of the global total.",
+   "pointers": [
+    "HAL ranked 48th ($4 billion revenue), BEL ranked 62nd ($2.7 billion), and MDL ranked 96th globally in 2025.",
+    "Combined arms revenues of the three Indian firms grew by 7.7% to $8 billion in 2025.",
+    "Global top 100 arms producers recorded total revenues of $766 billion in 2025, up 7.7% from 2024.",
+    "Lockheed Martin topped the global ranking, followed by RTX, Russian firm Rostec, and BAE Systems.",
+    "India's total domestic defence production reached Rs 1.78 lakh crore in FY 2025-26, up 15.6% from Rs 1.54 lakh crore in FY 2024-25.",
+    "India aims to achieve Rs 3 lakh crore in defence manufacturing and Rs 50,000 crore in defence exports by 2029-30."
+   ],
+   "examAngle": "SIPRI rankings, global arms market shares, and India's domestic defence manufacturing targets are frequently featured in general awareness sections.",
+   "interviewQ": "What reforms are necessary for Indian defence PSUs to expand global market share against established American and Chinese defense manufacturers?",
+   "upsc": "GS3: Indigenisation of technology and developing new technology in defence sector",
+   "keyTerms": [
+    {
+     "term": "SIPRI",
+     "meaning": "Stockholm International Peace Research Institute, an independent organization researching armaments, military expenditure, and international security."
+    }
+   ],
+   "quiz": {
+    "q": "What was India's combined share of arms revenues among the SIPRI top 100 global defence companies in 2025?",
+    "options": [
+     "46%",
+     "13%",
+     "1%",
+     "5%"
+    ],
+    "answer": 2,
+    "explain": "Indian firms HAL, BEL, and MDL contributed 1% of the total revenue earned by the top 100 global arms producers in 2025."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/indian-firms-trail-chinese-rivals-in-arms-production-sipri-data-shows-101796631418362.html"
+    }
+   ],
+   "id": "d20261207-047"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "US envoy links Iran to attacks on Indian seafarers in Hormuz",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "US Ambassador to the UN Mike Waltz stated that Iran was targeting Indian seafarers in the Strait of Hormuz, a primary transit corridor for global oil. Indian Envoy to the UN Harish Parvathaneni reported that 20 Indian seafarers died in commercial shipping attacks in West Asia and the Black Sea during 2026. In a separate incident off the UAE, Indian crude oil tanker Desh Viraat was struck by a projectile, though all 33 Indian crew members remained safe.",
+   "pointers": [
+    "20 Indian seafarers were killed in 2026 shipping attacks: 15 in West Asia and 5 in the Black Sea.",
+    "India supplies over 312,000 seafarers, representing more than 12% of the global maritime workforce.",
+    "Around 12 to 16 million barrels of oil per day transit through the Strait of Hormuz.",
+    "The International Maritime Organisation recorded 151 maritime incidents and 26 seafarer fatalities in Hormuz since February 28.",
+    "Indian crude tanker Desh Viraat was targeted off Fujairah on December 5, 2026, with all 33 Indian crew safe.",
+    "Six tanker attacks were reported off the UAE's eastern coastline within a 48-hour period over the weekend."
+   ],
+   "examAngle": "Questions may focus on geopolitical risks to global maritime transit bottlenecks and security challenges facing Indian merchant mariners.",
+   "interviewQ": "How should India balance diplomatic relations in West Asia while protecting its energy security and merchant navy personnel?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests and Indian diaspora",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow sea passage between the Persian Gulf and the Gulf of Oman through which roughly one-fifth of global petroleum flows."
+    },
+    {
+     "term": "VLCC",
+     "meaning": "Very Large Crude Carrier, a supertanker designed to transport 200,000 to 320,000 deadweight tonnes of crude oil."
+    }
+   ],
+   "quiz": {
+    "q": "According to official Indian statements, how many Indian seafarers were killed in commercial shipping attacks in West Asia and the Black Sea in 2026?",
+    "options": [
+     "10",
+     "20",
+     "26",
+     "33"
+    ],
+    "answer": 1,
+    "explain": "India's UN Envoy stated that 20 Indian seafarers died in 2026 attacks—15 in West Asia and 5 in the Black Sea."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iran-responsible-for-killing-of-indian-seafarers-in-hormuz-us-envoy-to-un/article71786375.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend/article71785682.ece"
+    }
+   ],
+   "id": "d20261207-048"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "SpiceJet reports Rs 1,843 crore FY26 loss as auditors flag survival doubts",
+   "category": "business",
+   "exams": [
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "SpiceJet reported a standalone net loss of Rs 1,842.77 crore for FY26 as revenue from operations fell 12.3% to Rs 4,633.34 crore. Statutory auditors issued a disclaimer of opinion, raising doubts about the airline's ability to continue as a going concern due to cash constraints and deferred liabilities. Meanwhile, aircraft engine lessor Sunbird France moved the Delhi High Court to enforce a $7.96 million UK decree against the airline.",
+   "pointers": [
+    "BusinessLine reports standalone FY26 net loss at Rs 1,842.77 crore; Mint reports consolidated loss at Rs 1,805.5 crore, while ThePrint cites Rs 1,809.97 crore.",
+    "SpiceJet's standalone net worth was negative at Rs 675.35 crore with cash reserves at Rs 35.62 crore as of March 31, 2026.",
+    "Statutory auditors Kalyaniwalla & Mistry LLP issued a disclaimer of opinion citing unverified funding and revival assumptions.",
+    "The airline temporarily suspended scheduled operations from December 5 to 10, planning to resume on December 11.",
+    "SpiceJet operated six aircraft prior to the pause, including two Q400 turboprops and four Boeing 737 NGs.",
+    "Lessor Sunbird France 02 SAS sought Delhi High Court enforcement of a $7.96 million decree issued by an English court."
+   ],
+   "examAngle": "Financial statement analysis, corporate audit disclaimers, and operational turnaround challenges in the Indian aviation industry.",
+   "interviewQ": "What structural and regulatory factors contribute to frequent financial distress among private domestic airlines in India?",
+   "upsc": "GS3: Corporate governance, Indian economy - infrastructure and aviation sector issues",
+   "keyTerms": [
+    {
+     "term": "Going Concern",
+     "meaning": "An accounting principle assuming that a business will remain operational and meet obligations in the foreseeable future."
+    },
+    {
+     "term": "Disclaimer of Opinion",
+     "meaning": "An audit statement issued when auditors cannot obtain sufficient evidence to provide a conclusive audit opinion."
+    }
+   ],
+   "quiz": {
+    "q": "What audit outcome did Kalyaniwalla & Mistry LLP issue on SpiceJet's FY26 financial results?",
+    "options": [
+     "Unqualified clean opinion",
+     "Adverse opinion",
+     "Qualified audit report",
+     "Disclaimer of opinion"
+    ],
+    "answer": 3,
+    "explain": "Statutory auditors issued a disclaimer of opinion because they could not obtain sufficient audit evidence to verify management's going concern assumptions."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/lessor-warns-delhi-hc-of-spicejet-insolvency-risk-seeks-urgent-hearing-11796623045007.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWpxZW5CdTFZOURhMWphLVZidkhZSXdxMExrMnYwX0tnM1FXSVQ1XzFqSVZzblJyZFVjSmhtLXJYQ2ZKVXlpUUl1Qi1xTkY3Y294LWZuZEJDZzdnMmlnWE9FdWpURGZqQWtQS2JMckZMMnpDcHg4cmM4UEZlU1doRW0zM1FOWW9nenUtLW9wLXIwMnMwVEVZR0V6VXRnZTlGdTRuck1pNFdqekNnYUtyV2hJQVZReEEzbWpiZE9uekZxSC1ocEh6TjJqTGZOYTZ0dzdUNHQ5V1NQUlVX0gHiAUFVX3lxTE5LRHVudTRWeTdDTnRNd2JEVWxjZFlXV05jQ3ZkTFFtZkdFNHlkMENnZGhJUURhU2lYVnpCMzdmWWxGMm1tSnFOTDNkLVpsMF8zTjI5R0tiY1Y0RE9wWGo0RjNLSWhiRTFpRzA0WnN6NnpHbFJsWl83a0hKajNZUkVFRWFxMmJ6MTQ1dEdPakRvM2dGanNWN2ZtNkwtYTJzcG9QeV96Um5jOExMNUZDZ0h0bjdSSEprTTZPeWlQd3l1eWFhcEtaTC1BUXUzdkNDQU9WM1BPcWRYSU8wTktFQmhFeGc?oc=5"
+    },
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/economy/significant-doubt-on-spicejets-ability-to-continue-as-going-concern-auditor-report/3119244/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEY1X3c5SGVqclBVbW1vS09EbGt2a293Y09tS0kySGhlNXRpTG9ldmNnd0VJczZWaldNdUQ1NlVCWnV0Q2lRNUxYanEyLTV2WXNObUlvRk5iOWdHVkFFZERQRTByem9wbTVRZDZKMGFtbHJKc3BhOEJCY3k1eEkxbnlmOWMxSTgtVzZYM3Q3Z29sTFBqeHFPNVk3Xy1oU2dkNnQtZUN0RlFTMFB2ZGNGSUw2aE5HbFk?oc=5"
+    }
+   ],
+   "id": "d20261207-049"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Indian Oil approves four projects worth Rs 16,649 crore",
+   "category": "business",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Indian Oil Corporation Limited approved four projects with a combined estimated cost of Rs 16,649 crore to advance petrochemical integration and clean energy capacity. The largest allocation is a Rs 10,071-crore green ammonia facility in Nagapattinam, Tamil Nadu, designed to produce 5 lakh metric tonnes annually. The remaining Rs 6,578 crore will expand refining and petrochemical facilities in Odisha, Gujarat, and West Bengal.",
+   "pointers": [
+    "IOCL's board approved four capital projects worth Rs 16,649 crore on December 5, 2026.",
+    "A Rs 10,071-crore green ammonia plant will be built at Nagapattinam, Tamil Nadu, with a 5 lakh MT annual capacity.",
+    "This marks the first green ammonia project undertaken by an Indian state-owned oil marketing company.",
+    "A 260,000 MT per annum Linear Alkyl Benzene (LAB) unit will be built at Paradip Refinery in Odisha.",
+    "Gujarat Refinery will add an Aromatics Recovery Unit to extract 2.5 lakh MT of toluene and 28,000 MT of benzene annually.",
+    "Haldia Refinery in West Bengal will expand its Sulphuric Acid Plant with a second train of 375 MT per day capacity."
+   ],
+   "examAngle": "PSU green energy investments, clean hydrogen derivatives, and India's transition towards low-carbon industrial chemicals.",
+   "interviewQ": "How should state oil marketing companies balance near-term refining profitability with capital investments in green hydrogen and clean fuels?",
+   "upsc": "GS3: Industrial development, infrastructure: Energy, and environmental conservation",
+   "keyTerms": [
+    {
+     "term": "Green Ammonia",
+     "meaning": "Ammonia produced using carbon-free green hydrogen generated from water electrolysis powered by renewable energy."
+    },
+    {
+     "term": "Linear Alkyl Benzene",
+     "meaning": "An organic chemical compound primarily used as a raw material to manufacture synthetic detergents."
+    }
+   ],
+   "quiz": {
+    "q": "Where is Indian Oil Corporation setting up its first Rs 10,071-crore green ammonia production plant?",
+    "options": [
+     "Paradip, Odisha",
+     "Nagapattinam, Tamil Nadu",
+     "Panipat, Haryana",
+     "Haldia, West Bengal"
+    ],
+    "answer": 1,
+    "explain": "IOCL approved Stage-I clearance for a 5 lakh MT annual capacity green ammonia plant located in Nagapattinam, Tamil Nadu."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/indian-oil-approves-4-projects-worth-rs-16-649-cr-including-a-rs-10-000-cr-green-ammonia-plant-in-tamil-nadu-details-11796624260098.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/indian-oil-approves-projects-worth-16649-crore-for-green-ammonia-petrochemicals/article71783573.ece"
+    }
+   ],
+   "id": "d20261207-050"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Rajnath Singh launches SRIJAN missile start-up village and Raksha Expo in Hyderabad",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Union Defence Minister Rajnath Singh inaugurated the Missile Technology Start-up Village ‘SRIJAN’ at DRDO’s Dr APJ Abdul Kalam Missile Complex in Hyderabad. He also inaugurated two new wind tunnel facilities at DRDL and launched the Raksha Expo at the Invest Telangana Global Summit 2026. The initiatives aim to strengthen private sector participation and indigenous manufacturing in missile technologies.",
+   "pointers": [
+    "SRIJAN was launched at the Dr APJ Abdul Kalam Missile Complex during the Silver Jubilee celebrations of the Advanced Systems Laboratory (ASL).",
+    "Projects were awarded to 19 start-ups, while 67 Transfer of Technology (ToT) agreements were signed with over 21 Indian industries.",
+    "Two new testing facilities—a High-Dynamic Pressure Wind Tunnel and a Subsonic Wind Tunnel—were inaugurated at DRDL.",
+    "The seven-day Raksha Expo at ITGS 2026 features nearly 150 international and domestic companies across a 14,400 sq m indoor hall and 40,000 sq m outdoor area.",
+    "Telangana announced plans for 51 new industrial parks and aims to reach a $3-trillion economy by 2047 under its Telangana Rising 2047 vision."
+   ],
+   "examAngle": "Questions may test DRDO's defence innovation initiatives like SRIJAN, new wind tunnel testing facilities at DRDL, or Telangana's ITGS 2026.",
+   "interviewQ": "How can defence start-up incubators like SRIJAN accelerate India's goal of achieving self-reliance in advanced missile technologies?",
+   "upsc": "GS3: Science and technology - indigenization of technology and developing new technology",
+   "keyTerms": [
+    {
+     "term": "ToT Agreement",
+     "meaning": "Transfer of Technology agreement allowing private industry to commercialise and manufacture defence equipment developed by state R&D bodies."
+    }
+   ],
+   "quiz": {
+    "q": "Where was the Missile Technology Start-up Village ‘SRIJAN’ inaugurated by Defence Minister Rajnath Singh in December 2026?",
+    "options": [
+     "Bengaluru",
+     "Hyderabad",
+     "Pune",
+     "Bhubaneswar"
+    ],
+    "answer": 1,
+    "explain": "Defence Minister Rajnath Singh inaugurated SRIJAN at DRDO’s Dr APJ Abdul Kalam Missile Complex in Hyderabad, Telangana."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346487"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/itgs-2026-rajnath-singh-inaugurates-mega-raksha-expo/article71786224.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/itgs-2026-telangana-readies-51-industrial-parks-for-launch-deputy-cm/article71786140.ece"
+    }
+   ],
+   "id": "d20261207-051"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Indian auto retails cross 3 crore mark in 2026 as November sales surge 21%",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's auto retail sales grew 21.23% year-on-year in November 2026 to reach 41.72 lakh units, driven by strong rural festive demand following GST 2.0 reforms. Total auto retail sales for calendar year 2026 crossed 3 crore units for the first time in Indian history. Electric vehicle sales also breached 10% of total retail volumes in 2026, though dealers expressed caution over December sales due to high inventory and an RBI repo rate hike.",
+   "pointers": [
+    "Total auto retail registrations reached 41,72,236 units in November 2026, marking a 21.23% YoY increase over November 2025.",
+    "Calendar year 2026 became the first year in Indian history to cross 3 crore auto retail sales units with a month remaining.",
+    "Electric vehicle (EV) penetration crossed 10% of total retail sales, reaching 10.4% during the January–November period.",
+    "Rural demand grew faster than urban across segments, with rural two-wheeler sales expanding by 33.77% compared to 20.26% in urban areas.",
+    "FADA raised concerns for December 2026 sales due to high passenger vehicle dealer inventory (41–43 days) and an RBI repo rate hike of 50 basis points to 6%."
+   ],
+   "examAngle": "Questions could focus on automobile industry retail statistics, FADA metrics, EV market share, or macro factors affecting retail vehicle demand.",
+   "interviewQ": "What factors are driving rural auto demand growth in India, and how will rising repo rates impact vehicle financing affordability?",
+   "upsc": "GS3: Indian Economy - Industrial growth and manufacturing sector",
+   "keyTerms": [
+    {
+     "term": "FADA",
+     "meaning": "Federation of Automobile Dealers Associations, the national apex body representing automobile dealers in India."
+    }
+   ],
+   "quiz": {
+    "q": "According to FADA data released in December 2026, what historic milestone did Indian automobile retail sales achieve in calendar year 2026?",
+    "options": [
+     "Crossed 2 crore units",
+     "Crossed 4 crore units",
+     "Crossed 3 crore units",
+     "Crossed 5 crore units"
+    ],
+    "answer": 2,
+    "explain": "Calendar year 2026 became the first year in Indian history where retail automobile sales crossed 3 crore units."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/november-auto-retails-surge-21-electric-vehicles-cross-10-of-retail-volumes-up-50/article71786016.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/auto-dealers-cautious-on-december-sales-due-to-high-base-rbi-repo-rate-hike/article71785746.ece"
+    }
+   ],
+   "id": "d20261207-052"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "India and US close to finalising first tranche of bilateral trade agreement",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Commerce and Industry Minister Piyush Goyal announced that India and the United States will soon finalise the first tranche of a bilateral trade agreement following key negotiator talks in New Delhi. Additionally, India reviewed progress on its proposed Comprehensive Economic Partnership Agreement with Canada ahead of Prime Minister Narendra Modi's official visit to Canada. The trade pacts aim to boost exports while protecting sensitive domestic sectors like agriculture and dairy.",
+   "pointers": [
+    "US chief negotiator Brendan Lynch led a three-day delegation to New Delhi for bilateral trade agreement (BTA) discussions.",
+    "The proposed India-US trade deal focuses on critical minerals, technology, defence, and commercial cooperation.",
+    "Piyush Goyal reviewed India-Canada CEPA trade negotiations with Canadian International Trade Minister Maninder Sidhu on December 5.",
+    "Prime Minister Narendra Modi is scheduled to visit Canada on December 11–12, marking his first bilateral visit to the country since 2015.",
+    "India has kept its domestic dairy and agricultural sectors excluded from the proposed trade opening under the Canada CEPA."
+   ],
+   "examAngle": "Test questions may cover India-US bilateral trade agreement details, India-Canada CEPA negotiations, or international trade policy framework.",
+   "interviewQ": "How does India strike a balance between promoting export-oriented trade agreements and protecting domestic sensitive sectors like dairy and agriculture?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "CEPA",
+     "meaning": "Comprehensive Economic Partnership Agreement, an integrated free trade deal covering goods, services, and investment."
+    }
+   ],
+   "quiz": {
+    "q": "Who led the US negotiation team during the bilateral trade agreement talks with India in New Delhi in December 2026?",
+    "options": [
+     "Katherine Tai",
+     "Donald Lu",
+     "Eric Garcetti",
+     "Brendan Lynch"
+    ],
+    "answer": 3,
+    "explain": "The US delegation for the bilateral trade agreement talks in New Delhi was led by chief negotiator Brendan Lynch."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGFBempSb0lvdDdSM3g0cmttUGJldDNraTlIaUs4QTVFZE9VSWgyT1l6WUJNU2pXbGhkaGY0aFFkaU9GazFVRmt6dXVoRlN6VklPdFlMWFBESFBPTm11a1p1ZC15RkRCU2VCbkswLURVSDVpS0VHd005YUVzVXpocUROMXlPc0RDd3lqajc5Y2tWa3B0OExuWlNLWjBOV1NlQ1JGeTV3QklCOFJRXzN0aVBvdmdjXzVCcTdWcjBQZ0o5Z09NeFVWZHVCU0Z1SDdyb3hUaFBsMNIB3AFBVV95cUxNdVl1ZWRCVkdsNEhGM0E2YkY4UU9nVWhXTXJWN2x6UGNlWU92d3hfTERiT1llY0k5VFF1LWx1ZzVraUU3QUo3R3R6djUwVnF1WnJhRDh6a1hWd1diX2NWQ3YtN3hZWklqdkZLcWlSRldqa25xemdhTXhWdzBMXzFqb2ZqWVRZRjhtVW9NM2xfYVhobUROaU9wcnhabFczMXJzSHFoTURDRVFwQWJrWFJuMzRjTlU2d2xRUzZMd042VmJzSEI5bnlSWEdGSDNsVXpFdC1waDJxUjVmOWZS?oc=5"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMEZKWjlocnI3VFJMVVM3b0RIOVdXY2NOOElPV0dfYTY0Y2dxckpFQ1BrcVd5VEtDZDkwYnkxYWE5V2RUWjg2MjIyMlpjLTZJcFQtSV92R0h2TzhWQU1KNXdvVnpxZE1vUHN0eWZCNWRja1I2Wk9CZDhNRjFwOTh6SGJINnVpQ09kZGMxYWdhMHhwS1VLQkhuNFJzTldGNFZVb3F3SnJlb0ZTMGNnOFFteE9xNnVsYWxqZGp5VHA1Szdhd005Z2M3amR0Q2prYUxU0gHWAUFVX3lxTE9nOEtZWWlyUVJEVFN6UnJpQlVRWFFuZEZmNnVuWF8tNjlFWUtpTzVNbDFCMXE2cV9zNTNwWU5EVnhhNHhfQ0lNZVpSeTN3LW5UMF9pRTN2amZCdndFUUJHU2YwX1NMQVFLcTlibDFWVmE3QzB3SnZYOHEwTmZ2X2dZLVhRNFktSWVJdFFhV1JlWkk1dWVOZ082d0FJV2VIbFNIeFJKYVMzUUtCQ3NyUUJlNzF6eTZLeENDaGxGVUdJMlZqRFZ5bVE4anZzMEZzTzM5Q1NhMWc?oc=5"
+    },
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/economy/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-goyal/3119159/"
+    }
+   ],
+   "id": "d20261207-053"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Sunil Kumar assumes charge as ONGC Chairman",
+   "category": "appointments",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Sunil Kumar has assumed charge as the Chairman of state-owned energy major Oil and Natural Gas Corporation (ONGC). He replaces Arun Kumar Singh, who led the public sector enterprise since December 2022. Kumar, who previously managed ONGC's highest-producing onshore asset at Mehsana, brings over three decades of experience in upstream oil and gas operations.",
+   "pointers": [
+    "Sunil Kumar took charge as ONGC Chairman for a three-year tenure, serving until his superannuation on December 31, 2028, and on contract thereafter.",
+    "He succeeds Arun Kumar Singh, who had been heading the state-owned E&P firm since December 2022.",
+    "Prior to this appointment, Kumar managed ONGC's onshore asset at Mehsana in Gujarat.",
+    "He joined ONGC in 1991 and worked on deepwater projects including Vasistha, S1, and KG-DWN-98/2.",
+    "He holds degrees from the Indian School of Mines (ISM), Dhanbad, and Management Development Institute (MDI), Gurgaon."
+   ],
+   "examAngle": "Direct questions on recent leadership appointments at major Public Sector Undertakings (PSUs) like ONGC.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "ONGC",
+     "meaning": "Oil and Natural Gas Corporation, India's largest public sector crude oil and natural gas exploration and production company."
+    }
+   ],
+   "quiz": {
+    "q": "Who has taken charge as the new Chairman of Oil and Natural Gas Corporation (ONGC) in December 2026?",
+    "options": [
+     "Sunil Kumar",
+     "Arun Kumar Singh",
+     "Vikas Sharma",
+     "Sandeep Kumar Gupta"
+    ],
+    "answer": 0,
+    "explain": "Sunil Kumar assumed charge as the Chairman of ONGC on December 7, 2026, succeeding Arun Kumar Singh."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/sunil-kumar-assumes-charge-as-new-ongc-chairman/article71786305.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMDFwWHNDdzJlUnIxU3NoQjJMZW9WeXJ1YXJQY1ZsTGxoWHQteVVVaW13SGU2UHdseHhGUWRFeHpsNGtmQjBfNzJEX1pTU3hZcnA2VkN6R003NEt6NnZpdVFtSVNvVVBQNnFiWDdoTWctbEVjOXZkNXFreVhXOGpxdGpUWDlDR1hmbjdMOEh0Mkt3RTBxa284d19INlZVdlNsSzV1VDZ5bVFSQTNwekFMejNsem5Kbno3QkZLbU5lUUU2YlpQbjAzaTdDT3ZaU3PSAdQBQVVfeXFMUG5pbHF6TWM2SVo3THNLSkVvS0I0RFBRRm5UWTdPNGJyVjhka083c3o3TjhnWnN3RlVCalJ6NnRBUG5GNWZ3THZMQWhPS0M4S0VJUHdEeE85Y01jSGd4SEZPLUVoQmxmOFJ1aElPQW8wbXhlazBWVkw0djdEUWxDUkI4bFp1eElEbzFwaXRzUmxiQ1NQSFROcVE3WURIME1sblpFZlNUMk95eGxsSE9aWmVINnY0dnZXUjBSeU5oRW9BUG9PWGVnRlktZ0JVNWxRUE5Od3c?oc=5"
+    }
+   ],
+   "id": "d20261207-054"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Former Bank of America India head Kaku Nakhate passes away at 59",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Kaku Nakhate, former country chief executive of Bank of America India and Chairperson of Bank of America Securities India, passed away at the age of 59 in Mumbai. She led the American investment bank's Indian operations for 15 years until stepping down in 2025. Widely recognized as one of India's most prominent women investment bankers, she also served on the Board of Governors at IIM Ahmedabad.",
+   "pointers": [
+    "Kaku Nakhate passed away in Mumbai on December 6, 2026 at the age of 59.",
+    "She served as country head and CEO of Bank of America in India for 15 years until 2025.",
+    "She was succeeded as Bank of America's India chief by Vikram Sahu in 2025.",
+    "Nakhate previously worked with DSP Merrill Lynch and J.P. Morgan before joining Bank of America.",
+    "She served as a member of the Board of Governors at IIM Ahmedabad and was featured in Forbes India's W-Power list."
+   ],
+   "examAngle": "Obituary and corporate leadership questions frequently appear in MBA entrance exams like SNAP and XAT.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Investment Banking",
+     "meaning": "A sector of banking that focuses on underwriting, corporate restructuring, acquisitions, and capital raising for corporations."
+    }
+   ],
+   "quiz": {
+    "q": "Kaku Nakhate, who passed away in December 2026, had served for 15 years as the India country chief of which financial institution?",
+    "options": [
+     "J.P. Morgan",
+     "Bank of America",
+     "Citigroup",
+     "Goldman Sachs"
+    ],
+    "answer": 1,
+    "explain": "Kaku Nakhate served as the country head and CEO of Bank of America in India for 15 years until 2025."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/people/kaku-nakhates-death-who-was-she-what-nirmala-sitharaman-devendra-fadnavis-kiran-mazumdar-shaw-said-on-her-demise-11796623876080.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/bank-of-americas-former-india-ceo-kaku-nakhate-dies/article71783438.ece"
+    }
+   ],
+   "id": "d20261207-055"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "SC seeks UGC committee report on 2026 equity rules in eight weeks",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Centre and the UGC informed the Supreme Court that an expert committee has been set up to review the 2026 equity regulations for higher educational institutions. A Supreme Court bench led by Chief Justice of India Surya Kant directed the panel to submit its report within eight weeks. The court also asked the UGC to activate a portal on its website for stakeholders to submit suggestions.",
+   "pointers": [
+    "Supreme Court bench comprising CJI Surya Kant, Justice Joymalya Bagchi, and Justice V Mohana gave the panel 8 weeks.",
+    "The UGC 2026 equity regulations were stayed by the Supreme Court on January 29, 2026, keeping the 2012 rules active.",
+    "Petitioners challenged Regulation 3(1)(c), which defines caste discrimination against SC, ST, and OBC students.",
+    "General category petitioners argued that excluding them from protection makes the definition discriminatory.",
+    "The 2026 rules originated from a 2019 petition by the mothers of Rohith Vemula and Payal Tadvi."
+   ],
+   "examAngle": "Questions may focus on the statutory powers of the UGC, anti-discrimination mechanisms in universities, and judicial review.",
+   "interviewQ": "How should regulatory bodies balance category-specific protection against caste discrimination with universal student safeguards?",
+   "upsc": "GS2: Governance - Issues relating to development and management of Social Sector/Services relating to Education",
+   "keyTerms": [
+    {
+     "term": "Equal Opportunity Centre",
+     "meaning": "An institutional cell mandated in higher education bodies to address complaints of discrimination and promote equity."
+    }
+   ],
+   "quiz": {
+    "q": "Which specific provision of the UGC 2026 equity regulations was challenged in the Supreme Court for its definition of caste discrimination?",
+    "options": [
+     "Regulation 3(1)(c)",
+     "Regulation 5(2)(a)",
+     "Regulation 12(1)(b)",
+     "Regulation 8(4)(d)"
+    ],
+    "answer": 0,
+    "explain": "Regulation 3(1)(c) defines caste-based discrimination specifically against SC, ST, and OBC members, which general category petitioners challenged as discriminatory."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/ugc-2026-regulations-under-review-centre-sets-up-committee-sc-seeks-report-in-8-weeks/articleshow/136520432.cms"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/committee-constituted-to-review-ugc-equity-regulations-2026-ugc-tells-supreme-court-561448"
+    }
+   ],
+   "id": "d20261207-056"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "India cotton imports projected to hit record 9.5 million tonnes",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's cotton imports for the 2026/27 marketing year are projected to jump 32% to a record 9.5 million tonnes due to El Niño-driven dry spells. Domestic cotton production is estimated to fall 11.2% to 24.87 million bales, the lowest since 2005/06. Strong global demand and order shifts from Bangladesh to Indian mills have driven domestic consumption up to 36.6 million bales.",
+   "pointers": [
+    "Marketing year 2026/27 began on October 1; cotton production is estimated at 24.87 million bales.",
+    "Textiles ministry panel estimates imports to rise 32% to a record 9.5 million tonnes.",
+    "Domestic cotton consumption is expected to rise 6% to a record 36.6 million bales.",
+    "India waived an 11% customs duty on cotton imports for seven months from June 1 through December 31.",
+    "Global apparel retailers including Zara and H&M are moving orders from Bangladesh to Indian textile mills."
+   ],
+   "examAngle": "Questions can test knowledge of agricultural commodity cycles, climate impacts like El Niño, and textile trade policy.",
+   "interviewQ": "How does climate volatility affect India's raw material security and competitiveness in international textile markets?",
+   "upsc": "GS3: Major crops-cropping patterns in various parts of the country",
+   "keyTerms": [
+    {
+     "term": "El Niño",
+     "meaning": "A climate pattern involving ocean surface warming in the tropical Pacific that leads to erratic rainfall and droughts in South Asia."
+    }
+   ],
+   "quiz": {
+    "q": "According to a textiles ministry panel, India's cotton imports in 2026/27 are projected to reach what record volume?",
+    "options": [
+     "6.2 million tonnes",
+     "9.5 million tonnes",
+     "12.8 million tonnes",
+     "15.0 million tonnes"
+    ],
+    "answer": 1,
+    "explain": "A textiles ministry panel estimated India's cotton imports in 2026/27 to hit a record 9.5 million tonnes due to domestic crop shortfalls."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output/article71785916.ece"
+    }
+   ],
+   "id": "d20261207-057"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Razorpay DRHP discloses Rs 58 crore cyber losses and RBI compliance flags",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Fintech platform Razorpay filed draft IPO papers with SEBI, disclosing cyber losses of nearly Rs 58 crore across two separate security breaches. The prospectus also outlined RBI supervisory observations covering board oversight gaps, KYC waivers, and net worth calculation differences. Razorpay stated that all regulatory observations were resolved within stipulated timelines without penalties.",
+   "pointers": [
+    "Malaysian subsidiary Razorpay Curlec Sdn Bhd suffered a October 2026 breach diverting MYR 21.67 million (Rs 50.92 crore).",
+    "A May 2022 callback payload attack resulted in a net loss of Rs 6.2 crore after Rs 1.24 crore was recovered.",
+    "RBI assessed Razorpay Payments' net worth at Rs 190 crore versus the audited certificate of Rs 736.53 crore.",
+    "In May 2026, RBI noted board-approved policies waiving mandatory PAN verification and sanctions screening.",
+    "Razorpay Payments improperly onboarded a licensed Payment Aggregator as a marketplace merchant."
+   ],
+   "examAngle": "Questions may cover payment aggregator regulations, cybersecurity governance, and draft red herring prospectus disclosures.",
+   "interviewQ": "Why are cybersecurity resilience and strict KYC compliance vital for payment aggregators entering public markets?",
+   "upsc": "GS3: Cyber security and challenges to internal security through communication networks",
+   "keyTerms": [
+    {
+     "term": "Draft Red Herring Prospectus",
+     "meaning": "A preliminary registration document filed by a company with SEBI containing operational and financial disclosures prior to an IPO."
+    }
+   ],
+   "quiz": {
+    "q": "In October 2026, Razorpay's Malaysian subsidiary experienced a security breach leading to the fraudulent diversion of how much money?",
+    "options": [
+     "Rs 12.40 million",
+     "MYR 21.67 million",
+     "Rs 736.53 crore",
+     "MYR 50.22 million"
+    ],
+    "answer": 1,
+    "explain": "Unauthorized access to a merchant payout account at Razorpay Curlec Sdn Bhd in October 2026 led to the fraudulent diversion of MYR 21.67 million."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/rs-58-crore-lost-to-cyber-breaches-razorpays-ipo-papers-reveal-red-flags/articleshow/136515279.cms"
+    }
+   ],
+   "id": "d20261207-058"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Telangana issues Nipah virus alert over contaminated palm toddy",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Health authorities in Telangana issued a public alert for the Nipah virus after multiple illness cases were linked to contaminated palm toddy. A 10-member central expert team from the Union Health Ministry was deployed to Hyderabad to assist in containment and testing. Nipah is a bat-borne zoonotic virus with a high fatality rate, for which no approved vaccine or specific drug treatment exists.",
+   "pointers": [
+    "Telangana health advisory linked recent infections to contaminated palm toddy and raw date palm sap.",
+    "A 10-member central Health Ministry team arrived in Hyderabad to coordinate testing and containment.",
+    "Nipah incubates for 5 to 14 days, causing fever, headache, respiratory distress, and potential coma.",
+    "Fruit bats and flying foxes are the primary natural reservoirs for the Nipah virus.",
+    "According to WHO, there is currently no approved vaccine or specific antiviral treatment for human Nipah infection."
+   ],
+   "examAngle": "Questions may assess zoonotic transmission routes, viral disease characteristics, and national epidemic control measures.",
+   "interviewQ": "What institutional measures should Indian states implement to prevent zoonotic virus spillover from wildlife to human populations?",
+   "upsc": "GS3: Science and Technology - developments and applications in daily life; Issues relating to health",
+   "keyTerms": [
+    {
+     "term": "Zoonotic Disease",
+     "meaning": "An infectious disease caused by a pathogen that jumps from non-human animals to humans."
+    }
+   ],
+   "quiz": {
+    "q": "Which animal group serves as the primary natural reservoir for the Nipah virus?",
+    "options": [
+     "Fruit bats",
+     "Rodents",
+     "Pangolins",
+     "Mosquitoes"
+    ],
+    "answer": 0,
+    "explain": "Fruit bats and flying foxes are the natural reservoirs for the Nipah virus, transmitting it to humans directly or via contaminated food."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcl9EUnRUQ1ItcEtmMnY4c0hlVDc4Nk9ZM3ZlNDR5cTlISkNvbzRxbEgzbkF4TWpIUmh2WTlWNGRzdExxTGREaFVteTgwdm9Vc0lnOTA2dUd5RUZlX1B2S2Z2SVIxd1YtMWNJTEtWR21OUDZlVFFuWVJCRV83LTV4aXd3OVpOVnJ6b05yaDVUZUVvMGpfbVlxUERadEZ2eUYzNENLTWUxZmhtcGZBUWZBOU13S3FjUGJ6V0prM2JJUQ?oc=5"
+    }
+   ],
+   "id": "d20261207-059"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "US stock exchanges launch 23-hour weekday trading schedule",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Five major US stock exchanges launched extended 23-hour daily trading five days a week to accommodate international investors. The new schedule runs from 9 PM Eastern Time Sunday through 8 PM Friday, featuring a one-hour daily maintenance window. Analysts cautioned that off-hour overnight sessions may face thin liquidity and wider price volatility.",
+   "pointers": [
+    "Weekly trading schedule runs from 9:00 PM ET Sunday to 8:00 PM ET Friday.",
+    "A daily one-hour maintenance break takes place between 8:00 PM and 9:00 PM ET.",
+    "The regular US core trading session remains unchanged from 9:30 AM to 4:00 PM ET.",
+    "Participating exchanges include Nasdaq, NYSE Arca, Cboe EDGX, MEMX, and 24X.",
+    "Retail platforms Robinhood and Charles Schwab already permitted round-the-clock trading for select stocks."
+   ],
+   "examAngle": "Questions may cover global stock market mechanics, liquidity risks in extended trading, and financial market infrastructure.",
+   "interviewQ": "What structural advantages and market risks does 23-hour trading present for global institutional and retail investors?",
+   "upsc": "GS3: Indian economy and issues relating to planning, mobilization of resources",
+   "keyTerms": [
+    {
+     "term": "Liquidity",
+     "meaning": "The ease with which an asset can be bought or sold in a market without causing significant price movement."
+    }
+   ],
+   "quiz": {
+    "q": "Under the 23-hour US stock trading framework, when is the daily one-hour maintenance break scheduled?",
+    "options": [
+     "Between 8:00 PM and 9:00 PM ET",
+     "Between 4:00 PM and 5:00 PM ET",
+     "Between 12:00 AM and 1:00 AM ET",
+     "Between 6:00 PM and 7:00 PM ET"
+    ],
+    "answer": 0,
+    "explain": "The expanded 23-hour trading schedule includes a daily maintenance pause from 8:00 PM to 9:00 PM Eastern Time."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500/liveblog/136513746.cms"
+    }
+   ],
+   "id": "d20261207-060"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Zelenskyy warns UK of Russian hybrid threats to financial markets",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Ukrainian President Volodymyr Zelenskyy visited the UK to attend the International Crimea Platform parliamentary summit and seek air defence support. Speaking in London, Zelenskyy warned that Russia aims to sabotage the UK's financial markets through hybrid warfare. His visit coincided with warnings from MI6 chief Blaise Metreweli regarding rising Russian cyber attacks and misinformation across Europe.",
+   "pointers": [
+    "Zelenskyy attended the fifth parliamentary summit of the International Crimea Platform in London.",
+    "He held talks with UK Defence Secretary Wes Streeting on air defence interceptors and a potential drone deal.",
+    "He met UK Prime Minister Andy Burnham in London to discuss military support and freeing frozen Russian assets.",
+    "MI6 chief Blaise Metreweli warned of escalating Russian cognitive warfare and sabotage operations across Europe.",
+    "Ukrainian military commander Mykhailo Drapatyi noted frontline casualties dropped 25% since July after restructuring forces."
+   ],
+   "examAngle": "Questions can focus on international security groupings, hybrid warfare, or bilateral defence cooperation.",
+   "interviewQ": "How do hybrid warfare tactics and cyber threats targeted at global financial hubs impact international security?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Hybrid Warfare",
+     "meaning": "A military strategy combining cyber attacks, economic pressure, misinformation, and conventional tactics."
+    },
+    {
+     "term": "Crimea Platform",
+     "meaning": "An international diplomatic forum aimed at restoring Ukraine's sovereignty over Crimea."
+    }
+   ],
+   "quiz": {
+    "q": "Which international diplomatic forum held its fifth parliamentary summit in London in December 2026?",
+    "options": [
+     "Bucharest Nine",
+     "International Crimea Platform",
+     "G7 Foreign Ministers Dialogue",
+     "Normandy Format"
+    ],
+    "answer": 1,
+    "explain": "Ukrainian President Volodymyr Zelenskyy attended the fifth parliamentary summit of the International Crimea Platform in London."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief"
+    }
+   ],
+   "id": "d20261207-061"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "China becomes third nation to collect samples from an asteroid",
+   "category": "scitech",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "China's Tianwen-2 spacecraft successfully landed on near-Earth asteroid Kamo'oalewa, gathered surface samples, and lifted off on December 5, 2026. The achievement makes China the third nation after Japan and the United States to retrieve material from an asteroid. Scientists suspect Kamo'oalewa is a fragment ejected from Earth's Moon, offering insights into solar system history.",
+   "pointers": [
+    "Tianwen-2 collected surface samples from asteroid Kamo'oalewa on December 5, 2026.",
+    "China joins Japan and the United States as the only nations to collect asteroid samples in deep space.",
+    "Kamo'oalewa is a near-Earth asteroid believed by scientists to be a piece ejected from the Moon.",
+    "Tianwen-2 lifted off after sample collection and will return the material to Earth for laboratory analysis.",
+    "The mission forms part of China's broader space program targeting deep-space exploration and lunar infrastructure."
+   ],
+   "examAngle": "Competitive exams test major milestones in space exploration and deep-space sample return missions.",
+   "interviewQ": null,
+   "upsc": "GS3: Science and technology - developments and their applications in daily life and space",
+   "keyTerms": [
+    {
+     "term": "Kamo'oalewa",
+     "meaning": "A near-Earth asteroid believed by astronomers to be a fragment ejected from Earth's Moon."
+    },
+    {
+     "term": "Tianwen-2",
+     "meaning": "China's deep-space mission designed to collect surface samples from an asteroid and explore a comet."
+    }
+   ],
+   "quiz": {
+    "q": "Which spacecraft successfully retrieved surface samples from asteroid Kamo'oalewa in December 2026?",
+    "options": [
+     "Hayabusa2",
+     "OSIRIS-REx",
+     "Chang'e 6",
+     "Tianwen-2"
+    ],
+    "answer": 3,
+    "explain": "China's Tianwen-2 spacecraft retrieved surface samples from near-Earth asteroid Kamo'oalewa on December 5, 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+    }
+   ],
+   "id": "d20261207-062"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Human Rights Watch accuses UAE of training mercenaries for Sudan war",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Human Rights Watch reported that the United Arab Emirates trained Colombian military contractors to support Sudan's paramilitary Rapid Support Forces. The report detailed training at Emirati bases and the use of encrypted apps to coordinate drone strikes against the Sudanese army. The UAE has denied supplying weapons or fighters, maintaining its role in Sudan is purely humanitarian.",
+   "pointers": [
+    "HRW identified Emirati military bases in Ghiyathi, al-Wathba, and Hatta used to train Colombian contractors.",
+    "Sanctioned former Colombian officer Alvaro Andres coordinated recruitments using encrypted messaging apps.",
+    "The RSF has been fighting General Abdel Fattah al-Burhan's Sudanese Armed Forces since April 2023.",
+    "The conflict has killed over 58,000 people and displaced 14 million, creating a massive humanitarian crisis.",
+    "The UAE recently withdrew from the Quad diplomatic group comprising the US, Saudi Arabia, and Egypt."
+   ],
+   "examAngle": "Civil conflicts, international humanitarian law violations, and proxy warfare in Africa are key UPSC topics.",
+   "interviewQ": "How do foreign military interventions and mercenary recruitments complicate diplomatic attempts to resolve civil wars?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Rapid Support Forces",
+     "meaning": "A Sudanese paramilitary group fighting the regular Sudanese military for political control."
+    },
+    {
+     "term": "Sudanese Armed Forces",
+     "meaning": "The official national military of Sudan led by General Abdel Fattah al-Burhan."
+    }
+   ],
+   "quiz": {
+    "q": "According to Human Rights Watch, military contractors from which country were trained in the UAE to assist the Rapid Support Forces?",
+    "options": [
+     "Colombia",
+     "Chad",
+     "Libya",
+     "Yemen"
+    ],
+    "answer": 0,
+    "explain": "Human Rights Watch documented that Colombian military contractors received training in the UAE to assist RSF forces in Sudan."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5"
+    }
+   ],
+   "id": "d20261207-063"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Search for missing flight MH370 resumes in Indian Ocean",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "The search for missing Malaysia Airlines flight MH370 resumed in the southern Indian Ocean, led by ocean exploration firm Ocean Infinity. The Boeing 777 disappeared in March 2014 carrying 239 people during a flight from Kuala Lumpur to Beijing. The Malaysian government contracted Ocean Infinity on a $70 million 'no find, no fee' agreement valid through June 2027.",
+   "pointers": [
+    "Ocean Infinity deployed a deep-sea search vessel to high-probability target areas in the southern Indian Ocean.",
+    "Malaysia set a deadline of June 30, 2027, for Ocean Infinity to conclude its deep-sea seabed search.",
+    "Ocean Infinity will receive $70 million only if it successfully locates the main aircraft wreckage.",
+    "Flight MH370 disappeared on March 8, 2014, carrying 239 passengers and crew members.",
+    "Confirmed wing and landing gear debris previously washed ashore in Reunion and Mozambique."
+   ],
+   "examAngle": "Current affairs questions in MBA exams often cover major international search operations and maritime robotics contracts.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Ocean Infinity",
+     "meaning": "A marine robotics and ocean exploration company specializing in deep-water search operations."
+    }
+   ],
+   "quiz": {
+    "q": "Under what financial arrangement is Ocean Infinity conducting the renewed seabed search for Malaysia Airlines flight MH370?",
+    "options": [
+     "Fixed government grant",
+     "No find, no fee contract",
+     "Cost-plus contract",
+     "Joint venture equity model"
+    ],
+    "answer": 1,
+    "explain": "Ocean Infinity will receive $70 million only if it locates the aircraft wreckage under a no find, no fee deal."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUHZQVUl5OS0xRUVweVgwMFZiSnlNQUVsMFQ1MkxURmFPY1p1LTA0ZExxaUcydzRRX3FidjFNQzZhQXc5QjhHNzNtc3B3NU5iaUFNOTlEU0NHYXVyUV9qMXR0bG82WDJ0SFY5NVdzRVEybE1YOW9NQlhXYS03eV95TWtDTkJ4TVlmX01jbtIBjAFBVV95cUxOSjNHbkp3QkZEd1NfcF9rbkJZQzF3dVNyTE53X0xqazRpNE9ORk45WWRzUVNJbEluZlU2NExjZF9PamVnMlFpVFYzNXFxSG82VFVHWGVTdFpNa3lwWGVnb3RoVFFMUjFrM0ZsZDE4eUpVbTJSZWQyZC00NGJENWVUNGowTEtvdEpWOWpoXw?oc=5"
+    }
+   ],
+   "id": "d20261207-064"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "FBI probes Alice Huang under foreign agent act in Nvidia inquiry",
+   "category": "business",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "US federal authorities are investigating whether Chinese businesswoman Alice Huang violated the Foreign Agents Registration Act by acting on behalf of a foreign government. Huang was previously CEO of Megaspeed, a Singapore cloud company that recorded $13.3 billion in contracts for restricted Nvidia AI chips. US Attorney General Todd Blanche stated that Nvidia and CEO Jensen Huang are not accused of criminal wrongdoing.",
+   "pointers": [
+    "The FBI is probing Alice Huang under FARA for potential unregistered foreign agency activities.",
+    "Alice Huang formerly served as CEO of Megaspeed, a Singapore firm tied to Nvidia chip transactions.",
+    "Megaspeed recorded $13.3 billion in Nvidia AI hardware contracts subject to US export control rules.",
+    "US Attorney General Todd Blanche confirmed Nvidia and CEO Jensen Huang face no criminal charges.",
+    "US lawmakers questioned Commerce Secretary Howard Lutnick over semiconductor export control enforcement."
+   ],
+   "examAngle": "Exams test knowledge of regulatory oversight, international trade rules, and semiconductor supply chain controls.",
+   "interviewQ": "How do trade restrictions and national security investigations impact global technology supply chains?",
+   "upsc": "GS3: Effects of globalization on the economy and technological supply chains",
+   "keyTerms": [
+    {
+     "term": "FARA",
+     "meaning": "Foreign Agents Registration Act, a US law requiring individuals acting for foreign principals to disclose political activities."
+    },
+    {
+     "term": "Export Controls",
+     "meaning": "Government regulations restricting the export of sensitive technologies, advanced chips, or dual-use goods for national security."
+    }
+   ],
+   "quiz": {
+    "q": "Which US law requires individuals acting on behalf of foreign governments to register political activities with federal authorities?",
+    "options": [
+     "Foreign Corrupt Practices Act",
+     "Export Administration Regulations",
+     "Foreign Agents Registration Act",
+     "Defense Production Act"
+    ],
+    "answer": 2,
+    "explain": "The FBI is investigating Alice Huang under FARA, which mandates registration for individuals acting for foreign principals."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/fbi-investigating-alice-huang-for-foreign-agent-violations-report/article71785709.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/fbi-investigates-alice-huang-as-nvidia-scrutiny-widens-beyond-export-controls/articleshow/136512284.cms"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/people/5-takeaways-from-nvidia-ceo-jensen-huang-s-closed-door-interview-11796605427536.html"
+    }
+   ],
+   "id": "d20261207-065"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Adama Barrow wins third term as Gambian president",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Gambian President Adama Barrow won a third term in office, nearly a decade after taking power as a transitional leader following Yahya Jammeh's 22-year rule. Barrow originally pledged to serve a short transitional presidency before stepping down. Constitutional reforms, including proposed presidential term limits, remain stalled in the West African nation alongside economic challenges.",
+   "pointers": [
+    "Adama Barrow secured a third term as President of The Gambia.",
+    "Barrow first took office after ending Yahya Jammeh's 22-year rule nearly a decade ago.",
+    "He originally promised to serve only a short transitional presidency.",
+    "Efforts to enact constitutional reforms and presidential term limits remain stalled in parliament.",
+    "The Gambia continues to face economic hardship alongside political stagnation over governance reforms."
+   ],
+   "examAngle": "International executive leadership changes and governance in West Africa are relevant for general knowledge questions.",
+   "interviewQ": "Should international bodies enforce presidential term limits in developing democracies to prevent political stagnation?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Who won a third term as President of The Gambia in December 2026?",
+    "options": [
+     "Yahya Jammeh",
+     "Adama Barrow",
+     "Ousainou Darboe",
+     "Macky Sall"
+    ],
+    "answer": 1,
+    "explain": "Adama Barrow secured a third term as President of The Gambia despite earlier promises to serve only a transitional term."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss"
+    }
+   ],
+   "id": "d20261207-066"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Pro-reunification opposition wins Northern Cyprus parliamentary election",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The centre-left Republican Turkish Party won the parliamentary election in Northern Cyprus, securing 25 of 50 seats in the legislature. The victory for the pro-reunification opposition boosts prospects for restarting peace negotiations with Greek Cypriots. The party captured approximately 40% of the total vote in the contested Mediterranean territory.",
+   "pointers": [
+    "The Republican Turkish Party won 25 of 50 seats in Northern Cyprus's parliament.",
+    "The centre-left party secured around 40% of the total vote in the parliamentary election.",
+    "The opposition victory strengthens prospects for renewed reunification talks with Greek Cypriots.",
+    "The vote took place on Sunday, December 6, 2026, across the territory."
+   ],
+   "examAngle": "Questions on regional conflict zones, territorial divisions, and election outcomes in the Mediterranean feature in general awareness tests.",
+   "interviewQ": "What are the primary geopolitical hurdles to resolving long-standing island division disputes like that of Cyprus?",
+   "upsc": "GS2: Important International institutions, agencies and fora - their structure, mandate",
+   "keyTerms": [
+    {
+     "term": "Republican Turkish Party",
+     "meaning": "A centre-left political party in Northern Cyprus that supports reunification with Greek Cypriots."
+    }
+   ],
+   "quiz": {
+    "q": "How many seats did the Republican Turkish Party win in the Northern Cyprus parliamentary election?",
+    "options": [
+     "20 of 50",
+     "25 of 50",
+     "30 of 50",
+     "35 of 50"
+    ],
+    "answer": 1,
+    "explain": "The centre-left Republican Turkish Party secured 25 out of 50 seats in Northern Cyprus's parliament with around 40% of the vote."
+   },
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
+    }
+   ],
+   "id": "d20261207-067"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "MI6 chief warns of catastrophic artificial intelligence risks at Doha Forum",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The head of Britain's MI6 spy agency, Blaise Metreweli, warned at the Doha Forum of potentially catastrophic risks from artificial intelligence, including autonomous weapons and cyber attacks on critical infrastructure. She urged global cooperation, including joint protocols with China, to ensure human control over AI technology. Metreweli also reported that Russia has suffered over 1.6 million total casualties in Ukraine, including 600,000 deaths.",
+   "pointers": [
+    "MI6 chief Blaise Metreweli issued the warning during her speech at the Doha Forum in Qatar.",
+    "She warned AI could accelerate access to chemical, biological, and autonomous weapons.",
+    "Metreweli urged cooperation with China to establish crisis hotlines, testing standards, and human control over algorithms.",
+    "MI6 estimates Russia has suffered over 1.6 million total casualties in Ukraine, including 600,000 killed.",
+    "Russia captured only 0.3% of Ukrainian territory in 2026 while sustaining roughly 50,000 casualties per month.",
+    "French Foreign Minister Jean-Noël Barrot separately announced France will halve tourist visas issued to Russians between 2025 and 2027."
+   ],
+   "examAngle": "Tech ethics, cyber security threats, and international intelligence assessments are potential topics in competitive exams and interview discussions.",
+   "interviewQ": "How should global intelligence agencies balance national security secrecy with international collaboration on military artificial intelligence?",
+   "upsc": "GS3: Science and Technology- developments and their applications and effects in everyday life; Cyber security",
+   "keyTerms": [
+    {
+     "term": "Cognitive warfare",
+     "meaning": "A strategy using information manipulation, propaganda, and psychological tactics to alter target populations' perceptions and behavior."
+    }
+   ],
+   "quiz": {
+    "q": "According to MI6 chief Blaise Metreweli, what percentage of Ukrainian territory did Russia capture in 2026?",
+    "options": [
+     "3.0%",
+     "1.5%",
+     "0.3%",
+     "5.0%"
+    ],
+    "answer": 2,
+    "explain": "MI6 chief Blaise Metreweli stated at the Doha Forum that Russia had captured just 0.3% of Ukrainian territory in 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief"
+    }
+   ],
+   "id": "d20261207-068"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Malaysia begins second sea repatriation of Myanmar nationals",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Malaysia has commenced a second sea-based repatriation operation, sending nearly 1,500 Myanmar nationals home from the Lumut naval base in Perak state on Myanmar navy vessels. Prime Minister Anwar Ibrahim stated that Malaysia plans to repatriate a total of 6,803 Myanmar nationals in December 2026, comprising 1,500 by sea and 5,303 by air. Malaysian authorities stated the operation targets undocumented immigration detainees, though human rights groups expressed concern over potential persecution.",
+   "pointers": [
+    "Malaysia dispatched nearly 1,500 Myanmar nationals from Lumut naval base in Perak state on December 7, 2026.",
+    "Prime Minister Anwar Ibrahim set a December 2026 target to deport 6,803 Myanmar nationals (1,500 by sea, 5,303 by air).",
+    "The Myanmar government is covering transportation costs for both air and naval repatriations.",
+    "Malaysia had already repatriated 10,476 Myanmar nationals earlier in 2026, including 1,476 on September 29.",
+    "Malaysian officials clarified that those returned are immigration detainees, not registered refugees or asylum seekers."
+   ],
+   "examAngle": "Questions regarding Southeast Asian refugee politics, non-refoulement principles, and regional migrant policies appear in international relations papers.",
+   "interviewQ": "Is it ethical for countries to deport undocumented migrants back to war-torn nations despite diplomatic assurances of safety?",
+   "upsc": "GS2: International relations - policies and politics of developed and developing countries",
+   "keyTerms": [
+    {
+     "term": "Repatriation",
+     "meaning": "The process of returning a person voluntarily or forcibly to their country of origin or citizenship."
+    }
+   ],
+   "quiz": {
+    "q": "How many Myanmar nationals is Malaysia targeting for total repatriation in December 2026?",
+    "options": [
+     "1,500",
+     "6,803",
+     "10,476",
+     "5,303"
+    ],
+    "answer": 1,
+    "explain": "Malaysian Prime Minister Anwar Ibrahim announced plans to repatriate 6,803 Myanmar nationals during December 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/malaysia-sends-nearly-1500-myanmar-nationals-home-in-new-wave-of-return/article71785767.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss"
+    }
+   ],
+   "id": "d20261207-069"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "UAE releases two British businessmen after 18 years in Dubai detention",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "British businessmen Ryan Cornelius and Charles Ridley were released from Dubai prison after 18 years of detention following high-level diplomatic intervention by the UK government. The pair were arrested in 2008 and convicted in 2011 over a $501 million loan from Dubai Islamic Bank, completing their initial 10-year sentences in 2018 before UAE courts extended their imprisonment by 20 years. The United Nations Working Group on Arbitrary Detention had previously ruled their extended detention arbitrary.",
+   "pointers": [
+    "Ryan Cornelius and Charles Ridley were arrested in Dubai in 2008 and convicted of fraud in 2011.",
+    "The convictions involved a $501 million loan provided by Dubai Islamic Bank for property development.",
+    "After completing 10-year sentences in 2018, Dubai courts extended their detention by 20 years over an unpaid $430 million debt.",
+    "The UN Working Group on Arbitrary Detention declared their extended imprisonment arbitrary in 2022 and 2025 opinions.",
+    "Direct intervention by UK Foreign Secretary Ed Miliband and special envoy Alistair Burt secured their release on December 6, 2026."
+   ],
+   "examAngle": "Questions on international law, arbitrary detention rulings, and consular diplomatic protection feature in international relations assessments.",
+   "interviewQ": "How should nations balance strategic bilateral relations against standing up for human rights and individual legal protections abroad?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Arbitrary detention",
+     "meaning": "The arrest or detention of an individual by a government without due legal process or lawful authority."
+    }
+   ],
+   "quiz": {
+    "q": "In what year did Ryan Cornelius complete his initial 10-year sentence before Dubai authorities extended his detention?",
+    "options": [
+     "2011",
+     "2018",
+     "2022",
+     "2025"
+    ],
+    "answer": 1,
+    "explain": "Ryan Cornelius completed his original 10-year sentence in 2018, but Dubai courts extended his detention by an additional 20 years."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
+    }
+   ],
+   "id": "d20261207-070"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Real Betis beat Atletico Madrid 6-5 in 11-goal La Liga thriller",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Real Betis defeated Atletico Madrid 6-5 in one of the highest-scoring matches in La Liga history, sealed by an Ez Abde stoppage-time winner. Meanwhile, Real Madrid drew 1-1 against Athletic Bilbao after Aurelien Tchouameni received a first-half red card. These results left league leaders Barcelona eight points clear of Real Madrid at the top of the table.",
+   "pointers": [
+    "Real Betis beat Atletico Madrid 6-5 away from home, with Ez Abde scoring the winning goal deep in stoppage time.",
+    "Irish striker Troy Parrott scored for Betis to become the 10th different goalscorer of the match.",
+    "Real Madrid drew 1-1 with Athletic Bilbao at San Mames following Aurelien Tchouameni's first-half red card.",
+    "Aymeric Laporte opened the scoring for Bilbao before 21-year-old defender Dean Huijsen equalised for Real Madrid.",
+    "Barcelona maintained an eight-point lead over second-placed Real Madrid and an 11-point lead over third-placed Atletico Madrid."
+   ],
+   "examAngle": "Sports section questions in SNAP or XAT may test major European football league results and notable fixture outcomes.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "La Liga",
+     "meaning": "The top professional football division of the Spanish football league system."
+    }
+   ],
+   "quiz": {
+    "q": "Which player scored the stoppage-time winning goal in Real Betis's 6-5 victory over Atletico Madrid?",
+    "options": [
+     "Isco",
+     "Ez Abde",
+     "Cucho Hernandez",
+     "Troy Parrott"
+    ],
+    "answer": 1,
+    "explain": "Ez Abde scored deep in stoppage time to complete Real Betis's 6-5 victory over Atletico Madrid."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/7/athletic-bilbao-vs-real-madrid-ends-in-draw-as-atletico-lose-6-5-to-betis?traffic_source=rss"
+    }
+   ],
+   "id": "d20261207-071"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Australian court approves A$105 million Qantas COVID flight credit settlement",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The Federal Court of Australia approved a A$105 million class-action settlement between Qantas Airways and over 260,000 passengers over flights cancelled during the COVID-19 pandemic. The court approved deductions of approximately A$39.15 million for legal costs, funding commissions, and administration, leaving A$65.85 million for eligible passengers. Justice Catherine Button trimmed proposed legal costs by A$700,000 after reviewing the claims.",
+   "pointers": [
+    "Case title: Haverkort v Qantas Airways Limited, filed in August 2023 by law firm Echo Law, with Piper Alderman also involved.",
+    "Settlement covers domestic and international Qantas flights scheduled between January 1, 2020, and November 1, 2022.",
+    "The judgment puts the final number of registered group members at 260,938 passengers, with minimum individual payouts starting at A$50.",
+    "Approved deductions of A$39.15 million include a litigation funding commission of approximately A$25.99 million.",
+    "Justice Catherine Button reduced the proposed legal costs deduction by A$700,000, or around 5%."
+   ],
+   "examAngle": "Questions on global corporate governance, consumer rights class actions, and international regulatory disputes.",
+   "interviewQ": "Should aviation regulators mandate immediate cash refunds for cancelled flights during emergencies instead of permitting credit vouchers?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Class-action lawsuit",
+     "meaning": "A legal proceeding where one or several representative plaintiffs sue on behalf of a broader group facing identical grievances."
+    }
+   ],
+   "quiz": {
+    "q": "How much net settlement money will be distributed to eligible Qantas passengers after court-approved deductions?",
+    "options": [
+     "A$105 million",
+     "A$39.15 million",
+     "A$65.85 million",
+     "A$25.99 million"
+    ],
+    "answer": 2,
+    "explain": "Out of the total A$105 million settlement, around A$65.85 million will be distributed to registered class members after approved deductions."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/australia/qantas-passengers-whose-flights-were-cancelled-between-2020-and-2022-sued-the-airline-over-its-handling-of-refunds-an-australian-court-has-now-approved-an-a105-million-settlement-and-cut-legal-costs-by-a700000/articleshow/136520107.cms"
+    }
+   ],
+   "id": "d20261207-072"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Supreme Court issues notice on plea challenging CEC and EC appointments",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The Supreme Court issued notice to the Union Government and Election Commission of India on a petition challenging the appointments of Chief Election Commissioner Gyanesh Kumar and Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi. The plea contends that the Search Committee failed to prepare a five-person shortlist per vacancy as mandated by Section 6 of the 2023 CEC Act. Separately, the court posted petitions challenging Section 16 of the Act—which grants legal immunity to election commissioners—for final hearing in January.",
+   "pointers": [
+    "A bench comprising CJI Surya Kant, Justice Joymalya Bagchi, and Justice V. Mohana heard the writ petition filed under Article 32 by Suri Payala.",
+    "The petition highlights that the Search Committee recommended only six names instead of ten for two EC vacancies created in March 2024.",
+    "It challenges eligibility under Section 5 of the 2023 Act, alleging official profiles of Kumar, Sandhu, and Joshi lack explicit election management assignments.",
+    "The Supreme Court posted petitions challenging Section 16 of the 2023 Act, which grants civil and criminal immunity to the CEC and ECs, for final hearing in January.",
+    "Trinamool Congress leader Mamata Banerjee moved an intervention application in Dr Jaya Thakur v Union of India, questioning executive dominance in the Selection Committee."
+   ],
+   "examAngle": "UPSC Prelims and Mains frequently test statutory provisions of the Chief Election Commissioner Act 2023, Article 32 writs, and constitutional independence of the ECI.",
+   "interviewQ": "Does excluding the Chief Justice of India from the Selection Committee under the 2023 CEC Act affect the independence of the Election Commission of India?",
+   "upsc": "GS2: Indian Constitution - statutory bodies, appointments to constitutional posts, and separation of powers.",
+   "keyTerms": [
+    {
+     "term": "Writ of Quo Warranto",
+     "meaning": "A judicial order requiring a person to prove by what authority they hold a public office."
+    },
+    {
+     "term": "Section 16 of 2023 CEC Act",
+     "meaning": "A statutory provision granting legal immunity to the CEC and ECs against civil or criminal proceedings for official acts."
+    }
+   ],
+   "quiz": {
+    "q": "Section 16 of the CEC and Other Election Commissioners Act, 2023 grants which of the following protections to the CEC and ECs?",
+    "options": [
+     "Fixed tenure of six years regardless of age",
+     "Exemption from parliamentary oversight",
+     "Salary parity with Supreme Court judges",
+     "Immunity from civil and criminal proceedings for official acts"
+    ],
+    "answer": 3,
+    "explain": "Section 16 grants protection to the CEC and ECs by barring courts from entertaining civil or criminal proceedings for acts done in discharge of official duty."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-delimitation-bill-passage-early-hearing-of-plea-challenging-cec-gyanesh-kumar-other-ec-appointment-561445"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-legal-immunity-to-election-commissioners-cec-gyanesh-kumar-final-hearing-january-561459"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLTIwMDlINkc4NlZ4dEtNTEczX1U5RWZMVk5ISjhnbjZvZHc1VWFrb2NnWm5obmdVY2ZuNjI5REZ6RVpsaEJraUlSODhKZjFjQklhV2hOSG9Hc1V4VFBoRUZvSmU2RTl3d1ZuUUhUdi1YdnhGZm5DS0dvb0JGV29taTRCT2Z5VnlvQm9QVnl2dG50MmNnMXBndHl4TTNoYURNZ0QwVy1wUHE2TkNVUld5eVRBMTBVdVZCZExxR1Z0bDFyTDVwTEpHOGxXdGFscUVZTmRtWDZB?oc=5"
+    }
+   ],
+   "id": "d20261207-073"
   }
  ]
 }
