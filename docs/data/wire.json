@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T05:51+05:30",
+"fetched": "2026-12-07T05:53+05:30",
 "feeds_ok": [
 "The Hindu national",
 "The Hindu world",
@@ -38,6 +38,14 @@
 "Indian Express upsc: HTTPError"
 ],
 "items": [
+{
+"source": "Mint",
+"beat": "markets",
+"title": "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount",
+"url": "https://www.livemint.com/market/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount-11796602741130.html",
+"time": "2026-12-07T05:49+05:30",
+"desc": "The Malaysian ringgit risks extending its slide past a one-year low as US tariff threats, tighter chip curbs and Federal Reserve rate-hike bets weigh on sentiment, strategists say."
+},
 {
 "source": "Mint",
 "beat": "markets",
@@ -693,14 +701,6 @@
 "url": "https://www.thehindubusinessline.com/economy/pm-modis-2026-wrapped-79-gdp-growth-india-eu-trade-deal/article71783547.ece",
 "time": "2026-12-06T17:16+05:30",
 "desc": "He highlighted a range of domestic achievements and international engagements over the past year, powered by a 7.9% GDP growth rate recorded in the second quarter of the 2026-27 fiscal year"
-},
-{
-"source": "Mint",
-"beat": "markets",
-"title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
-"url": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
-"time": "2026-12-06T17:09+05:30",
-"desc": "Gold price prediction for December 2026: Investors are now turning their attention to the US Federal Reserve's December 8-9 policy meeting, which could determine the next major direction for bullion prices."
 },
 {
 "source": "Mint",
