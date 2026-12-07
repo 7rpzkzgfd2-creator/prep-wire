@@ -54,10 +54,16 @@ AUDIENCE = (
 )
 
 PICK_RULES = """Pick 10 to 16 stories a SNAP GE-PI, XAT, MBA interview or UPSC candidate could be asked about.
-Favour, in this order: economy and RBI, budget, inflation, GDP, trade deals and tariffs; big business
-(M&A, IPOs, CEO changes, SEBI/RBI regulation); polity (Parliament, Supreme Court rulings, elections);
-government schemes; international relations and summits; defence, science, space and AI; environment;
-reports and indices with India's rank; awards, appointments and sport results.
+Cover three kinds, roughly half Indian news and half global:
+  1. Indian news: economy and RBI, budget, inflation, GDP, trade deals and tariffs; big business (M&A,
+     IPOs, CEO changes, SEBI/RBI regulation); polity (Parliament, Supreme Court rulings, elections);
+     government schemes; defence, science, space and AI; environment; reports and indices with India's
+     rank; awards, appointments and sport results.
+  2. Big global news involving India: bilateral visits and deals, trade pacts and tariffs, summits
+     (G20, BRICS, SCO, Quad, UN, COP), India's stand on wars and disputes, diaspora and visa rules.
+  3. Major world news without India: wars and ceasefires, big elections and changes of leader, US Fed /
+     ECB / China policy moves, oil and OPEC, global trade rules, landmark tech and AI news, big climate
+     and disaster events, major sports results. Only stories that would be on every front page.
 Skip crime and accidents, local civic news, celebrity news, gadget launches, market tick-by-tick and
 opinion pieces with no news in them. Skip anything already covered (list below) unless something new
 happened; then pick it as the new development.
@@ -269,6 +275,13 @@ INDIA_WORDS = ("india", "indian", "rbi", "sebi", "centre", "union", "modi", "lok
                "ministry", "minister", "pib", "niti", "iit", "iim")
 
 
+GLOBAL_WORDS = ("war", "ceasefire", "summit", "election", "president", "prime minister", "nato", "g20",
+                "g7", "brics", "sco", "quad", "united nations", " un ", "fed ", "federal reserve", "ecb",
+                "opec", "oil", "imf", "world bank", "wto", "tariff", "sanction", "treaty", "climate", "cop3",
+                "earthquake", "missile", "nuclear", "china", "russia", "ukraine", "iran", "israel", "gaza",
+                "pakistan", "trump", "xi ", "putin", "world cup", "olympic", "openai", " ai ")
+
+
 def auto_groups(pool):
     """Cluster headlines from different papers about the same event; rank by coverage and topic."""
     clusters = []
@@ -277,7 +290,7 @@ def auto_groups(pool):
         text = f'{title} {it.get("desc", "").lower()}'
         if any(w in title for w in SKIP_WORDS) or it.get("beat") == "markets" or "(bloomberg)" in text:
             continue
-        if it.get("beat") not in ("world", "international") and not any(w in text for w in INDIA_WORDS):
+        if not any(w in text for w in INDIA_WORDS + GLOBAL_WORDS):
             continue
         w = _words(it["title"] + " " + it.get("desc", "")[:120])
         for c in clusters:
@@ -293,12 +306,21 @@ def auto_groups(pool):
     def score(c):
         papers = {pool[i]["source"] for i in c["items"]}
         it = pool[c["items"][0]]
-        india = 4 if any(w in f'{it["title"]} {it.get("desc", "")}'.lower() for w in INDIA_WORDS) else 0
-        return len(papers) * 10 + pri.get(_cat(it["title"], it.get("beat", "")), 2) + india
+        text = f' {it["title"]} {it.get("desc", "")} '.lower()
+        india = 4 if any(w in text for w in INDIA_WORDS) else 0
+        world = 3 if any(w in text for w in GLOBAL_WORDS) else 0
+        return len(papers) * 10 + pri.get(_cat(it["title"], it.get("beat", "")), 2) + india + world
 
     clusters.sort(key=score, reverse=True)
-    out, used = [], set()
+    out, n_india, n_world = [], 0, 0
     for c in clusters:
+        it = pool[c["items"][0]]
+        text = f' {it["title"]} {it.get("desc", "")} '.lower()
+        is_world = any(w in text for w in GLOBAL_WORDS) or it.get("beat") in ("world", "international")
+        if is_world and n_world >= 6 or not is_world and n_india >= 7:
+            continue
+        n_world += is_world
+        n_india += not is_world
         papers, idx = set(), []
         for i in c["items"]:
             if pool[i]["source"] not in papers:
