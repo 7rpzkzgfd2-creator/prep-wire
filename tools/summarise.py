@@ -552,50 +552,124 @@ def main():
     year_new = []
 
     print("Writing stories...")
-    for n, g in enumerate(groups, 1):
-        share = ARTICLE_CHARS // len(g)
-        parts = []
+    # Free Gemini allows ~20 requests a day per model, so stories are written and
+    # fact-checked BATCH at a time; that keeps a whole day on the strongest model.
+    BATCH = 5 if BIG else 1
+
+    def parts_for(g, chars):
+        share = chars // len(g)
+        out = []
         for i in g:
             it = pool[i]
             published, body = texts[i]
-            parts.append(f'--- {it["source"]} | {published[:10] or it.get("time", "")[:10]}\n'
-                         f'Headline: {it["title"]}\nBlurb: {it.get("desc", "")[:300]}\n'
-                         f'Article: {body[:share] or "(not available; use the headline and blurb only)"}')
-        story = None if not ai else clean_story(ask(
+            out.append(f'--- {it["source"]} | {published[:10] or it.get("time", "")[:10]}\n'
+                       f'Headline: {it["title"]}\nBlurb: {it.get("desc", "")[:300]}\n'
+                       f'Article: {body[:share] or "(not available; use the headline and blurb only)"}')
+        return "\n\n".join(out)
+
+    EDITOR = ("You are the desk editor. Check every fact, number, name and date in each draft against its articles. "
+              "Remove or correct anything the articles do not support. Make sure each quiz has exactly one correct option "
+              "and that 'answer' points to it. Make headlines sharp and specific, keep pointers to concrete facts, and cut "
+              "filler and AI-sounding phrases. Keep the same JSON shape and keys.")
+
+    def by_group(reply, keys):
+        """Map a batch reply {"stories":[...]} back to group numbers."""
+        got = (reply or {}).get("stories") if isinstance(reply, dict) else None
+        if not isinstance(got, list):
+            return {}
+        out = {}
+        for pos, st_ in enumerate(got):
+            if not isinstance(st_, dict):
+                continue
+            k = st_.pop("group", None)
+            try:
+                k = int(k)
+            except Exception:
+                k = keys[pos] if len(got) == len(keys) and pos < len(keys) else None
+            if k in keys and k not in out:
+                c = clean_story(st_)
+                if c:
+                    out[k] = c
+        return out
+
+    def write_one(g):
+        return clean_story(ask(
             AUDIENCE,
             f"Today is {TODAY} (IST).\n\n{WRITE_RULES}\n\n"
             f"Reply with one JSON object in exactly this shape:\n{STORY_SHAPE}\n\n"
-            "Reports of the same event from different papers:\n\n" + "\n\n".join(parts),
+            "Reports of the same event from different papers:\n\n" + parts_for(g, ARTICLE_CHARS),
         ))
-        if story and BIG:
-            checked = clean_story(ask(
-                AUDIENCE,
-                f"Today is {TODAY} (IST). You are the desk editor. Below is a story draft and the articles it was written from.\n"
-                "Check every fact, number, name and date in the draft against the articles. Remove or correct anything the "
-                "articles do not support. Make sure the quiz has exactly one correct option and that 'answer' points to it. "
-                "Make the headline sharp and specific, keep pointers to concrete facts, and cut filler and AI-sounding phrases. "
-                "Keep the same JSON shape and keys; return the corrected story only.\n\n"
-                f"{WRITE_RULES}\n\nDraft:\n{json.dumps(story, ensure_ascii=False)}\n\nArticles:\n\n" + "\n\n".join(parts),
-            ))
-            if checked:
-                checked["yearDefining"] = story.get("yearDefining", False) or checked.get("yearDefining", False)
-                story = checked
-            else:
-                print(f"  story {n}: editor pass failed, keeping the draft")
-        if not story:
-            story = auto_story(g, pool, texts)
-        if not story["summary"] or story["headline"].lower() in have:
-            print(f"  story {n}: skipped")
-            continue
-        story["sources"] = [{"name": pool[i]["source"], "url": pool[i]["url"]}
-                            for i in g if texts[i][1] or len(g) == 1][:5] or \
-                           [{"name": pool[g[0]]["source"], "url": pool[g[0]]["url"]}]
-        if story.pop("yearDefining"):
-            year_new.append(story["headline"])
-        story["id"] = f"d{TODAY.replace('-', '')}-{len(stories) + 1:03d}"
-        stories.append(story)
-        have.add(story["headline"].lower())
-        print(f"  story {n}: {story['headline']}")
+
+    def write_batch(batch):
+        if len(batch) == 1:
+            n, g = batch[0]
+            st_ = write_one(g)
+            return {n: st_} if st_ else {}
+        keys = [n for n, _ in batch]
+        chars = max(8000, min(ARTICLE_CHARS, 110000 // len(batch)))
+        blocks = "\n\n".join(f"=== Group {n} ===\n{parts_for(g, chars)}" for n, g in batch)
+        reply = ask(
+            AUDIENCE,
+            f"Today is {TODAY} (IST).\n\n{WRITE_RULES}\n\n"
+            f"There are {len(batch)} groups below, each covering one event. Write one story per group, using only that "
+            "group's articles. Reply with JSON: {\"stories\":[...]} holding one object per group, in group order, each in "
+            f"exactly this shape plus a \"group\" key with the group number:\n{STORY_SHAPE}\n\n" + blocks,
+            max_out=min(8000 * len(batch), 32000),
+        )
+        return by_group(reply, keys)
+
+    def edit_batch(batch, drafts):
+        todo = [(n, g) for n, g in batch if n in drafts]
+        if not todo or not BIG:
+            return {}
+        keys = [n for n, _ in todo]
+        chars = max(8000, min(ARTICLE_CHARS, 110000 // len(todo)))
+        blocks = "\n\n".join(
+            f"=== Group {n} ===\nDraft:\n{json.dumps(drafts[n], ensure_ascii=False)}\n\nArticles:\n{parts_for(g, chars)}"
+            for n, g in todo)
+        reply = ask(
+            AUDIENCE,
+            f"Today is {TODAY} (IST). {EDITOR}\n\n{WRITE_RULES}\n\n"
+            "Reply with JSON: {\"stories\":[...]} holding the corrected story for every group, in group order, each with a "
+            "\"group\" key with the group number.\n\n" + blocks,
+            max_out=min(8000 * len(todo), 32000),
+        )
+        return by_group(reply, keys)
+
+    numbered = list(enumerate(groups, 1))
+    for b0 in range(0, len(numbered), BATCH):
+        batch = numbered[b0:b0 + BATCH]
+        drafts = write_batch(batch) if ai else {}
+        missing = [n for n, _ in batch if n not in drafts]
+        if ai and missing and len(batch) > 1:
+            print(f"  batch {b0 // BATCH + 1}: {len(missing)} stories missing, writing them one by one")
+            for n, g in batch:
+                if n in missing:
+                    st_ = write_one(g)
+                    if st_:
+                        drafts[n] = st_
+        checked = edit_batch(batch, drafts)
+        if drafts and BIG and len(checked) < len(drafts):
+            print(f"  batch {b0 // BATCH + 1}: editor checked {len(checked)}/{len(drafts)}, keeping drafts for the rest")
+        for n, g in batch:
+            story = drafts.get(n)
+            if story and n in checked:
+                checked[n]["yearDefining"] = story.get("yearDefining", False) or checked[n].get("yearDefining", False)
+                story = checked[n]
+            if not story:
+                story = auto_story(g, pool, texts)
+            if not story["summary"] or story["headline"].lower() in have:
+                print(f"  story {n}: skipped")
+                continue
+            story["sources"] = [{"name": pool[i]["source"], "url": pool[i]["url"]}
+                                for i in g if texts[i][1] or len(g) == 1][:5] or \
+                               [{"name": pool[g[0]]["source"], "url": pool[g[0]]["url"]}]
+            if story.pop("yearDefining", False):
+                year_new.append(story["headline"])
+            story["id"] = f"d{TODAY.replace('-', '')}-{len(stories) + 1:03d}"
+            stories.append(story)
+            have.add(story["headline"].lower())
+            print(f"  story {n}{'' if n in checked else ' (unchecked)'}: {story['headline']}")
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=1))
