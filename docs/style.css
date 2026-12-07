@@ -126,7 +126,8 @@ main{min-height:60vh}
 .empty{padding:40px;border-radius:var(--r);background:var(--bg2);color:var(--mute);text-align:center}
 
 /* story rows */
-.paper{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
+.paper{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;grid-auto-flow:row dense;align-items:start}
+.paper > .story.big{grid-column:1 / -1}
 .paper.single{grid-template-columns:minmax(0,1fr)}
 .col{display:grid;gap:16px;align-content:start}
 .story{position:relative;display:grid;gap:10px;padding:20px 22px;border-radius:var(--r);background:var(--bg2);cursor:pointer;transition:transform .35s var(--spring),background .2s;outline-offset:3px}
@@ -417,3 +418,25 @@ body.lock{overflow:hidden}
   .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
   .brief-hit{top:90px;bottom:200px}
 }
+
+/* ---------- stories open inside their own card ---------- */
+.story{scroll-margin-top:84px}
+.story.open{grid-column:1 / -1;cursor:default;background:color-mix(in oklab,var(--cc) 9%,var(--bg2));box-shadow:inset 0 0 0 2px color-mix(in oklab,var(--cc) 45%,transparent)}
+.story.open > ul,.story.open > p{display:none}
+.story.open h3{font-size:clamp(28px,3.4vw,44px);line-height:1.02}
+.dt{display:grid;gap:20px;margin-top:18px;overflow:hidden;cursor:auto}
+.dt h4{margin:0 0 8px;font-size:14px;font-weight:600;color:var(--mute)}
+.dt .sum{font-size:17.5px;margin:0;max-width:70ch}
+.dt .ptlist li{max-width:80ch}
+.dt-act{display:flex;flex-wrap:wrap;gap:10px}
+.dt .opts .opt{min-height:48px;font-size:15px}
+@media (min-width:1000px){.story.open .dt{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:36px;align-items:start}.story.open .dt > *{grid-column:1}.story.open .dt > .box,.story.open .dt > .tl{grid-column:2}.story.open .dt > .meta,.story.open .dt > .sum{grid-column:1 / -1}}
+
+/* ---------- pop-up reader (search results, timelines): centred over the page, not a side panel ---------- */
+.sheet{top:50%;left:50%;right:auto;bottom:auto;width:min(760px,calc(100vw - 32px));max-height:min(88vh,920px);border-radius:26px;transform:translate(-50%,-46%) scale(.97);opacity:0;transition:transform .45s var(--spring),opacity .25s ease;box-shadow:0 40px 120px rgba(0,0,0,.35);overflow:hidden;border:1px solid var(--line)}
+.sheet.on{transform:translate(-50%,-50%);opacity:1}
+@media (max-width:600px){.sheet{top:auto;bottom:0;left:0;width:100%;max-height:92vh;border-radius:26px 26px 0 0;transform:translateY(100%);opacity:1}.sheet.on{transform:none}}
+
+/* hidden overlays must never catch taps */
+[hidden]{display:none!important}
+.brief:not(.on),.search:not(.on){pointer-events:none}

@@ -1,371 +1,396 @@
+{"stories":[
 {
- "stories": [
-  {
-   "date": "2026-12-07",
-   "headline": "Tariff worries fail to dull US market's pull for Indian exporters",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "The US remains the most important market due to its high consumer purchasing power and strong demand, they said.The US is India's largest merchandise export market. In 2025-26, India shipped goods worth $87.3 billion, nearly one in every five dollars of the country's merchandise exports.",
-   "pointers": [
-    "It also accounted for over 50% of India's software services exports.",
-    "The European market is also spread across 27 countries, each with its own language and market-specific requirements, making it more fragmented for exporters.",
-    "Mumbai-based engineering sector exporter SK Saraf said the US was among the world's largest consumer markets, with an economy driven largely by consumption.High production costs in the US also make imports attractive for American buyers, even amid tariff-relat",
-    "US buyers are way more important for us, he said, adding that countries such as China and Vietnam are also competing for a share of the American market.",
-    "US-based importers often place large orders, while European buyers tend to be more particular about quality standards and other requirements."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/tariff-worries-fail-to-dull-us-markets-pull-for-indian-exporters/articleshow/136507154.cms"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-001"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "FM gets budget’s wish list from Gen Z: better-fitted schools, better teachers in schools, beyond AI skilling",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "New Delhi Gen Z have suggested better fitted school and better teachers along with diversified skilling apart from other things to Finance Minister Nirmala Sitharaman as part of ideas for Union Budget 2026-27. However, the budget document shows, barring one-year, the actual expenditure by the Education Ministry, which has been lower than the revised estimates.",
-   "pointers": [
-    "As per the National Education Policy (NEP) 2020, the targeted public expenditure on Education by Centre and States/UTs is 6 per cent of GDP.",
-    "Finance Ministry officials said that Centre has consistently increased the budget allocation of the Ministry of Education from over ₹93,000 crore in FY 2021-22 to ₹1,39,289.48 crore in the FY 2026-27, showing an increase of 49.4 per cent in 5 years.",
-    "A written response in the Lok Sabha earlier this year showed that expenditure on education by Centre and States together rose from over ₹7.36 lakh crore in FY 2018-19 to over ₹10.92 lakh crore in FY 2022-23.",
-    "However, budget documents of the Central government showed, alloc0ation to expenditure revised downward in the revised estimates between FY 2019-20 and 2025.26.",
-    "Also, barring FY 2023-24, actual expenditure has been lower than revised estimates."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/economy/fm-gets-budgets-wish-list-from-gen-z-better-fitted-schools-better-teachers-in-schools-beyond-ai-skilling/article71783396.ece"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-002"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "Iran says women can have motorbike licences, must wear hijabs",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "Tehran Iranian women can now apply for motorbike licences for the first time, the police chief said on Sunday (December 6, 2026), stipulating that they wear hijabs in line with the country's dress-code. Iranian law had not explicitly prohibited women from riding motorbikes and scooters, but until now, licences have only been available to men.",
-   "pointers": [
-    "On Sunday (December 6, 2026), police chief Ahmad-Reza Radan said \"there is no longer any legal prohibition\" after discrepancies in the law were resolved, according to official news agency IRNA.",
-    "Officials announced in February that women would be able to obtain motorbike licences, but the process only opened up on Sunday (December 6, 2026).",
-    "Many women have been appearing without hijabs in public since mass protests over the 2022 death in custody of Mahsa Amini, who was arrested for allegedly violating the dress code.",
-    "On Sunday (December 6, 2026), state TV broadcast images of women with hijabs under their helmets, weaving around cones at a test facility in Tehran.",
-    "Since shortly after the 1979 Islamic revolution, Iranian law has stipulated a strict dress code for women in public, including covering their head and neck."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-003"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "CBIC set for major customs warehousing overhaul from Jan 1",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "For private and special warehouses, the solvency requirement will be linked to the maximum customs duty involved in goods proposed to be stored. An all-risk insurance policy covering the duty exposure will also be required.The board has already notified revised licencing rules Friday.Warehouse operators will have to electronically confirm receipt of goods within 24 hours of arrival and file monthly inventory and expi",
-   "pointers": [
-    "Digital warehouse management systems, system-generated audit trails, electronic backups and five-year record retention will become central compliance requirements.",
-    "Annual physical stock reconciliation and risk-based inspections will strengthen Customs supervision.Special warehouses, with high- value high risk items, will face dedicated controls, including mandatory presence of the bond officer during entry, receipt, unlo"
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/policy/cbic-set-for-major-customs-warehousing-overhaul-from-jan-1/articleshow/136496230.cms"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-004"
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "Mark Carney likely to join PM Modi at Toronto rally during Canada visit: Report",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "His predecessor, Justin Trudeau, had said Canada possessed evidence linking Indian agents to the 2023 killing of Sikh separatist leader Hardeep Singh Nijjar in British Columbia.India has denied the allegation. It has also rejected wider allegations that the government of Prime Minister Modi targeted dissidents in Canada.Nijjar supported the creation of a separate Sikh homeland in Punjab, the birthplace of Sikhism.Car",
-   "pointers": [
-    "During his visit to India earlier this year, the Canadian prime minister said the two countries were pursuing “a new, more ambitious partnership”.Get the latest India News and Live updates."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/india/mark-carney-likely-to-join-pm-modi-at-toronto-rally-during-canada-visit-report/articleshow/136511397.cms"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-005"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "Warren Buffett, one of the world's most celebrated investors, had a relatively limited but noteworthy presence in India's business landscape. Berkshire investment manager Todd Combs led the transaction and subsequently joined Paytm's board.The investment did not deliver the expected returns.",
-   "pointers": [
-    "Berkshire sold part of its holding during Paytm's November 2021 IPO before disposing of its remaining 2.46% stake in November 2023 for approximately ₹1,371 crore.",
-    "He was entrusted with developing its reinsurance operations and eventually became vice chairman, overseeing the company's insurance business.Buffett repeatedly praised Jain's contribution to the conglomerate."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Mint",
-     "url": "https://www.livemint.com/companies/people/warren-buffet-india-links-which-company-did-he-invest-in-who-was-his-biggest-connection-when-did-he-visit-new-delhi-11796569771183.html"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-006"
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "RBI's account aggregator expansion may help small businesses cross loan approval hurdle",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "This is going to help particularly MSME borrowers. Our lending, unfortunately, for the longest time was based on asset ownership, less on cash flows.",
-   "pointers": [
-    "Aggarwal said approval rates for its MSME borrowers are currently below 5%, partly because lenders have limited visibility into the multiple bank accounts businesses operate across.",
-    "This allows lenders to really go to the cash flows of various accounts people hold, said Tushar Aggarwal, cofounder and chief executive of Stashfin.About half of Stashfin's borrowers are small businesses, with the rest being salaried consumers."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-expanded-account-aggregator-framework-set-to-revolutionize-loan-approval-for-small-businesses/articleshow/136508622.cms"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-007"
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "ET Analysis: The EMI paradox in RBI’s rate hike - Longer tenure or higher monthly payment?",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "Mumbai: The Reserve Bank of India (RBI) has raised the repo rate by 50 basis points (bps), following a 25-bps hike two months ago, taking the policy rate to 6%. The objective is straightforward: make money more expensive, moderate demand and ultimately contain inflation, which has crossed the upper tolerance limit of 6%.For home loan borrowers, the impact should theoretically be immediate.",
-   "pointers": [
-    "But a longer repayment period could constrain future spending, achieving the demand restraint over time rather than immediately.Also Read: RBI brings out 50 bps guns to shoot down inflationThe pain is merely postponed.",
-    "As the repo rate rises, so does the rate on their loan, which should mean a higher EMI, squeezing disposable income and forcing households to cut spending.",
-    "The rules state that when interest rates are reset because of an increase in the reference benchmark, lenders must give borrowers the option of increasing the EMI, extending the number of EMIs while keeping the EMI unchanged, or using a combination of both.",
-    "Borrowers can also partly or fully prepay the loan or, where the lender provides the option, switch to a fixed rate.Also Read: What next after back-to-back rate hikes?",
-    "Key triggers to watchIt is seen as a borrower-protection measure."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/policy/et-analysis-the-emi-paradox-in-rbis-rate-hike-longer-tenure-or-higher-monthly-payment/articleshow/136508192.cms"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-008"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "New Delhi Cash-strapped carrier SpiceJet reported a standalone net loss of ₹1,842.77 crore for the last financial year (ended March 31, 2026) as declining income and rising expenses weighed on its performance. The loss came against a profit of ₹58.07 crore in the previous year, according to its stock exchange filing.",
-   "pointers": [
-    "For the fourth quarter of FY26, the airline reported a standalone net loss of ₹704.62 crore, compared with the profit of ₹324.87 crore in the corresponding quarter a year earlier.",
-    "Meanwhile, the airline’s press statement cited losses of ₹697.65 crore for the quarter and ₹1,838.20 crore for the year.",
-    "Besides, standalone revenue from operations, including other operating revenues, declined 12.3 per cent to ₹4,633.34 crore in FY26 from ₹5,284 crore a year earlier.",
-    "Total income fell to ₹5,090.16 crore from ₹6,736.15 crore, while total expenses increased to ₹6,903.01 crore from ₹6,678.08 crore.",
-    "Delayed disclosures Meanwhile, SpiceJet’s FY26 results were released months after the prescribed deadline."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-009"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "Mumbai Airport to study phased terminal 1 redevelopment after CM’s intervention",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "Mumbai Mumbai International Airport Limited (MIAL) is appointing a consultant to examine the phased redevelopment of terminal 1 following intervention from Maharashtra chief minister Devendra Fadnavis. Fadnavis had opposed a single stage demolition and suggested a phased approach in order to minimise passenger inconvenience and avoid shifting of flights to Navi Mumbai.",
-   "pointers": [
-    "Complete demolition Initially the airport operator had proposed complete demolition of terminal 1 between April 2027 and March 2028.",
-    "The reconstruction of terminal 1 would begin from April 2028 and would be complete by December 2030.",
-    "Such consequential decisions cannot be taken unilaterally, particularly when they directly affect established airline operations,” the committee said in a letter to Mumbai airport on December 2.",
-    "We will take a decision regarding demolition after receiving the consultant report,” a senior airport official said.",
-    "However, the proposal faced backlash from airlines, which have questioned the need to tear down the terminal and shift flights to Navi Mumbai."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/economy/logistics/mumbai-airport-to-study-phased-terminal-1-redevelopment-after-cms-intervention/article71781028.ece"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-010"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "India Basmati survey: Govt & Trade differ on acreage, agree on higher crop",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "New Delhi Two separate assessments of India’s Basmati crop (in paddy form) for 2026 have projected higher production, but differ significantly on acreage and yield, raising questions over the final crop size. Basmati production in the Geographical Indication (GI) belt is estimated to have risen between 5.9 per cent and 12.2 per cent in the Kharif 2026 season, buoyed by higher yields across key northern growing states",
-   "pointers": [
-    "Basmati Yield The acreage under Basmati crop has been pegged higher at 2.54 million hectares (or 6.27 million acres) in 2026 from 2.53 million hectares (mh) in 2025 by SatSure.",
-    "But, Anvik’s report has said decline in area to 2.38 mh from 2.49 mh.",
-    "The yield has been estimated at 18.89 quintal per acre by Anvik and at 16.8 quintal per acre by Satsure.",
-    "Including non-GI states such as Madhya Pradesh and Rajasthan, the AIREA-commissioned report has estimated total national Basmati (paddy) production at 15.10 million tonnes(mt), up 5.45 per cent year-on-year.",
-    "On the other hand, SatSure’s wider 2026 assessment also covered some Basmati growing districts (outside the GI belt) in Madhya Pradesh, Rajasthan, eastern and central Uttar Pradesh, Nainital in Uttarakhand and Reasi, Udhampur and Poonch in Jammu and Kashmir, t"
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/economy/agri-business/india-basmati-survey-govt-amp-trade-differ-on-acreage-agree-on-higher-crop/article71783549.ece"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-011"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "Will soon finalise good, first tranche of India-US bilateral trade pact: Piyush Goyal",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "We hope that in the coming few days, a good, fair, equitable balance, which protects the interests of both countries, our farmers, our fishermen, our MSMEs, our international workers, our artisans, will provide good opportunities for everyone. It will open up great opportunities for exports, he said.The minister said India has completely protected the interests of farmers, and dairy sector in the proposed pact.",
-   "pointers": [
-    "Commerce and Industry Minister Piyush Goyal confirmed ongoing bilateral trade agreement discussions between India and the US. The talks focus on finalising a first tranche agreement reflecting strong economic ties. Additionally, India is ne"
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms"
-    }
-   ],
-   "auto": true,
-   "id": "d20261207-012"
-  }
+ "id": "d20261207-001",
+ "date": "2026-12-06",
+ "headline": "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
+ "category": "international",
+ "exams": ["snap", "xat", "interview", "upsc"],
+ "importance": 3,
+ "summary": "Former army chief Gadi Eisenkot told President Isaac Herzog on December 6, hours before his mandate expired, that he will present Israel's 38th government to the Knesset. It starts as a minority 'emergency government' with 47 seats and is expected to lean on Arab-led parties, and a confidence vote must be held within seven days. If it passes, it ends the rule of Benjamin Netanyahu, Israel's longest-serving prime minister.",
+ "pointers": [
+  "Israel's October 27 election left neither bloc with a majority in the 120-seat Knesset",
+  "Eisenkot's centre-right Yashar party and allies hold 47 seats; ET reports this fell from 48 after one ally defected",
+  "The government needs only a simple majority in the confidence vote: more votes for than against",
+  "Most of the 19 members from Arab-led parties are expected to back it; talks continue with ultra-Orthodox United Torah Judaism",
+  "Eisenkot backs Trump's post-war Gaza plan, promises to curb settler violence in the West Bank and to end draft exemptions for ultra-Orthodox men",
+  "Netanyahu posted 'We don't resign, we fight'; if Eisenkot fails, Israel could vote again as early as January"
+ ],
+ "examAngle": "Expect questions on who Gadi Eisenkot is, the Knesset's size (120) and how a minority government survives a confidence vote.",
+ "interviewQ": "What would a change of government in Israel mean for India's interests in West Asia, including IMEC?",
+ "upsc": "GS2: International relations - developments in West Asia",
+ "keyTerms": [
+  {"term": "Minority government", "meaning": "A government that takes office without a majority of its own, relying on outside parties not to vote it down"},
+  {"term": "Knesset", "meaning": "Israel's single-chamber parliament with 120 members"}
+ ],
+ "quiz": {"q": "How many members does Israel's Knesset have?", "options": ["100", "120", "150", "61"], "answer": 1, "explain": "The Knesset has 120 seats; 61 is a majority."},
+ "sources": [
+  {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/news/international/world-news/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval/articleshow/136511670.cms"},
+  {"name": "The Hindu", "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece"},
+  {"name": "Indian Express", "url": "https://indianexpress.com/article/world/gadi-eisenkot-israel-government-formation-benjamin-netanyahu-10994387/"}
+ ]
+},
+{
+ "id": "d20261207-002",
+ "date": "2026-12-07",
+ "headline": "Modi visits Canada on Dec 11-12; Carney likely at Toronto rally",
+ "category": "international",
+ "exams": ["snap", "xat", "interview", "upsc"],
+ "importance": 3,
+ "summary": "Prime Minister Narendra Modi will visit Toronto on December 11 and Ottawa on December 12, his first bilateral visit to Canada in more than a decade. Reuters sources say Canadian PM Mark Carney is likely to join him at a stadium rally in Toronto. The two sides aim to close a comprehensive trade agreement that could double bilateral trade in four years, after ties broke down over the 2023 killing of Hardeep Singh Nijjar.",
+ "pointers": [
+  "Visit: Toronto on December 11, Ottawa on December 12",
+  "First bilateral prime ministerial visit to Canada in over a decade",
+  "Target: a comprehensive trade deal that could double trade over the next four years",
+  "Carney is seeking to cut Canada's dependence on the US, which takes almost 70% of its exports; Canada signed a trade deal with China earlier this year",
+  "Ties fell apart in 2023 when then-PM Justin Trudeau linked Indian agents to Nijjar's killing in British Columbia; India denied it",
+  "Sikh separatist groups plan protests during the visit"
+ ],
+ "examAngle": "A likely question on the India-Canada reset: the trade pact, the Nijjar dispute and Canada's push to diversify away from the US.",
+ "interviewQ": "Should India prioritise a trade deal with Canada while the Nijjar issue remains unresolved?",
+ "upsc": "GS2: International relations - India and its bilateral relations",
+ "keyTerms": [
+  {"term": "CEPA", "meaning": "Comprehensive Economic Partnership Agreement: a trade pact covering goods, services and investment"}
+ ],
+ "quiz": {"q": "Which city will PM Modi visit first on his December 2026 Canada trip?", "options": ["Ottawa", "Vancouver", "Toronto", "Montreal"], "answer": 2, "explain": "Toronto on December 11, then Ottawa on December 12."},
+ "sources": [
+  {"name": "Times of India", "url": "https://timesofindia.indiatimes.com/india/mark-carney-likely-to-join-pm-modi-at-toronto-rally-during-canada-visit-report/articleshow/136511397.cms"},
+  {"name": "Mint", "url": "https://www.livemint.com/economy/us-fed-policy-modi-s-canada-visit-mutual-fund-flows-what-s-in-store-this-coming-week-11796537300701.html"}
+ ]
+},
+{
+ "id": "d20261207-003",
+ "date": "2026-12-07",
+ "headline": "Ganga Water Treaty with Bangladesh set to lapse on December 12",
+ "category": "international",
+ "exams": ["snap", "xat", "interview", "upsc"],
+ "importance": 3,
+ "summary": "The 1996 Ganga Water Treaty between India and Bangladesh is set to lapse on December 12 with no renewal talks under way. Ties have soured since Sheikh Hasina's fall in August 2024, and talks with the Tarique Rahman government broke down after Hasina announced plans to return to Dhaka. Without the treaty, Bangladesh loses a predictable share of lean-season water from Farakka in January to April, its sowing season.",
+ "pointers": [
+  "Treaty signed in 1996 for 30 years; it governs sharing of Ganga water at Farakka in the lean season",
+  "Expiry date: December 12, 2026",
+  "Sheikh Hasina's government fell on August 5, 2024; Tarique Rahman (BNP) became PM in February 2026",
+  "India's outreach to Rahman, including at the New Delhi BRICS summit in September, did not lead to talks",
+  "Hasina says she will return to Bangladesh between December 16 and 31",
+  "The Hindu argues lapse frees India of commitments but hurts Bangladesh's farm planning; ET urges New Delhi to move past 'the politics of history'"
+ ],
+ "examAngle": "Static-plus-current question: when the treaty was signed, where the barrage is (Farakka) and why its lapse matters.",
+ "interviewQ": "How should India handle water-sharing with neighbours when political relations turn hostile?",
+ "upsc": "GS2: India and its neighbourhood - India-Bangladesh relations, transboundary rivers",
+ "keyTerms": [
+  {"term": "Lean season", "meaning": "The dry months, January to May, when river flows are lowest and sharing disputes sharpen"}
+ ],
+ "quiz": {"q": "The India-Bangladesh Ganga Water Treaty was signed in which year?", "options": ["1972", "1985", "1996", "2011"], "answer": 2, "explain": "It was signed in December 1996 for 30 years."},
+ "sources": [
+  {"name": "The Hindu", "url": "https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece"},
+  {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/opinion/et-editorial/india-and-bangladesh-need-to-move-beyond-the-politics-of-history-awami-league-sheikh-hasina/articleshow/136506486.cms"}
+ ]
+},
+{
+ "id": "d20261207-004",
+ "date": "2026-12-07",
+ "headline": "NSA weighs curbs on AI code-breaking; Google, OpenAI, Anthropic pause work",
+ "category": "scitech",
+ "exams": ["snap", "xat", "interview", "upsc"],
+ "importance": 3,
+ "summary": "The US National Security Agency is weighing rules that would require security clearances for AI-led cryptography research and give it first look at major code-breaking findings, Reuters reports. Google, OpenAI and Anthropic have already paused such work at the agency's request. The move follows disclosures that unreleased AI models found weaknesses in the maths behind online encryption.",
+ "pointers": [
+  "Google halted its AI cryptography research in November; Anthropic has been on hold since October",
+  "Proposed curbs: clearances for sensitive work, limits on commercial users probing algorithms, NSA first look at findings",
+  "It would be the toughest US restriction on cryptography since the failed 1990s export controls",
+  "Anthropic and OpenAI said the weaknesses their models found are 'not an immediate threat'; both will move their own systems to new standards by the first half of 2027",
+  "On December 2 the NSA told national security system operators to 'immediately accelerate' the move to post-quantum cryptography",
+  "US and UK cyber agencies aim to switch to quantum-resistant encryption by the start of 2031"
+ ],
+ "examAngle": "Could be asked as a tech-and-security GD topic or a direct question on post-quantum cryptography.",
+ "interviewQ": "Should governments control research by private AI firms when it touches national security?",
+ "upsc": "GS3: Science and technology - AI, cyber security",
+ "keyTerms": [
+  {"term": "Post-quantum cryptography", "meaning": "Encryption methods designed to resist attacks from future quantum computers"}
+ ],
+ "quiz": {"q": "Which agency has asked AI firms to pause AI-powered cryptography research?", "options": ["CIA", "NSA", "FBI", "DARPA"], "answer": 1, "explain": "The National Security Agency, the US code-breaking agency."},
+ "sources": [
+  {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/news/international/world-news/google-openai-anthropic-pause-ai-cryptography-research-as-us-nsa-weighs-curbs/articleshow/136511676.cms"},
+  {"name": "Mint", "url": "https://www.livemint.com/technology/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online-11796506012784.html"},
+  {"name": "The Hindu", "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece"}
+ ]
+},
+{
+ "id": "d20261207-005",
+ "date": "2026-12-06",
+ "headline": "Houthi drone hits Riyadh's Faisaliah Tower a day after warning",
+ "category": "international",
+ "exams": ["snap", "interview", "upsc"],
+ "importance": 2,
+ "summary": "A drone launched by Yemen's Iran-backed Houthi rebels struck the Faisaliah Tower in Riyadh on December 6, a day after the group warned it would target the tower and Aramco's headquarters. It was the first confirmed direct hit on the landmark, and early assessments reported no injuries. The strike shows how the Yemen war has escalated since a four-year ceasefire ended this summer.",
+ "pointers": [
+  "Faisaliah Tower: 267 metres, completed in 2000, Saudi Arabia's first skyscraper; holds offices, a mall, a hotel and apartments",
+  "Houthi spokesman Yahya Saree had told employees on December 5 to evacuate",
+  "The Saudi-led coalition said a projectile hit an office tower with no injuries; witnesses told Reuters a low-flying drone caused a fireball",
+  "Saudi Arabia entered Yemen's civil war in 2015 to back the internationally recognised government",
+  "Houthis have made rapid ground gains since September; the coalition is striking rebel-held Sanaa"
+ ],
+ "examAngle": "Useful for West Asia questions: who the Houthis are, Saudi Arabia's role in Yemen and risks to Gulf energy infrastructure.",
+ "interviewQ": null,
+ "upsc": "GS2: International relations - West Asia conflicts and India's diaspora and energy interests",
+ "keyTerms": [
+  {"term": "Houthis", "meaning": "Ansar Allah, an Iran-backed Zaidi Shia rebel movement that controls Sanaa and much of north Yemen"}
+ ],
+ "quiz": {"q": "The Faisaliah Tower struck by a drone in December 2026 is in which city?", "options": ["Jeddah", "Riyadh", "Doha", "Dubai"], "answer": 1, "explain": "It is a 267 m tower in Riyadh, Saudi Arabia."},
+ "sources": [
+  {"name": "The Hindu", "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece"},
+  {"name": "Indian Express", "url": "https://indianexpress.com/article/world/drone-strikes-riyadh-faisaliah-tower-saudi-arabia-houthi-warning-10994274/"},
+  {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/news/international/world-news/saudi-arabia-skyscraper-al-faisaliah-tower-hit-by-yemens-houthi-rebels-riyadh-attack-iran-war-live/articleshow/136504320.cms"}
+ ]
+},
+{
+ "id": "d20261207-006",
+ "date": "2026-12-06",
+ "headline": "India rejects Pakistan's charge over Reko Diq mine attack; Barrick halts work",
+ "category": "international",
+ "exams": ["interview", "upsc"],
+ "importance": 2,
+ "summary": "Pakistan's Interior Minister Mohsin Naqvi blamed India's RAW for the December 5 attack on the Reko Diq copper-gold mine in Balochistan, and India's External Affairs Ministry called the charge 'baseless'. Canada's Barrick, which owns half the project, has suspended all operations with no restart date. The Balochistan Liberation Front claimed the attack, which hits Pakistan's flagship bid for foreign mining investment.",
+ "pointers": [
+  "Reko Diq is in Chagai district, Balochistan; Barrick owns 50%, the rest is held by Balochistan and Pakistani state firms",
+  "The Hindu reports eight hostages killed; Indian Express counts 16 dead, including seven attackers and one security man",
+  "Victims included an Australian and two South Africans; more than 1,300 staff were evacuated",
+  "The US Export-Import Bank approved $1.25 billion in financing for the project this month",
+  "Barrick had targeted first production in 2028",
+  "India's MEA told Pakistan to stop 'blaming others for its internal failures'"
+ ],
+ "examAngle": "Questions may link the Baloch insurgency, critical minerals and Pakistan's investment push.",
+ "interviewQ": null,
+ "upsc": "GS2: India and its neighbourhood - India-Pakistan relations",
+ "keyTerms": [],
+ "quiz": {"q": "Reko Diq, attacked in December 2026, is mainly a deposit of:", "options": ["Coal and lignite", "Copper and gold", "Lithium", "Natural gas"], "answer": 1, "explain": "It is one of the world's largest undeveloped copper-gold deposits."},
+ "sources": [
+  {"name": "The Hindu", "url": "https://www.thehindu.com/news/international/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack/article71784517.ece"},
+  {"name": "Indian Express", "url": "https://indianexpress.com/article/explained/explained-global/pakistan-reko-diq-mine-attack-what-next-10994089/"}
+ ]
+},
+{
+ "id": "d20261207-007",
+ "date": "2026-12-07",
+ "headline": "RBI to bring company and joint accounts into account aggregator system",
+ "category": "banking",
+ "exams": ["snap", "xat", "interview", "upsc"],
+ "importance": 2,
+ "summary": "The RBI said in its December policy that jointly held accounts and accounts of legal entities such as private companies and LLPs will be brought under the account aggregator framework. Until now the system largely covered individual accounts, so lenders to small firms relied on uploaded bank statements. Digital lenders say approval rates for MSME borrowers, below 5% at some firms, could double or triple.",
+ "pointers": [
+  "Announced with the RBI's December 4 policy review",
+  "Account aggregators let customers share verified financial data with regulated lenders by consent",
+  "Gap fixed: no digital access to bank data of private limited companies, LLPs and joint accounts",
+  "Indifi says LLPs and private companies are about 25% of its book",
+  "Stashfin says MSME approval rates are below 5% today",
+  "Lenders expect lower fraud risk, cheaper underwriting and faster disbursal"
+ ],
+ "examAngle": "Expect a question on what an account aggregator does and its role in MSME credit and the digital public infrastructure stack.",
+ "interviewQ": "How can cash-flow-based lending close India's MSME credit gap?",
+ "upsc": "GS3: Indian economy - banking, financial inclusion, MSMEs",
+ "keyTerms": [
+  {"term": "Account aggregator", "meaning": "An RBI-licensed NBFC that moves a customer's financial data between institutions only with the customer's consent"}
+ ],
+ "quiz": {"q": "Account aggregators in India are regulated by:", "options": ["SEBI", "RBI", "NPCI", "MeitY"], "answer": 1, "explain": "They are NBFC-AAs licensed by the Reserve Bank of India."},
+ "sources": [
+  {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-expanded-account-aggregator-framework-set-to-revolutionize-loan-approval-for-small-businesses/articleshow/136508622.cms"}
+ ]
+},
+{
+ "id": "d20261207-008",
+ "date": "2026-12-06",
+ "headline": "SAIL expects headcount to halve to 26,000 by 2031",
+ "category": "business",
+ "exams": ["snap", "xat", "interview"],
+ "importance": 1,
+ "summary": "Steel Authority of India expects its workforce to fall about 50% to 26,000 by 2031 through retirements and voluntary retirement schemes, chairman Ashok Kumar Panda said. The cut comes even as SAIL plans to raise capacity from about 20 million tonnes to 35 million tonnes a year by 2031 under the National Steel Policy 2017. Employee strength has already fallen from 65,564 in FY21 to 49,752 in FY26.",
+ "pointers": [
+  "3,000 to 5,000 exits a year from superannuation and VRS",
+  "Headcount: 48,000 in Q2 FY27, projected 46,000 by March 2027",
+  "Capacity target: 35 MTPA by 2031, adding 15 MT",
+  "Five integrated plants: Bhilai, Bokaro, Rourkela, Durgapur and IISCO (Burnpur)",
+  "SAIL is a Maharatna PSU under the Steel Ministry"
+ ],
+ "examAngle": "PSU productivity and the National Steel Policy target of 300 MT national capacity are common GD and static questions.",
+ "interviewQ": "Can PSUs grow output while shrinking their workforce, and is that good for jobs?",
+ "upsc": null,
+ "keyTerms": [],
+ "quiz": {"q": "Which SAIL plant is in Chhattisgarh?", "options": ["Bokaro", "Rourkela", "Bhilai", "Durgapur"], "answer": 2, "explain": "Bhilai Steel Plant is in Chhattisgarh."},
+ "sources": [
+  {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/sail-chairman-estimates-50-pc-reduction-in-employee-count-by-2031-amid-expansion-plan/articleshow/136496444.cms"}
+ ]
+},
+{
+ "id": "d20261207-009",
+ "date": "2026-12-07",
+ "headline": "Basmati crop seen up 6-12%, but surveys split on acreage",
+ "category": "economy",
+ "exams": ["upsc", "interview"],
+ "importance": 1,
+ "summary": "Two surveys of India's 2026 Basmati crop in the GI belt both show higher output on better yields, but disagree on the area sown. The APEDA-commissioned SatSure survey puts GI-belt output at 10.51 million tonnes, while the exporters' body AIREA's survey by Anvik puts it at 11.11 million tonnes. The numbers matter as the government watches rice prices and weighs export curbs on non-Basmati rice.",
+ "pointers": [
+  "SatSure (for APEDA): 10.51 MT, up 5.9%; area 2.54 million hectares, up from 2.53 mh",
+  "Anvik (for AIREA): 11.11 MT, up 12.2%; area down to 2.38 mh from 2.49 mh",
+  "Yield: 18.89 quintal per acre (Anvik) vs 16.8 (SatSure)",
+  "AIREA's report puts national Basmati paddy output, including MP and Rajasthan, at 15.10 MT",
+  "Haryana, the largest grower, is pegged at 4.3-4.4 MT in both surveys"
+ ],
+ "examAngle": "Basmati's GI status and APEDA's role are standard static questions.",
+ "interviewQ": null,
+ "upsc": "GS3: Agriculture - crop production, agricultural exports",
+ "keyTerms": [
+  {"term": "APEDA", "meaning": "Agricultural and Processed Food Products Export Development Authority, under the Commerce Ministry"}
+ ],
+ "quiz": {"q": "Which state is India's largest Basmati producer according to both 2026 surveys?", "options": ["Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh"], "answer": 1, "explain": "Haryana was pegged at 4.3-4.4 MT in both surveys."},
+ "sources": [
+  {"name": "The Hindu BusinessLine", "url": "https://www.thehindubusinessline.com/economy/agri-business/india-basmati-survey-govt-amp-trade-differ-on-acreage-agree-on-higher-crop/article71783549.ece"}
+ ]
+},
+{
+ "id": "d20261207-010",
+ "date": "2026-12-06",
+ "headline": "IAF chief says most conflict now happens in the grey zone",
+ "category": "defence",
+ "exams": ["interview", "upsc"],
+ "importance": 2,
+ "summary": "Air Chief Marshal Ashutosh Dixit said at IIT-ISM Dhanbad's centenary that much of modern conflict happens 'below the threshold of open war', through supply chains, information and cyber attacks. He said the IAF is adopting AI and prioritising long-range weapons and indigenous air defence. He asked IITs to help with critical mineral recovery from e-waste, hardened structures and sensors.",
+ "pointers": [
+  "Cited Ukraine and Iran as examples of multi-domain war",
+  "IAF priorities: AI, long-range weaponry, indigenous air defence",
+  "Minerals named as vital for aircraft and missiles: titanium, nickel, lithium, cobalt, rare earths",
+  "IIT-ISM Dhanbad hosts a Centre of Excellence under the National Critical Mineral Mission",
+  "He said deterrence is the core purpose of an armed force"
+ ],
+ "examAngle": "Good material for essays and GDs on hybrid warfare and defence self-reliance.",
+ "interviewQ": "What is grey-zone warfare, and how should India prepare for it?",
+ "upsc": "GS3: Security challenges - cyber security, hybrid warfare",
+ "keyTerms": [
+  {"term": "Grey-zone warfare", "meaning": "Hostile actions such as cyber attacks, disinformation and economic coercion that stay below the level of open war"}
+ ],
+ "quiz": {"q": "Who is India's Chief of Air Staff as of December 2026?", "options": ["V.R. Chaudhari", "A.P. Singh", "Ashutosh Dixit", "R.K.S. Bhadauria"], "answer": 2, "explain": "Air Chief Marshal Ashutosh Dixit."},
+ "sources": [
+  {"name": "Indian Express", "url": "https://indianexpress.com/article/india/iaf-chief-ashutosh-dixit-grey-zone-warfare-ai-defence-modernisation-10994474/"}
+ ]
+},
+{
+ "id": "d20261207-011",
+ "date": "2026-12-07",
+ "headline": "Agniveers on two-year extension to train on drones and missiles",
+ "category": "defence",
+ "exams": ["interview", "upsc"],
+ "importance": 2,
+ "summary": "Agniveers who take the new two-year extension after their four-year term are likely to get specialised training on UAVs, counter-UAV systems, new communications gear and missiles, Indian Express reports. They would also get independent duties and leave on par with regular soldiers. The plan follows the Cabinet's approval last month of a revamped Agnipath scheme with a second route into regular service.",
+ "pointers": [
+  "Stage 1: 25% of Agniveers absorbed on merit after four years, as in the original scheme",
+  "Stage 2: the other 75% can take a two-year extension, then compete to join as regular soldiers",
+  "Multi-skilled, tech-proficient Agniveers will get preference for regular selection",
+  "Policy guidelines are being framed and are under legal vetting",
+  "Agnipath was launched in June 2022"
+ ],
+ "examAngle": "The Agnipath revamp is a likely interview and UPSC question on defence manpower reform.",
+ "interviewQ": "Does the revised Agnipath scheme fix the concerns raised in 2022?",
+ "upsc": "GS3: Security - defence reforms",
+ "keyTerms": [],
+ "quiz": {"q": "Under the revamped Agnipath scheme, what share of Agniveers is absorbed directly after four years?", "options": ["10%", "25%", "50%", "75%"], "answer": 1, "explain": "25% are absorbed on merit; the other 75% can take a two-year extension."},
+ "sources": [
+  {"name": "Indian Express", "url": "https://indianexpress.com/article/india/armed-forces-agniveers-two-year-extension-specialised-training-10994435/"}
+ ]
+},
+{
+ "id": "d20261207-012",
+ "date": "2026-12-06",
+ "headline": "Guwahati becomes India's fourth hub-and-spoke airport; UDAN flights to northeast halved",
+ "category": "schemes",
+ "exams": ["snap", "interview", "upsc"],
+ "importance": 2,
+ "summary": "Assam CM Himanta Biswa Sarma launched India's fourth hub-and-spoke operation at Guwahati's Lokapriya Gopinath Bordoloi airport, where travellers from smaller airports clear immigration and customs once at the start. Civil Aviation Minister Rammohan Naidu said Hyderabad and Chennai will be the next hubs, and admitted half of UDAN flights to the northeast have stopped. He said the DGCA is pressing airlines to add capacity on routes where fares have spiked.",
+ "pointers": [
+  "Earlier hubs: Delhi and Mumbai; Hyderabad and Chennai to follow",
+  "Goal: India a preferred aviation hub for Indian travellers by 2030 and a leading global hub by 2047",
+  "Passengers clear immigration and customs at the spoke airport, not again at the hub",
+  "50% of UDAN flights to the northeast have declined; the modified scheme tapers viability gap funding",
+  "Naidu blamed fare spikes on airline disruptions, tourist demand and the Gulf situation pushing up fuel costs"
+ ],
+ "examAngle": "UDAN's track record and India's aviation hub strategy are likely interview and Mains topics.",
+ "interviewQ": "Why have regional connectivity routes under UDAN struggled to survive?",
+ "upsc": "GS3: Infrastructure - airports, government schemes",
+ "keyTerms": [
+  {"term": "Viability gap funding", "meaning": "Government support that covers part of the cost of a project or route that is not commercially viable on its own"}
+ ],
+ "quiz": {"q": "UDAN, the regional air connectivity scheme, stands for:", "options": ["Ude Desh ka Aam Nagrik", "Udaan Desh Aviation Network", "Unified Domestic Air Network", "Ude Dakshin aur North"], "answer": 0, "explain": "Ude Desh ka Aam Nagrik, launched in 2016."},
+ "sources": [
+  {"name": "The Hindu", "url": "https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece"}
+ ]
+},
+{
+ "id": "d20261207-013",
+ "date": "2026-12-07",
+ "headline": "Meta removed 1.5 million Australian teen accounts in ban's first year",
+ "category": "scitech",
+ "exams": ["snap", "xat", "interview"],
+ "importance": 2,
+ "summary": "Meta said it has blocked 1,536,000 Facebook and Instagram accounts of under-16s since Australia's social media ban took effect in December 2025. Australia was the first country to bar under-16s from social media, and its regulator has found most teens still use the platforms. Reddit is challenging the law in Australia's top court.",
+ "pointers": [
+  "Ban in force since December 2025; Australia was first to set an under-16 limit",
+  "Meta figure: 1,536,000 accounts barred",
+  "Tools used: 'proactive AI enforcement', easier parent reporting, blocks on re-registration",
+  "Australia's internet regulator found most teens were still using social media",
+  "A government lawyer called the ban a 'modest, non-partisan and justified' curb in the Reddit challenge"
+ ],
+ "examAngle": "Common GD topic: should India set a minimum age for social media?",
+ "interviewQ": "Should India copy Australia's under-16 social media ban?",
+ "upsc": null,
+ "keyTerms": [],
+ "quiz": {"q": "Australia's social media ban applies to users under what age?", "options": ["13", "14", "16", "18"], "answer": 2, "explain": "It bars under-16s and took effect in December 2025."},
+ "sources": [
+  {"name": "Mint", "url": "https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html"}
+ ]
+},
+{
+ "id": "d20261207-014",
+ "date": "2026-12-06",
+ "headline": "Gukesh misses winning chance in Game 10, trails Sindarov 4-6",
+ "category": "sports",
+ "exams": ["snap", "xat", "interview"],
+ "importance": 2,
+ "summary": "World champion D. Gukesh had his best chance of the match in Game 10 against Javokhir Sindarov in Geneva but could not convert it, and the game was drawn in 43 moves. Sindarov leads 6-4 with four games left in the best-of-14 match and needs 1.5 points to take the title. Gukesh must win two games just to force a tie-breaker.",
+ "pointers": [
+  "Venue: Fondation Martin Bodmer, Geneva",
+  "Score after 10 games: Sindarov (Uzbekistan) 6, Gukesh (India) 4",
+  "Best-of-14 match; 7-7 goes to a tie-breaker",
+  "Sindarov answered 1.e4 with the Petroff Defence; Gukesh sacrificed a rook for a bishop on move 17",
+  "Sindarov won the 2026 Candidates to earn the challenge"
+ ],
+ "examAngle": "Sport questions often ask the venue, the challenger's country and the match format.",
+ "interviewQ": null,
+ "upsc": null,
+ "keyTerms": [],
+ "quiz": {"q": "Javokhir Sindarov, the 2026 world title challenger, represents which country?", "options": ["Kazakhstan", "Uzbekistan", "Azerbaijan", "Russia"], "answer": 1, "explain": "Sindarov is from Uzbekistan."},
+ "sources": [
+  {"name": "The Hindu", "url": "https://www.thehindu.com/sport/gukesh-lets-sindarov-off-the-hook-still-trails-by-two-points/article71784851.ece"}
+ ]
+},
+{
+ "id": "d20261207-015",
+ "date": "2026-12-06",
+ "headline": "Baroda beat Andhra to win third Syed Mushtaq Ali Trophy",
+ "category": "sports",
+ "exams": ["snap", "xat"],
+ "importance": 1,
+ "summary": "Baroda won the Syed Mushtaq Ali Trophy, India's domestic T20 championship, for the third time, beating Andhra by seven wickets in the final at Nagpur. Left-arm seamer Safvan Patel took 3 for 22 and Rasikh Dar made 67 not out off 36 balls as Baroda chased 151. It was Baroda's first title in nearly 13 years and a record sixth final.",
+ "pointers": [
+  "Venue: VCA Stadium, Jamtha, Nagpur",
+  "Captain: Krunal Pandya",
+  "Andhra captain Ricky Bhui top-scored with 42 off 22",
+  "Baroda chased 151 with seven wickets in hand",
+  "Third SMAT title; record sixth appearance in the final"
+ ],
+ "examAngle": "Domestic trophy winners and venues appear in SNAP and XAT GK sections.",
+ "interviewQ": null,
+ "upsc": null,
+ "keyTerms": [],
+ "quiz": {"q": "Who won the Syed Mushtaq Ali Trophy 2026?", "options": ["Andhra", "Baroda", "Mumbai", "Punjab"], "answer": 1, "explain": "Baroda beat Andhra by seven wickets in Nagpur."},
+ "sources": [
+  {"name": "The Hindu", "url": "https://www.thehindu.com/sport/cricket/smat-2026-safvan-and-rasikh-do-the-star-turn-as-baroda-ends-title-drought-in-style/article71784630.ece"}
  ]
 }
+]}

@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T06:17+05:30",
+"fetched": "2026-12-07T06:44+05:30",
 "feeds_ok": [
 "The Hindu national",
 "The Hindu world",
@@ -9,6 +9,13 @@
 "The Hindu science",
 "The Hindu environment",
 "The Hindu sports",
+"Indian Express national",
+"Indian Express world",
+"Indian Express economy",
+"Indian Express editorials",
+"Indian Express environment",
+"Indian Express explainers",
+"Indian Express upsc",
 "Times of India national",
 "Times of India world",
 "Times of India business",
@@ -28,16 +35,64 @@
 "PIB government",
 "The Hindu BusinessLine economy"
 ],
-"feeds_failed": [
-"Indian Express national: HTTPError",
-"Indian Express world: HTTPError",
-"Indian Express economy: HTTPError",
-"Indian Express editorials: HTTPError",
-"Indian Express environment: HTTPError",
-"Indian Express explainers: HTTPError",
-"Indian Express upsc: HTTPError"
-],
+"feeds_failed": [],
 "items": [
+{
+"source": "Mint",
+"beat": "markets",
+"title": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+"url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-7-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796603620913.html",
+"time": "2026-12-07T06:42+05:30",
+"desc": "Indian markets are expected to open flat on Monday amid mixed global cues after US stocks fell on weak jobs data and AI valuation concerns. Indian benchmarks rose last week following an RBI rate hike. Analysts see key Nifty support at 25,50"
+},
+{
+"source": "Mint",
+"beat": "companies",
+"title": "5 takeaways from Nvidia CEO Jensen Huang’s closed-door interview",
+"url": "https://www.livemint.com/companies/people/5-takeaways-from-nvidia-ceo-jensen-huang-s-closed-door-interview-11796605427536.html",
+"time": "2026-12-07T06:36+05:30",
+"desc": "Late on Friday, two U.S. House committees published a redacted, 253-page transcript of a closed-door interview that took place on Tuesday between Huang and lawmakers."
+},
+{
+"source": "Mint",
+"beat": "companies",
+"title": "Trackk to enter mutual funds after raising $8 million Series A",
+"url": "https://www.livemint.com/companies/news/trackk-to-enter-mutual-funds-after-raising-8-million-series-a-11796550789530.html",
+"time": "2026-12-07T06:30+05:30",
+"desc": "Trackk, a Gen Z-focused investing platform backed by Info Edge, has raised $8 million in a Series A round and plans to enter mutual funds next year to attract first-time investors.&nbsp;"
+},
+{
+"source": "Economic Times",
+"beat": "world",
+"title": "Google, OpenAI, Anthropic pause AI cryptography research as US NSA weighs curbs",
+"url": "https://economictimes.indiatimes.com/news/international/world-news/google-openai-anthropic-pause-ai-cryptography-research-as-us-nsa-weighs-curbs/articleshow/136511676.cms",
+"time": "2026-12-07T06:18+05:30",
+"desc": "The US National Security Agency is considering sweeping restrictions on AI-powered cryptography research, including security clearance requirements and access to sensitive findings. Google, OpenAI and Anthropic have already paused parts of "
+},
+{
+"source": "Indian Express",
+"beat": "editorials",
+"title": "AI company’s call for security: Digital protection must keep pace with tech progress",
+"url": "https://indianexpress.com/article/opinion/editorials/ai-companys-call-for-security-digital-protection-must-keep-pace-with-tech-progress-10994342/",
+"time": "2026-12-07T06:15+05:30",
+"desc": ""
+},
+{
+"source": "Mint",
+"beat": "markets",
+"title": "Weak pricing power remains cement sector’s Achilles heel",
+"url": "https://www.livemint.com/market/mark-to-market/cement-price-hikes-demand-in-india-11796538623074.html",
+"time": "2026-12-07T06:15+05:30",
+"desc": "Price hikes have failed to sustain amid muted cement demand. Labour shortages, unseasonal rains and delayed execution of government projects hampered construction activity."
+},
+{
+"source": "Economic Times",
+"beat": "world",
+"title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+"url": "https://economictimes.indiatimes.com/news/international/world-news/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval/articleshow/136511670.cms",
+"time": "2026-12-07T06:14+05:30",
+"desc": "Israeli opposition leader Gadi Eisenkot has announced that he has formed a government to challenge Benjamin Netanyahu, but remains short of the 61 seats required for a parliamentary majority. He will continue negotiations with ultra-Orthodo"
+},
 {
 "source": "Mint",
 "beat": "markets",
@@ -45,6 +100,14 @@
 "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-7-december-from-marketsmith-india-11796445724304.html",
 "time": "2026-12-07T06:12+05:30",
 "desc": "MarketSmith India reveals its top stock recommendations for today, 7 December. Get expert insights into the best-performing stocks to guide your investment decisions."
+},
+{
+"source": "Indian Express",
+"beat": "editorials",
+"title": "For regional parties, the challenge is clear and present",
+"url": "https://indianexpress.com/article/opinion/editorials/bjp-political-dominance-regional-parties-india-10994336/",
+"time": "2026-12-07T06:00+05:30",
+"desc": ""
 },
 {
 "source": "Mint",
@@ -111,6 +174,94 @@
 "desc": "BRITAIN-REGULATION/TOKENISATION:UK watchdogs to set out rules for tokenised markets by 2028"
 },
 {
+"source": "Indian Express",
+"beat": "national",
+"title": "New-gen weapons, UAVs: Agniveers on extension to get specialised training",
+"url": "https://indianexpress.com/article/india/armed-forces-agniveers-two-year-extension-specialised-training-10994435/",
+"time": "2026-12-07T05:30+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "Gandhis warm up to Y S Sharmila and family, but Jagan keeps his distance",
+"url": "https://indianexpress.com/article/india/rahul-gandhi-sharmila-ysr-jagan-mohan-reddy-family-feud-10994404/",
+"time": "2026-12-07T05:30+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "IAF Chief Ashutosh Dixit: Much of conflict taking place in grey zone, below threshold of open war",
+"url": "https://indianexpress.com/article/india/iaf-chief-ashutosh-dixit-grey-zone-warfare-ai-defence-modernisation-10994474/",
+"time": "2026-12-07T05:20+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "Committed to fulfilling his dreams for nation: PM Narendra Modi pays tribute to Ambedkar",
+"url": "https://indianexpress.com/article/india/mahaparinirvan-diwas-2026-narendra-modi-tribute-ambedkar-10994458/",
+"time": "2026-12-07T05:20+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "In latest Dhami vs Dhami in Uttarakhand, Congress leader tells CM: ‘Won’t spare your children’",
+"url": "https://indianexpress.com/article/india/uttarakhand-pushkar-dhami-harish-dhami-row-bjp-congress-10994420/",
+"time": "2026-12-07T05:20+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "Question at Yuge Yugeen museum site: How to ‘decolonise’ inscriptions, relics",
+"url": "https://indianexpress.com/article/india/yuge-yugeen-museum-colonial-inscriptions-10994425/",
+"time": "2026-12-07T05:20+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "2 FCRA officials held in September took bribe for NGO clearances, finds probe",
+"url": "https://indianexpress.com/article/india/home-ministry-fcra-officials-ngo-foreign-funding-bribery-scam-10994432/",
+"time": "2026-12-07T05:20+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "‘Confirm if 3 of 4 RJD MPs voted for delimitation Bill’: Lalu writes to Speaker Om Birla",
+"url": "https://indianexpress.com/article/india/rjd-delimitation-bill-bihar-vote-lalu-yadav-10994424/",
+"time": "2026-12-07T05:20+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "A cub left alone, a mother missing: Kuno cheetah takes in another’s offspring",
+"url": "https://indianexpress.com/article/india/madhya-pradesh-kuno-cheetah-cub-rescued-10994417/",
+"time": "2026-12-07T05:20+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "Tighten undersea cable security, study traits of Gen Z: PM Narendra Modi’s message to DGPs, CAPF heads",
+"url": "https://indianexpress.com/article/india/tighten-undersea-cable-security-study-traits-of-gen-z-pm-narendra-modi-to-dgps-capf-heads-10994460/",
+"time": "2026-12-07T05:20+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "Israel coalition live: Netanyahu vows to fight on despite Eisenkot government announcement",
+"url": "https://indianexpress.com/article/world/us-iran-war-live-updates-israel-coalition-eisenkot-netanyahu-goverment-hormuz-attack-india-oil-prices-today-10994471/",
+"time": "2026-12-07T05:18+05:30",
+"desc": ""
+},
+{
 "source": "Mint",
 "beat": "markets",
 "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
@@ -133,14 +284,6 @@
 "url": "https://www.livemint.com/market/oil-steady-after-two-day-drop-as-middle-east-hostilities-persist-11796599817453.html",
 "time": "2026-12-07T05:00+05:30",
 "desc": "Oil steadied after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies."
-},
-{
-"source": "Mint",
-"beat": "markets",
-"title": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
-"url": "https://www.livemint.com/market/wall-street-s-new-trading-day-begins-monday-morning-in-asia-11796599270403.html",
-"time": "2026-12-07T04:51+05:30",
-"desc": "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing."
 },
 {
 "source": "The Hindu",
@@ -167,14 +310,6 @@
 "desc": "‘By 2050, we’d like to see sustainable aviation fuel account for 60%-70% of global aviation fuel usage. It’s very ambitious, but it’s time now to move from commitment to action,’ said Julie Kitcher, Airbus’s Chief Sustainability and Communi"
 },
 {
-"source": "Mint",
-"beat": "markets",
-"title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-"url": "https://www.livemint.com/market/gold-gains-as-traders-mull-fed-rate-path-after-weak-jobs-data-11796591450205.html",
-"time": "2026-12-07T02:40+05:30",
-"desc": "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings."
-},
-{
 "source": "The Hindu",
 "beat": "national",
 "title": "Centre trying to ‘sensitise’ airlines on surging airfares: Civil Aviation Minister Naidu",
@@ -189,6 +324,14 @@
 "url": "https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html",
 "time": "2026-12-07T01:33+05:30",
 "desc": "AUSTRALIA-META-SOCIALMEDIA:Meta says Australia social media ban hit 1.5 million teen accounts in first year"
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "Israel’s Gadi Eisenkot announces new government, set to unseat Netanyahu",
+"url": "https://indianexpress.com/article/world/gadi-eisenkot-israel-government-formation-benjamin-netanyahu-10994387/",
+"time": "2026-12-07T01:30+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -383,6 +526,14 @@
 "desc": "Under the draft deal, carmakers would have to reduce their emissions by 90% by 2035, compared to the current requirement for a 100% reduction. They would also be permitted to have 4% of their vehicles run on exclusively renewable fuels and "
 },
 {
+"source": "Indian Express",
+"beat": "national",
+"title": "‘Food can’t be arranged on sudden demand; advance planning is necessary’: Railways on new Vande Bharat catering rules",
+"url": "https://indianexpress.com/article/india/indian-railways-vande-bharat-catering-rules-advance-planning-10994335/",
+"time": "2026-12-06T23:32+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "world",
 "title": "No evidence of Huang or Nvidia breaking any law: Attorney General Todd Blanche",
@@ -429,6 +580,14 @@
 "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece",
 "time": "2026-12-06T23:02+05:30",
 "desc": "An F-16 pilot was rescued following ‌an emergency ejection near the ​coast of Oman and was \"in good condition,\" ⁠the U.S. military said on December 4"
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "Nvidia, Jensen Huang committed a crime? No evidence, says US Justice Department",
+"url": "https://indianexpress.com/article/world/us-doj-no-evidence-crime-nvidia-ceo-jensen-huang-china-chips-todd-blanche-10994223/",
+"time": "2026-12-06T23:01+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -492,6 +651,22 @@
 "title": "'Hasan made no sounds but...': Reuters jurno reveals chilling details from inside Nidal's execution",
 "url": "https://economictimes.indiatimes.com/news/international/world-news/hasan-made-no-sounds-but-reuters-jurno-reveals-chilling-details-from-inside-nidals-execution/videoshow/136505026.cms",
 "time": "2026-12-06T22:08+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "national",
+"title": "French teen in Goa for family trip ‘raped’ by waiter",
+"url": "https://indianexpress.com/article/india/french-girl-allegedly-raped-south-goa-waiter-arrested-zero-fir-mangaluru-10994298/",
+"time": "2026-12-06T22:06+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "Riyadh’s iconic Faisaliah Tower struck by drone a day after Houthi threat",
+"url": "https://indianexpress.com/article/world/drone-strikes-riyadh-faisaliah-tower-saudi-arabia-houthi-warning-10994274/",
+"time": "2026-12-06T21:57+05:30",
 "desc": ""
 },
 {
@@ -567,22 +742,6 @@
 "desc": ""
 },
 {
-"source": "Economic Times",
-"beat": "world",
-"title": "'Garage door rolled open…and there he was': Fox reporter recounts inside view of Hasan’s execution",
-"url": "https://economictimes.indiatimes.com/news/international/world-news/garage-door-rolled-openand-there-he-was-fox-reporter-recounts-inside-view-of-hasans-execution/videoshow/136504215.cms",
-"time": "2026-12-06T21:30+05:30",
-"desc": ""
-},
-{
-"source": "Economic Times",
-"beat": "world",
-"title": "'Crazy in love with Alice?': Jensen Huang s*x secrets spill on Senate floor; NVIDIA chips under fire",
-"url": "https://economictimes.indiatimes.com/news/international/world-news/crazy-in-love-with-alice-jensen-huang-sx-secrets-spill-on-senate-floor-nvidia-chips-under-fire/videoshow/136504168.cms",
-"time": "2026-12-06T21:27+05:30",
-"desc": ""
-},
-{
 "source": "Mint",
 "beat": "technology",
 "title": "OPPO Reno 17 series to globally launch on December 23? Here’s what leak suggests: New camera design, colours and more",
@@ -629,6 +788,22 @@
 "url": "https://www.thehindubusinessline.com/economy/europe-leads-deal-activity-in-november-as-us-clients-tighten-spending/article71784161.ece",
 "time": "2026-12-06T20:06+05:30",
 "desc": "A BNP Paribas report said deal signings declined month on month in November after October’s recovery, primarily due to subdued activity in the Americas, while Europe continued to show resilience"
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "Why Pakistan is offering black goat ‘sacrifice’ on railway tracks",
+"url": "https://indianexpress.com/article/world/pakistan-railways-sacrifices-black-goats-lahore-tracks-prevent-train-accidents-10994156/",
+"time": "2026-12-06T19:57+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "UPSC Key : CEC Appointment Law, Black Carbon Study and Delimitation Bill",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-key-december-6-2026-cec-law-black-carbon-delimitation-10994069/",
+"time": "2026-12-06T19:54+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -687,6 +862,22 @@
 "desc": "CAIT expresses serious concern over unfair and unhealthy business practices adopted by certain large foreign-funded e-commerce companies"
 },
 {
+"source": "Indian Express",
+"beat": "upsc",
+"title": "UPSC Essentials daily subject quiz : International Relations MCQs (Week 191) — Check out answers with explanations",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-quiz-international-relations-week-191-10994139/",
+"time": "2026-12-06T18:56+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "explainers",
+"title": "How Dr BR Ambedkar used Pali to reinterpret India’s ancient history",
+"url": "https://indianexpress.com/article/explained/explained-history/ambedkar-death-anniversary-pali-linguistics-mahaparinirvan-10994136/",
+"time": "2026-12-06T18:41+05:30",
+"desc": ""
+},
+{
 "source": "The Hindu BusinessLine",
 "beat": "economy",
 "title": "Southern Railway splits ₹757-crore Tambaram–Chengalpattu fourth line project over land acquisition hurdles",
@@ -709,6 +900,14 @@
 "url": "https://www.thehindubusinessline.com/economy/agri-business/india-basmati-survey-govt-amp-trade-differ-on-acreage-agree-on-higher-crop/article71783549.ece",
 "time": "2026-12-06T18:06+05:30",
 "desc": "The reports assume significance amid the government’s concern over price rise in domestic prices of non-Basmati rice and also its plans to put curbs on their exports"
+},
+{
+"source": "Indian Express",
+"beat": "explainers",
+"title": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency",
+"url": "https://indianexpress.com/article/explained/explained-global/pakistan-reko-diq-mine-attack-what-next-10994089/",
+"time": "2026-12-06T17:55+05:30",
+"desc": ""
 },
 {
 "source": "Economic Times",
@@ -735,12 +934,28 @@
 "desc": "He highlighted a range of domestic achievements and international engagements over the past year, powered by a 7.9% GDP growth rate recorded in the second quarter of the 2026-27 fiscal year"
 },
 {
+"source": "Indian Express",
+"beat": "explainers",
+"title": "How delimitation package will change SC/ST reservation in Lok Sabha",
+"url": "https://indianexpress.com/article/explained/explained-politics/delimitation-impact-change-sc-st-reservation-lok-sabha-10994054/",
+"time": "2026-12-06T17:12+05:30",
+"desc": ""
+},
+{
 "source": "Mint",
 "beat": "companies",
 "title": "Nikhil Kamath's Goa startup city plan stalled after an 18-month land hunt. Can GIFT City help India build its own Dubai?",
 "url": "https://www.livemint.com/companies/people/nikhil-kamaths-goa-startup-city-plan-stalled-after-an-18-month-land-hunt-can-gift-city-help-india-build-its-own-dubai-11796553127435.html",
 "time": "2026-12-06T17:04+05:30",
 "desc": "By highlighting Dubai and GIFT City, Srinivasan suggested that India could create more cities capable of attracting global talent, investment and economic activity."
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "Israel government formation: Gadi Eisenkot faces Sunday deadline amid Netanyahu’s challenge",
+"url": "https://indianexpress.com/article/world/israel-government-formation-gadi-eisenkot-sunday-deadline-benjamin-netanyahu-donald-trump-call-10994010/",
+"time": "2026-12-06T17:01+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu BusinessLine",
@@ -757,6 +972,14 @@
 "url": "https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html",
 "time": "2026-12-06T16:22+05:30",
 "desc": "Tata Sons has formed a core team to prepare for a potential IPO by August 2027, with valuation discussions underway. However, opposition from Tata Trusts and pending court proceedings could delay the listing."
+},
+{
+"source": "Indian Express",
+"beat": "explainers",
+"title": "Tata Sons IPO: How ‘holding company discount’ may affect listing",
+"url": "https://indianexpress.com/article/explained/explained-economics/tata-sons-ipo-holding-company-discount-listing-valuation-10994003/",
+"time": "2026-12-06T16:12+05:30",
+"desc": ""
 },
 {
 "source": "Mint",
@@ -781,6 +1004,22 @@
 "url": "https://www.livemint.com/opinion/online-views/gen-z-feels-poor-despite-their-wealth-and-for-good-reason-11796299759023.html",
 "time": "2026-12-06T15:30+05:30",
 "desc": "Despite their wealth having doubled since 2019, many young Americans feel worse-off than their parents. That's likely because they have fewer prospects and are priced out of goods like housing. Helping Gen Z thrive will take a more vigorous"
+},
+{
+"source": "Indian Express",
+"beat": "environment",
+"title": "Colder days, warmer nights: Why Punjab is experiencing an unusual winter",
+"url": "https://indianexpress.com/article/explained/explained-climate/punjab-weather-cold-days-warm-nights-western-disturbance-10993923/",
+"time": "2026-12-06T15:10+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "US Labor Department to audit H-1B visa to weed out fraud: What changes",
+"url": "https://indianexpress.com/article/world/us-news/us-h-1b-visa-audit-perm-hcl-wipro-microsoft-adobe-indian-workers-10993664/",
+"time": "2026-12-06T15:03+05:30",
+"desc": ""
 },
 {
 "source": "Mint",
@@ -821,6 +1060,14 @@
 "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/sail-chairman-estimates-50-pc-reduction-in-employee-count-by-2031-amid-expansion-plan/articleshow/136496444.cms",
 "time": "2026-12-06T14:13+05:30",
 "desc": "By 2031, Steel Authority of India Ltd (SAIL) expects its employee count to drop to 26,000, primarily due to routine retirements and voluntary retirement initiatives. Statistically, the workforce has decreased consistently over the past five"
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "‘Kaliyugam’: What an Andhra Pradesh IAS officer’s toll plaza episode teaches us about ethics",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/andhra-pradesh-ias-kartikeya-misra-toll-plaza-ethics-upsc-10993787/",
+"time": "2026-12-06T14:07+05:30",
+"desc": ""
 },
 {
 "source": "Mint",
@@ -919,12 +1166,20 @@
 "desc": "The development is expected to open new opportunities for organic agricultural producers and exporters in Chhattisgarh"
 },
 {
-"source": "Mint",
-"beat": "companies",
-"title": "FirstCry parent Brainbees Solutions says Swara Baby Products IPO cut from ₹800 crore to ₹631 crore — What we know",
-"url": "https://www.livemint.com/companies/news/firstcry-parent-brainbees-solutions-swara-baby-ipo-cut-rs-800-crore-to-631-crore-file-prospectus-markets-subscribe-66-pc-11796535008774.html",
-"time": "2026-12-06T11:47+05:30",
-"desc": "IPO update: Brainbees Solutions, in a filing with the exchanges today, said that subsidiary Swara Baby Products has reduced the size of its initial public offering from earlier ₹800 crore to ₹631.69 crore."
+"source": "Indian Express",
+"beat": "world",
+"title": "‘Things can go out of control’: Iran’s Araghchi as 5 oil tankers explode in Strait of Hormuz",
+"url": "https://indianexpress.com/article/world/iran-five-oil-tankers-caught-fire-strait-of-hormuz-doha-forum-abbas-araghchi-10993699/",
+"time": "2026-12-06T11:56+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "9 minutes, scene out of a movie: Witnesses describe Nidal Hasan’s firing squad execution",
+"url": "https://indianexpress.com/article/world/nidal-hasan-execution-fort-hood-firing-squad-us-10993545/",
+"time": "2026-12-06T11:41+05:30",
+"desc": ""
 },
 {
 "source": "Mint",
@@ -935,20 +1190,20 @@
 "desc": "Ministries asked to quantify schemes' impact on household living standards, including access to financial services, health insurance, tap water and cooking gas"
 },
 {
-"source": "Mint",
-"beat": "companies",
-"title": "Remote CEO Job van der Voort says millionaire status ‘mostly makes life worse’ —here’s why",
-"url": "https://www.livemint.com/companies/people/remote-ceo-job-van-der-voort-says-millionaire-status-mostly-makes-life-worse-here-s-why-11796533601599.html",
-"time": "2026-12-06T11:19+05:30",
-"desc": "Van der Voort noted that extreme wealth changes how others perceive and treat you, without actually improving your day-to-day life."
-},
-{
 "source": "The Hindu",
 "beat": "science",
 "title": "Why has the U.S.’ National Security Agency advised adoption of ‘post quantum cryptography?’",
 "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece",
 "time": "2026-12-06T11:16+05:30",
 "desc": "What has the NSA said? Which AI development prompted this? Which mathematical problems are involved? Which AI development prompted this?"
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "Knowledge Nugget | Making space for elephants : Why Karnataka’s Bheema row puts conservation in focus",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/knowledge-nugget-making-elephants-corridors-key-coexistence-upsc-10993510/",
+"time": "2026-12-06T11:15+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -983,6 +1238,22 @@
 "desc": "Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks meet specific market capitalisation, share price and trading volume criteria."
 },
 {
+"source": "Indian Express",
+"beat": "world",
+"title": "Australian, South African nationals among 8 dead in Pakistan mining site hostage attack",
+"url": "https://indianexpress.com/article/world/reko-diq-mine-attack-eight-killed-pakistan-india-latest-10993532/",
+"time": "2026-12-06T08:26+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "explainers",
+"title": "‘AI will not be truly useful unless it lives and breathes different languages’: An expert explains",
+"url": "https://indianexpress.com/article/explained/explained-ai/ai-wont-be-truly-useful-without-language-expert-explains-10993125/",
+"time": "2026-12-06T07:30+05:30",
+"desc": ""
+},
+{
 "source": "The Hindu",
 "beat": "economy",
 "title": "Got first salary? What to prioritise financially",
@@ -999,12 +1270,28 @@
 "desc": "The overall Qater Quality Index scores (higher is worse) for the Ganga rose from 44.3 to 228.1, for the Yamuna from 46.9 to 130.5, and for the Sangam from 67.2 to 108.5, study says"
 },
 {
+"source": "Indian Express",
+"beat": "explainers",
+"title": "SpiceJet’s many lives: From ModiLuft’s ashes to its latest fight for survival",
+"url": "https://indianexpress.com/article/explained/explained-economics/spicejet-financial-crisis-survival-story-10993085/",
+"time": "2026-12-06T06:31+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "policy",
 "title": "FM Sitharaman nudges India Inc on wages as investment, FDI cycle gathers pace",
 "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-nudges-india-inc-on-wages-as-investment-fdi-cycle-gathers-pace/articleshow/136488189.cms",
 "time": "2026-12-06T05:30+05:30",
 "desc": "Finance Minister Nirmala Sitharaman highlighted the importance of wage growth in relation to corporate profitability. She mentioned that private investments are slowly increasing following the corporate tax cut in 2019. Sitharaman also note"
+},
+{
+"source": "Indian Express",
+"beat": "world",
+"title": "US-Iran War: Tanker hit by unknown projectile off UAE coast, UK maritime says crew safe",
+"url": "https://indianexpress.com/article/world/us-iran-war-live-updates-tehran-fm-defends-attacks-on-arab-trump-warns-strikes-f16-crash-hormuz-shipping-india-oil-prices-10993452/",
+"time": "2026-12-06T05:16+05:30",
+"desc": ""
 },
 {
 "source": "Mint",
@@ -1023,6 +1310,14 @@
 "desc": "Studies on mice eggs and human cells and donated egg cells show that it is possible with TALhesin"
 },
 {
+"source": "Indian Express",
+"beat": "world",
+"title": "Pakistan says all 7 gunmen killed after mining camp attack, 8 hostages die",
+"url": "https://indianexpress.com/article/world/pakistan-balochistan-barrick-copper-gold-mine-camp-attack-10993342/",
+"time": "2026-12-05T23:35+05:30",
+"desc": ""
+},
+{
 "source": "Mint",
 "beat": "technology",
 "title": "iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far",
@@ -1039,6 +1334,22 @@
 "desc": "Two controversies, one recurring question: do rules apply equally to everyone, or does power determine who gets the benefit of the doubt? Drawing parallels between the controversial handball decision in the Arsenal-Manchester City clash and"
 },
 {
+"source": "Indian Express",
+"beat": "economy",
+"title": "‘Inflation not a worry, but have to work on it’: FM Sitharaman",
+"url": "https://indianexpress.com/article/business/economy/nirmala-sitharaman-inflation-not-a-worry-remarks-10993197/",
+"time": "2026-12-05T20:08+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "UPSC Weekly Current Affairs Quiz (November 29 – December 05): 10 key questions with detailed answers for Prelims 2027",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-weekly-current-affairs-quiz-november-29-december-05-10993133/",
+"time": "2026-12-05T19:42+05:30",
+"desc": ""
+},
+{
 "source": "The Hindu",
 "beat": "environment",
 "title": "Lioness kills woman in Gujarat's Gir Somnath; big cat tranquilised, caged by Forest Department",
@@ -1053,6 +1364,14 @@
 "url": "https://www.livemint.com/technology/huawei-takes-its-wide-screen-foldable-global-pura-x-max-set-for-december-10-debut-what-makes-it-different-11796475665962.html",
 "time": "2026-12-05T19:36+05:30",
 "desc": "Huawei will unveil the Pura X Max globally on December 10 in Istanbul. The book-style foldable features a wider, tablet-like design with 5.4-inch outer and 7.7-inch inner displays. International pricing, availability and final specification"
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "UPSC Key: RBI’s Inflation Battle, Ladakh’s Hill Council Polls and Social Media’s Risks",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-rbi-inflation-ladakh-hill-council-poll-and-social-media-risk-10993023/",
+"time": "2026-12-05T19:04+05:30",
+"desc": ""
 },
 {
 "source": "Economic Times",
@@ -1077,6 +1396,22 @@
 "url": "https://www.livemint.com/technology/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead-11796469868452.html",
 "time": "2026-12-05T16:54+05:30",
 "desc": "British spy chief warns of AI peril and cyber disruption ahead"
+},
+{
+"source": "Indian Express",
+"beat": "explainers",
+"title": "Why is India fighting European Union at WTO, right before signing ‘historic’ trade deal?",
+"url": "https://indianexpress.com/article/explained/explained-economics/india-eu-trade-deal-wto-challenge-eu-regulations-cbam-10992970/",
+"time": "2026-12-05T16:53+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "Knowledge Nugget | UPI beyond zero Merchant Discount Rate: Decoding the changing economics of digital payments",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/knowledge-nugget-upi-changing-merchant-fee-zero-mdr-policy-upsc-10992669/",
+"time": "2026-12-05T15:17+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -1111,6 +1446,22 @@
 "desc": "Bank of Baroda Economics Research expects the RBI to raise the repo rate by another 25-50 basis points in two hikes, taking it to 6.25-6.5%, amid rising inflation risks from El Nino conditions, geopolitical uncertainty and volatile commodit"
 },
 {
+"source": "Indian Express",
+"beat": "explainers",
+"title": "How AI cameras can track vehicles even without number plates",
+"url": "https://indianexpress.com/article/explained/explained-ai/nvidia-ai-cameras-jetson-gpus-track-vehicles-without-number-plates-10992806/",
+"time": "2026-12-05T14:08+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "explainers",
+"title": "Mike Waltz of ‘Signalgate’ fame named White House press secretary: How the role has changed",
+"url": "https://indianexpress.com/article/explained/explained-global/mike-waltz-white-house-press-secretary-role-duties-trump-explained-10992792/",
+"time": "2026-12-05T13:52+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "markets",
 "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
@@ -1125,6 +1476,14 @@
 "url": "https://www.thehindu.com/sci-tech/energy-and-environment/countries-again-delay-decision-on-global-fee-for-shipping-emissions/article71780172.ece",
 "time": "2026-12-05T12:58+05:30",
 "desc": "Several European and Pacific island governments want to keep a mandatory charge for emissions, in part to help countries most exposed to climate change"
+},
+{
+"source": "Indian Express",
+"beat": "explainers",
+"title": "The global race for critical technologies, and where India stands",
+"url": "https://indianexpress.com/article/explained/explained-ai/india-critical-tech-atlas-ai-semiconductors-global-technology-race-10992717/",
+"time": "2026-12-05T12:58+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -1157,6 +1516,14 @@
 "url": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
 "time": "2026-12-05T12:33+05:30",
 "desc": "On December 5, 1846, German-Swiss chemist Christian Freidrich Schonbein received a patent titled “Improvement in preparation of cotton-wool and other substances as substitutes for gunpowder” for his discovery of guncotton. In a lifetime of "
+},
+{
+"source": "Indian Express",
+"beat": "explainers",
+"title": "Amid RJD cross-voting, the two railway corruption cases haunting the Lalu family",
+"url": "https://indianexpress.com/article/explained/lalu-prasad-yadav-irctc-hotels-land-for-jobs-corruption-cases-explained-10992668/",
+"time": "2026-12-05T11:40+05:30",
+"desc": ""
 },
 {
 "source": "Economic Times",
@@ -1199,12 +1566,44 @@
 "desc": "Jayantilal Chauhan built Parle's beverage business and took on Coca-Cola with homegrown brands such as Gluco Cola and Gold Spot, laying the foundation for a legacy that outlived him."
 },
 {
+"source": "Indian Express",
+"beat": "editorials",
+"title": "Warning from a hot November",
+"url": "https://indianexpress.com/article/opinion/editorials/warning-from-a-hot-november-10992324/",
+"time": "2026-12-05T07:00+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "editorials",
+"title": "A season gone red for Red Devils",
+"url": "https://indianexpress.com/article/opinion/editorials/a-season-gone-red-for-red-devils-10992325/",
+"time": "2026-12-05T06:43+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "editorials",
+"title": "A rate hike — and no easy choices ahead",
+"url": "https://indianexpress.com/article/opinion/editorials/a-rate-hike-and-no-easy-choices-ahead-10992322/",
+"time": "2026-12-05T06:39+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "policy",
 "title": "RBI brings out 50 bps guns to shoot down inflation",
 "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-brings-out-50-bps-guns-to-shoot-down-inflation/articleshow/136464778.cms",
 "time": "2026-12-05T05:30+05:30",
 "desc": "The decision to frontload monetary tightening comes as headline inflation breached the central bank's 6% upper tolerance level and price pressures became more broad-based. Inflation measured by the Consumer Price Index rose to 6.1% in Octob"
+},
+{
+"source": "Indian Express",
+"beat": "economy",
+"title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+"url": "https://indianexpress.com/article/business/economy/rbi-hikes-repo-rate-by-50-bps-to-6-in-fight-against-inflation-10992302/",
+"time": "2026-12-05T04:34+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -1279,6 +1678,14 @@
 "desc": "US employers cut 6,000 jobs in November, falling short of expectations, while unemployment declined to 4%. Moderate wage growth and a shrinking labour force complicate assessments of labour-market strength, as AI investment and consumer spe"
 },
 {
+"source": "Indian Express",
+"beat": "upsc",
+"title": "UPSC Essentials daily subject quiz : Environment and Geography MCQs on feeding mechanism of flamingo, Mishmi takin, and more (Week 191)",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-quiz-environment-and-geography-week-191-10991995/",
+"time": "2026-12-04T20:06+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "policy",
 "title": "Skills development ministry rolls-out registry of trainers",
@@ -1293,6 +1700,14 @@
 "url": "https://www.thehindu.com/sci-tech/energy-and-environment/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks/article71777407.ece",
 "time": "2026-12-04T19:26+05:30",
 "desc": "As ⁠part of the new approach, UN Climate Change would aim to provide “greater strategic continuity” across the summits to ensure they ‌build on work agreed at previous events"
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "UPSC Key: Women’s Reservation, Delhi’s Pollution Crisis and Merit-Equality Debate",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-women-reservation-delhi-pollution-crisis-merit-equality-10991482/",
+"time": "2026-12-04T18:38+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -1327,6 +1742,14 @@
 "desc": "DoorDash has confirmed a data breach in which hackers allegedly used AI tools to access customer names, email addresses, phone numbers and delivery locations across the US, Canada, Australia and New Zealand."
 },
 {
+"source": "Indian Express",
+"beat": "economy",
+"title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
+"url": "https://indianexpress.com/article/business/economy/rbi-gold-loan-stress-sanjay-malhotra-monitoring-select-lenders-10991601/",
+"time": "2026-12-04T16:20+05:30",
+"desc": ""
+},
+{
 "source": "Mint",
 "beat": "technology",
 "title": "Starlink India launch explained: SpaceX answers key questions on security clearance, pricing and availability",
@@ -1351,6 +1774,14 @@
 "desc": "Experts underline the importance of cost reduction in future missions"
 },
 {
+"source": "Indian Express",
+"beat": "economy",
+"title": "India’s new tax residency rules: Who gets relief, who faces further scrutiny",
+"url": "https://indianexpress.com/article/business/economy/new-tax-residency-rules-finance-ministry-tiger-global-sc-order-10991475/",
+"time": "2026-12-04T15:15+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "companies",
 "title": "IGM Appoints Ex-IIBX MD & CEO Ashok Gautam as its MD for Government & Corporate Relations",
@@ -1365,6 +1796,14 @@
 "url": "https://www.livemint.com/opinion/online-views/us-policymakers-obsession-with-the-goods-trade-makes-them-miss-where-true-value-lies-digital-and-services-exports-11796368764243.html",
 "time": "2026-12-04T15:00+05:30",
 "desc": "Many US digital exports come from the entertainment industry and traditional powerhouses such as finance, law, technology and accounting. Yet politicians obsess over steel mills and soybean farms, while downplaying US industries that are bi"
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "Knowledge Nugget | Assam CM shares biodiversity findings: A shrub long lost and two new fishes. What makes them special?",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/nugget-shrub-recorded-1821-new-subterranean-fish-species-assam-upsc-10991063/",
+"time": "2026-12-04T14:50+05:30",
+"desc": ""
 },
 {
 "source": "Economic Times",
@@ -1543,6 +1982,30 @@
 "desc": "India has set an ambitious target of achieving USD 1 trillion in exports this financial year. The country expects a growth rate of 16%, significantly higher than the global trade growth rate. India has signed nine Free Trade Agreements, pro"
 },
 {
+"source": "Indian Express",
+"beat": "editorials",
+"title": "With aqua splash, bringing back colour, hitting refresh",
+"url": "https://indianexpress.com/article/opinion/editorials/pantone-colour-of-the-year-2027-aqua-splash-10990635/",
+"time": "2026-12-04T06:12+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "editorials",
+"title": "India has entered the “high” human development bracket. There is a long road ahead",
+"url": "https://indianexpress.com/article/opinion/editorials/india-high-human-development-category-un-report-10990633/",
+"time": "2026-12-04T06:11+05:30",
+"desc": ""
+},
+{
+"source": "Indian Express",
+"beat": "editorials",
+"title": "Opposition, stop smears; Government, start listening",
+"url": "https://indianexpress.com/article/opinion/editorials/womens-quota-delimitation-bipartisan-debate-10990632/",
+"time": "2026-12-04T06:00+05:30",
+"desc": ""
+},
+{
 "source": "Mint",
 "beat": "opinion",
 "title": "COP31 could not deliver a pact, but India Inc. can lead on climate action in the national interest",
@@ -1615,12 +2078,28 @@
 "desc": "The Hindu learnt from officials that trading through the proposed exchange will not be mandatory initially, although the government may consider making it compulsory for sellers depending on market participation and trading volumes."
 },
 {
+"source": "Indian Express",
+"beat": "upsc",
+"title": "UPSC Essentials | Daily subject-wise quiz : Economy MCQs on aviation turbine fuel, loan-to-value ratio, and more (Week 191)",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-essentials-daily-subject-wise-quiz-economy-week-191-10990460/",
+"time": "2026-12-03T21:12+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "companies",
 "title": "Tata Sons creates IPO taskforce to list in the second half of 2027",
 "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-creates-ipo-taskforce-to-list-in-the-second-half-of-2027-noel-tata-saurabh-agrawal-ankur-verma/articleshow/136422358.cms",
 "time": "2026-12-03T19:42+05:30",
 "desc": "Tata Sons Pvt. has appointed a taskforce to work on their public listing planned between June and August. The Reserve Bank of India requires a listing road map by December 11 due to regulatory classifications. Ongoing legal disputes with Ta"
+},
+{
+"source": "Indian Express",
+"beat": "upsc",
+"title": "UPSC Key: Warren Buffett, Parliamentary Whip and Veerapandiya Kattabomman",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-warren-buffett-parliamentary-whip-and-veerapandiya-kattabomman-10990340/",
+"time": "2026-12-03T19:21+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -1637,486 +2116,6 @@
 "url": "https://www.thehindu.com/business/Economy/indias-russian-oil-imports-rose-again-in-october-coinciding-with-trump-pausing-100-tariff-plan/article71772555.ece",
 "time": "2026-12-03T16:41+05:30",
 "desc": "The oil import data also showed the fiscal impact of the war in West Asia, with India’s oil import bill rising 20% even though it actually imported less oil"
-},
-{
-"source": "Economic Times",
-"beat": "economy",
-"title": "Prolonged El Nino may keep milk, pulses, eggs and meat inflation elevated in India: Report",
-"url": "https://economictimes.indiatimes.com/news/economy/agriculture/prolonged-el-nino-may-keep-milk-pulses-eggs-and-meat-inflation-elevated-in-india-report/articleshow/136412462.cms",
-"time": "2026-12-03T15:28+05:30",
-"desc": "Prolonged El Nino conditions and weak agricultural output may lead to higher food inflation in India. Milk inflation is already accelerating due to rising production costs, despite seasonal production. Egg and poultry prices are under press"
-},
-{
-"source": "The Hindu",
-"beat": "economy",
-"title": "India, U.S. hold ‘positive, forward-looking’ discussions on trade pact",
-"url": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece",
-"time": "2026-12-03T13:22+05:30",
-"desc": "A delegation from the Office of the United States Trade Representative (USTR), headed by Brendan Lynch, was in India from November 30 to December 2, to take forward the discussions on the India-U.S. Bilateral Trade Agreement"
-},
-{
-"source": "Economic Times",
-"beat": "economy",
-"title": "India, US hold fresh talks on bilateral trade pact as negotiators seek interim deal",
-"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-hold-fresh-talks-on-bilateral-trade-pact-as-negotiators-seek-interim-deal/articleshow/136406132.cms",
-"time": "2026-12-03T12:32+05:30",
-"desc": "India and US officials engaged in discussions aimed at advancing negotiations for the Bilateral Trade Agreement. The discussions occurred during a three-day visit from November 30 to December 2. US chief negotiator Brendan Lynch led the Ame"
-},
-{
-"source": "The Hindu",
-"beat": "environment",
-"title": "Make the maker pay: why India needs a medicine take-back law",
-"url": "https://www.thehindu.com/sci-tech/health/make-the-maker-pay-why-india-needs-a-medicine-take-back-law/article71723285.ece",
-"time": "2026-12-03T12:25+05:30",
-"desc": "Unused medicines have nowhere to go, while pharmaceutical manufacturing pollution remains inadequately regulated. India needs a producer-funded take-back system backed by stringent controls on industrial discharges"
-},
-{
-"source": "Mint",
-"beat": "economy",
-"title": "India’s service sector growth accelerates to five-month high in November, PMI Survey shows",
-"url": "https://www.livemint.com/economy/indias-service-sector-growth-accelerates-to-five-month-high-in-november-pmi-survey-shows-11796276623591.html",
-"time": "2026-12-03T12:03+05:30",
-"desc": "Stronger new orders and a recovery in export demand lifted services activity, while hiring stalled after 10 months of job creation and input cost inflation remained subdued."
-},
-{
-"source": "The Hindu",
-"beat": "editorials",
-"title": "Time and change: on the delimitation Bill",
-"url": "https://www.thehindu.com/opinion/editorial/time-and-change-on-the-delimitation-bill/article71769520.ece",
-"time": "2026-12-03T10:14+05:30",
-"desc": "The delimitation Bill has its merits, but danger of gerrymandering is real"
-},
-{
-"source": "Economic Times",
-"beat": "companies",
-"title": "Piracy Proves? Warren Buffett invested little in India, but inspired many",
-"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/piracy-proves-warren-buffett-invested-little-in-india-but-inspired-many/articleshow/136399647.cms",
-"time": "2026-12-03T09:40+05:30",
-"desc": "Warren Buffett invested little in India, but his philosophy influenced generations of Indian investors. His lessons on long-term investing, business quality, governance and philanthropy spread through shareholder letters, books and annual m"
-},
-{
-"source": "The Hindu",
-"beat": "environment",
-"title": "Warmer winter in the offing on the back of El Nino: IMD",
-"url": "https://www.thehindu.com/sci-tech/energy-and-environment/warmer-winter-in-the-offing-on-the-back-of-el-nino-imd/article71761515.ece",
-"time": "2026-12-03T09:02+05:30",
-"desc": "With the strongest El Nino since 1997 under way, climatologists and meteorologists have forecast changes to the atmospheric circulation that can influence temperature and rainfall patterns across the world"
-},
-{
-"source": "Economic Times",
-"beat": "companies",
-"title": "US financial firms to hire 2,700 in India as global operations shift to cheaper hubs",
-"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/us-financial-firms-to-hire-2700-in-india-as-global-operations-shift-to-cheaper-hubs/articleshow/136397746.cms",
-"time": "2026-12-03T07:56+05:30",
-"desc": "LPL Financial Holdings plans to recruit 1,200 professionals in Hyderabad, focusing on skilled roles in technology and risk management. Edward Jones and U.S. Bancorp also intend to expand operations by hiring about 1,000 and 500 employees re"
-},
-{
-"source": "Mint",
-"beat": "economy",
-"title": "Farms, fans and factories: why this November saw a crazy scramble for power",
-"url": "https://www.livemint.com/economy/india-power-demand-november-delayed-winter-onset-electricity-discoms-11796210071850.html",
-"time": "2026-12-03T06:00+05:30",
-"desc": "India’s electricity demand hit a November record as unusually warm weather, dry conditions, increased irrigation and strong industrial activity drove consumption higher. Discoms are now securing additional power, as demand and shortage risk"
-},
-{
-"source": "Economic Times",
-"beat": "companies",
-"title": "All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury that will pick the winners of ET Awards for Corporate Excellence 2026",
-"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/all-rise-from-mukesh-ambani-to-uday-kotak-meet-the-jury-that-will-pick-the-winners-of-et-awards-for-corporate-excellence-2026/articleshow/136389466.cms",
-"time": "2026-12-03T05:30+05:30",
-"desc": "The Economic Times Awards for Corporate Excellence 2026 will be held next week to honor exceptional leaders and businesses. An elite jury will select the winners after rigorous research and evaluation. Mukesh Ambani will chair a panel of in"
-},
-{
-"source": "The Hindu",
-"beat": "environment",
-"title": "'Horrifying' heat: November record so far above normal, it hit levels not expected until 2030s",
-"url": "https://www.thehindu.com/sci-tech/energy-and-environment/horrifying-heat-november-record-so-far-above-normal-it-hit-levels-not-expected-until-2030s/article71770817.ece",
-"time": "2026-12-03T02:01+05:30",
-"desc": "That monthly mark not only zipped past the Paris Agreement's primary goal of limiting long term warming to 1.5 degrees Celsius (2.8 degrees Fahrenheit) — it also eclipsed the secondary limit of “well below 2 degrees”"
-},
-{
-"source": "The Hindu",
-"beat": "editorials",
-"title": "An uneven expansion: on GDP numbers",
-"url": "https://www.thehindu.com/opinion/editorial/an-uneven-expansion-on-gdp-numbers/article71769346.ece",
-"time": "2026-12-02T23:57+05:30",
-"desc": "The Reserve Bank of India will have to sustain growth while reining in prices"
-},
-{
-"source": "Economic Times",
-"beat": "editorials",
-"title": "Spain's political shift: Veer to extreme Left or Right, not the Centre",
-"url": "https://economictimes.indiatimes.com/opinion/et-editorial/spains-political-shift-veer-to-extreme-left-or-right-not-the-centre/articleshow/136386330.cms",
-"time": "2026-12-02T23:21+05:30",
-"desc": "Spain's election underscores a wider global shift away from centrist politics, with voters increasingly drawn to the extremes despite strong economic indicators. As expectations, migration concerns and generational anxieties reshape elector"
-},
-{
-"source": "Economic Times",
-"beat": "editorials",
-"title": "The man who would be king of slow burn: ‘Boring investing’ gospel of St Warren",
-"url": "https://economictimes.indiatimes.com/opinion/et-editorial/the-man-who-would-be-king-of-slow-burn-boring-investing-gospel-of-st-warren/articleshow/136386049.cms",
-"time": "2026-12-02T23:11+05:30",
-"desc": "Warren Buffett championed patient, disciplined investing, turning index funds and the power of compounding into a wealth-building philosophy for ordinary investors. His legacy extends beyond Berkshire Hathaway, democratising financial wisdo"
-},
-{
-"source": "The Hindu",
-"beat": "economy",
-"title": "₹500-crore critical mineral parks: Andhra Pradesh land acquisition nears completion, Odisha next",
-"url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece",
-"time": "2026-12-02T22:55+05:30",
-"desc": "The National Critical Mineral Mission proposes to establish four critical mineral processing parks, each in Andhra Pradesh, Gujarat, Odisha and Maharashtra."
-},
-{
-"source": "The Hindu",
-"beat": "economy",
-"title": "India’s coal production rises 4.2% to 96.6 MT in November; offtake jumps 9.3%",
-"url": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
-"time": "2026-12-02T22:16+05:30",
-"desc": "Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%."
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "Gaden Phodrang — India’s enduring Tibet connect",
-"url": "https://www.thehindu.com/opinion/lead/gaden-phodrang-indias-enduring-tibet-connect/article71765996.ece",
-"time": "2026-12-02T15:38+05:30",
-"desc": "The Gaden Phodrang’s Delhi address highlights the depth of India’s historical connection with Tibet"
-},
-{
-"source": "Mint",
-"beat": "economy",
-"title": "RBI’s dilemma: 25-bps or 50-bps rate hike?",
-"url": "https://www.livemint.com/economy/rbi-mpc-repo-rate-hike-interest-rate-hike-inflation-india-gdp-growth-11796196893134.html",
-"time": "2026-12-02T15:35+05:30",
-"desc": "India’s economy has surprised on the upside, while inflation remains above the RBI’s comfort zone. That combination could prompt the Monetary Policy Committee to deliver a larger rate hike. The question is whether it would be 25 bps or 50 b"
-},
-{
-"source": "Economic Times",
-"beat": "companies",
-"title": "74% of Indian tax leaders to prioritise data, GenAI over 2 yrs; flags readiness gaps: EY study",
-"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/74-of-indian-tax-leaders-to-prioritise-data-genai-over-2-yrs-flags-readiness-gaps-ey-study/articleshow/136367045.cms",
-"time": "2026-12-02T14:42+05:30",
-"desc": "As many as 74% of Indian tax leaders see data, generative AI and technology as top priorities over the next two years, but adoption faces hurdles, according to an EY survey. The EY study found that 60% cite inadequate AI-ready data, 56% wor"
-},
-{
-"source": "Mint",
-"beat": "economy",
-"title": "Rising inflation tests RBI MPC ahead of December policy",
-"url": "https://www.livemint.com/economy/india-inflation-rbi-mpc-rate-hike-food-fuel-prices-11796187139360.html",
-"time": "2026-12-02T12:04+05:30",
-"desc": "With food accounting for a rising share of inflation, household inflation expectations inching up and price pressures broadening across the CPI basket, the RBI MPC faces mounting challenges at its December policy meeting."
-},
-{
-"source": "Mint",
-"beat": "economy",
-"title": "CBDT mandates five-year residency disclosure for non-residents seeking tax exemption",
-"url": "https://www.livemint.com/economy/non-residents-india-income-tax-exemption-new-cbdt-rules-form-173b-11796177618885.html",
-"time": "2026-12-02T10:44+05:30",
-"desc": "The tax exemption is for income arising outside India and is available to individuals who have provided services in the country under schemes notified by the central government."
-},
-{
-"source": "Economic Times",
-"beat": "editorials",
-"title": "The new luxury is a ₹250 cutting chai",
-"url": "https://economictimes.indiatimes.com/opinion/et-editorial/the-new-luxury-is-a-250-cutting-chai/articleshow/136343107.cms",
-"time": "2026-12-01T23:20+05:30",
-"desc": "Premiumising everyday food items like cutting chai and vada pav allows restaurateurs to attract affluent consumers. These customers seek authenticity and comfort while desiring exclusivity in their dining choices. Upmarket versions of tradi"
-},
-{
-"source": "Economic Times",
-"beat": "editorials",
-"title": "Redrawing India’s map demands more than political consensus",
-"url": "https://economictimes.indiatimes.com/opinion/et-editorial/redrawing-indias-map-demands-more-than-political-consensus/articleshow/136343112.cms",
-"time": "2026-12-01T23:16+05:30",
-"desc": "The recent passage of the Delimitation Bill marks a significant political achievement for the BJP-led government. The process of redrawing electoral boundaries requires careful consideration and transparency in implementation. Ensuring inde"
-},
-{
-"source": "The Hindu",
-"beat": "editorials",
-"title": "Intended consequences: on States, welfare and the SIR",
-"url": "https://www.thehindu.com/opinion/editorial/intended-consequences-on-states-welfare-and-the-sir/article71766328.ece",
-"time": "2026-12-01T23:09+05:30",
-"desc": "The Supreme Court must bar States from linking welfare and governance to the SIR"
-},
-{
-"source": "The Hindu",
-"beat": "editorials",
-"title": "Behind the wheel: on Satna accident, road safety",
-"url": "https://www.thehindu.com/opinion/editorial/behind-the-wheel-on-satna-accident-road-safety/article71765771.ece",
-"time": "2026-12-01T23:09+05:30",
-"desc": "Driver competence is an often-neglected aspect of road safety"
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "The fight against HIV needs renewed vigilance",
-"url": "https://www.thehindu.com/opinion/lead/the-fight-against-hiv-needs-renewed-vigilance/article71762215.ece",
-"time": "2026-12-01T08:35+05:30",
-"desc": "Tamil Nadu’s pioneering model helped India contain HIV, but continued vigilance is essential to preserve gains"
-},
-{
-"source": "The Hindu",
-"beat": "editorials",
-"title": "Justice on the line: on cyberstalking, technology-driven crimes of revenge",
-"url": "https://www.thehindu.com/opinion/editorial/justice-on-the-line-on-cyberstalking-technology-driven-crimes-of-revenge/article71761666.ece",
-"time": "2026-12-01T00:48+05:30",
-"desc": "Technology-driven crimes against women are now frequent"
-},
-{
-"source": "Economic Times",
-"beat": "editorials",
-"title": "Read latest Trump tariffs correctly",
-"url": "https://economictimes.indiatimes.com/opinion/et-editorial/read-latest-trump-tariffs-correctly/articleshow/136305855.cms",
-"time": "2026-11-30T23:50+05:30",
-"desc": "The US Trade Representative has introduced a proposed 25% tariff on Indian goods, hinting it could decrease to 17% if a trade agreement is reached. In response, India's Commerce Ministry reaffirmed its dedication to finalizing the trade dea"
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "‘Uneasy’ middle path between democracy, federalism",
-"url": "https://www.thehindu.com/opinion/lead/uneasy-middle-path-between-democracy-federalism/article71758124.ece",
-"time": "2026-11-30T09:39+05:30",
-"desc": "The delimitation proposal raises concerns over regional equity, political manipulation and meaningful parliamentary scrutiny"
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "The Siang dam — strategic ambition, ecological fallout",
-"url": "https://www.thehindu.com/opinion/lead/the-siang-dam-strategic-ambition-ecological-fallout/article71747632.ece",
-"time": "2026-11-29T16:40+05:30",
-"desc": "The Siang hydroproject in Arunachal Pradesh highlights the costs of China-India geopolitical rivalry for communities and ecosystems"
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "India’s place in the emerging global energy order",
-"url": "https://www.thehindu.com/opinion/lead/indias-place-in-the-emerging-global-energy-order/article71751717.ece",
-"time": "2026-11-28T12:41+05:30",
-"desc": "The country must balance rising energy demand with security and sustainability"
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "Take constitutional patriotism to the people",
-"url": "https://www.thehindu.com/opinion/lead/take-constitutional-patriotism-to-the-people/article71743188.ece",
-"time": "2026-11-26T08:13+05:30",
-"desc": "Waving pocket editions of the Constitutions is an empty ritual if the Opposition and civil society fail to champion constitutional patriotism"
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "Who pays for climate change is a federal question",
-"url": "https://www.thehindu.com/opinion/lead/who-pays-for-climate-change-is-a-federal-question/article71739568.ece",
-"time": "2026-11-25T00:00+05:30",
-"desc": "States bear climate costs but lack the powers and resources to respond"
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "The Bilkis Bano order — justice deferred again",
-"url": "https://www.thehindu.com/opinion/lead/the-bilkis-bano-order-justice-deferred-again/article71735769.ece",
-"time": "2026-11-24T14:01+05:30",
-"desc": "The right to liberty cannot undermine a survivor’s dignity, voice and difficult quest for justice"
-},
-{
-"source": "The Hindu",
-"beat": "opinion",
-"title": "The right to a fair trial at the crossroads",
-"url": "https://www.thehindu.com/opinion/lead/the-right-to-a-fair-trial-at-the-crossroads/article71175093.ece",
-"time": "2026-11-24T13:05+05:30",
-"desc": "As proceedings in the 2020 Delhi riots cases show, endless imprisonment without trial raises urgent questions about liberty and justice"
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "Mark Carney likely to join PM Modi at Toronto rally during Canada visit: Report",
-"url": "https://timesofindia.indiatimes.com/india/mark-carney-likely-to-join-pm-modi-at-toronto-rally-during-canada-visit-report/articleshow/136511397.cms",
-"time": null,
-"desc": "Canadian Prime Minister Mark Carney is likely to attend a rally with Prime Minister Narendra Modi in Toronto next week. This event is expected to draw tens of thousands of attendees as Modi visits Canada for the first time in over a decade."
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "TMC moves to bar Kirti Azad; MP sues Mohua Moitra",
-"url": "https://timesofindia.indiatimes.com/india/tmc-moves-to-bar-kirti-azad-mp-sues-mohua-moitra/articleshow/136511194.cms",
-"time": null,
-"desc": "Trinamool Congress has started disqualification proceedings against MP Kirti Azad for his vote against party directions. Azad has filed defamation cases against Mahua Moitra following her remarks about his actions. The party, led by Mamata "
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "Booking meals soon to be a must on 39 of 81 Vande Bharat routes",
-"url": "https://timesofindia.indiatimes.com/india/booking-meals-soon-to-be-a-must-on-39-of-81-vande-bharat-routes/articleshow/136511178.cms",
-"time": null,
-"desc": "Indian Railways has announced that compulsory catering will soon be introduced on select Vande Bharat Chair Car trains. This change will affect 39 out of 81 pairs currently operating across various states. The new system will automatically "
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "NCP(SP), RJD won’t be part of INDIA bloc strategy meets on winter session",
-"url": "https://timesofindia.indiatimes.com/india/ncpsp-rjd-wont-be-part-of-india-bloc-strategy-meets-on-winter-session/articleshow/136509438.cms",
-"time": null,
-"desc": "NCP(SP) and RJD will exclude themselves from INDIA bloc strategy meetings after their support for the delimitation bill. TMC MP Derek O’Brien stated the unity of the opposition has been compromised by this decision. Congress is reconsiderin"
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "Jammu and Kashmir CM Omar Abdullah kicks up ‘idiot’ storm before reaching snowy Gulmarg",
-"url": "https://timesofindia.indiatimes.com/india/jammu-and-kashmir-cm-omar-abdullah-kicks-up-idiot-storm-before-reaching-snowy-gulmarg/articleshow/136508539.cms",
-"time": null,
-"desc": "J&K Chief Minister Omar Abdullah faced traffic congestion on his way to Gulmarg due to unprepared motorists. He emphasized that driving without appropriate snow equipment leads to roadblocks and delays. Abdullah's comments sparked backlash "
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "Congress sweeps Ladakh hill council polls, wins 50 seats",
-"url": "https://timesofindia.indiatimes.com/india/congress-sweeps-ladakh-hill-council-polls-wins-50-seats/articleshow/136508479.cms",
-"time": null,
-"desc": "Congress achieved a significant victory in the Ladakh Autonomous Hill Development Council elections by winning 50 seats. The elections saw a 71.85% voter turnout despite winter conditions, reflecting public engagement. BJP secured 20 seats,"
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "AIIMS launches database with 650 brain & 1,200 blood samples to probe roots of suicidal thoughts",
-"url": "https://timesofindia.indiatimes.com/india/aiims-launches-database-with-650-brain-1200-blood-samples-to-probe-roots-of-suicidal-thoughts/articleshow/136508404.cms",
-"time": null,
-"desc": "India reported 1.7 lakh suicides in 2024, prompting researchers at AIIMS to investigate contributing biological factors. The Indian Database for Understanding Suicide will analyze genetic and psychological aspects related to suicide vulnera"
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "DMK: FCRA bill panel pushing through proceedings hurriedly",
-"url": "https://timesofindia.indiatimes.com/india/dmk-fcra-bill-panel-pushing-through-proceedings-hurriedly/articleshow/136508207.cms",
-"time": null,
-"desc": "The joint parliamentary committee chaired by Sanjay Jaiswal is set to hold final consultations on Dec 9. Opposition parties, particularly the INDIA bloc, are strongly opposing the amendments to the Foreign Contribution (Regulation) Act. Con"
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "'Voice will not be silenced': Rahul accuses Modi government of sidelining Dalits, Adivasis; Rijiju hits back",
-"url": "https://timesofindia.indiatimes.com/india/voice-will-not-be-silenced-rahul-accuses-modi-government-of-sidelining-dalits-adivasis-rijiju-hits-back/articleshow/136504402.cms",
-"time": null,
-"desc": ""
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "G'Day Namaste: Australia doubles down on cricket, education & trade ties with India",
-"url": "https://timesofindia.indiatimes.com/india/gday-namaste-australia-doubles-down-on-cricket-education-trade-ties-with-india/articleshow/136504136.cms",
-"time": null,
-"desc": "The Big Bash League opener will make its debut in India on December 12, fortifying the cricketing relationship between Australia and India. This match is an integral part of the G'Day Namaste festival spread across six cities. The festival "
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "'Baseless allegations': India rejects Pakistan's claims over Balochistan mine attack",
-"url": "https://timesofindia.indiatimes.com/india/baseless-allegations-india-rejects-pakistans-claims-over-balochistan-mine-attack/articleshow/136503995.cms",
-"time": null,
-"desc": ""
-},
-{
-"source": "Times of India",
-"beat": "national",
-"title": "'We are coming for you': Youth Congress accuses 'BJP ka beta' Meta of removing Rahul Gandhi's post",
-"url": "https://timesofindia.indiatimes.com/india/we-are-coming-for-you-youth-congress-accuses-bjp-ka-beta-meta-of-removing-rahul-gandhis-post/articleshow/136503745.cms",
-"time": null,
-"desc": ""
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Major Announcement: Kai Cenat teases project reveal; could benefit streaming community",
-"url": "https://timesofindia.indiatimes.com/world/us-streamers/kai-cenat-teases-unheard-of-streaming-announcement-says-it-could-be-one-of-the-biggest-moments-of-his-career/articleshow/136508381.cms",
-"time": null,
-"desc": "Kai Cenat has teased a major project that he says will benefit the streaming community. During a livestream, he called it his favourite achievement and said he might cry when he reveals it. He also claimed nobody has guessed the announcemen"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "US says F-16 went down after 'incorrect targeting' by another American aircraft",
-"url": "https://timesofindia.indiatimes.com/world/us/incorrect-targeting-us-says-f-16-jet-went-down-near-hormuz-after-being-hit-by-another-american-aircraft/articleshow/136509233.cms",
-"time": null,
-"desc": "An F-16 fighter jet crashed near the Strait of Hormuz after being mistakenly targeted by another US aircraft. The pilot successfully ejected and was later rescued, remaining in good condition. US Central Command acknowledged the incident in"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Watch: US disables Iran-linked tanker, kills two in separate Caribbean operation",
-"url": "https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms",
-"time": null,
-"desc": "On December 6, the US military disabled the M/T Fogas for defying the naval blockade against Iran. The Pentagon reported that the tanker, after leaving an Iranian port, ignored multiple warnings while evading US forces. Since the blockade b"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Turkish restaurant owner faces deportation hearing 18 years after arriving in US on religious visa",
-"url": "https://timesofindia.indiatimes.com/world/us/in-2008-a-turkish-couple-moved-to-the-united-states-on-a-religious-visa-and-went-on-to-run-a-new-jersey-restaurant-18-years-later-the-family-is-preparing-for-the-fathers-deportation-hearing-as-their-green-card-application-remains-unresolved/articleshow/136508661.cms",
-"time": null,
-"desc": "Celal and Emine Emanet established the Jersey Kebab restaurant in New Jersey after moving from Turkey in 2008. Despite nearly 20 years in the US, their immigration status is still unresolved. Following their ICE arrests in February 2025, th"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "'I expected to miss the money more': Indian returns home after 7 years in Bay Area, says life in US came with constant visa anxiety",
-"url": "https://timesofindia.indiatimes.com/world/us/i-expected-to-miss-the-money-more-indian-returns-home-after-7-years-in-bay-area-says-life-in-us-came-with-constant-visa-anxiety/articleshow/136508976.cms",
-"time": null,
-"desc": ""
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Gadi Eisenkot announces government formation, sets stage for Netanyahu's exit",
-"url": "https://timesofindia.indiatimes.com/world/middle-east/honoured-to-inform-you-eisenkot-informs-israeli-president-herzog-he-has-formed-government-sets-stage-for-netanyahus-exit/articleshow/136508849.cms",
-"time": null,
-"desc": "Gadi Eisenkot has informed President Isaac Herzog about forming a government ahead of the deadline. The proposed government will consist of 47 lawmakers with support from Arab-led parties. Eisenkot aims to establish a minority government, f"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Canada plans digital passport checks at US border crossings from 2028: What travellers need to know",
-"url": "https://timesofindia.indiatimes.com/world/us/canada-plans-digital-passport-checks-at-us-border-crossings-from-2028-what-travellers-need-to-know/articleshow/136508891.cms",
-"time": null,
-"desc": ""
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Tony Greig's widow won order forcing neighbour to prune hedges in 2022; now she must pay legal costs",
-"url": "https://timesofindia.indiatimes.com/world/australia/tony-greigs-widow-won-a-sydney-court-battle-in-2022-to-have-her-neighbours-hedges-pruned-four-years-later-a-judge-dismissed-her-challenge-to-the-neighbours-proposed-carport-and-ordered-her-to-pay-legal-costs/articleshow/136498283.cms",
-"time": null,
-"desc": "Vivian Greig has faced a setback in her legal battle against neighbor Dianne Wolff, as the court ruled that construction on a carport began before the necessary approval lapsed. This ruling dismissed Greig's claims, while also mandating tha"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Three Indian-origin students at UC Berkeley helped design ways to protect California from wildfires",
-"url": "https://timesofindia.indiatimes.com/science/nature/three-indian-origin-students-at-uc-berkeley-helped-design-ways-to-protect-a-california-neighbourhood-from-wildfires-winning-honours-in-a-competition-that-awarded-18000-to-four-student-teams/articleshow/136482335.cms",
-"time": null,
-"desc": "A trio of Indian-origin students at UC Berkeley has devised innovative designs aimed at fortifying a fire-prone community in California. Participating in the Wildfire Ready Design Challenge, they presented creative solutions for enhancing w"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Bird flies thousands of Miles Every Year to Reunite with his soulmate, Inspiring a Croatian Man to Appeal to a President Against Illegal Bird Hunting",
-"url": "https://timesofindia.indiatimes.com/science/wildlife/bird-flies-thousands-of-miles-every-year-to-reunite-with-the-love-of-his-life-inspiring-a-croatian-man-to-appeal-to-a-president-against-illegal-bird-hunting/articleshow/136453125.cms",
-"time": null,
-"desc": "Klepetan, a male stork, traveled thousands of kilometers annually to reunite with Malena, an injured female stork. This love story captured the hearts of many in Croatia, drawing attention to migratory bird safety. Stjepan Vokić, who cared "
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Woman buys £145,000 Norfolk cottage, then learns it could fall into the sea soon",
-"url": "https://timesofindia.indiatimes.com/world/us/woman-buys-145000-historic-norfolk-cottage-at-auction-only-to-be-told-it-could-fall-into-the-sea-within-months-as-council-recommends-demolition/articleshow/136450604.cms",
-"time": null,
-"desc": ""
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "He supported wife's career, but court denies his support plea and gives her their home",
-"url": "https://timesofindia.indiatimes.com/world/us/a-vermont-couple-married-in-2007-and-moved-twice-for-the-wifes-career-the-states-top-court-has-upheld-a-divorce-ruling-giving-her-the-family-home-and-denying-her-former-husbands-request-for-spousal-support/articleshow/136495574.cms",
-"time": null,
-"desc": "A Vermont man has lost his appeal against a divorce settlement that awarded his former wife their family home and denied his request for spousal support. The couple had married in 2007 and moved twice to accommodate her career as an air-tra"
 }
 ]
 }

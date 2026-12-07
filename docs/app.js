@@ -87,9 +87,7 @@ function storyCard(s, i, big) {
 }
 function paper(list) {
   if (!list.length) return emptyMsg();
-  const L = [], R = [];
-  list.forEach((s, i) => (i === 0 || i % 2 === 1 ? L : R).push(storyCard(s, i, i === 0)));
-  return list.length === 1 ? `<div class="paper single"><div class="col">${L.join('')}</div></div>` : `<div class="paper"><div class="col">${L.join('')}</div><div class="col">${R.join('')}</div></div>`;
+  return `<div class="paper${list.length === 1 ? ' single' : ''}">${list.map((s, i) => storyCard(s, i, i === 0)).join('')}</div>`;
 }
 const emptyMsg = () => `<div class="empty">Nothing here for ${st.exam === 'all' ? 'this period' : esc(EXN[st.exam])} yet. Try another exam filter, or check back after tomorrow morning's refresh.</div>`;
 function bars(list) {
@@ -127,7 +125,7 @@ function vWeek() {
   $('#v-week').innerHTML = `<div class="vh"><div><h2>The last seven days</h2><p>${list.length} stories from ${nice(ymd(addDays(new Date(), -6)))} to ${nice(TODAY)}. On smaller screens the days scroll sideways.</p></div></div>
     <div class="days">${days.join('')}</div>
     <div class="vh" style="margin-top:44px"><div><h2>What the week was about</h2></div></div>${bars(list)}
-    <div class="vh"><div><h2>Six to know cold</h2></div></div>${top.length ? `<div class="paper"><div class="col">${top.filter((_, i) => i % 2 === 0).map((s) => storyCard(s, base + top.indexOf(s), false)).join('')}</div><div class="col">${top.filter((_, i) => i % 2 === 1).map(s => storyCard(s, base + top.indexOf(s), false)).join('')}</div></div>` : emptyMsg()}`;
+    <div class="vh"><div><h2>Six to know cold</h2></div></div>${top.length ? `<div class="paper">${top.map((s, i) => storyCard(s, base + i, false)).join('')}</div>` : emptyMsg()}`;
 }
 let monthDay = null, monthGroup = 'all';
 function vMonth() {
@@ -232,7 +230,7 @@ function vUpsc() {
     </div>
     ${ex ? `<div class="exam-grid"><div class="exam" style="--cc:var(--upsc)"><h4>What gets asked</h4><ul>${ex.whatGetsAsked.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div class="exam" style="--cc:var(--upsc)"><h4>How to use this section</h4><ul>${ex.strategy.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>` : ''}
     <div class="vh"><div><h2>By paper</h2></div><div class="seg" id="gseg">${Object.entries(tabs).map(([k, v]) => `<button type="button" data-gs="${k}" class="${gsTab === k ? 'on' : ''}">${esc(v)}${k !== 'all' ? ` (${counts[k] || 0})` : ''}</button>`).join('')}</div></div>
-    ${shown.length ? `<div class="paper"><div class="col">${shown.filter((_, i) => i % 2 === 0).map((s, k) => upCard(s, k * 2)).join('')}</div><div class="col">${shown.filter((_, i) => i % 2 === 1).map((s, k) => upCard(s, k * 2 + 1)).join('')}</div></div>` : emptyMsg()}`;
+    ${shown.length ? `<div class="paper">${shown.map((s, k) => upCard(s, k)).join('')}</div>` : emptyMsg()}`;
 }
 const upCard = (s, i) => storyCard(s, i, false).replace('</h3>', `</h3>${s.upsc ? `<p style="color:var(--upsc);font-weight:600;font-size:14px">${esc(s.upsc)}</p>` : ''}`);
 function vExams() {
@@ -390,9 +388,44 @@ function renderWire() {
 
 /* ---------- reading sheet ---------- */
 let lastFocus = null;
+function detailHTML(s, inline) {
+  const q = s.quiz;
+  return `<div class="dt" data-sid="${esc(s.id)}">
+    ${inline ? `<div class="meta">${s.exams.map(e => `<span class="chip" style="--cc:var(--${esc(e)})">${esc(EXN[e])}</span>`).join('')}</div>` : ''}
+    ${inline && s.summary ? `<p class="sum">${esc(s.summary)}</p>` : ''}
+    ${s.pointers?.length ? `<div><h4>Pointers to remember</h4><ol class="ptlist">${s.pointers.map(p => `<li>${esc(p)}</li>`).join('')}</ol></div>` : ''}
+    ${tlBlock(s)}
+    ${s.examAngle ? `<div class="box"><h4>How it could be asked</h4><p>${esc(s.examAngle)}</p></div>` : ''}
+    ${s.interviewQ ? `<div class="box ask"><h4>Interview or GD question</h4><p>${esc(s.interviewQ)}</p></div>` : ''}
+    ${s.upsc ? `<div class="box up"><h4>UPSC link</h4><p>${esc(s.upsc)}</p></div>` : ''}
+    ${s.keyTerms?.length ? `<div><h4>Terms</h4><div class="terms">${s.keyTerms.map(t => `<div><b>${esc(t.term)}</b>: ${esc(t.meaning)}</div>`).join('')}</div></div>` : ''}
+    ${q ? `<div><h4>Check yourself</h4><p style="margin:0 0 10px;font-weight:600">${esc(q.q)}</p><div class="opts sq">${q.options.map((o, k) => `<button type="button" class="opt" data-so="${k}">${esc(o)}</button>`).join('')}</div><p class="mute sqx" style="margin:10px 0 0"></p></div>` : ''}
+    <div><h4>${s.sources.length > 1 ? `Reported by ${s.sources.length} sources` : 'Source'}</h4><div class="srcs">${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} &#8599;</a>`).join('') || '<span class="mute">No link saved</span>'}</div></div>
+    <div class="dt-act"><button class="btn ${isRev(s) ? 'ghost' : 'primary'} srev" type="button"${inline ? '' : ' id="sRev"'}>${isRev(s) ? 'Revised. Undo' : 'Mark as revised (+5 XP)'}</button>${inline ? '<button class="btn ghost dt-close" type="button">Close</button>' : ''}</div>
+  </div>`;
+}
+/* open a story inside its own card; the page stays where it is */
+function expandCard(card) {
+  const s = st.list[+card.dataset.i]; if (!s) return;
+  const was = card.classList.contains('open');
+  $$('#main .story.open').forEach(collapseCard);
+  if (was) return;
+  card.classList.add('open'); card.setAttribute('aria-expanded', 'true');
+  card.style.setProperty('--cc', colOf(s));
+  card.insertAdjacentHTML('beforeend', detailHTML(s, true));
+  const d = $('.dt', card);
+  if (!reduce && window.gsap) gsap.fromTo(d, { height: 0, opacity: 0 }, { height: 'auto', opacity: 1, duration: .5, ease: 'expo.out', clearProps: 'height' });
+  requestAnimationFrame(() => { const top = card.getBoundingClientRect().top; if (top < 80 || top > innerHeight * .35) card.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); });
+  if (s.geo) globe?.focus(s.geo[0], s.geo[1], s);
+}
+function collapseCard(card) {
+  card.classList.remove('open'); card.removeAttribute('aria-expanded');
+  const d = $('.dt', card); if (d) d.outerHTML = '';
+}
+const pop = { list: [], idx: 0 };
 function openSheet(list, i) {
   if (!list[i]) return;
-  st.list = list; st.idx = i; lastFocus = document.activeElement;
+  pop.list = list; pop.idx = i; lastFocus = document.activeElement;
   const s = list[i];
   const q = s.quiz;
   $('#sheet').style.setProperty('--cc', colOf(s));
@@ -400,15 +433,7 @@ function openSheet(list, i) {
   $('#sheetBody').innerHTML = `<div class="meta">${s.importance === 3 ? '<span class="chip must">Must know</span>' : ''}${chip(s)}<span>${esc(nice(s.date))}</span>${s.exams.map(e => `<span class="chip" style="--cc:var(--${esc(e)})">${esc(EXN[e])}</span>`).join('')}</div>
     <h2 id="sheetH">${esc(s.headline)}</h2>
     <p class="sum">${esc(s.summary)}</p>
-    ${s.pointers?.length ? `<div><h4>Pointers to remember</h4><ol class="ptlist">${s.pointers.map(p => `<li>${esc(p)}</li>`).join('')}</ol></div>` : ''}
-    ${tlBlock(s)}
-    ${s.examAngle ? `<div class="box"><h4>How it could be asked</h4><p>${esc(s.examAngle)}</p></div>` : ''}
-    ${s.interviewQ ? `<div class="box ask"><h4>Interview or GD question</h4><p>${esc(s.interviewQ)}</p></div>` : ''}
-    ${s.upsc ? `<div class="box up"><h4>UPSC link</h4><p>${esc(s.upsc)}</p></div>` : ''}
-    ${s.keyTerms?.length ? `<div><h4>Terms</h4><div class="terms">${s.keyTerms.map(t => `<div><b>${esc(t.term)}</b>: ${esc(t.meaning)}</div>`).join('')}</div></div>` : ''}
-    ${q ? `<div><h4>Check yourself</h4><p style="margin:0 0 10px;font-weight:600">${esc(q.q)}</p><div class="opts" id="sq">${q.options.map((o, k) => `<button type="button" class="opt" data-so="${k}">${esc(o)}</button>`).join('')}</div><p id="sqx" class="mute" style="margin:10px 0 0"></p></div>` : ''}
-    <div><h4>${s.sources.length > 1 ? `Reported by ${s.sources.length} sources` : 'Source'}</h4><div class="srcs">${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} &#8599;</a>`).join('') || '<span class="mute">No link saved</span>'}</div></div>
-    <div><button class="btn ${isRev(s) ? 'ghost' : 'primary'}" type="button" id="sRev">${isRev(s) ? 'Revised. Undo' : 'Mark as revised (+5 XP)'}</button></div>`;
+    ${detailHTML(s, false)}`;
   const sh = $('#sheet'), sc = $('#scrim');
   if (sh.hidden) { sh.hidden = false; sc.hidden = false; requestAnimationFrame(() => { sh.classList.add('on'); sc.classList.add('on'); }); }
   $('#sheetBody').scrollTop = 0;
@@ -450,7 +475,7 @@ document.addEventListener('click', e => {
   const tick = t.closest('[data-tick]');
   if (tick) { e.stopPropagation(); const s = st.list[+tick.dataset.tick]; if (s) { toggleRev(s); tick.closest('.story').classList.toggle('done', isRev(s)); } return; }
   const card = t.closest('#main [data-i]');
-  if (card && !t.closest('a')) { openSheet(st.list, +card.dataset.i); return; }
+  if (card && !t.closest('a') && !t.closest('.dt')) { expandCard(card); return; }
   const dot = t.closest('.tl-dot');
   if (dot) { const s = ALL[+dot.dataset.g]; openSheet([s], 0); return; }
   if (t.closest('#leadOpen')) { openBrief(heroSet().list, 0); return; }
@@ -475,15 +500,22 @@ document.addEventListener('click', e => {
   if (t.closest('#fOpen')) { openSheet([qs.deck[qs.i]], 0); return; }
   if (t.closest('#sheetClose') || t === $('#scrim')) { closeSheet(); return; }
   const tl = t.closest('[data-tl]');
-  if (tl) { const items = tlItems(st.list[st.idx]); const k = items.findIndex(x => x.id === tl.dataset.tl); if (k >= 0) openSheet(items, k); return; }
-  if (t.closest('#sheetNext')) { openSheet(st.list, Math.min(st.list.length - 1, st.idx + 1)); return; }
-  if (t.closest('#sheetPrev')) { openSheet(st.list, Math.max(0, st.idx - 1)); return; }
-  if (t.closest('#sRev')) { const s = st.list[st.idx]; toggleRev(s); openSheet(st.list, st.idx); $$(`#main [data-i="${st.idx}"]`).forEach(c => c.classList.toggle('done', isRev(s))); return; }
-  const so = t.closest('#sq .opt');
+  if (tl) { const cur = BYID[tl.closest('[data-sid]')?.dataset.sid] || pop.list[pop.idx]; const items = tlItems(cur); const k = items.findIndex(x => x.id === tl.dataset.tl); if (k >= 0) openSheet(items, k); return; }
+  if (t.closest('#sheetNext')) { openSheet(pop.list, Math.min(pop.list.length - 1, pop.idx + 1)); return; }
+  if (t.closest('#sheetPrev')) { openSheet(pop.list, Math.max(0, pop.idx - 1)); return; }
+  const rv = t.closest('.srev');
+  if (rv) {
+    const s = BYID[rv.closest('[data-sid]').dataset.sid]; toggleRev(s);
+    rv.textContent = isRev(s) ? 'Revised. Undo' : 'Mark as revised (+5 XP)'; rv.classList.toggle('primary', !isRev(s)); rv.classList.toggle('ghost', isRev(s));
+    $$('#main .story[data-i]').forEach(c => { if (st.list[+c.dataset.i] === s) c.classList.toggle('done', isRev(s)); });
+    return;
+  }
+  if (t.closest('.dt-close')) { const c = t.closest('.story'); collapseCard(c); c.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' }); return; }
+  const so = t.closest('.sq .opt');
   if (so) {
-    const s = st.list[st.idx], k = +so.dataset.so, ok = k === s.quiz.answer;
-    $$('#sq .opt').forEach((b, j) => { b.disabled = true; if (j === s.quiz.answer) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); });
-    $('#sqx').textContent = (ok ? 'Right. ' : 'Not quite. ') + (s.quiz.explain || '');
+    const box = so.closest('[data-sid]'), s = BYID[box.dataset.sid], k = +so.dataset.so, ok = k === s.quiz.answer;
+    $$('.sq .opt', box).forEach((b, j) => { b.disabled = true; if (j === s.quiz.answer) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); });
+    $('.sqx', box).textContent = (ok ? 'Right. ' : 'Not quite. ') + (s.quiz.explain || '');
     if (ok) { addXP(10, '+10 XP'); burst(so); }
   }
 });
@@ -500,8 +532,8 @@ document.addEventListener('keydown', e => {
   const open = !$('#sheet').hidden;
   if (e.key === 'Escape' && open) { closeSheet(); return; }
   if (open) {
-    if (e.key === 'ArrowRight') openSheet(st.list, Math.min(st.list.length - 1, st.idx + 1));
-    if (e.key === 'ArrowLeft') openSheet(st.list, Math.max(0, st.idx - 1));
+    if (e.key === 'ArrowRight') openSheet(pop.list, Math.min(pop.list.length - 1, pop.idx + 1));
+    if (e.key === 'ArrowLeft') openSheet(pop.list, Math.max(0, pop.idx - 1));
     if (e.key === 'Tab') { const f = $$('#sheet button, #sheet a'); if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f.at(-1).focus(); } else if (!e.shiftKey && document.activeElement === f.at(-1)) { e.preventDefault(); f[0].focus(); } }
     if (e.key.toLowerCase() === 'r' && !e.metaKey && !e.ctrlKey) $('#sRev')?.click();
     return;
@@ -515,7 +547,7 @@ document.addEventListener('keydown', e => {
     cards[st.sel].focus({ preventScroll: true });
     cards[st.sel].scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
   }
-  if (e.key === 'Enter' && document.activeElement?.dataset?.i !== undefined) openSheet(st.list, +document.activeElement.dataset.i);
+  if (e.key === 'Enter' && document.activeElement?.matches?.('.story[data-i]')) expandCard(document.activeElement);
   if (e.key.toLowerCase() === 'r' && document.activeElement?.dataset?.i !== undefined) { const c = document.activeElement, s = st.list[+c.dataset.i]; toggleRev(s); c.classList.toggle('done', isRev(s)); }
 });
 addEventListener('hashchange', () => show(location.hash.slice(1), true));
