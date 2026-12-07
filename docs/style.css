@@ -443,3 +443,4 @@ body.lock{overflow:hidden}
 
 /* iPhone/iPad Safari only sends taps to page-level listeners from elements marked clickable */
 #main [data-i],[data-tick],.tl-dot,#leadH,.cell[data-day],[data-sr],[data-thread],[data-openq],#qcard .opt,#search,.brief-hit{cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media (max-width:600px){.bar{background:var(--bg)}}
