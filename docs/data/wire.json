@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T06:01+05:30",
+"fetched": "2026-12-07T06:02+05:30",
 "feeds_ok": [
 "The Hindu national",
 "The Hindu world",
@@ -40,11 +40,11 @@
 "items": [
 {
 "source": "Mint",
-"beat": "markets",
-"title": "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
-"url": "https://www.livemint.com/market/fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-eases-earnings-improve-madhu-nair-11796533915044.html",
+"beat": "opinion",
+"title": "Delimitation push marks a political comeback for the BJP",
+"url": "https://www.livemint.com/opinion/columns/delimitation-push-marks-a-political-comeback-for-the-bjp-11796556499018.html",
 "time": "2026-12-07T06:00+05:30",
-"desc": "Some non-banking financial companies (NBFCs) have flagged signs of stress and are building additional provisions in their rural loan books."
+"desc": "An Opposition crumbling like a house of cards and an expanding roster of NDA allies creates an ideal political landscape for the prime minister and his strategists."
 },
 {
 "source": "Mint",
@@ -501,6 +501,14 @@
 "url": "https://www.thehindu.com/news/international/sri-lankan-freed-from-saudi-death-sentence-returns-home/article71784627.ece",
 "time": "2026-12-06T21:52+05:30",
 "desc": "The case had sparked concern in Sri Lanka, a major source of migrant labour for Saudi Arabia where hundreds of thousands of Sri Lankans work mainly in domestic and low-skilled jobs"
+},
+{
+"source": "Mint",
+"beat": "markets",
+"title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
+"url": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html",
+"time": "2026-12-06T21:50+05:30",
+"desc": "The revised framework changes how the closing price of eligible securities is determined and establishes a separate methodology for calculating final settlement prices for expiring derivatives contracts."
 },
 {
 "source": "Mint",
@@ -1605,14 +1613,6 @@
 "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-creates-ipo-taskforce-to-list-in-the-second-half-of-2027-noel-tata-saurabh-agrawal-ankur-verma/articleshow/136422358.cms",
 "time": "2026-12-03T19:42+05:30",
 "desc": "Tata Sons Pvt. has appointed a taskforce to work on their public listing planned between June and August. The Reserve Bank of India requires a listing road map by December 11 due to regulatory classifications. Ongoing legal disputes with Ta"
-},
-{
-"source": "Mint",
-"beat": "opinion",
-"title": "How women entrepreneurs are debunking the parable of the ‘self-made’ man",
-"url": "https://www.livemint.com/opinion/how-women-entrepreneurs-are-debunking-the-parable-of-the-self-made-man-11796291489168.html",
-"time": "2026-12-03T17:23+05:30",
-"desc": "Women’s unpaid domestic and emotional labour often underpins male success while remaining invisible and undervalued. Women entrepreneurs build businesses despite carrying disproportionate household responsibilities, limited assets, and litt"
 },
 {
 "source": "The Hindu",
