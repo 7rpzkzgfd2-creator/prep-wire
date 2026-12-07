@@ -33,29 +33,52 @@ def fetch(url):
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
 
-items, ok, failed = [], [], []
-for src, beat, url in FEEDS:
-    try:
-        root = ET.fromstring(fetch(url))
-        n = 0
-        for it in root.iter("item"):
-            title = clean(it.findtext("title"))
-            link = (it.findtext("link") or "").strip()
-            pub = it.findtext("pubDate")
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+FETCHED = dt.datetime.now(IST).isoformat(timespec="minutes")
+GN_TAIL = re.compile(r"\s+-\s+[^-]{2,60}$")  # Google News adds " - Paper name" to titles
+
+def read_feed(feed):
+    src, beat, url = feed
+    out = []
+    root = ET.fromstring(fetch(url))
+    gnews = "news.google.com" in url
+    for it in root.iter("item"):
+        title = clean(it.findtext("title"))
+        if gnews:
+            title = GN_TAIL.sub("", title)
+        link = (it.findtext("link") or "").strip()
+        pub = (it.findtext("pubDate") or "").strip()
+        try:
             try:
-                when = parsedate_to_datetime(pub).astimezone(dt.timezone(dt.timedelta(hours=5, minutes=30)))
-                when_s = when.isoformat(timespec="minutes")
+                when = parsedate_to_datetime(pub)
             except Exception:
-                when_s = None
-            desc = clean(it.findtext("description"))[:240]
-            if title and link.startswith("http"):
-                items.append({"source": src, "beat": beat, "title": title, "url": link, "time": when_s, "desc": desc})
-                n += 1
-            if n >= 12:
-                break
-        ok.append(src + " " + beat)
+                when = dt.datetime.fromisoformat(pub)  # Times of India uses ISO 8601
+            if when.tzinfo is None:  # RBI and some Indian feeds give IST without a zone
+                when = when.replace(tzinfo=IST)
+            when_s = when.astimezone(IST).isoformat(timespec="minutes")
+        except Exception:
+            when_s = FETCHED  # PIB gives no dates; its feed only carries the latest releases
+        desc = "" if gnews else clean(it.findtext("description"))[:240]
+        if title and link.startswith("http"):
+            out.append({"source": src, "beat": beat, "title": title, "url": link, "time": when_s, "desc": desc})
+        if len(out) >= 12:
+            break
+    return out
+
+items, ok, failed = [], [], []
+from concurrent.futures import ThreadPoolExecutor
+def _safe(feed):
+    try:
+        return feed, read_feed(feed), None
     except Exception as e:
-        failed.append(f"{src} {beat}: {type(e).__name__}")
+        return feed, [], e
+with ThreadPoolExecutor(12) as ex:
+    for (src, beat, url), got, err in ex.map(_safe, FEEDS):
+        if err is None:
+            items += got
+            ok.append(src + " " + beat)
+        else:
+            failed.append(f"{src} {beat}: {type(err).__name__}")
 
 seen, uniq = set(), []
 for it in sorted(items, key=lambda x: x["time"] or "", reverse=True):
@@ -65,5 +88,5 @@ for it in sorted(items, key=lambda x: x["time"] or "", reverse=True):
 
 out = Path(__file__).resolve().parent.parent / "docs" / "data" / "wire.json"
 now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).isoformat(timespec="minutes")
-json.dump({"fetched": now, "feeds_ok": ok, "feeds_failed": failed, "items": uniq[:260]}, open(out, "w"), ensure_ascii=False, indent=0)
-print(f"{len(uniq[:260])} headlines, ok={len(ok)}, failed={failed}")
+json.dump({"fetched": now, "feeds_ok": ok, "feeds_failed": failed, "items": uniq[:450]}, open(out, "w"), ensure_ascii=False, indent=0)
+print(f"{len(uniq[:450])} headlines, ok={len(ok)}, failed={failed}")

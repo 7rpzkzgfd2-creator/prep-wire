@@ -74,7 +74,12 @@ opinion pieces with no news in them. Skip anything already covered (list below) 
 happened; then pick it as the new development.
 Group wire items from different papers that report the same event into one story (often 2-5 items).
 Only use items published in the last ~30 hours as the main item; older items may join a group as
-extra sources. Put the most informative item first in each group."""
+extra sources. Put the most informative item first in each group.
+Weigh sources by reliability. For facts and numbers, trust official releases (PIB, RBI) first, then
+Reuters, The Hindu, Indian Express, Business Standard, Mint, Economic Times and BBC. Treat a story carried
+only by a single less established outlet with care, and prefer groups where two or more of these agree.
+Include Reuters, BBC, Al Jazeera or The Guardian items in groups about world events so each story has
+an international source alongside the Indian papers."""
 
 WRITE_RULES = f"""Write one story per group, using only facts the articles (or, where an article failed to load,
 the wire headline and blurb) support. Where papers differ on a number or detail, add one pointer that
@@ -480,7 +485,7 @@ def main():
     wire = json.load(open(ROOT / "docs" / "data" / "wire.json"))
     items = [it for it in wire.get("items", []) if it.get("beat") not in SKIP_BEATS]
     window = NOW - dt.timedelta(hours=36)
-    pool = [it for it in items if (parse_time(it.get("time", "")) or NOW) >= window][:260]
+    pool = [it for it in items if (parse_time(it.get("time", "")) or NOW) >= window][:420 if BIG else 260]
     if len(pool) < 15:
         raise SystemExit(f"Only {len(pool)} recent wire items; the RSS fetch probably failed")
     if os.environ.get("GEMINI_API_KEY"):
@@ -662,7 +667,7 @@ def main():
                 print(f"  story {n}: skipped")
                 continue
             story["sources"] = [{"name": pool[i]["source"], "url": pool[i]["url"]}
-                                for i in g if texts[i][1] or len(g) == 1][:5] or \
+                                for i in g if texts[i][1] or len(g) == 1 or "news.google.com" in pool[i]["url"]][:6] or \
                                [{"name": pool[g[0]]["source"], "url": pool[g[0]]["url"]}]
             if story.pop("yearDefining", False):
                 year_new.append(story["headline"])

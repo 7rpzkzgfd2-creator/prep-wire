@@ -1,321 +1,431 @@
 {
-  "feeds": [
-    {
-      "source": "The Hindu",
-      "beat": "national",
-      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
-      "items": 60
-    },
-    {
-      "source": "The Hindu",
-      "beat": "world",
-      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
-      "items": 60
-    },
-    {
-      "source": "The Hindu",
-      "beat": "economy",
-      "url": "https://www.thehindu.com/business/Economy/feeder/default.rss",
-      "items": 60
-    },
-    {
-      "source": "The Hindu",
-      "beat": "editorials",
-      "url": "https://www.thehindu.com/opinion/editorial/feeder/default.rss",
-      "items": 60
-    },
-    {
-      "source": "The Hindu",
-      "beat": "opinion",
-      "url": "https://www.thehindu.com/opinion/lead/feeder/default.rss",
-      "items": 60
-    },
-    {
-      "source": "The Hindu",
-      "beat": "science",
-      "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
-      "items": 60
-    },
-    {
-      "source": "The Hindu",
-      "beat": "environment",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss",
-      "items": 60
-    },
-    {
-      "source": "The Hindu",
-      "beat": "sports",
-      "url": "https://www.thehindu.com/sport/feeder/default.rss",
-      "items": 60
-    },
-    {
-      "source": "Indian Express",
-      "beat": "national",
-      "url": "https://indianexpress.com/section/india/feed/",
-      "items": 200
-    },
-    {
-      "source": "Indian Express",
-      "beat": "world",
-      "url": "https://indianexpress.com/section/world/feed/",
-      "items": 200
-    },
-    {
-      "source": "Indian Express",
-      "beat": "economy",
-      "url": "https://indianexpress.com/section/business/economy/feed/",
-      "items": 200
-    },
-    {
-      "source": "Indian Express",
-      "beat": "editorials",
-      "url": "https://indianexpress.com/section/opinion/editorials/feed/",
-      "items": 200
-    },
-    {
-      "source": "Indian Express",
-      "beat": "environment",
-      "url": "https://indianexpress.com/section/explained/explained-climate/feed/",
-      "items": 200
-    },
-    {
-      "source": "Indian Express",
-      "beat": "explainers",
-      "url": "https://indianexpress.com/section/explained/feed/",
-      "items": 200
-    },
-    {
-      "source": "Indian Express",
-      "beat": "upsc",
-      "url": "https://indianexpress.com/section/upsc-current-affairs/feed/",
-      "items": 200
-    },
-    {
-      "source": "Times of India",
-      "beat": "national",
-      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
-      "items": 20
-    },
-    {
-      "source": "Times of India",
-      "beat": "world",
-      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "items": 20
-    },
-    {
-      "source": "Times of India",
-      "beat": "business",
-      "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
-      "items": 20
-    },
-    {
-      "source": "Times of India",
-      "beat": "science",
-      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms",
-      "items": 20
-    },
-    {
-      "source": "Times of India",
-      "beat": "environment",
-      "url": "https://timesofindia.indiatimes.com/rssfeeds/2647163.cms",
-      "items": 20
-    },
-    {
-      "source": "Mint",
-      "beat": "economy",
-      "url": "https://www.livemint.com/rss/economy",
-      "items": 35
-    },
-    {
-      "source": "Mint",
-      "beat": "companies",
-      "url": "https://www.livemint.com/rss/companies",
-      "items": 35
-    },
-    {
-      "source": "Mint",
-      "beat": "markets",
-      "url": "https://www.livemint.com/rss/markets",
-      "items": 35
-    },
-    {
-      "source": "Mint",
-      "beat": "opinion",
-      "url": "https://www.livemint.com/rss/opinion",
-      "items": 35
-    },
-    {
-      "source": "Mint",
-      "beat": "technology",
-      "url": "https://www.livemint.com/rss/technology",
-      "items": 35
-    },
-    {
-      "source": "Economic Times",
-      "beat": "economy",
-      "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
-      "items": 50
-    },
-    {
-      "source": "Economic Times",
-      "beat": "policy",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/rssfeeds/1106944246.cms",
-      "items": 50
-    },
-    {
-      "source": "Economic Times",
-      "beat": "markets",
-      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
-      "items": 50
-    },
-    {
-      "source": "Economic Times",
-      "beat": "companies",
-      "url": "https://economictimes.indiatimes.com/news/company/rssfeeds/2143429.cms",
-      "items": 48
-    },
-    {
-      "source": "Economic Times",
-      "beat": "world",
-      "url": "https://economictimes.indiatimes.com/news/international/rssfeeds/858478126.cms",
-      "items": 50
-    },
-    {
-      "source": "Economic Times",
-      "beat": "editorials",
-      "url": "https://economictimes.indiatimes.com/opinion/et-editorial/rssfeeds/3376910.cms",
-      "items": 50
-    },
-    {
-      "source": "PIB",
-      "beat": "government",
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Reg=3&Lang=1",
-      "items": 20
-    },
-    {
-      "source": "The Hindu BusinessLine",
-      "beat": "economy",
-      "url": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
-      "items": 60
-    }
-  ],
-  "excluded": [
-    {
-      "source": "Business Standard",
-      "reason": "All /rss/*.rss feeds (latest, economy, markets, companies, opinion) return HTTP 403 to curl."
-    },
-    {
-      "source": "Down To Earth",
-      "reason": "stories.rss returns a valid but empty channel (0 items); /rss/all and section stories.rss return 404."
-    },
-    {
-      "source": "Financial Express",
-      "reason": "/feed/ returns 410; section /feed/ URLs return an HTML archive page with 0 items."
-    },
-    {
-      "source": "Reuters India",
-      "reason": "reuters.com RSS returns 401; legacy feeds.reuters.com no longer resolves."
-    },
-    {
-      "source": "Moneycontrol",
-      "reason": "RSS returns items but the newest is from April 2024, so the feeds are dead."
-    },
-    {
-      "source": "ThePrint",
-      "reason": "Site-wide /feed/ returns 403. Category feeds (india, economy, opinion) work and are listed in sources.md as optional extras, not in the core list."
-    },
-    {
-      "source": "Hindustan Times",
-      "reason": "Works (india-news, world-news, opinion) but left out of the core list to keep it to the most-recommended papers; business feed had only 2 items."
-    },
-    {
-      "source": "Times of India (opinion, explainers, technology)",
-      "reason": "Feeds 784865811 (opinion) and 1221656 (Times Top10) return items last dated 2014 and 2022; tech feed 66949542 last updated 2026-10-07. Stale, excluded."
-    },
-    {
-      "source": "The Hindu (explainers)",
-      "reason": "No explainer RSS found: /explainer/feeder and /news/national/explainer/feeder return 404."
-    }
-  ],
-  "ranking": [
-    {
-      "source": "The Hindu",
-      "bestFor": [
-        "editorials",
-        "national",
-        "international relations",
-        "science",
-        "environment"
-      ],
-      "why": "The default UPSC paper; balanced editorials and the widest coverage of polity, IR and science."
-    },
-    {
-      "source": "Indian Express",
-      "bestFor": [
-        "explainers",
-        "policy analysis",
-        "editorials",
-        "UPSC Key"
-      ],
-      "why": "Explained section and investigative policy pieces give the background GD/WAT and Mains answers need."
-    },
-    {
-      "source": "Mint",
-      "bestFor": [
-        "economy",
-        "companies",
-        "business opinion"
-      ],
-      "why": "Clear, data-led business and economy writing; the paper MBA interview guides most often pair with a general daily."
-    },
-    {
-      "source": "Economic Times",
-      "bestFor": [
-        "markets",
-        "companies",
-        "industry",
-        "economic policy",
-        "Budget"
-      ],
-      "why": "Deepest daily coverage of corporate India, markets, Budget and RBI policy for SNAP/XAT GK and PI questions."
-    },
-    {
-      "source": "PIB",
-      "bestFor": [
-        "government schemes",
-        "official data",
-        "ministry announcements"
-      ],
-      "why": "Primary source for schemes and official figures; coaching sites build whole PIB digests around it."
-    },
-    {
-      "source": "Business Standard",
-      "bestFor": [
-        "economy",
-        "policy",
-        "banking"
-      ],
-      "why": "Sober economy and policy reporting recommended by Career Launcher for XAT GK; no working RSS."
-    },
-    {
-      "source": "Times of India",
-      "bestFor": [
-        "national breadth",
-        "environment",
-        "science",
-        "quick GK"
-      ],
-      "why": "Widest reach and fast breaking news; useful for breadth and static-GK style facts, weaker on analysis."
-    },
-    {
-      "source": "Down To Earth",
-      "bestFor": [
-        "environment",
-        "climate",
-        "agriculture",
-        "health"
-      ],
-      "why": "CSE's magazine is the standard UPSC environment supplement; no working RSS."
-    }
-  ]
+ "feeds": [
+  {
+   "source": "The Hindu",
+   "beat": "national",
+   "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "The Hindu",
+   "beat": "world",
+   "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "The Hindu",
+   "beat": "economy",
+   "url": "https://www.thehindu.com/business/Economy/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "The Hindu",
+   "beat": "editorials",
+   "url": "https://www.thehindu.com/opinion/editorial/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "The Hindu",
+   "beat": "opinion",
+   "url": "https://www.thehindu.com/opinion/lead/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "The Hindu",
+   "beat": "science",
+   "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "The Hindu",
+   "beat": "environment",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "The Hindu",
+   "beat": "sports",
+   "url": "https://www.thehindu.com/sport/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "Indian Express",
+   "beat": "national",
+   "url": "https://indianexpress.com/section/india/feed/",
+   "items": 200
+  },
+  {
+   "source": "Indian Express",
+   "beat": "world",
+   "url": "https://indianexpress.com/section/world/feed/",
+   "items": 200
+  },
+  {
+   "source": "Indian Express",
+   "beat": "economy",
+   "url": "https://indianexpress.com/section/business/economy/feed/",
+   "items": 200
+  },
+  {
+   "source": "Indian Express",
+   "beat": "editorials",
+   "url": "https://indianexpress.com/section/opinion/editorials/feed/",
+   "items": 200
+  },
+  {
+   "source": "Indian Express",
+   "beat": "environment",
+   "url": "https://indianexpress.com/section/explained/explained-climate/feed/",
+   "items": 200
+  },
+  {
+   "source": "Indian Express",
+   "beat": "explainers",
+   "url": "https://indianexpress.com/section/explained/feed/",
+   "items": 200
+  },
+  {
+   "source": "Indian Express",
+   "beat": "upsc",
+   "url": "https://indianexpress.com/section/upsc-current-affairs/feed/",
+   "items": 200
+  },
+  {
+   "source": "Times of India",
+   "beat": "national",
+   "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+   "items": 20
+  },
+  {
+   "source": "Times of India",
+   "beat": "world",
+   "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+   "items": 20
+  },
+  {
+   "source": "Times of India",
+   "beat": "business",
+   "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
+   "items": 20
+  },
+  {
+   "source": "Times of India",
+   "beat": "science",
+   "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms",
+   "items": 20
+  },
+  {
+   "source": "Times of India",
+   "beat": "environment",
+   "url": "https://timesofindia.indiatimes.com/rssfeeds/2647163.cms",
+   "items": 20
+  },
+  {
+   "source": "Mint",
+   "beat": "economy",
+   "url": "https://www.livemint.com/rss/economy",
+   "items": 35
+  },
+  {
+   "source": "Mint",
+   "beat": "companies",
+   "url": "https://www.livemint.com/rss/companies",
+   "items": 35
+  },
+  {
+   "source": "Mint",
+   "beat": "markets",
+   "url": "https://www.livemint.com/rss/markets",
+   "items": 35
+  },
+  {
+   "source": "Mint",
+   "beat": "opinion",
+   "url": "https://www.livemint.com/rss/opinion",
+   "items": 35
+  },
+  {
+   "source": "Mint",
+   "beat": "technology",
+   "url": "https://www.livemint.com/rss/technology",
+   "items": 35
+  },
+  {
+   "source": "Economic Times",
+   "beat": "economy",
+   "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
+   "items": 50
+  },
+  {
+   "source": "Economic Times",
+   "beat": "policy",
+   "url": "https://economictimes.indiatimes.com/news/economy/policy/rssfeeds/1106944246.cms",
+   "items": 50
+  },
+  {
+   "source": "Economic Times",
+   "beat": "markets",
+   "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+   "items": 50
+  },
+  {
+   "source": "Economic Times",
+   "beat": "companies",
+   "url": "https://economictimes.indiatimes.com/news/company/rssfeeds/2143429.cms",
+   "items": 48
+  },
+  {
+   "source": "Economic Times",
+   "beat": "world",
+   "url": "https://economictimes.indiatimes.com/news/international/rssfeeds/858478126.cms",
+   "items": 50
+  },
+  {
+   "source": "Economic Times",
+   "beat": "editorials",
+   "url": "https://economictimes.indiatimes.com/opinion/et-editorial/rssfeeds/3376910.cms",
+   "items": 50
+  },
+  {
+   "source": "PIB",
+   "beat": "government",
+   "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Reg=3&Lang=1",
+   "items": 20
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "beat": "economy",
+   "url": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
+   "items": 60
+  },
+  {
+   "source": "RBI",
+   "beat": "banking",
+   "url": "https://www.rbi.org.in/pressreleases_rss.xml"
+  },
+  {
+   "source": "Business Standard",
+   "beat": "economy",
+   "url": "https://news.google.com/rss/search?q=site:business-standard.com/economy+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "Business Standard",
+   "beat": "companies",
+   "url": "https://news.google.com/rss/search?q=site:business-standard.com/companies+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "Reuters",
+   "beat": "india",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "The Hindu",
+   "beat": "business",
+   "url": "https://www.thehindu.com/business/feeder/default.rss"
+  },
+  {
+   "source": "ThePrint",
+   "beat": "economy",
+   "url": "https://theprint.in/category/economy/feed/"
+  },
+  {
+   "source": "BBC",
+   "beat": "business",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  {
+   "source": "Reuters",
+   "beat": "world",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com/world+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "BBC",
+   "beat": "world",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "source": "BBC",
+   "beat": "asia",
+   "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml"
+  },
+  {
+   "source": "Al Jazeera",
+   "beat": "world",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "source": "The Guardian",
+   "beat": "world",
+   "url": "https://www.theguardian.com/world/rss"
+  },
+  {
+   "source": "Indian Express",
+   "beat": "explained",
+   "url": "https://news.google.com/rss/search?q=site:indianexpress.com/article/explained+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "Indian Express",
+   "beat": "upsc",
+   "url": "https://news.google.com/rss/search?q=site:indianexpress.com/article/upsc-current-affairs+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "Indian Express",
+   "beat": "national",
+   "url": "https://news.google.com/rss/search?q=site:indianexpress.com/article/india+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "LiveLaw",
+   "beat": "courts",
+   "url": "https://www.livelaw.in/category/top-stories/google_feeds.xml"
+  },
+  {
+   "source": "ThePrint",
+   "beat": "defence",
+   "url": "https://theprint.in/category/defence/feed/"
+  },
+  {
+   "source": "Mongabay India",
+   "beat": "environment",
+   "url": "https://india.mongabay.com/feed/"
+  },
+  {
+   "source": "The Guardian",
+   "beat": "environment",
+   "url": "https://www.theguardian.com/environment/rss"
+  },
+  {
+   "source": "BBC",
+   "beat": "science",
+   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+  },
+  {
+   "source": "The Hindu",
+   "beat": "technology",
+   "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss"
+  },
+  {
+   "source": "Hindustan Times",
+   "beat": "national",
+   "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+  }
+ ],
+ "excluded": [
+  {
+   "source": "Business Standard",
+   "reason": "All /rss/*.rss feeds (latest, economy, markets, companies, opinion) return HTTP 403 to curl."
+  },
+  {
+   "source": "Down To Earth",
+   "reason": "stories.rss returns a valid but empty channel (0 items); /rss/all and section stories.rss return 404."
+  },
+  {
+   "source": "Financial Express",
+   "reason": "/feed/ returns 410; section /feed/ URLs return an HTML archive page with 0 items."
+  },
+  {
+   "source": "Reuters India",
+   "reason": "reuters.com RSS returns 401; legacy feeds.reuters.com no longer resolves."
+  },
+  {
+   "source": "Moneycontrol",
+   "reason": "RSS returns items but the newest is from April 2024, so the feeds are dead."
+  },
+  {
+   "source": "ThePrint",
+   "reason": "Site-wide /feed/ returns 403. Category feeds (india, economy, opinion) work and are listed in sources.md as optional extras, not in the core list."
+  },
+  {
+   "source": "Hindustan Times",
+   "reason": "Works (india-news, world-news, opinion) but left out of the core list to keep it to the most-recommended papers; business feed had only 2 items."
+  },
+  {
+   "source": "Times of India (opinion, explainers, technology)",
+   "reason": "Feeds 784865811 (opinion) and 1221656 (Times Top10) return items last dated 2014 and 2022; tech feed 66949542 last updated 2026-10-07. Stale, excluded."
+  },
+  {
+   "source": "The Hindu (explainers)",
+   "reason": "No explainer RSS found: /explainer/feeder and /news/national/explainer/feeder return 404."
+  }
+ ],
+ "ranking": [
+  {
+   "source": "The Hindu",
+   "bestFor": [
+    "editorials",
+    "national",
+    "international relations",
+    "science",
+    "environment"
+   ],
+   "why": "The default UPSC paper; balanced editorials and the widest coverage of polity, IR and science."
+  },
+  {
+   "source": "Indian Express",
+   "bestFor": [
+    "explainers",
+    "policy analysis",
+    "editorials",
+    "UPSC Key"
+   ],
+   "why": "Explained section and investigative policy pieces give the background GD/WAT and Mains answers need."
+  },
+  {
+   "source": "Mint",
+   "bestFor": [
+    "economy",
+    "companies",
+    "business opinion"
+   ],
+   "why": "Clear, data-led business and economy writing; the paper MBA interview guides most often pair with a general daily."
+  },
+  {
+   "source": "Economic Times",
+   "bestFor": [
+    "markets",
+    "companies",
+    "industry",
+    "economic policy",
+    "Budget"
+   ],
+   "why": "Deepest daily coverage of corporate India, markets, Budget and RBI policy for SNAP/XAT GK and PI questions."
+  },
+  {
+   "source": "PIB",
+   "bestFor": [
+    "government schemes",
+    "official data",
+    "ministry announcements"
+   ],
+   "why": "Primary source for schemes and official figures; coaching sites build whole PIB digests around it."
+  },
+  {
+   "source": "Business Standard",
+   "bestFor": [
+    "economy",
+    "policy",
+    "banking"
+   ],
+   "why": "Sober economy and policy reporting recommended by Career Launcher for XAT GK; no working RSS."
+  },
+  {
+   "source": "Times of India",
+   "bestFor": [
+    "national breadth",
+    "environment",
+    "science",
+    "quick GK"
+   ],
+   "why": "Widest reach and fast breaking news; useful for breadth and static-GK style facts, weaker on analysis."
+  },
+  {
+   "source": "Down To Earth",
+   "bestFor": [
+    "environment",
+    "climate",
+    "agriculture",
+    "health"
+   ],
+   "why": "CSE's magazine is the standard UPSC environment supplement; no working RSS."
+  }
+ ]
 }
