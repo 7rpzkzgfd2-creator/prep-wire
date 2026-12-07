@@ -102,9 +102,9 @@ img{max-width:100%}
 /* wire ticker */
 .wire{display:flex;align-items:stretch;height:52px;border-bottom:1px solid var(--line);background:var(--bg);overflow:hidden}
 .wire-label{position:relative;z-index:1;background:var(--bg);flex:none;display:flex;align-items:center;gap:8px;padding:0 16px 0 max(3vw,16px);font-weight:600;font-size:14px;border-right:1px solid var(--line);white-space:nowrap}
-.pulse{width:8px;height:8px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 0 rgba(47,191,113,.6);animation:pulse 2s infinite}
-.pulse.stale{background:var(--mute);animation:none}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(47,191,113,0)}100%{box-shadow:0 0 0 0 rgba(47,191,113,0)}}
+.pulse{position:relative;width:8px;height:8px;border-radius:50%;background:#2fbf71}.pulse::after{content:'';position:absolute;inset:0;border-radius:50%;background:rgba(47,191,113,.6);animation:pulse 2s infinite}
+.pulse.stale{background:var(--mute)}.pulse.stale::after{animation:none;opacity:0}
+@keyframes pulse{0%{transform:scale(1);opacity:1}70%{transform:scale(3);opacity:0}100%{transform:scale(3);opacity:0}}
 .wire-track{flex:none;width:max-content;display:flex;align-items:center;gap:36px;padding-left:24px;white-space:nowrap;animation:tick var(--dur,180s) linear infinite;will-change:transform}
 .wire:hover .wire-track{animation-play-state:paused}
 .wire-track a{flex:none;text-decoration:none;font-size:14.5px;display:inline-flex;gap:8px;align-items:baseline}

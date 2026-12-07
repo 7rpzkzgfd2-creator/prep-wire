@@ -562,8 +562,11 @@ function makeGlobe(points) {
   if (!window.THREE || !points?.length) return null;
   const wrap = $('#globeWrap'), canvas = $('#globe');
   let renderer;
-  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { return null; }
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  // phones and tablets: lighter globe so the page holds 60 fps (dots are drawn round by the shader, so no MSAA needed)
+  const touch = matchMedia('(pointer: coarse)').matches;
+  const PR = Math.min(devicePixelRatio, touch ? 1.5 : 2);
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: !touch, alpha: true, powerPreference: 'high-performance' }); } catch (e) { return null; }
+  renderer.setPixelRatio(PR);
   const scene = new THREE.Scene();
   const cam = new THREE.PerspectiveCamera(30, 1, .1, 50);
   cam.position.z = 4.3;
@@ -644,7 +647,7 @@ function makeGlobe(points) {
   function size() {
     const w = wrap.clientWidth, h = wrap.clientHeight;
     renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix();
-    mat.uniforms.uPix.value = Math.min(devicePixelRatio, 2) * (h / 800);
+    mat.uniforms.uPix.value = PR * (h / 800);
     mat.uniforms.uSize.value = 9 * Math.max(.8, Math.min(1.3, 900 / h));
     draw();
   }
@@ -660,7 +663,7 @@ function makeGlobe(points) {
       rx += (target.rx - rx) * Math.min(1, dt * 4); ry += (target.ry - ry) * Math.min(1, dt * 4);
       if (Math.abs(target.ry - ry) < .001 && Math.abs(target.rx - rx) < .001) target = null;
     } else if (!drag) {
-      vx *= .94; vy *= .94; ry += vy; rx = Math.max(-1, Math.min(1, rx + vx));
+      const k = Math.pow(.94, dt * 60); vx *= k; vy *= k; ry += vy * dt * 60; rx = Math.max(-1, Math.min(1, rx + vx * dt * 60));
       if (!reduce) ry += dt * .06;
     }
     const tt = now / 2600;
@@ -857,3 +860,13 @@ Promise.allSettled([load('data/stories.json'), load('data/exams.json'), load('da
 });
 }
 
+
+if (/[?&]fps\b/.test(location.search)) {
+  const m = document.createElement('div');
+  m.style.cssText = 'position:fixed;left:8px;top:calc(8px + env(safe-area-inset-top));z-index:9999;padding:4px 8px;border-radius:8px;background:#000c;color:#0f0;font:600 13px ui-monospace,monospace;pointer-events:none';
+  document.body.appendChild(m);
+  let n = 0, t0 = performance.now(), worst = 0, last = t0;
+  (function tick(t) { n++; worst = Math.max(worst, t - last); last = t;
+    if (t - t0 >= 1000) { m.textContent = `${Math.round(n * 1000 / (t - t0))} fps · worst ${Math.round(worst)} ms`; n = 0; worst = 0; t0 = t; }
+    requestAnimationFrame(tick); })(t0);
+}
