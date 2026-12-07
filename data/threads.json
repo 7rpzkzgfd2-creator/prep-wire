@@ -1,11 +1,101 @@
-{"threads":[
- {"title":"RBI rate cycle 2026","headlines":["RBI holds repo at 5.25% for fourth straight meeting","RBI raises repo to 5.50%, first hike since 2023","Retail inflation breaches RBI's 6% ceiling at 6.09%","RBI raises repo rate by 50 bps to 6% as inflation crosses 6%","Sensex snaps three-day slide, gains 430 points after RBI hike"]},
- {"title":"India-US trade pact","headlines":["US cuts tariff on India to 18% under interim trade framework","US Supreme Court strikes down Trump's IEEPA tariffs","India-US trade deal 'close to culmination', says Goyal","Will soon finalise good, first tranche of India-US bilateral trade pact: Piyush Goyal"]},
- {"title":"India-EU trade deal","headlines":["India and EU close free trade talks after 19 years","India challenges EU rules at WTO days before signing trade deal"]},
- {"title":"West Asia war and Hormuz","headlines":["US-Israel strikes on Iran kill Khamenei, start West Asia war","Iran war shuts Hormuz, sends Brent from $72 towards $120","War jitters push PhonePe, later Zepto, to shelve IPO plans","Pakistan-brokered truce pauses US-Iran war, but peace keeps slipping","Brent jumps 5% as tankers hit mines in Strait of Hormuz","Iran says five tankers exploded in Strait of Hormuz"]},
- {"title":"Russia-Ukraine ceasefire push","headlines":["Zelensky offers ceasefire on current front line after Abu Dhabi talks","Ukraine's Kyiv hit as Germany summons Russian envoy over embassy damage","Rubio doubts Putin wants peace as Ukraine pushes Black Sea truce"]},
- {"title":"India's GDP growth in 2026","headlines":["GDP base shifts to 2022-23; FY26 growth revised to 7.6%","April-June GDP grows 7.8%, beating forecasts despite war","GDP grows 7.9% in July-September quarter, beats forecasts"]},
- {"title":"India's chip push","headlines":["Budget 2026-27 targets 4.3% fiscal deficit, launches ISM 2.0","Micron's Sanand plant starts India's first commercial chip production","Cabinet clears ₹1.27 lakh crore Semiconductor Mission 2.0"]},
- {"title":"Budget 2026-27 to Budget 2027-28","headlines":["Budget 2026-27 trims fiscal deficit to 4.3%, capex at ₹12.2 lakh crore","Sitharaman says LTCG and STT relief requests under study for Budget"]},
- {"title":"Big IPOs of 2026-27","headlines":["War jitters push PhonePe, later Zepto, to shelve IPO plans","Jio Platforms lists at 21% premium after India's biggest IPO","Tata Sons sets up IPO team, eyes June-August 2027 listing"]}
-]}
+{
+ "threads": [
+  {
+   "title": "India-EU free trade agreement",
+   "headlines": [
+    "India and EU close free trade deal after nearly two decades",
+    "India and EU close free trade talks after 19 years"
+   ]
+  },
+  {
+   "title": "Union Budget 2026-27 fiscal deficit",
+   "headlines": [
+    "Budget 2026-27 targets 4.3% fiscal deficit, launches ISM 2.0",
+    "Budget 2026-27 trims fiscal deficit to 4.3%, capex at ₹12.2 lakh crore"
+   ]
+  },
+  {
+   "title": "US cuts tariff on Indian goods",
+   "headlines": [
+    "US cuts tariff on India to 18% under interim trade framework",
+    "US cuts tariff on Indian goods to 18% under interim trade framework"
+   ]
+  },
+  {
+   "title": "Micron chip plant in Sanand",
+   "headlines": [
+    "Micron's Sanand plant starts India's first commercial chip packaging",
+    "Micron's Sanand plant starts India's first commercial chip production"
+   ]
+  },
+  {
+   "title": "New Delhi AI Impact Summit declaration",
+   "headlines": [
+    "AI Impact Summit in Delhi ends with 88-member New Delhi Declaration",
+    "AI Impact Summit in Delhi ends with New Delhi Declaration",
+    "Delhi AI Impact Summit draws $200-250 billion in investment pledges"
+   ]
+  },
+  {
+   "title": "US Supreme Court IEEPA tariffs ruling",
+   "headlines": [
+    "US Supreme Court rules Trump's emergency tariffs illegal",
+    "US Supreme Court strikes down Trump's IEEPA tariffs"
+   ]
+  },
+  {
+   "title": "Delimitation and women's reservation bill",
+   "headlines": [
+    "Lok Sabha passes delimitation and women's reservation package 363-166",
+    "Parliament clears delimitation and women's quota package; states must ratify",
+    "Rajya Sabha clears 132nd Amendment: bigger Lok Sabha, women's quota",
+    "At least 13 states line up sessions to ratify 132nd Amendment"
+   ]
+  },
+  {
+   "title": "RBI repo rate hikes and monetary policy",
+   "headlines": [
+    "RBI raises repo to 5.50%, first hike since 2023",
+    "RBI hikes repo by 50 bps to 6% as inflation tops target band",
+    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%",
+    "Sensex snaps three-day slide, gains 430 points after RBI hike"
+   ]
+  },
+  {
+   "title": "Eisenkot forms government to replace Netanyahu",
+   "headlines": [
+    "Eisenkot nears coalition deal that could end Netanyahu era",
+    "Eisenkot tells Herzog he has formed a government to replace Netanyahu"
+   ]
+  },
+  {
+   "title": "COP31 climate summit in Antalya",
+   "headlines": [
+    "COP31 in Antalya ends without a cover decision",
+    "COP31 in Antalya ends without a headline climate deal",
+    "COP31 in Antalya ends without an overarching deal"
+   ]
+  },
+  {
+   "title": "India's Human Development Index ranking",
+   "headlines": [
+    "India enters 'high human development' group for the first time",
+    "India enters 'high human development' group, ranks 127 on HDI"
+   ]
+  },
+  {
+   "title": "November GST collections jump",
+   "headlines": [
+    "Gross GST collections rise 27.2% to Rs 2.16 lakh crore in November",
+    "November GST collections jump 27% to ₹2.16 lakh crore"
+   ]
+  },
+  {
+   "title": "India's July-September GDP growth",
+   "headlines": [
+    "GDP grows 7.9% in July-September quarter, beats forecasts",
+    "GDP grows 7.9% in July-September, first-half growth at 7.9%"
+   ]
+  }
+ ]
+}
