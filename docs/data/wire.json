@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T07:30+05:30",
+"fetched": "2026-12-07T07:31+05:30",
 "feeds_ok": [
 "The Hindu national",
 "The Hindu world",
@@ -55,16 +55,27 @@
 "The Guardian environment",
 "BBC science",
 "The Hindu technology",
-"Hindustan Times national"
+"Hindustan Times national",
+"New York Times world",
+"New York Times middle east",
+"France 24 world",
+"BBC middle east",
+"BBC europe",
+"The Guardian ukraine",
+"The Guardian middle east",
+"Reuters conflicts",
+"UN News world"
 ],
-"feeds_failed": [],
+"feeds_failed": [
+"DW world: HTTPError"
+],
 "items": [
 {
 "source": "PIB",
 "beat": "government",
 "title": "Prime Minister offers prayers at Arulmigu Subramaniyaswamy Temple, Thirupparankundram; hails the eternal flame of Bhakti and India’s civilisational glory",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346352",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -72,7 +83,7 @@
 "beat": "government",
 "title": "National Commission for Scheduled Castes Commemorates 71st Mahaparinirwan Diwas of Babasaheb Dr. B.R. Ambedkar at Symbiosis Law School, Nagpur",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346303",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -80,7 +91,7 @@
 "beat": "government",
 "title": "Ministry of Civil Aviation launches Hub & Spoke International Flight Operations from Guwahati",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346297",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -88,7 +99,7 @@
 "beat": "government",
 "title": "Day 9 of Kashi Tamil Sangamam 5.0: Batch 4 delegates comprising farmers and agriculture students visit spiritual sites in Prayagraj",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346293",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -96,7 +107,7 @@
 "beat": "government",
 "title": "Prime Minister expresses delight as girl cadets of Sainik School Vallaba present GI-tagged Madurai Sungudi turban and shawl upon his arrival in Madurai",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346290",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -104,7 +115,7 @@
 "beat": "government",
 "title": "PM presides over 61st All India Conference of DGsP/IGsP in Tirupati on 5-6 December in Tirupati",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346286",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -112,7 +123,7 @@
 "beat": "government",
 "title": "Prime Minister shares his divine experience of having an aerial Darshan of the sacred Deepathoon atop Thirupparankundram Hill in Madurai",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346275",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -120,7 +131,7 @@
 "beat": "government",
 "title": "Prime Minister greets the people of Madurai and Tamil Nadu upon arrival in Madurai",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346270",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -128,7 +139,7 @@
 "beat": "government",
 "title": "Union Minister of Textiles Shri Giriraj Singh visits Bharat Tex 2027 Pavilion at International Textile Machinery Exhibition (ITME) 2026",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346260",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -136,7 +147,7 @@
 "beat": "government",
 "title": "CHARACTER BUILDING IS FOUNDATION OF NATION BUILDING: LOK SABHA SPEAKER",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346243",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -144,7 +155,7 @@
 "beat": "government",
 "title": "Khelo India National Conclave for Sports Academies to be Held on December 8",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346242",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
 },
 {
@@ -152,8 +163,16 @@
 "beat": "government",
 "title": "Dr. Ambedkar Foundation Commemorates 71st Mahaparinirwan Diwas of Babasaheb Dr. B.R. Ambedkar at Prerna Sthal",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346219",
-"time": "2026-12-07T07:30+05:30",
+"time": "2026-12-07T07:31+05:30",
 "desc": ""
+},
+{
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham",
+"url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
+"time": "2026-12-07T07:19+05:30",
+"desc": "Ukrainian president expected to meet UK prime minister on Monday, after discussing boosting air defence with the defence secretary. What we know on day 1,748 Continue reading..."
 },
 {
 "source": "The Hindu",
@@ -178,6 +197,14 @@
 "url": "https://indianexpress.com/article/explained/copper-price-volatility-ai-tariffs-supply-shortage-10994486/",
 "time": "2026-12-07T07:10+05:30",
 "desc": ""
+},
+{
+"source": "France 24",
+"beat": "world",
+"title": "US government seeks oversight of AI cryptography work, Altman says",
+"url": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
+"time": "2026-12-07T07:10+05:30",
+"desc": "OpenAI CEO Sam Altman said the US government wants to oversee leading artificial intelligence companies’ work on cryptography, including how algorithms are verified and who gets access to them. His remarks, in a podcast posted on Sunday, fo"
 },
 {
 "source": "Times of India",
@@ -348,6 +375,14 @@
 "desc": "Late on Friday, two U.S. House committees published a redacted, 253-page transcript of a closed-door interview that took place on Tuesday between Huang and lawmakers."
 },
 {
+"source": "The Guardian",
+"beat": "middle east",
+"title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+"url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+"time": "2026-12-07T06:35+05:30",
+"desc": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of securityYemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Fara"
+},
+{
 "source": "Reuters",
 "beat": "india",
 "title": "Standard Chartered restores digital banking services in some countries after outage",
@@ -370,6 +405,14 @@
 "url": "https://www.livemint.com/companies/news/trackk-to-enter-mutual-funds-after-raising-8-million-series-a-11796550789530.html",
 "time": "2026-12-07T06:30+05:30",
 "desc": "Trackk, a Gen Z-focused investing platform backed by Info Edge, has raised $8 million in a Series A round and plans to enter mutual funds next year to attract first-time investors.&nbsp;"
+},
+{
+"source": "UN News",
+"beat": "world",
+"title": "When harmony crosses borders",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Mc3ljRDBqMWNRRU1TSUdhQ1JCZjFTQ0ltalFWT21adGxMVHlxZHBxaXZmbW9iQXM0ZTFVWktPRXF3bFp5ejdLOXNUbU9RYVhobkVBb1dYTQ?oc=5",
+"time": "2026-12-07T06:30+05:30",
+"desc": ""
 },
 {
 "source": "Hindustan Times",
@@ -764,6 +807,14 @@
 "desc": "USA-TRADING/:US stocks step toward era of endless trade"
 },
 {
+"source": "New York Times",
+"beat": "world",
+"title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+"url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+"time": "2026-12-07T05:04+05:30",
+"desc": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote."
+},
+{
 "source": "Times of India",
 "beat": "science",
 "title": "Galileo may have built a forgotten four-lens telescope before 1630",
@@ -788,6 +839,14 @@
 "desc": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns."
 },
 {
+"source": "Reuters",
+"beat": "conflicts",
+"title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+"time": "2026-12-07T04:47+05:30",
+"desc": ""
+},
+{
 "source": "Times of India",
 "beat": "science",
 "title": "2,500 year old Celtic iron bars in a German forest point to a lost ore source",
@@ -804,12 +863,44 @@
 "desc": "Canadian Prime Minister Mark Carney is likely to attend a rally with Prime Minister Narendra Modi in Toronto next week. This event is expected to draw tens of thousands of attendees as Modi visits Canada for the first time in over a decade."
 },
 {
+"source": "The Guardian",
+"beat": "middle east",
+"title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+"url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+"time": "2026-12-07T04:42+05:30",
+"desc": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forcesUS military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American"
+},
+{
+"source": "New York Times",
+"beat": "world",
+"title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+"url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+"time": "2026-12-07T04:39+05:30",
+"desc": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks."
+},
+{
+"source": "The Guardian",
+"beat": "middle east",
+"title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+"url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+"time": "2026-12-07T04:34+05:30",
+"desc": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime ministerThe American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a st"
+},
+{
 "source": "The Hindu",
 "beat": "world",
 "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
 "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
 "time": "2026-12-07T04:32+05:30",
 "desc": "Three hours before his mandate was set to expire, Mr. Eisenkot informed President Isaac Herzog that he would bring a government before parliament this week for approval to replace Mr. Netanyahu, Israel’s longest-serving Prime Minister"
+},
+{
+"source": "New York Times",
+"beat": "world",
+"title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+"url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+"time": "2026-12-07T04:31+05:30",
+"desc": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month."
 },
 {
 "source": "The Hindu",
@@ -860,12 +951,44 @@
 "desc": "‘By 2050, we’d like to see sustainable aviation fuel account for 60%-70% of global aviation fuel usage. It’s very ambitious, but it’s time now to move from commitment to action,’ said Julie Kitcher, Airbus’s Chief Sustainability and Communi"
 },
 {
+"source": "The Guardian",
+"beat": "middle east",
+"title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+"url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
+"time": "2026-12-07T03:30+05:30",
+"desc": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civiliansGaza documentary NAZA to stream on the Guardian for free on 7 December• NAZA is in cinemas worldwide and will screen for f"
+},
+{
 "source": "Times of India",
 "beat": "national",
 "title": "NCP(SP), RJD won’t be part of INDIA bloc strategy meets on winter session",
 "url": "https://timesofindia.indiatimes.com/india/ncpsp-rjd-wont-be-part-of-india-bloc-strategy-meets-on-winter-session/articleshow/136509438.cms",
 "time": "2026-12-07T03:28+05:30",
 "desc": "NCP(SP) and RJD will exclude themselves from INDIA bloc strategy meetings after their support for the delimitation bill. TMC MP Derek O’Brien stated the unity of the opposition has been compromised by this decision. Congress is reconsiderin"
+},
+{
+"source": "France 24",
+"beat": "world",
+"title": "Twenty-five years of repression through the lens of exile",
+"url": "https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile",
+"time": "2026-12-07T03:28+05:30",
+"desc": "Russia’s war in Ukraine since the full invasion in 2022 continues to be waged, as another anniversary looms. Coverage continues to be possible thanks to a network of correspondents, and from the news we receive from outside. But stories fro"
+},
+{
+"source": "New York Times",
+"beat": "middle east",
+"title": "Eisenkot still has work to do before he can become prime minister.",
+"url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+"time": "2026-12-07T03:23+05:30",
+"desc": ""
+},
+{
+"source": "France 24",
+"beat": "world",
+"title": "Hezbollah supporters block Beirut airport route amid government clashes",
+"url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+"time": "2026-12-07T03:16+05:30",
+"desc": "Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a c"
 },
 {
 "source": "Reuters",
@@ -900,11 +1023,27 @@
 "desc": ""
 },
 {
+"source": "New York Times",
+"beat": "world",
+"title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+"url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+"time": "2026-12-07T02:45+05:30",
+"desc": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation."
+},
+{
 "source": "Reuters",
 "beat": "india",
 "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say",
 "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
 "time": "2026-12-07T02:37+05:30",
+"desc": ""
+},
+{
+"source": "New York Times",
+"beat": "middle east",
+"title": "Here’s the latest.",
+"url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
+"time": "2026-12-07T02:36+05:30",
 "desc": ""
 },
 {
@@ -922,6 +1061,14 @@
 "url": "https://timesofindia.indiatimes.com/world/us/in-2008-a-turkish-couple-moved-to-the-united-states-on-a-religious-visa-and-went-on-to-run-a-new-jersey-restaurant-18-years-later-the-family-is-preparing-for-the-fathers-deportation-hearing-as-their-green-card-application-remains-unresolved/articleshow/136508661.cms",
 "time": "2026-12-07T02:08+05:30",
 "desc": "Celal and Emine Emanet established the Jersey Kebab restaurant in New Jersey after moving from Turkey in 2008. Despite nearly 20 years in the US, their immigration status is still unresolved. Following their ICE arrests in February 2025, th"
+},
+{
+"source": "France 24",
+"beat": "world",
+"title": "Thousands take to Mexico's streets to protest electoral rules",
+"url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+"time": "2026-12-07T02:05+05:30",
+"desc": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections, scheduled for June 2027. The tensions follow corruption allegations and "
 },
 {
 "source": "Reuters",
@@ -948,6 +1095,14 @@
 "desc": "Kinjarapu Rammohan Naidu says Hyderabad and Chennai will be the next hubs for international operations after Delhi and Mumbai"
 },
 {
+"source": "The Guardian",
+"beat": "middle east",
+"title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+"url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+"time": "2026-12-07T01:50+05:30",
+"desc": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in WashingtonThe Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime ministe"
+},
+{
 "source": "Times of India",
 "beat": "science",
 "title": "Two gorilla sisters at a zoo in Israel have been filmed working together to beat an electric fence",
@@ -972,12 +1127,28 @@
 "desc": ""
 },
 {
+"source": "The Guardian",
+"beat": "middle east",
+"title": "Unpolished, anti-Bibi, but evasive on peace: who is Gadi Eisenkot?",
+"url": "https://www.theguardian.com/world/2026/oct/15/israel-gadi-eisenkot-profile-netanyahu-election",
+"time": "2026-12-07T01:37+05:30",
+"desc": "The ‘menschy’ former general contrasts with Netanyahu when it comes to style and character – yet on key policy points retains a studied ambiguityThis article was originally published on 15 October 2026He has been called the man who is every"
+},
+{
 "source": "Mint",
 "beat": "companies",
 "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
 "url": "https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html",
 "time": "2026-12-07T01:33+05:30",
 "desc": "AUSTRALIA-META-SOCIALMEDIA:Meta says Australia social media ban hit 1.5 million teen accounts in first year"
+},
+{
+"source": "France 24",
+"beat": "world",
+"title": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
+"url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
+"time": "2026-12-07T01:33+05:30",
+"desc": "French presidential frontrunner Marine Le Pen is the headline draw of a political festival this weekend that was founded by Georgia Meloni, Italy’s prime minister. It’s the first meeting between the two right wing nationalist leaders in a d"
 },
 {
 "source": "Times of India",
@@ -1001,6 +1172,14 @@
 "title": "Canada plans digital passport checks at US border crossings from 2028: What travellers need to know",
 "url": "https://timesofindia.indiatimes.com/world/us/canada-plans-digital-passport-checks-at-us-border-crossings-from-2028-what-travellers-need-to-know/articleshow/136508891.cms",
 "time": "2026-12-07T01:27+05:30",
+"desc": ""
+},
+{
+"source": "New York Times",
+"beat": "middle east",
+"title": "Here are 5 things to know about Gadi Eisenkot.",
+"url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+"time": "2026-12-07T01:25+05:30",
 "desc": ""
 },
 {
@@ -1036,12 +1215,28 @@
 "desc": "The BJP showed the whole country how its majorities are made: with corporate money, captured agencies and broken parties"
 },
 {
+"source": "The Guardian",
+"beat": "middle east",
+"title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+"url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+"time": "2026-12-07T01:04+05:30",
+"desc": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government failsBenjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long ca"
+},
+{
 "source": "Economic Times",
 "beat": "policy",
 "title": "RBI's account aggregator expansion may help small businesses cross loan approval hurdle",
 "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-expanded-account-aggregator-framework-set-to-revolutionize-loan-approval-for-small-businesses/articleshow/136508622.cms",
 "time": "2026-12-07T01:00+05:30",
 "desc": "Digital lenders expect the expansion of the Account Aggregator framework to enhance lending to small businesses. The Reserve Bank of India aims to include jointly held accounts in the framework to facilitate this process. Executives believe"
+},
+{
+"source": "France 24",
+"beat": "world",
+"title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+"url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+"time": "2026-12-07T00:58+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -1058,6 +1253,14 @@
 "url": "https://timesofindia.indiatimes.com/science/wildlife/slovakia-went-a-decade-without-recorded-breeding-by-great-bustards-before-conservationists-and-farmers-restored-one-hectare-of-habitat-in-2017-a-november-count-has-now-recorded-638-birds-at-the-site/articleshow/136470878.cms",
 "time": "2026-12-07T00:52+05:30",
 "desc": "In a remarkable comeback, great bustards are reintroducing themselves to Slovakia, with a count of 638 birds recorded in 2026. The habitat restoration initiatives that began in 2017 have transformed 10% of Sysľovské polia into a welcoming s"
+},
+{
+"source": "The Guardian",
+"beat": "middle east",
+"title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+"url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+"time": "2026-12-07T00:52+05:30",
+"desc": "Confidence vote expected within days to determine whether opposition leader can unseat current PMIs this the end of Netanyahu’s political career?Gadi Eisenkot announced late on Sunday that he had formed an “emergency government” to oust Ben"
 },
 {
 "source": "The Hindu",
@@ -1090,6 +1293,14 @@
 "url": "https://www.hindustantimes.com/india-news/election-commission-eci-may-hold-uttar-pradesh-polls-in-four-or-fewer-phases-101796584729015.html",
 "time": "2026-12-07T00:48+05:30",
 "desc": "If the ECI goes ahead with the shorter schedule, it would be Uttar Pradesh’s shortest polling exercise in 25 years."
+},
+{
+"source": "Reuters",
+"beat": "conflicts",
+"title": "US-registered government plane leaves Moscow after brief stop, flight data show",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
+"time": "2026-12-07T00:47+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu",
@@ -1356,6 +1567,14 @@
 "desc": ""
 },
 {
+"source": "The Guardian",
+"beat": "middle east",
+"title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+"url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+"time": "2026-12-06T23:00+05:30",
+"desc": "The UN peacekeeping mission to the country is coming to an end. Renewal is desperately neededThe shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war. It displaced a fifth of t"
+},
+{
 "source": "BBC",
 "beat": "world",
 "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
@@ -1370,6 +1589,14 @@
 "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
 "time": "2026-12-06T22:48+05:30",
 "desc": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes."
+},
+{
+"source": "France 24",
+"beat": "world",
+"title": "Replay: Raphaël Glucksmann holds major rally in Paris, full speech",
+"url": "https://www.france24.com/en/video/20261206-replay-rapha%C3%ABl-glucksmann-holds-major-rally-in-paris-full-speech",
+"time": "2026-12-06T22:38+05:30",
+"desc": "Centre-left candidate Raphaël Glucksmann holds major rally in Paris."
 },
 {
 "source": "Hindustan Times",
@@ -1596,6 +1823,14 @@
 "desc": "The Big Bash League opener will make its debut in India on December 12, fortifying the cricketing relationship between Australia and India. This match is an integral part of the G'Day Namaste festival spread across six cities. The festival "
 },
 {
+"source": "France 24",
+"beat": "world",
+"title": "Incumbent Gambian President Barrow secures third term after marble count",
+"url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+"time": "2026-12-06T21:37+05:30",
+"desc": "Gambian President Adama Barrow has won in the nation's presidential election, according to Gambia's electoral commission. His win comes in spite of concerns around rising prices, unemployment, and irregular migration. The leader's success m"
+},
+{
 "source": "The Hindu",
 "beat": "sports",
 "title": "New coach Sarah Gayler sets the bar high for the Indian basketball team",
@@ -1644,12 +1879,36 @@
 "desc": ""
 },
 {
+"source": "France 24",
+"beat": "world",
+"title": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+"url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+"time": "2026-12-06T21:14+05:30",
+"desc": ""
+},
+{
+"source": "France 24",
+"beat": "world",
+"title": "Israel : Opposition parties devided over how to end Netanyahu's rule",
+"url": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
+"time": "2026-12-06T21:13+05:30",
+"desc": "Nitzan Horowitz, journalist, frmer Israeli Minister of Health and former leader of the Meretz party, is our guest."
+},
+{
 "source": "Times of India",
 "beat": "business",
 "title": "‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates",
 "url": "https://timesofindia.indiatimes.com/business/international-business/we-need-a-giant-cut-trump-steps-up-pressure-on-federal-reserve-over-interest-rates/articleshow/136503826.cms",
 "time": "2026-12-06T21:12+05:30",
 "desc": "Donald Trump has criticized the Federal Reserve's current interest rate policy and called for a significant rate reduction. He claims that higher rates are hindering economic growth and negatively impacting the housing market. Trump suggest"
+},
+{
+"source": "The Guardian",
+"beat": "middle east",
+"title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+"url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+"time": "2026-12-06T21:10+05:30",
+"desc": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossibleGulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political division"
 },
 {
 "source": "Times of India",
@@ -1666,6 +1925,14 @@
 "url": "https://timesofindia.indiatimes.com/business/india-business/bullion-watch-gold-silver-prices-face-fresh-volatility-ahead-of-us-fed-policy-decision/articleshow/136503257.cms",
 "time": "2026-12-06T20:39+05:30",
 "desc": "Gold and silver prices are expected to experience fluctuations as investors closely monitor the Federal Reserve's imminent policy decisions. Key economic indicators such as US non-farm payroll data and international inflation rates will sha"
+},
+{
+"source": "New York Times",
+"beat": "middle east",
+"title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+"url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+"time": "2026-12-06T20:35+05:30",
+"desc": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president."
 },
 {
 "source": "Mint",
@@ -1796,6 +2063,14 @@
 "desc": "Mumbai, Dec 6 (PTI) SpiceJet’s independent auditor has flagged that there are are “significant doubts” about the airline’s ability to continue as a going concern. The budget airline, which has temporarily suspended scheduled flights till De"
 },
 {
+"source": "UN News",
+"beat": "world",
+"title": "Deadly fighting derails Ebola response in DR Congo",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TbWFzTTdiMGh3d0MybXFhRGJzeC0zSVV1eEI1cGZWSUotcXREY0RVb200X2V4X2NLNTN6ZjBSMU56QU1wOFNQZTVwYUZxV2dJaGdNYzdQTQ?oc=5",
+"time": "2026-12-06T19:46+05:30",
+"desc": ""
+},
+{
 "source": "BBC",
 "beat": "world",
 "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
@@ -1906,6 +2181,14 @@
 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeWJQRmh5djRjUjdJa0xNMm85T1BzLVRERklTVjg4U0MtbExvSnZ1a21DODdFR2hjc21TT1RsZjBJZEJmaGdFclhFVW5XYzdtWVdGbTlYY3dLVGRCVkxWRjJ6bmtER3ZvR3dJYTNRd2MzRlpqM0FPNGYxXzRFM01UTDZaVjBlT0J6NmVDNXpNQkVLSVF3NVR2T3ZvdVp5YUsteU5PUWpFY29yUVVqX0NzTHdralFWdmpabWZFWW9LRU9QLUxIeElWQ2FIem1QMEJnY1JN0gHaAUFVX3lxTFBiTzJqZnZOUlFMbk1GX2otRHJ6X2FFLU8xOTJEQWg3cGRzaGgxLVZWNGRQOG1WVzNMMjVKMjViSk4zVjVXQnJPUGpmOGdWaHpKYlo4UC1TczM0eFVqZ2Vzb2YxU1JzbGZIejB2TWdVeXNIaTk1TUx6blFWV2c3YnRzTDFWejBaR0lueDVsaVB2bjlJYlA3THZJa1RVV2Z1NDdwOGJlalJ5VGd3aUVkcHJsWUR5ZDQ3bGthT0k4NWsySjVDLV9TSTBsTm81RlBrZEktSVdSLXZ5MjRB?oc=5",
 "time": "2026-12-06T18:55+05:30",
 "desc": ""
+},
+{
+"source": "The Guardian",
+"beat": "middle east",
+"title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+"url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+"time": "2026-12-06T18:52+05:30",
+"desc": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessfulIsraeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival"
 },
 {
 "source": "Business Standard",
@@ -2140,6 +2423,14 @@
 "desc": ""
 },
 {
+"source": "Reuters",
+"beat": "conflicts",
+"title": "Ukrainian drones strike factory in Russia's Tver region",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWljd2E1QzB2b3ljSTdfZGlXUkczd3RzTmQ3Qm12ak5zc3RKWUpYQjE1TWl6V2FjVkd3cWdIaVo1M2x1bl9iX3kzd2w4cGplWkpLd3I4alB0QUQxNnh4R2t0RlJnQXNNaGRzcWZ1Q0o1VjZtUk5TNjdCcEdobGRmNzkxTXBPOU1teFVUdVBLRzRmR2Vnd3FlTA?oc=5",
+"time": "2026-12-06T15:35+05:30",
+"desc": ""
+},
+{
 "source": "Mint",
 "beat": "opinion",
 "title": "Gen Z feels poor despite being richer than any generation before it at the same age—for very real reasons",
@@ -2292,6 +2583,14 @@
 "desc": ""
 },
 {
+"source": "The Guardian",
+"beat": "middle east",
+"title": "British businessman released after 18 years’ imprisonment in Dubai",
+"url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+"time": "2026-12-06T13:56+05:30",
+"desc": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detentionA British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years.Ryan Cornelius, 72, was detained in the Uni"
+},
+{
 "source": "Business Standard",
 "beat": "companies",
 "title": "FirstCry parent cuts Swara Baby Products' IPO size to ₹632 cr from ₹800 cr",
@@ -2306,6 +2605,14 @@
 "url": "https://theprint.in/economy/lpg-expansion-fuels-womens-empowerment-push-as-nearly-50-crore-indians-move-out-of-poverty-puri/3118996/",
 "time": "2026-12-06T13:45+05:30",
 "desc": "New Delhi, Dec 6 (PTI) The expansion of liquefied petroleum gas connections has emerged as an important component of India’s efforts to advance women’s empowerment and improve household living standards, Petroleum Minister Hardeep Singh Pur"
+},
+{
+"source": "New York Times",
+"beat": "world",
+"title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+"url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+"time": "2026-12-06T13:35+05:30",
+"desc": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts."
 },
 {
 "source": "BBC",
@@ -2508,6 +2815,14 @@
 "desc": "Ministries asked to quantify schemes' impact on household living standards, including access to financial services, health insurance, tap water and cooking gas"
 },
 {
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "‘You choose a side – darkness or light’: the Russian exile making missiles for Ukraine",
+"url": "https://www.theguardian.com/news/2026/dec/06/you-choose-a-side-darkness-or-light-the-russian-exile-making-missiles-for-ukraine",
+"time": "2026-12-06T11:30+05:30",
+"desc": "Mikhail Kokorich’s startup made the missiles that helped down the Kerch bridge. The former physics prodigy explains what led him to take up arms manufacturing against his homelandMikhail Kokorich speaks fondly of his modest childhood in rur"
+},
+{
 "source": "Indian Express",
 "beat": "national",
 "title": "Railways to make catering services mandatory on 39 Vande Bharat trains; all passengers to be charged",
@@ -2548,12 +2863,36 @@
 "desc": "New Delhi, Dec 6 (PTI) India will have to reshape its higher education system to improve ranking of its universities globally, NITI Aayog member Gobardhan Das said on Sunday. “To improve the ranking of Indian universities in the major inter"
 },
 {
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+"url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+"time": "2026-12-06T10:45+05:30",
+"desc": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligenceVladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠le"
+},
+{
 "source": "The Hindu",
 "beat": "science",
 "title": "Gut microbiota and early puberty: is there a link?",
 "url": "https://www.thehindu.com/sci-tech/health/gut-microbiota-and-early-puberty-is-there-a-link/article71715307.ece",
 "time": "2026-12-06T10:40+05:30",
 "desc": "Recent research has gathered evidence on the influence of the gut microbiota on puberty. When the gut microbiota is imbalanced, it may prematurely activate the hypothalamic-pituitary-gonadal axis, contributing to early puberty"
+},
+{
+"source": "New York Times",
+"beat": "world",
+"title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+"url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+"time": "2026-12-06T10:31+05:30",
+"desc": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door."
+},
+{
+"source": "New York Times",
+"beat": "world",
+"title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+"url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+"time": "2026-12-06T10:31+05:30",
+"desc": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight."
 },
 {
 "source": "Economic Times",
@@ -2604,12 +2943,28 @@
 "desc": ""
 },
 {
+"source": "UN News",
+"beat": "world",
+"title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13cHZ6cllRVmRhNmpHVVlmSWpIOEV5Z291UzBJa0c1enMyalBtTzhtY2tHMFVsZVpzbzdlY0J3TmxwZ3FzVG9jOFlWSFVZXzViam8yY29Dbw?oc=5",
+"time": "2026-12-06T08:30+05:30",
+"desc": ""
+},
+{
 "source": "Indian Express",
 "beat": "world",
 "title": "Australian, South African nationals among 8 dead in Pakistan mining site hostage attack",
 "url": "https://indianexpress.com/article/world/reko-diq-mine-attack-eight-killed-pakistan-india-latest-10993532/",
 "time": "2026-12-06T08:26+05:30",
 "desc": ""
+},
+{
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+"url": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
+"time": "2026-12-06T07:57+05:30",
+"desc": "MI6 head Blaise Metreweli puts total Russian dead and injured at 1.6 million, with 50,000 more casualties added every month. What we know on day 1,747More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its ful"
 },
 {
 "source": "Reuters",
@@ -2684,6 +3039,14 @@
 "desc": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account."
 },
 {
+"source": "Reuters",
+"beat": "conflicts",
+"title": "US defense chief presses for massive Pentagon spending boost",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
+"time": "2026-12-06T05:55+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "policy",
 "title": "FM Sitharaman nudges India Inc on wages as investment, FDI cycle gathers pace",
@@ -2716,6 +3079,14 @@
 "desc": ""
 },
 {
+"source": "New York Times",
+"beat": "world",
+"title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+"url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+"time": "2026-12-06T05:01+05:30",
+"desc": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace."
+},
+{
 "source": "The Hindu",
 "beat": "technology",
 "title": "Experts call for standalone AI law, caution against over-regulation",
@@ -2732,12 +3103,44 @@
 "desc": ""
 },
 {
+"source": "New York Times",
+"beat": "world",
+"title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+"url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+"time": "2026-12-06T03:38+05:30",
+"desc": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed."
+},
+{
+"source": "UN News",
+"beat": "world",
+"title": "- UN News",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XVmpWUzY3anVlZG02Y0EwOURvNlQ0em9CUFVLSnZBMUx6dEVhTjF2M3gyNUFPTzBGNkNMam8wZjg5dVNoNnMtajZRUlpaeEswclNUZkNTVWkxMjJSOE15bGMzTzg?oc=5",
+"time": "2026-12-06T03:10+05:30",
+"desc": ""
+},
+{
 "source": "Mint",
 "beat": "technology",
 "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
 "url": "https://www.livemint.com/technology/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online-11796506012784.html",
 "time": "2026-12-06T02:56+05:30",
 "desc": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+},
+{
+"source": "UN News",
+"beat": "world",
+"title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acmp0dTBlanFGblNXOVBwT0lHLVJSTmVBSUZnVFM2VWh2NXNzbk9lVzVWSjJJVzRadUNMcl9FdjdGUUZLM0tFQ21xYk5hWFhBdEc3OFF4dw?oc=5",
+"time": "2026-12-06T02:30+05:30",
+"desc": ""
+},
+{
+"source": "BBC",
+"beat": "europe",
+"title": "Greece tax site temporarily taken offline over cyber-attack",
+"url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+"time": "2026-12-06T01:46+05:30",
+"desc": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
 },
 {
 "source": "The Hindu",
@@ -2762,6 +3165,14 @@
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
 "time": "2026-12-05T22:44+05:30",
 "desc": ""
+},
+{
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine – video",
+"url": "https://www.theguardian.com/world/video/2026/dec/05/cctv-shows-russian-drone-strike-on-people-next-to-christmas-tree-in-ukraine-video",
+"time": "2026-12-05T22:35+05:30",
+"desc": "CCTV footage, released by Zaporizhzhia national police, shows the moment of a Russian drone strike on people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia. It is the latest Russian strike on an unambiguously"
 },
 {
 "source": "The Guardian",
@@ -2796,12 +3207,36 @@
 "desc": ""
 },
 {
+"source": "Reuters",
+"beat": "conflicts",
+"title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXdvQWtWVDBYRXlSNzZJclZJYkdKblhfWEtQcW5KNjl0VGdDUUpYb1NjTVZVclR5QUNGM1BHZTFwMzdKUU5rRGlyVjNLSjVZR29LZU1FS2NPcTIxRE81QW9KN0dpYzhhNjFuakFPeWRDdmtYY2xkWEJLVGhTRjMzcUpQVUQxRmROSTdzUTZ4QUlkYXlXMmFJekVMeE1RZWlPM3h6Wg?oc=5",
+"time": "2026-12-05T21:54+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "editorials",
 "title": "Jo Jeeta Wo ‘Natural Position’ Ka Sikander: Two events that exposed the ‘top dog can’t do wrong’ phenomenon",
 "url": "https://economictimes.indiatimes.com/opinion/et-editorial/jo-jeeta-wo-natural-position-ka-sikander-two-events-that-exposed-the-top-dog-cant-do-wrong-phenomenon/articleshow/136485104.cms",
 "time": "2026-12-05T21:46+05:30",
 "desc": "Two controversies, one recurring question: do rules apply equally to everyone, or does power determine who gets the benefit of the doubt? Drawing parallels between the controversial handball decision in the Arsenal-Manchester City clash and"
+},
+{
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+"url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+"time": "2026-12-05T21:26+05:30",
+"desc": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photoRussian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injur"
+},
+{
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "Elina Svitolina’s car-crash interview laid bare the strain of playing through war",
+"url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+"time": "2026-12-05T21:16+05:30",
+"desc": "Elina Svitolina’s interview on Ukrainian TV about her split from Gaël Monfils has alienated fans. It also lays bare the strain of playing on while Ukraine is under attackTennis is no stranger to the epic meltdown. But Elina Svitolina’s car-"
 },
 {
 "source": "LiveLaw",
@@ -2818,6 +3253,14 @@
 "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGltb3ZlTkxYeVRiNWRIbVBqUjJ4VzBlZ2h2b3QzZV8yR05LbUFkdF9QejdUeUJqeHhEUVZveXg1SFhTWmd0enZtVXhCWV8tWFhNT21remJtTFFOdzBTYy15cS11RXRQU0xUejFmYTRKVEpIUmR0RVRfSmtPSmlaeTQ1VUJocHV3Mm9fVnJtUjk1NHlvYTVmTGdpMHZmcDdvdHBzdlNaWmVhMFg5N2VhVWkwb05sTkZUZnVucjhQZks2Y3Q0LUxTckVoekNaRnA0dWfSAdcBQVVfeXFMUHNkREdueHBlTlczMW1heVp2ME8xaVZEMDdSVnp3QWhoekcwcm04YUFYNGZMMzk4aFoxOE01dkhLYzgzRXAzbHZOaHhjTS1acURwamV6OEd4S21wWk9XRFE2dVJ1TUNXTDluRFhaWXc3alF4Q0k3X0l0TUlIanNCVl9TdWhfMm8zeTJSSTZzanRjS3Y5anc1ZVI1RFk1dlotUGhvWnNOaDQtMGQzNWRHa3dCb2NpZUhGd2NWM3ZrMWM3TDk5SlFCbkd0dzlIeFk1azRQM3J1UTA?oc=5",
 "time": "2026-12-05T20:44+05:30",
 "desc": ""
+},
+{
+"source": "New York Times",
+"beat": "middle east",
+"title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+"url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+"time": "2026-12-05T20:43+05:30",
+"desc": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia."
 },
 {
 "source": "Business Standard",
@@ -2841,6 +3284,14 @@
 "title": "‘Inflation not a worry, but have to work on it’: FM Sitharaman",
 "url": "https://indianexpress.com/article/business/economy/nirmala-sitharaman-inflation-not-a-worry-remarks-10993197/",
 "time": "2026-12-05T20:08+05:30",
+"desc": ""
+},
+{
+"source": "UN News",
+"beat": "world",
+"title": "‘Paralysed’ Security Council stalls UN chief election",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RZW44NjNWYkN2cTJxemgyZlNRb1VmRDNHV3VmZmk1Z1ZtT2ZOVEtHbHhqM0ZjdHktamZhcGg3YVlDQklfQThqeXFXVDNCdGxZaG9zWUdnSQ?oc=5",
+"time": "2026-12-05T19:49+05:30",
 "desc": ""
 },
 {
@@ -2900,6 +3351,14 @@
 "desc": ""
 },
 {
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+"url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+"time": "2026-12-05T19:01+05:30",
+"desc": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise MetreweliMI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfareThe head of Britain’s oversea"
+},
+{
 "source": "Reuters",
 "beat": "india",
 "title": "India's IOC approves $1.8 billion green ammonia, petrochemical projects",
@@ -2945,6 +3404,14 @@
 "title": "DMK MLA arrested over ‘threats’ to woman official; Stalin cries political vendetta",
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNREo3S2tBWWxYVUtGUEx0UFBvQzBNYWYza2p2UDc5MG9pTEw4R2p4VjlPUWR1S0VudW91d2h1RHpCbzN5TnZzTTdPMHZiNGpOdmt1SlRNVHZwbmdJSmdKbWg4WllONG90Y05SNGswTWEtb01pYTdQeE8xR3dxcWtMMXZPd2xScmVVVG1KbVVxblNCS253TUNWWThBeWhNQzlNRTQ5R1M3TExVNlV4Z1ctZzRkdG9KQdIBvAFBVV95cUxPaTdkV1hPazN2OEZOeWxXQnNkbkZUc0F3amlPLVdnTExJVGgtMkhRcnVtVlRONXlFb0NEampYZG5XOHB3RkUyN3VLWGpQOWdNRDFjQnFJR3Z2YXZfUW03dFNmOVkyMXBUNWpwNF9ycTRtZHpNMDBPUDdjdnR4b0ptTWEzdmtUcXpaMkd4d0x5VjF2bS1YeEhIMUFYd212WUNDMzd6eUZCeWREdWVDbWRPQ3YwTVRkcklUUUlDeQ?oc=5",
 "time": "2026-12-05T18:05+05:30",
+"desc": ""
+},
+{
+"source": "Reuters",
+"beat": "conflicts",
+"title": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+"time": "2026-12-05T17:56+05:30",
 "desc": ""
 },
 {
@@ -3012,6 +3479,14 @@
 "desc": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
 },
 {
+"source": "New York Times",
+"beat": "middle east",
+"title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+"url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+"time": "2026-12-05T16:18+05:30",
+"desc": "The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said."
+},
+{
 "source": "BBC",
 "beat": "science",
 "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
@@ -3026,6 +3501,22 @@
 "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
 "time": "2026-12-05T15:30+05:30",
 "desc": "Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory dutyFirefighters in England are attending nearly 20% more floods than a decade ago, and fire chiefs warn they are not equipped to co"
+},
+{
+"source": "The Guardian",
+"beat": "ukraine",
+"title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+"url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+"time": "2026-12-05T15:30+05:30",
+"desc": "City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homesIn the east of Kharkiv, 20 miles from the Russian border, the impact of the previous night’s bombing is all too evide"
+},
+{
+"source": "New York Times",
+"beat": "world",
+"title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+"url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+"time": "2026-12-05T15:25+05:30",
+"desc": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports."
 },
 {
 "source": "Indian Express",
@@ -3178,486 +3669,6 @@
 "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-repo-rate-what-next-after-75-bps-of-hikes-key-triggers-to-watch-reserve-bank-of-india-mpc-loan-emi-gdp/articleshow/136473301.cms",
 "time": "2026-12-05T12:36+05:30",
 "desc": "Both consumer price inflation and core inflation have exceeded the RBI's targeted limits this year. Although the economy is expanding, households are facing increased expenses and higher loan costs. All eyes will now be on the lead-up to th"
-},
-{
-"source": "The Hindu",
-"beat": "science",
-"title": "Sniffing ozone, sensing guncotton, the Schonbein way",
-"url": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
-"time": "2026-12-05T12:33+05:30",
-"desc": "On December 5, 1846, German-Swiss chemist Christian Freidrich Schonbein received a patent titled “Improvement in preparation of cotton-wool and other substances as substitutes for gunpowder” for his discovery of guncotton. In a lifetime of "
-},
-{
-"source": "The Guardian",
-"beat": "world",
-"title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-"url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-"time": "2026-12-05T12:03+05:30",
-"desc": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airportA Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of "
-},
-{
-"source": "Business Standard",
-"beat": "companies",
-"title": "Dr Reddy's gets USFDA nod for cancer-related bone complication drugs",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbFZLenVWSnNQaWhRNkU0Rmt1MzdIbmNFcEt0eWhCUHpzcEJ4ZTNFSDhkS1QwNnhSZmt6Z29iUG1hOWlBa1JRaDhqTHhqVTJ1OWpZNFl4X2ViM1g1bmE1Q1c2X2wyR0RiT1dzSWZoaTM1d0sza3hoaDE5TDJKSUZUQUdTNUpPZG9rOWFPc0x6eEc5Z2d5MjRqRVAwa0I4SGdvcVBLTXZDXy02VDYyZmJiWGh4WDdwUG5nbk5ySEh3RUJ2MTloRWZUa0ZTTEV3LTNpTnl30gHYAUFVX3lxTE5sN1htWkpPR1kxWHd5eTc0dVJ0WlRpUFlISUxyOTFDNUZpMzFzZW54TzJPQzBnUXMyXy11aXJkNnd4MFhkU0JNaEJLZjFwQndjVkxCSmkzbHBsWXN1R2JmY0U2eHdqVHBBRVRZcV92ajJ3TTB3UF9WaGRNandrT3AtZlJ4M3A3NjlnZjRhQXBTeFFkc2x2amJ5QmtHYm5BOFZRa0VsX3lxNERCT0N5djJ5Ukg0NGNSTFVUN0VjTEVJT3FJNHJhM1dZaHhoT3dZZWt4TEx2LXp2ZQ?oc=5",
-"time": "2026-12-05T11:51+05:30",
-"desc": ""
-},
-{
-"source": "Indian Express",
-"beat": "explained",
-"title": "Amid RJD cross-voting, the two railway corruption cases haunting the Lalu family",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa05VMkl4S0tvR1hlc0NOOS0xUzNDQUh1TWdvWVpSSTdKTW9zazd4YktJVlQ4MFo3d3hKR2dacnNfOGl5VWhZa3ZWeWFMNHlRZGRLRFVaaklLakNweDBNT2lISWVsSVBsSWx2N1JWU2tqZTFiNVJxdWlvM0xkNXlXZk5oYkNJSl8wbXIzVGRCbW9VN0ZzWlJJV0FteWNIVWxBVVBvdVhpa0xhODdvcVdzc182WTVyLWZjc0VkZXhlcnB4M0XSAcoBQVVfeXFMTXBGLWZTdFFITERBcUZfdVp6dHExdTduV09JXzZmN3dkRUVCZUU0VTlFbkJjc2pLd1U2U2VyQnNyUnBwY3FfUFU0Um0tclZsM0dMMFFnMHRSVEVoN1BUbTlpSl9tVjZKS1ZYRklRa0xKZk53bmwzUzNQQXhuVDVjbnBoUnotMHcxR044ejNCa0tNc0NoRVZCNjFkZW50dHM0eVBNVk1SaXhtQXJ3SXFPWjRxM3dxVERyeFhJTllTcW1lTTFHeUI2eFY0QQ?oc=5",
-"time": "2026-12-05T11:40+05:30",
-"desc": ""
-},
-{
-"source": "Economic Times",
-"beat": "markets",
-"title": "Weekly Winners! 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
-"url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
-"time": "2026-12-05T11:37+05:30",
-"desc": "According to ACE Equities data, HEG Advanced Materials led the pack with a 23.62% surge, followed by International Gemological Institute and Cyient."
-},
-{
-"source": "BBC",
-"beat": "asia",
-"title": "Highway tunnel fire in China kills 26, state media reports",
-"url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-"time": "2026-12-05T11:35+05:30",
-"desc": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
-},
-{
-"source": "Mint",
-"beat": "technology",
-"title": "Bill Gates calls AI “replacement for human cognition”, warns US, China firms crossing “dangerous” thresholds",
-"url": "https://www.livemint.com/technology/bill-gates-calls-ai-replacement-for-human-cognition-warns-us-china-firms-crossing-dangerous-thresholds-11796449759546.html",
-"time": "2026-12-05T11:19+05:30",
-"desc": "Microsoft co-founder Bill Gates has cautioned against the risks of the intensifying global artificial intelligence (AI) race, warning that companies in the United States and China are crossing dangerous technological thresholds and describi"
-},
-{
-"source": "Indian Express",
-"beat": "explained",
-"title": "Can health insurers hike premiums by 75% for senior citizens? What the Bombay HC ruled",
-"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcnppT2k1eWZMRzFiTGtHYS0xbGgweEVNYzNrZGJJUUU0bS05aGtEQWd4TTlLSXMzdVFTVVF4U3ZlZnBvVFFORmViekRSYjlqMlhrYUJZUUZVX3Z4X1RMV2FRQnZNeWhva28tb01GQzE3UnZjWFI5Y0sycUItX2kwNzJlZVdfdUU5Q3FHNGpOTlVxYXBNeDZyS2xBSURXTWhrZXloNVI2alRjWjhxQVIzMmlXR1ltMzVCdENNc2xYcHpuVFk4RE5V0gHOAUFVX3lxTE9FN2E2clJlN2Jtb2Jmdm52SnVDaU56OXBaS21yYVYyaTR6TEp3RnhQRHBtZ1hrWXh0bjVwWk1WcXUyUTRGUHNyWlNBUmFsQjloWHVoVUZJSC1zcXU2ZWpLMzByT3BESjRoQV9GMGlmRURmVEF1Wm9VQ0Y1NmcySWtYeF9KRlZvNUFhZndaWHZ3S2k0R0M4U2pabDBDTDFldEs0X3RUQmVaeTRJcWU0U2lpUUw4Mm5LQ2dCQko4QUF0SDhoT3ZteFk0UFhhcEFR?oc=5",
-"time": "2026-12-05T10:41+05:30",
-"desc": ""
-},
-{
-"source": "Business Standard",
-"beat": "economy",
-"title": "Customs gives approval for Vizhinjam seaward wharf, cargo operations",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX3FWZncwS1NINDFkZ2JLS0s5SHhNRlU5OHhTLVFTdU1MYzRKMmpCTmdnSmhkRXBfODhTSmtfam5DVkc5VzBlX3lHT1d0Z091ZHMyZE1XWlE0SFd0TmZZLVkzMGZBZWFWM3lQOHBqaXptLUUzdFdQdncxUEpBcjI2bHZmZmJ4TzRGQVZHRkdYbTZ1cnZpWEFNYTlNTXppLVRFc1dpSnFLcWYxUVVDX29TMmtrSTZIWnlobWFESi1qSDFfVm13T0xtank3d1VZWVHSAdQBQVVfeXFMUGVCSE1YOG1FMDhEMzRFZS0xZTBEWTJyWTZWRVBDczRRQzVxTU1fRXR3UXBmY3I4X3M5YmRYeGVUYjdnV1h1YUlUc29pWjRTR3VxSHR0RGNxbGVYZW9TR1c0NzRyMERiM0Jja0U1bGVmUDdydEg3aGg1aXRuU1hCUlF3Zk03ZjZTaElISUdqUFh6RHlyZUh0M1BUcDJSUUxDSVBFN1VNVHFiLVptYWlOdGMwSGlrMGhpRFQxWUpaaXI1MGVDM0huZ2J5cGZUTUd0b0VVZmg?oc=5",
-"time": "2026-12-05T10:30+05:30",
-"desc": ""
-},
-{
-"source": "The Hindu",
-"beat": "technology",
-"title": "OpenAI finances under pressure ahead of planned IPO: reports",
-"url": "https://www.thehindu.com/sci-tech/technology/openai-finances-under-pressure-ahead-of-planned-ipo-reports/article71779905.ece",
-"time": "2026-12-05T10:12+05:30",
-"desc": "\"We're going to become a public company, which means we'll have increasing scrutiny on our business metrics,\" OpenAI President Greg Brockman wrote"
-},
-{
-"source": "Indian Express",
-"beat": "explained",
-"title": "Can Rudraksh bring life back to Uttarakhand’s ghost villages? Why the state is pushing the crop",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1VSdjZOYXF1RllRVmlhQnl4RkViYjJZZGJzck5pUEhfeEp4MzNvTHZ6ck9iS09xdnRQcVktcngzS2pDQmtpTE9RM1QxYnA4RlNoNmcyZjVtNW82bVNUZEVybTVlQ0NsSFNSYThqcFdLZjNDOHVHUGdXMW5ybXhPN0xodDZmR3pqVHpqTFBHalR6RjJSUDUzS2pZNHpmMFN5aklJ0gGqAUFVX3lxTE0yRlM1dTFzZGdmMzVIc09PYlBxQ3JiUFZfRllWZWIyYk5tMUhObXBTa1d4UGRHbE84TnFRX3A5NWhHMjNfNEZOZGtPeTBzWHdtWlBjN0Q5bHJVSHNwN2hxa0E5ZnZwTjRUR1NQdVlFcVFKdFRLNjVweEhjRnZ3WDBqRHFZWk45YVRZTlpXUDQtV1BnMm1lV3Z4QUc1aUZzUGFTTUc3LWM2c25B?oc=5",
-"time": "2026-12-05T10:08+05:30",
-"desc": ""
-},
-{
-"source": "The Hindu",
-"beat": "technology",
-"title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-"url": "https://www.thehindu.com/sci-tech/technology/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning/article71779903.ece",
-"time": "2026-12-05T09:45+05:30",
-"desc": "Experts have looked for clues in the NSA statement, issued on Wednesday, to determine which cryptographic algorithms might be at risk"
-},
-{
-"source": "The Hindu",
-"beat": "technology",
-"title": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen",
-"url": "https://www.thehindu.com/sci-tech/technology/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen/article71779912.ece",
-"time": "2026-12-05T09:16+05:30",
-"desc": "Having dropped 12% on Thursday, the world's most popular cryptocurrency hit $48,234 on Friday evening in New York"
-},
-{
-"source": "The Hindu",
-"beat": "economy",
-"title": "Between Budget and Basket | An exclusive series",
-"url": "https://www.thehindu.com/business/Economy/between-budget-and-basket-an-exclusive-series/article71777068.ece",
-"time": "2026-12-05T08:54+05:30",
-"desc": "Follow this exclusive series from The Hindu analysing the price-rise scenario across the country"
-},
-{
-"source": "The Hindu",
-"beat": "technology",
-"title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs",
-"url": "https://www.thehindu.com/sci-tech/technology/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/article71779859.ece",
-"time": "2026-12-05T08:30+05:30",
-"desc": "Nvidia has missed a deadline for filing a quarterly report due to weaknesses in its internal controls over financial reporting"
-},
-{
-"source": "BBC",
-"beat": "business",
-"title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-"url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-"time": "2026-12-05T07:02+05:30",
-"desc": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
-},
-{
-"source": "Mint",
-"beat": "opinion",
-"title": "Jayantilal Chauhan: the forgotten hero of India's beverage business",
-"url": "https://www.livemint.com/opinion/jayantilal-chauhan-parle-gold-spot-gluco-cola-parle-agro-bisleri-coca-cola-fanta-thums-up-11796278885062.html",
-"time": "2026-12-05T07:01+05:30",
-"desc": "Jayantilal Chauhan built Parle's beverage business and took on Coca-Cola with homegrown brands such as Gluco Cola and Gold Spot, laying the foundation for a legacy that outlived him."
-},
-{
-"source": "Indian Express",
-"beat": "editorials",
-"title": "Warning from a hot November",
-"url": "https://indianexpress.com/article/opinion/editorials/warning-from-a-hot-november-10992324/",
-"time": "2026-12-05T07:00+05:30",
-"desc": ""
-},
-{
-"source": "Indian Express",
-"beat": "editorials",
-"title": "A season gone red for Red Devils",
-"url": "https://indianexpress.com/article/opinion/editorials/a-season-gone-red-for-red-devils-10992325/",
-"time": "2026-12-05T06:43+05:30",
-"desc": ""
-},
-{
-"source": "Indian Express",
-"beat": "editorials",
-"title": "A rate hike — and no easy choices ahead",
-"url": "https://indianexpress.com/article/opinion/editorials/a-rate-hike-and-no-easy-choices-ahead-10992322/",
-"time": "2026-12-05T06:39+05:30",
-"desc": ""
-},
-{
-"source": "Economic Times",
-"beat": "policy",
-"title": "RBI brings out 50 bps guns to shoot down inflation",
-"url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-brings-out-50-bps-guns-to-shoot-down-inflation/articleshow/136464778.cms",
-"time": "2026-12-05T05:30+05:30",
-"desc": "The decision to frontload monetary tightening comes as headline inflation breached the central bank's 6% upper tolerance level and price pressures became more broad-based. Inflation measured by the Consumer Price Index rose to 6.1% in Octob"
-},
-{
-"source": "Indian Express",
-"beat": "economy",
-"title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
-"url": "https://indianexpress.com/article/business/economy/rbi-hikes-repo-rate-by-50-bps-to-6-in-fight-against-inflation-10992302/",
-"time": "2026-12-05T04:34+05:30",
-"desc": ""
-},
-{
-"source": "The Hindu",
-"beat": "economy",
-"title": "Loans to turn costlier as RBI raises repo rate to 6%",
-"url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
-"time": "2026-12-05T01:10+05:30",
-"desc": "Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor says outlook for GDP growth is ‘brighter’ at 7.5%"
-},
-{
-"source": "The Guardian",
-"beat": "environment",
-"title": "Burnham delays water industry bill after demanding route to public ownership",
-"url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-"time": "2026-12-05T01:07+05:30",
-"desc": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the water industry after A"
-},
-{
-"source": "Economic Times",
-"beat": "policy",
-"title": "Gold auction should be a 'last resort': RBI",
-"url": "https://economictimes.indiatimes.com/news/economy/policy/gold-auction-should-be-a-last-resort-rbi/articleshow/136464875.cms",
-"time": "2026-12-05T01:04+05:30",
-"desc": "The central bank, whille highlighting the portfolio stress faced by a few non-banking financial companies (NBFCs), ruled out 'system-level' concerns in the Rs 23.3 lakh crore gold loan market."
-},
-{
-"source": "The Hindu",
-"beat": "science",
-"title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
-"url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
-"time": "2026-12-05T00:50+05:30",
-"desc": "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of atomic clocks and ISRO’s inability to place NVS-02 in its intended orbit"
-},
-{
-"source": "BBC",
-"beat": "asia",
-"title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-"url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-"time": "2026-12-05T00:32+05:30",
-"desc": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
-},
-{
-"source": "The Hindu",
-"beat": "technology",
-"title": "The case for a better bargain on AI investments in India",
-"url": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece",
-"time": "2026-12-05T00:12+05:30",
-"desc": "India could become a major global computing hub, but the value it retains will depend on the cost in power, water and public support"
-},
-{
-"source": "The Guardian",
-"beat": "world",
-"title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-"url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-"time": "2026-12-05T00:08+05:30",
-"desc": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in stormThousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins t"
-},
-{
-"source": "The Hindu",
-"beat": "editorials",
-"title": "Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
-"url": "https://www.thehindu.com/opinion/editorial/overcome-the-bitterness-on-the-delimitation-bill-the-congress-and-allies/article71777336.ece",
-"time": "2026-12-05T00:04+05:30",
-"desc": "The Congress must not treat vote on delimitation Bill as a referendum"
-},
-{
-"source": "The Hindu",
-"beat": "editorials",
-"title": "Formidable summer: on India and El Niño impact",
-"url": "https://www.thehindu.com/opinion/editorial/formidable-summer-on-india-and-el-nino-impact/article71777963.ece",
-"time": "2026-12-04T23:57+05:30",
-"desc": "El Niño could have a crippling impact on agriculture"
-},
-{
-"source": "Economic Times",
-"beat": "editorials",
-"title": "Make a mental note of ET's Word of the Year, 'dimagi', and its many interpretations",
-"url": "https://economictimes.indiatimes.com/opinion/et-editorial/make-a-mental-note-of-ets-word-of-the-year-dimagi-and-its-many-interpretations/articleshow/136463111.cms",
-"time": "2026-12-04T23:46+05:30",
-"desc": "The term 'dimagi' gained prominence after Narendra Modi's August 15 speech differentiating between types of Naxals. This new usage has led to a satirical response and the creation of the Dimagi Naxal Party. Various interpretations of 'dimag"
-},
-{
-"source": "Mint",
-"beat": "technology",
-"title": "GTA VI design documents enter France's national library: Why is Rockstar preserving the game's secrets?",
-"url": "https://www.livemint.com/technology/gta-vi-design-documents-enter-frances-national-library-why-is-rockstar-preserving-the-games-secrets-11796407184395.html",
-"time": "2026-12-04T23:39+05:30",
-"desc": "Rockstar Games has donated never-before-seen GTA VI design documents, sketches and working versions to France's national library. Researchers will be able to study the material from early 2027, with permission."
-},
-{
-"source": "Economic Times",
-"beat": "editorials",
-"title": "Climbing Mount Inflation early can help RBI minimise the growth sacrifice",
-"url": "https://economictimes.indiatimes.com/opinion/et-editorial/climbing-mount-inflation-early-can-help-rbi-minimise-the-growth-sacrifice/articleshow/136462689.cms",
-"time": "2026-12-04T23:38+05:30",
-"desc": "RBI has raised the repo rate by half-a-percentage point to combat rising inflation, which reached 6.1% in October. The central bank's objective is to bring inflation down below 6% in the upcoming quarters. To achieve this, further rate hike"
-},
-{
-"source": "ThePrint",
-"beat": "economy",
-"title": "FSSAI finds expired flavouring ingredients at Campa bottling plant in Karnataka",
-"url": "https://theprint.in/economy/fssai-finds-expired-flavouring-ingredients-at-campa-bottling-plant-in-karnataka/3118101/",
-"time": "2026-12-04T21:47+05:30",
-"desc": "New Delhi, Dec 4 (PTI) Food regulator FSSAI has issued a notice to Muthiah Beverage and Confectionery, which runs a bottling plant for Reliance Group’s ‘Campa’ soft drink, after it found expired flavouring products at the company’s premises"
-},
-{
-"source": "Mint",
-"beat": "economy",
-"title": "US economy unexpectedly sheds jobs in November, but unemployment rate falls to 4%: What the latest jobs data reveal",
-"url": "https://www.livemint.com/economy/us-economy-unexpectedly-sheds-jobs-in-november-but-unemployment-rate-falls-to-4-what-the-latest-jobs-data-reveal-11796394646064.html",
-"time": "2026-12-04T20:50+05:30",
-"desc": "US employers cut 6,000 jobs in November, falling short of expectations, while unemployment declined to 4%. Moderate wage growth and a shrinking labour force complicate assessments of labour-market strength, as AI investment and consumer spe"
-},
-{
-"source": "ThePrint",
-"beat": "economy",
-"title": "Jindal Stainless, WCIL, CONCOR flag off 45 lightweight coil-tainers in Odisha",
-"url": "https://theprint.in/economy/jindal-stainless-wcil-concor-flag-off-45-lightweight-coil-tainers-in-odisha/3118011/",
-"time": "2026-12-04T20:49+05:30",
-"desc": "Bhubaneswar, Dec 4 (PTI) Jindal Stainless, Western Carriers (India) Ltd (WCIL) and Container Corporation of India Ltd (CONCOR) have flagged off a rake of 45 lightweight stainless steel coil-tainers at Kalinga Nagar in Odisha’s Jajpur distri"
-},
-{
-"source": "ThePrint",
-"beat": "economy",
-"title": "Several banks raise lending rates in response to RBI’s 50 bps hike",
-"url": "https://theprint.in/economy/several-banks-raise-lending-rates-in-response-to-rbis-50-bps-hike/3118001/",
-"time": "2026-12-04T20:46+05:30",
-"desc": "New Delhi, Dec 4 (PTI) Hours after RBI raised its benchmark policy rate, large banks such as Bank of Baroda (BoB), Bank of India and Indian Bank announced an increase in their lending rates, making loans expensive for borrowers. However, Ba"
-},
-{
-"source": "BBC",
-"beat": "science",
-"title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-"url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-"time": "2026-12-04T20:22+05:30",
-"desc": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof."
-},
-{
-"source": "Indian Express",
-"beat": "upsc",
-"title": "UPSC Essentials daily subject quiz : Environment and Geography MCQs on feeding mechanism of flamingo, Mishmi takin, and more (Week 191)",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-quiz-environment-and-geography-week-191-10991995/",
-"time": "2026-12-04T20:06+05:30",
-"desc": ""
-},
-{
-"source": "Mongabay India",
-"beat": "environment",
-"title": "El Niño to persist into 2027, World Meteorological Organization says",
-"url": "https://india.mongabay.com/short-article/2026/12/el-nino-to-persist-into-2027-world-meteorological-organization-says/",
-"time": "2026-12-04T20:05+05:30",
-"desc": "On December 3, the World Meteorological Organization (WMO) confirmed, with a near-100% certainty, that the ongoing El Niño will extend into March 2027. The strength and duration of the El Niño will put 2026 on track to being one of the hott"
-},
-{
-"source": "Economic Times",
-"beat": "policy",
-"title": "Skills development ministry rolls-out registry of trainers",
-"url": "https://economictimes.indiatimes.com/news/economy/policy/skills-development-ministry-rolls-out-registry-of-trainers/articleshow/136457135.cms",
-"time": "2026-12-04T19:59+05:30",
-"desc": "“By enhancing the visibility, accessibility and utilisation of trainer expertise across the country, the Registry aims to build a more connected, responsive and future-ready training ecosystem, aligned with the vision of Viksit Bharat 2047,"
-},
-{
-"source": "ThePrint",
-"beat": "economy",
-"title": "Why RBI’s repo rate hike to combat inflation was not hawkish, but overdue. Economy can take it right now",
-"url": "https://theprint.in/economy/why-rbi-repo-rate-hike-to-combat-inflation-was-not-hawkish-but-overdue-economy-can-take-it-right-now/3117881/",
-"time": "2026-12-04T19:51+05:30",
-"desc": "For much of this year, the repo rate remained unchanged even as inflation accelerated. RBI’s latest move merely brings the real cost of borrowing back towards zero."
-},
-{
-"source": "The Guardian",
-"beat": "world",
-"title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-"url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-"time": "2026-12-04T19:44+05:30",
-"desc": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrestEdmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has retu"
-},
-{
-"source": "The Guardian",
-"beat": "world",
-"title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-"url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-"time": "2026-12-04T19:30+05:30",
-"desc": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funer"
-},
-{
-"source": "The Hindu",
-"beat": "science",
-"title": "UN climate body sets out reforms after collapse of COP31 talks",
-"url": "https://www.thehindu.com/sci-tech/energy-and-environment/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks/article71777407.ece",
-"time": "2026-12-04T19:26+05:30",
-"desc": "As ⁠part of the new approach, UN Climate Change would aim to provide “greater strategic continuity” across the summits to ensure they ‌build on work agreed at previous events"
-},
-{
-"source": "The Guardian",
-"beat": "world",
-"title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-"url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-"time": "2026-12-04T19:25+05:30",
-"desc": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century"
-},
-{
-"source": "RBI",
-"beat": "banking",
-"title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
-"time": "2026-12-04T19:20+05:30",
-"desc": "The extant regulatory framework for banks covers the issuance of debt capital instruments for regulatory capital purposes and Long Term Bonds (LTBs) for financing Infrastructure and Affordable Housing. On a review, and with the objective of"
-},
-{
-"source": "RBI",
-"beat": "banking",
-"title": "Auction of State Government Securities",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
-"time": "2026-12-04T19:15+05:30",
-"desc": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹31,960 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1. Assam 1000 Re-issue of 8.10% A"
-},
-{
-"source": "RBI",
-"beat": "banking",
-"title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
-"time": "2026-12-04T19:10+05:30",
-"desc": "It is hereby notified for information of the public that in exercise of powers vested in it under sub section (1) of Section 35 A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank of India (RBI) vide Directive Ref. "
-},
-{
-"source": "RBI",
-"beat": "banking",
-"title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
-"time": "2026-12-04T19:05+05:30",
-"desc": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing"
-},
-{
-"source": "BBC",
-"beat": "business",
-"title": "Wall Street to launch all-night share trading",
-"url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-"time": "2026-12-04T18:56+05:30",
-"desc": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
-},
-{
-"source": "Indian Express",
-"beat": "upsc",
-"title": "UPSC Key: Women’s Reservation, Delhi’s Pollution Crisis and Merit-Equality Debate",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-women-reservation-delhi-pollution-crisis-merit-equality-10991482/",
-"time": "2026-12-04T18:38+05:30",
-"desc": ""
-},
-{
-"source": "The Hindu",
-"beat": "environment",
-"title": "Bangka slow loris rediscovered in Indonesia | Green Humour by Rohan Chakravarty",
-"url": "https://www.thehindu.com/sci-tech/energy-and-environment/bangka-slow-loris-rediscovered-in-indonesia-green-humour-by-rohan-chakravarty/article71764307.ece",
-"time": "2026-12-04T18:32+05:30",
-"desc": ""
-},
-{
-"source": "Mint",
-"beat": "technology",
-"title": "King Charles unveiling human-centered AI principles with tech giants",
-"url": "https://www.livemint.com/technology/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-11796387511686.html",
-"time": "2026-12-04T18:01+05:30",
-"desc": "AI-BRITAIN/KING (PIX, TV):King Charles unveiling 'human-centered' AI principles with tech giants"
-},
-{
-"source": "RBI",
-"beat": "banking",
-"title": "Rate of interest on Government of India Floating Rate Bond 2031",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
-"time": "2026-12-04T17:55+05:30",
-"desc": "The rate of interest on Government of India Floating Rate Bond 2031 (FRB 2031) applicable for the half year December 07, 2026 to June 06, 2027 shall be 7.55 per cent per annum. It may be recalled that FRB 2031 carries a coupon, which has a "
-},
-{
-"source": "RBI",
-"beat": "banking",
-"title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
-"time": "2026-12-04T17:50+05:30",
-"desc": "In terms of GOI notification F. No. 4(5)-B(W&M)/2021 dated October 21, 2021 (SGB 2021-22 Series VIII - Issue date December 07, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the"
-},
-{
-"source": "RBI",
-"beat": "banking",
-"title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
-"time": "2026-12-04T17:30+05:30",
-"desc": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (₹ crore) Auction Date Settlement Date 1 91-Day 8,000 December 09, 2026 (Wednesday) Decemb"
-},
-{
-"source": "The Guardian",
-"beat": "environment",
-"title": "The climate crisis is devastating lives across the world. Help us make a difference",
-"url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026",
-"time": "2026-12-04T17:30+05:30",
-"desc": "The Guardian’s 2026 charity appeal is supporting people in some of the countries worst affected by extreme weatherDonate to the 2026 Guardian charity appeal hereTerrifying glacial collapse in Nepal. Famine stalking villages across the centr"
-},
-{
-"source": "BBC",
-"beat": "science",
-"title": "'I can't go home', Nepal flood survivor recalls",
-"url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-"time": "2026-12-04T17:07+05:30",
-"desc": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home."
 }
 ]
 }

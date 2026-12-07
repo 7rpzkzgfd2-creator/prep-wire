@@ -69,6 +69,10 @@ Cover three kinds, roughly half Indian news and half global:
   3. Major world news without India: wars and ceasefires, big elections and changes of leader, US Fed /
      ECB / China policy moves, oil and OPEC, global trade rules, landmark tech and AI news, big climate
      and disaster events, major sports results. Only stories that would be on every front page.
+     Ongoing wars and conflicts are always covered: Israel and Palestine (Gaza, West Bank, hostages,
+     ceasefire talks), Russia-Ukraine, the US-Iran war and Strait of Hormuz, Sudan, and any other active
+     war or crisis. Pick each significant new development (an offensive, a ceasefire or its breakdown, a
+     major strike, talks, sanctions, a UN vote, a humanitarian milestone), not routine casualty updates.
 Skip crime and accidents, local civic news, celebrity news, gadget launches, market tick-by-tick and
 opinion pieces with no news in them. Skip anything already covered (list below) unless something new
 happened; then pick it as the new development.
@@ -438,6 +442,9 @@ stages of a war and its ceasefire, a bill moving through Parliament, an election
 a court case from hearing to verdict. Only link stories that are directly connected, not ones that just
 share a topic. Each group needs at least 2 stories; a story belongs to at most one group. Give each group
 a short title (3-7 words) naming the thread, e.g. "India-US trade pact" or "RBI rate cycle 2026".
+Long-running conflicts each get one thread that collects every story about them, using these exact
+titles when they apply: "Israel-Gaza war", "Russia-Ukraine war", "US-Iran war and Hormuz",
+"Sudan civil war". Add a similar thread for any other war or crisis that runs over several weeks.
 Reply with JSON: {"threads":[{"title":"...","items":[numbers]}]}"""
 
 

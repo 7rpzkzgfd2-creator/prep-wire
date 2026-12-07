@@ -307,6 +307,56 @@
    "source": "Hindustan Times",
    "beat": "national",
    "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+  },
+  {
+   "source": "New York Times",
+   "beat": "world",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  {
+   "source": "New York Times",
+   "beat": "middle east",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"
+  },
+  {
+   "source": "France 24",
+   "beat": "world",
+   "url": "https://www.france24.com/en/rss"
+  },
+  {
+   "source": "BBC",
+   "beat": "middle east",
+   "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"
+  },
+  {
+   "source": "BBC",
+   "beat": "europe",
+   "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+  },
+  {
+   "source": "The Guardian",
+   "beat": "ukraine",
+   "url": "https://www.theguardian.com/world/ukraine/rss"
+  },
+  {
+   "source": "The Guardian",
+   "beat": "middle east",
+   "url": "https://www.theguardian.com/world/middleeast/rss"
+  },
+  {
+   "source": "Reuters",
+   "beat": "conflicts",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com+(Gaza+OR+Israel+OR+Palestinian+OR+Ukraine+OR+Russia+OR+Iran+OR+Sudan+OR+Taiwan)+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "DW",
+   "beat": "world",
+   "url": "https://news.google.com/rss/search?q=site:dw.com/en+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "source": "UN News",
+   "beat": "world",
+   "url": "https://news.google.com/rss/search?q=site:news.un.org+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
   }
  ],
  "excluded": [
