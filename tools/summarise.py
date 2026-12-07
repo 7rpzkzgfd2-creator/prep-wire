@@ -35,14 +35,18 @@ if os.environ.get("GEMINI_API_KEY"):
     API = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
     KEY = os.environ["GEMINI_API_KEY"]
     MODELS = []                   # filled by gemini_models() at start-up
-    GAP = 7
-    ARTICLE_CHARS = 40000         # Gemini takes long inputs: read whole articles
+    GAP = 13                      # Pro's free tier allows about 5 requests a minute
+    ARTICLE_CHARS = 60000         # Gemini takes long inputs: read whole articles
+    OUT_TOKENS = 16000            # Pro models think before answering; leave room for it
+    BIG = True
 else:
     API = "https://models.github.ai/inference/chat/completions"
     KEY = os.environ.get("GITHUB_TOKEN", "")
     MODELS = [os.environ.get("PREPWIRE_MODEL", "openai/gpt-4.1"), "openai/gpt-4.1-mini"]
     GAP = 7
     ARTICLE_CHARS = 11000         # free tier caps input near 8k tokens
+    OUT_TOKENS = 3500
+    BIG = False
 CATEGORIES = ["economy", "business", "banking", "polity", "schemes", "international", "defence",
               "scitech", "environment", "sports", "awards", "appointments", "books", "indices", "places"]
 EXAMS = ["snap", "xat", "interview", "upsc"]
@@ -106,7 +110,7 @@ STORY_SHAPE = (
 )
 
 def gemini_models():
-    """Ask Google which models this key can use; prefer the newest Flash, then Flash-Lite, then Pro."""
+    """Ask Google which models this key can use; prefer the newest Pro, then Flash, then Flash-Lite."""
     import re as _r
     url = f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={KEY}"
     try:
@@ -124,7 +128,7 @@ def gemini_models():
         return float(m.group(1)) if m else 0
 
     def rank(n):
-        kind = 0 if "flash" in n and "lite" not in n else 1 if "lite" in n else 2
+        kind = 0 if "pro" in n else 1 if "flash" in n and "lite" not in n else 2
         stable = 0 if not _r.search(r"preview|exp|-\d{2}-\d{2}|\d{3}$", n) else 1
         latest = 0 if n.endswith("-latest") else 1
         return (kind, -ver(n), stable, latest, n)
@@ -140,15 +144,16 @@ _last = [0.0]
 _model = [0]
 
 
-def ask(system, prompt, max_out=3500):
+def ask(system, prompt, max_out=None):
     """One chat call returning parsed JSON. Paces requests and falls back to the smaller model."""
-    for attempt in range(6):
+    busy = [0]
+    for attempt in range(8):
         wait = _last[0] + GAP - time.time()
         if wait > 0:
             time.sleep(wait)
         _last[0] = time.time()
         model = MODELS[_model[0]]
-        body = {"model": model, "max_tokens": max_out, "temperature": 0.4,
+        body = {"model": model, "max_tokens": max_out or OUT_TOKENS, "temperature": 0.4,
                 "response_format": {"type": "json_object"},
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
         req = urllib.request.Request(API, json.dumps(body).encode(), {
@@ -162,10 +167,14 @@ def ask(system, prompt, max_out=3500):
             except json.JSONDecodeError:
                 print(f"  {model}: non-JSON reply ({ctype}): {raw[:200]!r}")
                 raise
-            text = data["choices"][0]["message"]["content"].strip()
-            if text.startswith("```"):
-                text = text.strip("`").removeprefix("json").strip()
-            return json.loads(text)
+            choice = data["choices"][0]
+            text = (choice["message"].get("content") or "").strip()
+            if choice.get("finish_reason") == "length":
+                print(f"  {model}: reply cut off at the length limit")
+            a, b = text.find("{"), text.rfind("}")
+            if a < 0 or b <= a:
+                raise json.JSONDecodeError("no JSON object", text, 0)
+            return json.loads(text[a:b + 1])
         except urllib.error.HTTPError as e:
             detail = e.read()[:600].decode("utf8", "ignore")
             print(f"  {model}: HTTP {e.code} {detail}")
@@ -178,7 +187,13 @@ def ask(system, prompt, max_out=3500):
                 else:
                     time.sleep(30)
             elif e.code >= 500:
-                time.sleep(10)
+                busy[0] += 1
+                if busy[0] >= 2 and _model[0] + 1 < len(MODELS):
+                    _model[0] += 1
+                    busy[0] = 0
+                    print(f"  switching to {MODELS[_model[0]]}")
+                else:
+                    time.sleep(20)
             else:
                 raise
         except (json.JSONDecodeError, KeyError, IndexError) as e:
@@ -397,6 +412,7 @@ def auto_story(g, pool, texts):
         "quiz": None,
         "sources": [{"name": pool[i]["source"], "url": pool[i]["url"]} for i in g][:5],
         "yearDefining": False,
+        "auto": True,
     }
 
 
@@ -416,7 +432,8 @@ def main():
             raise SystemExit("No usable Gemini model for this key")
     print(f"{len(pool)} wire items from the last 36 h; AI: {MODELS[0]}")
 
-    lines = [f'{i}|{it["source"]}|{it["title"][:120]}' for i, it in enumerate(pool)]
+    lines = [f'{i}|{it["source"]}|{it["title"][:120]}'
+             + (f' — {it["desc"][:160]}' if BIG and it.get("desc") else "") for i, it in enumerate(pool)]
     seen = covered_headlines(days=4)[-60:]
 
     print("Picking stories...")
@@ -426,7 +443,7 @@ def main():
         'Reply with JSON: {"groups":[{"topic":"short label","items":[item numbers]}]}\n\n'
         "Already covered:\n" + ("\n".join(h[:90] for h in seen) or "(nothing)")
         + "\n\nWire items (number|paper|headline):\n" + "\n".join(lines),
-        max_out=1500,
+        max_out=None if BIG else 1500,
     )
     ai = bool(picked and isinstance(picked.get("groups"), list))
     if not ai:
@@ -443,7 +460,7 @@ def main():
             if 0 <= i < len(pool) and i not in idx:
                 idx.append(i)
         if idx:
-            groups.append(idx[:4])
+            groups.append(idx[:5 if BIG else 4])
     groups = groups[:16]
     print(f"  {len(groups)} stories picked")
 
@@ -466,6 +483,13 @@ def main():
             existing = json.load(open(OUT)).get("stories", [])
         except Exception:
             pass
+    if ai:
+        dropped = [s for s in existing if s.get("auto")]
+        existing = [s for s in existing if not s.get("auto")]
+        if dropped:
+            print(f"  replacing {len(dropped)} auto-built stories from an earlier run")
+    else:
+        existing = [s for s in existing if not s.get("auto")] if not any(not s.get("auto") for s in existing) else existing
     have = {s["headline"].lower() for s in existing}
     stories = list(existing)
     year_new = []
