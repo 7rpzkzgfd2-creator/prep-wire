@@ -95,10 +95,19 @@ with ThreadPoolExecutor(12) as ex:
             failed.append(f"{src} {beat}: {type(err).__name__}")
 
 seen, uniq = set(), []
-for it in sorted(items, key=lambda x: x["time"] or "", reverse=True):
+newest = sorted(items, key=lambda x: x["time"] or "", reverse=True)
+# every feed keeps its 3 latest items, so slower sources (RBI, LiveLaw, Mongabay) are never squeezed out
+keep, per = [], {}
+for it in newest:
+    f = (it["source"], it["beat"])
+    if per.get(f, 0) < 3:
+        per[f] = per.get(f, 0) + 1
+        keep.append(it)
+for it in keep + newest:
     k = re.sub(r"\W+", "", it["title"].lower())[:60]
     if k not in seen:
         seen.add(k); uniq.append(it)
+uniq = sorted(uniq[:450], key=lambda x: x["time"] or "", reverse=True)
 
 out = Path(__file__).resolve().parent.parent / "docs" / "data" / "wire.json"
 now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).isoformat(timespec="minutes")
