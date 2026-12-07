@@ -679,7 +679,8 @@ def main():
     if year_new:
         yp = ROOT / "data" / "year.json"
         year = json.load(open(yp))
-        heads = year.setdefault("headlines", [])
+        key = "headlines" if TODAY[:4] == "2026" else f"headlines-{TODAY[:4]}"  # 30 picks per year
+        heads = year.setdefault(key, [])
         for h in year_new[:2]:
             if h not in heads and len(heads) < 30:
                 heads.append(h)

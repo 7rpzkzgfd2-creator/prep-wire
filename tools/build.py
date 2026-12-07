@@ -165,7 +165,7 @@ def main():
     yf = DATA / "year.json"
     if yf.exists():
         picks = json.load(open(yf))
-        want = [norm(h)[:48] for h in picks.get("headlines", [])]
+        want = [norm(h)[:48] for k, v in picks.items() if k.startswith("headlines") for h in v]
         idx = {norm(h)[:48]: s["id"] for s in stories for h in [s["headline"]] + s.get("aliases", [])}
         year_ids = [idx[w] for w in want if w in idx]
     if len(year_ids) < 12:  # fallback: best two per month by importance and exam reach

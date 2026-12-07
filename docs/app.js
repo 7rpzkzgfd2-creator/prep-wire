@@ -51,6 +51,8 @@ function addXP(n, msg) { store.d.xp += n; touchStreak(); store.save(); updatePro
 let ALL = [], META = {}, EXAMS = null, WIRE = null;
 const st = { view: 'today', exam: 'all', list: [], idx: -1, sel: -1 };
 const VIEWS = ['today', 'week', 'month', 'year', 'upsc', 'exams', 'quiz'];
+const YEAR = new Date().getFullYear();
+document.querySelectorAll('a[data-v="year"]').forEach(a => a.textContent = YEAR);
 const pool = () => st.exam === 'all' ? ALL : ALL.filter(s => s.exams.includes(st.exam));
 const byRank = (a, b) => b.importance - a.importance || b.exams.length - a.exams.length;
 
@@ -155,7 +157,7 @@ function vMonth() {
     ${paper(shown)}`;
 }
 function vYear() {
-  const yr = pool().filter(s => s.date.startsWith('2026'));
+  const yr = pool().filter(s => s.date.startsWith(String(YEAR)));
   const ids = new Set(META.year || []);
   let big = yr.filter(s => ids.has(s.id));
   if (big.length < 8) big = big.concat([...yr].sort(byRank).filter(s => !ids.has(s.id)).slice(0, 12 - big.length));
@@ -167,7 +169,7 @@ function vYear() {
     const top = byM[m].sort(byRank).slice(0, 7);
     return `<div class="mcol"><h4>${MONTHS[m]}</h4>${top.map(s => { st.list.push(s); return `<div class="mline" tabindex="0" data-i="${st.list.length - 1}"><time>${parse(s.date).getDate()}</time><span>${esc(s.headline)}</span></div>`; }).join('')}</div>`;
   }).join('');
-  $('#v-year').innerHTML = `<div class="vh"><div><h2>2026, the stories that defined it</h2><p>${yr.length} stories plotted across the year. Each dot is one story, bigger means more likely to be asked. Hover to read, click to open.</p></div></div>
+  $('#v-year').innerHTML = `<div class="vh"><div><h2>${YEAR}, the stories that defined it</h2><p>${yr.length} stories plotted across the year. Each dot is one story, bigger means more likely to be asked. Hover to read, click to open.</p></div></div>
     <div class="timeline" id="tl"><svg id="tlsvg"></svg></div>
     <div class="vh"><div><h2>The big ones</h2><p>If you only revise one list before the exam, make it this.</p></div><div class="reel-nav"><button class="icon-btn" type="button" id="reelPrev" aria-label="Previous">&#8592;</button><button class="icon-btn" type="button" id="reelNext" aria-label="Next">&#8594;</button></div></div>
     <div class="big-reel" id="reel">${big.map((s, i) => `<article class="big-card" style="--cc:${colOf(s)}" tabindex="0" data-i="${i}"><div><div class="num">${i + 1}</div></div><div style="display:grid;gap:10px"><div class="meta">${chip(s)}${exDots(s)}<span>${esc(nice(s.date))}</span></div><h3>${esc(s.headline)}</h3><p>${esc((s.pointers || [])[0] || s.summary)}</p></div></article>`).join('')}</div>
@@ -180,7 +182,7 @@ function drawTimeline(yr) {
   const groups = Object.keys(GROUP);
   const draw = () => {
     const W = box.clientWidth, H = box.clientHeight, L = W < 520 ? 12 : 150, R = 16, T = 18, B = 30;
-    const x = d => { const t = parse(d); return L + ((t - new Date(2026, 0, 1)) / (new Date(2027, 0, 1) - new Date(2026, 0, 1))) * (W - L - R); };
+    const x = d => { const t = parse(d); return L + ((t - new Date(YEAR, 0, 1)) / (new Date(YEAR + 1, 0, 1) - new Date(YEAR, 0, 1))) * (W - L - R); };
     const lane = (H - T - B) / groups.length;
     let out = '';
     groups.forEach((g, i) => {
@@ -188,7 +190,7 @@ function drawTimeline(yr) {
       out += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="var(--line)"/>`;
       if (W >= 520) out += `<text x="12" y="${y + 4}">${esc(GROUP[g].l)}</text>`;
     });
-    MON.forEach((m, i) => { if (W < 520 && i % 2) return; const xx = x(`2026-${pad(i + 1)}-01`); out += `<text x="${xx + 2}" y="${H - 10}">${m}</text><line x1="${xx}" x2="${xx}" y1="${T}" y2="${H - B}" stroke="var(--line)" stroke-dasharray="2 4"/>`; });
+    MON.forEach((m, i) => { if (W < 520 && i % 2) return; const xx = x(`${YEAR}-${pad(i + 1)}-01`); out += `<text x="${xx + 2}" y="${H - 10}">${m}</text><line x1="${xx}" x2="${xx}" y1="${T}" y2="${H - B}" stroke="var(--line)" stroke-dasharray="2 4"/>`; });
     const tx = x(TODAY);
     out += `<line x1="${tx}" x2="${tx}" y1="${T - 8}" y2="${H - B}" stroke="var(--sec)" stroke-width="2"/>`;
     const seen = {};
@@ -273,7 +275,7 @@ function vQuiz() {
   if (!qs.deck.length) newDeck();
   st.list = qs.deck;
   const s = qs.deck[qs.i];
-  const ranges = { today: 'Today', week: 'This week', month: 'This month', all: 'All of 2026' };
+  const ranges = { today: 'Today', week: 'This week', month: 'This month', all: 'All stories' };
   const head = `<div class="vh"><div><h2>${qs.mode === 'mcq' ? 'Rapid fire' : 'Flashcards'}</h2><p>${qs.mode === 'mcq' ? 'Every question comes from a story on this site. Streaks of right answers build a combo.' : 'Tap the card to flip it. Swipe right if you knew it (it gets marked revised), left to see it again later.'}</p></div>
     <div class="qctl"><div class="seg" id="qmode"><button type="button" data-m="mcq" class="${qs.mode === 'mcq' ? 'on' : ''}">Rapid fire</button><button type="button" data-m="flash" class="${qs.mode === 'flash' ? 'on' : ''}">Flashcards</button></div>
     <div class="seg" id="qrange">${Object.entries(ranges).map(([k, v]) => `<button type="button" data-r="${k}" class="${qs.range === k ? 'on' : ''}">${v}</button>`).join('')}</div></div></div>`;
@@ -353,7 +355,7 @@ function heroSet() {
   const v = st.view, ed = edition();
   if (v === 'week') { const l = inRange(7).sort(byRank); return { list: l, label: `${l.length} stories this week` }; }
   if (v === 'month') { const l = inRange(30).sort(byRank); return { list: l, label: `${l.length} stories in 30 days` }; }
-  if (v === 'year') { const ids = new Set(META.year || []); const l = pool().filter(s => ids.has(s.id)).sort(byRank); return { list: l.length ? l : pool().slice().sort(byRank), label: 'Biggest of 2026' }; }
+  if (v === 'year') { const ids = new Set(META.year || []); const yr = pool().filter(s => s.date.startsWith(String(YEAR))); const l = yr.filter(s => ids.has(s.id)).sort(byRank); return { list: l.length ? l : yr.slice().sort(byRank), label: `Biggest of ${YEAR}` }; }
   if (v === 'upsc') { const l = ALL.filter(s => s.exams.includes('upsc')).sort((a, b) => b.importance - a.importance || (b.date > a.date ? 1 : -1)); return { list: l, label: `${l.length} UPSC stories` }; }
   return { list: ed.list.concat(inRange(7).filter(s => s.date !== ed.date).sort(byRank).slice(0, 10)), label: ed.date ? `${ed.list.length} ${ed.list.length === 1 ? 'story' : 'stories'}${ed.date !== TODAY ? ` from ${nice(ed.date)}` : ' today'}` : '' };
 }
@@ -854,3 +856,4 @@ Promise.allSettled([load('data/stories.json'), load('data/exams.json'), load('da
   show(location.hash.slice(1) || 'today', false);
 });
 }
+
