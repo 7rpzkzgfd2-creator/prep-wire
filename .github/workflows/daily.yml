@@ -43,11 +43,20 @@ jobs:
         run: |
           git config user.name "Prep Wire bot"
           git config user.email "prepwire@users.noreply.github.com"
-          git add -A data docs
-          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
-          git commit -m "Daily refresh $(TZ=Asia/Kolkata date +%F)"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # docs/ is rebuilt from data/, so only data/ is committed before syncing
+          git add -A data
+          git diff --cached --quiet || git commit -m "Daily refresh $(TZ=Asia/Kolkata date +%F)"
+          git checkout -- docs && git clean -fdq docs
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git rebase -X theirs origin/main || { git rebase --abort; exit 1; }
+            python3 tools/build.py
+            git add -A docs
+            git diff --cached --quiet || git commit -m "Rebuild site $(TZ=Asia/Kolkata date +%F)"
+            git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
 
       - name: Ask Pages to redeploy
         if: always()

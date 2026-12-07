@@ -440,3 +440,6 @@ body.lock{overflow:hidden}
 /* hidden overlays must never catch taps */
 [hidden]{display:none!important}
 .brief:not(.on),.search:not(.on){pointer-events:none}
+
+/* iPhone/iPad Safari only sends taps to page-level listeners from elements marked clickable */
+#main [data-i],[data-tick],.tl-dot,#leadH,.cell[data-day],[data-sr],[data-thread],[data-openq],#qcard .opt,#search,.brief-hit{cursor:pointer;-webkit-tap-highlight-color:transparent}
