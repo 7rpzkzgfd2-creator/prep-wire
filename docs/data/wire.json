@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T06:02+05:30",
+"fetched": "2026-12-07T06:17+05:30",
 "feeds_ok": [
 "The Hindu national",
 "The Hindu world",
@@ -38,6 +38,22 @@
 "Indian Express upsc: HTTPError"
 ],
 "items": [
+{
+"source": "Mint",
+"beat": "markets",
+"title": "Stock recommendations for 7 December from MarketSmith India",
+"url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-7-december-from-marketsmith-india-11796445724304.html",
+"time": "2026-12-07T06:12+05:30",
+"desc": "MarketSmith India reveals its top stock recommendations for today, 7 December. Get expert insights into the best-performing stocks to guide your investment decisions."
+},
+{
+"source": "Mint",
+"beat": "markets",
+"title": "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
+"url": "https://www.livemint.com/market/fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-eases-earnings-improve-madhu-nair-11796533915044.html",
+"time": "2026-12-07T06:00+05:30",
+"desc": "Some non-banking financial companies (NBFCs) have flagged signs of stress and are building additional provisions in their rural loan books."
+},
 {
 "source": "Mint",
 "beat": "opinion",
@@ -141,6 +157,14 @@
 "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
 "time": "2026-12-07T04:15+05:30",
 "desc": "Chief Pentagon spokesman Sean Parnell said on social media that the Pentagon was no longer going to use the term “friendly fire.”; “Going forward, the Department will use ‘Incorrect Targeting’ to describe the engagement of U.S. or allied fo"
+},
+{
+"source": "The Hindu",
+"beat": "national",
+"title": "‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher",
+"url": "https://www.thehindu.com/news/national/india-has-all-the-ingredients-to-become-a-global-sustainable-aviation-fuel-player-julie-kitcher/article71783727.ece",
+"time": "2026-12-07T03:32+05:30",
+"desc": "‘By 2050, we’d like to see sustainable aviation fuel account for 60%-70% of global aviation fuel usage. It’s very ambitious, but it’s time now to move from commitment to action,’ said Julie Kitcher, Airbus’s Chief Sustainability and Communi"
 },
 {
 "source": "Mint",
@@ -284,22 +308,6 @@
 "title": "Police probe parents’ allegation following student’s death",
 "url": "https://www.thehindu.com/news/national/kerala/police-probe-parents-allegation-following-students-death/article71784590.ece",
 "time": "2026-12-07T00:30+05:30",
-"desc": ""
-},
-{
-"source": "Mint",
-"beat": "markets",
-"title": "US markets week ahead: Federal Reserve rate decision, November inflation data, Broadcom results to drive Wall Street",
-"url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html",
-"time": "2026-12-07T00:28+05:30",
-"desc": "Markets are widely expecting a 25-basis-point increase in the benchmark interest rate, although a larger 50-basis-point hike remains a possibility"
-},
-{
-"source": "The Hindu",
-"beat": "national",
-"title": "Girl arrested for siphoning off ₹80.79 lakh from mother’s account; two others held",
-"url": "https://www.thehindu.com/news/national/telangana/20-year-old-woman-siphons-8079-lakh-from-mothers-account-three-arrested/article71784664.ece",
-"time": "2026-12-07T00:26+05:30",
 "desc": ""
 },
 {
@@ -504,14 +512,6 @@
 },
 {
 "source": "Mint",
-"beat": "markets",
-"title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
-"url": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html",
-"time": "2026-12-06T21:50+05:30",
-"desc": "The revised framework changes how the closing price of eligible securities is determined and establishes a separate methodology for calculating final settlement prices for expiring derivatives contracts."
-},
-{
-"source": "Mint",
 "beat": "companies",
 "title": "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
 "url": "https://www.livemint.com/companies/people/warren-buffet-india-links-which-company-did-he-invest-in-who-was-his-biggest-connection-when-did-he-visit-new-delhi-11796569771183.html",
@@ -525,6 +525,14 @@
 "url": "https://economictimes.indiatimes.com/news/international/world-news/saudi-arabia-skyscraper-al-faisaliah-tower-hit-by-yemens-houthi-rebels-riyadh-attack-iran-war-live/articleshow/136504320.cms",
 "time": "2026-12-06T21:46+05:30",
 "desc": "A skyscraper in Riyadh, Al Faisaliah Tower, was reportedly struck by Houthi rebels from Yemen. This attack occurred after the Houthis threatened to target this building and Aramco's headquarters. The Houthi spokesperson had previously urged"
+},
+{
+"source": "The Hindu BusinessLine",
+"beat": "economy",
+"title": "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties",
+"url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece",
+"time": "2026-12-06T21:39+05:30",
+"desc": "Standalone Q4 loss at ₹705 crore; auditors issue disclaimer of opinion amid funding and operational concerns"
 },
 {
 "source": "The Hindu",
@@ -541,6 +549,14 @@
 "url": "https://www.thehindu.com/sport/new-coach-sarah-gayler-sets-the-bar-high-for-the-indian-womens-basketball-team/article71784189.ece",
 "time": "2026-12-06T21:36+05:30",
 "desc": ""
+},
+{
+"source": "The Hindu BusinessLine",
+"beat": "economy",
+"title": "FM gets budget’s wish list from Gen Z: better-fitted schools, better teachers in schools, beyond AI skilling",
+"url": "https://www.thehindubusinessline.com/economy/fm-gets-budgets-wish-list-from-gen-z-better-fitted-schools-better-teachers-in-schools-beyond-ai-skilling/article71783396.ece",
+"time": "2026-12-06T21:36+05:30",
+"desc": "For the first time, Finance Minister Sitharaman held pre-budget consultation with ‘Yuva’, comprising of youth representatives from various sectors"
 },
 {
 "source": "The Hindu",
@@ -573,6 +589,14 @@
 "url": "https://www.livemint.com/technology/oppo-reno-17-series-to-globally-launch-on-december-23-here-s-what-leak-suggests-new-camera-design-colours-and-more-11796565193380.html",
 "time": "2026-12-06T20:31+05:30",
 "desc": "OPPO may launch the Reno 17 5G and Reno 17 F 5G globally on December 23, according to leaked promotional material. Images reveal colour options and camera designs, while the materials mention 50MP cameras and 4K HDR video. OPPO has not conf"
+},
+{
+"source": "The Hindu BusinessLine",
+"beat": "economy",
+"title": "Mumbai Airport to study phased terminal 1 redevelopment after CM’s intervention",
+"url": "https://www.thehindubusinessline.com/economy/logistics/mumbai-airport-to-study-phased-terminal-1-redevelopment-after-cms-intervention/article71781028.ece",
+"time": "2026-12-06T20:24+05:30",
+"desc": "The outcome will determine whether passenger convenience and safety can be preserved while the airport pursues a long-term upgrade"
 },
 {
 "source": "The Hindu",
@@ -657,14 +681,6 @@
 {
 "source": "The Hindu BusinessLine",
 "beat": "economy",
-"title": "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties",
-"url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece",
-"time": "2026-12-06T19:07+05:30",
-"desc": "Standalone Q4 loss at ₹705 crore; auditors issue disclaimer of opinion amid funding and operational concerns"
-},
-{
-"source": "The Hindu BusinessLine",
-"beat": "economy",
 "title": "CAIT urges govt to formulate national trade policy",
 "url": "https://www.thehindubusinessline.com/economy/policy/cait-urges-govt-to-formulate-national-trade-policy/article71783768.ece",
 "time": "2026-12-06T19:03+05:30",
@@ -685,6 +701,14 @@
 "url": "https://www.livemint.com/economy/company-llp-registrations-november-2026-new-high-record-year-iran-war-11796549293339.html",
 "time": "2026-12-06T18:08+05:30",
 "desc": "Company incorporations jumped 52% in November from a year earlier to 21,166, aided by robust growth prospects and a favourable base effect, while LLP registrations rose 17.5% to 8,430, showed the latest corporate affairs ministry data. Only"
+},
+{
+"source": "The Hindu BusinessLine",
+"beat": "economy",
+"title": "India Basmati survey: Govt & Trade differ on acreage, agree on higher crop",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/india-basmati-survey-govt-amp-trade-differ-on-acreage-agree-on-higher-crop/article71783549.ece",
+"time": "2026-12-06T18:06+05:30",
+"desc": "The reports assume significance amid the government’s concern over price rise in domestic prices of non-Basmati rice and also its plans to put curbs on their exports"
 },
 {
 "source": "Economic Times",
@@ -757,14 +781,6 @@
 "url": "https://www.livemint.com/opinion/online-views/gen-z-feels-poor-despite-their-wealth-and-for-good-reason-11796299759023.html",
 "time": "2026-12-06T15:30+05:30",
 "desc": "Despite their wealth having doubled since 2019, many young Americans feel worse-off than their parents. That's likely because they have fewer prospects and are priced out of goods like housing. Helping Gen Z thrive will take a more vigorous"
-},
-{
-"source": "The Hindu BusinessLine",
-"beat": "economy",
-"title": "FM gets budget’s wish list from Gen Z: better-fitted schools, better teachers in schools, beyond AI skilling",
-"url": "https://www.thehindubusinessline.com/economy/fm-gets-budgets-wish-list-from-gen-z-better-fitted-schools-better-teachers-in-schools-beyond-ai-skilling/article71783396.ece",
-"time": "2026-12-06T15:06+05:30",
-"desc": "For the first time, Finance Minister Sitharaman held pre-budget consultation with ‘Yuva’, comprising of youth representatives from various sectors"
 },
 {
 "source": "Mint",
@@ -919,14 +935,6 @@
 "desc": "Ministries asked to quantify schemes' impact on household living standards, including access to financial services, health insurance, tap water and cooking gas"
 },
 {
-"source": "The Hindu BusinessLine",
-"beat": "economy",
-"title": "Mumbai Airport to study phased terminal 1 redevelopment after CM’s intervention",
-"url": "https://www.thehindubusinessline.com/economy/logistics/mumbai-airport-to-study-phased-terminal-1-redevelopment-after-cms-intervention/article71781028.ece",
-"time": "2026-12-06T11:34+05:30",
-"desc": "The outcome will determine whether passenger convenience and safety can be preserved while the airport pursues a long-term upgrade"
-},
-{
 "source": "Mint",
 "beat": "companies",
 "title": "Remote CEO Job van der Voort says millionaire status ‘mostly makes life worse’ —here’s why",
@@ -941,14 +949,6 @@
 "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece",
 "time": "2026-12-06T11:16+05:30",
 "desc": "What has the NSA said? Which AI development prompted this? Which mathematical problems are involved? Which AI development prompted this?"
-},
-{
-"source": "The Hindu BusinessLine",
-"beat": "economy",
-"title": "India needs to diversify PDS food basket with millets and pulses: NITI Aayog-WFP report",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/india-needs-to-diversify-pds-food-basket-with-millets-and-pulses-niti-aayog-wfp-report/article71783117.ece",
-"time": "2026-12-06T10:48+05:30",
-"desc": "Millet procurement rose 170% in 2023-24; report flags limited protein diversity in existing basket and pilots for Jan Poshan Kendras"
 },
 {
 "source": "The Hindu",
@@ -981,6 +981,14 @@
 "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
 "time": "2026-12-06T09:57+05:30",
 "desc": "Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks meet specific market capitalisation, share price and trading volume criteria."
+},
+{
+"source": "The Hindu",
+"beat": "economy",
+"title": "Got first salary? What to prioritise financially",
+"url": "https://www.thehindu.com/business/Economy/got-first-salary-what-to-prioritise-financially/article71782973.ece",
+"time": "2026-12-06T06:54+05:30",
+"desc": "Getting your first salary is a milestone. It is the first step towards financial freedom. How you manage your money early in your career can significantly shape your financial future"
 },
 {
 "source": "The Hindu",
@@ -1837,14 +1845,6 @@
 "url": "https://www.thehindu.com/opinion/editorial/behind-the-wheel-on-satna-accident-road-safety/article71765771.ece",
 "time": "2026-12-01T23:09+05:30",
 "desc": "Driver competence is an often-neglected aspect of road safety"
-},
-{
-"source": "The Hindu",
-"beat": "economy",
-"title": "Commercial LPG prices hiked ₹20 per cylinder, ATF slashed ₹23.58 per litre",
-"url": "https://www.thehindu.com/business/Economy/commercial-lpg-prices-hiked-aviation-fuel-rates-cut-from-december-1/article71763743.ece",
-"time": "2026-12-01T23:04+05:30",
-"desc": "The price of a 5-kg Free Trade LPG cylinder has been increased by ₹5, taking the revised price in Delhi to ₹787 per cylinder from December 1"
 },
 {
 "source": "The Hindu",
