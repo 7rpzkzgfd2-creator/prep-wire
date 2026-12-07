@@ -35,7 +35,7 @@ if os.environ.get("GEMINI_API_KEY"):
     API = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
     KEY = os.environ["GEMINI_API_KEY"]
     MODELS = []                   # filled by gemini_models() at start-up
-    GAP = 13                      # Pro's free tier allows about 5 requests a minute
+    GAP = 7                       # Flash free tier: about 10 requests a minute (13 s is used while on a Pro model)
     ARTICLE_CHARS = 60000         # Gemini takes long inputs: read whole articles
     OUT_TOKENS = 16000            # Pro models think before answering; leave room for it
     BIG = True
@@ -155,7 +155,8 @@ def ask(system, prompt, max_out=None):
     """One chat call returning parsed JSON. Paces requests and falls back to the smaller model."""
     busy = [0]
     for attempt in range(8):
-        wait = _last[0] + GAP - time.time()
+        gap = 13 if "pro" in MODELS[_model[0]] else GAP
+        wait = _last[0] + gap - time.time()
         if wait > 0:
             time.sleep(wait)
         _last[0] = time.time()
@@ -437,7 +438,7 @@ Reply with JSON: {"threads":[{"title":"...","items":[numbers]}]}"""
 
 def link_threads():
     """Ask the AI which stories continue each other; write data/threads.json (headlines, not ids)."""
-    cutoff = (NOW.date() - dt.timedelta(days=150)).isoformat()
+    cutoff = (NOW.date() - dt.timedelta(days=400)).isoformat()
     rows = []
     for f in sorted((ROOT / "data").glob("news-*.json")) + sorted((ROOT / "data" / "daily").glob("*.json")):
         try:
@@ -566,6 +567,21 @@ def main():
             f"Reply with one JSON object in exactly this shape:\n{STORY_SHAPE}\n\n"
             "Reports of the same event from different papers:\n\n" + "\n\n".join(parts),
         ))
+        if story and BIG:
+            checked = clean_story(ask(
+                AUDIENCE,
+                f"Today is {TODAY} (IST). You are the desk editor. Below is a story draft and the articles it was written from.\n"
+                "Check every fact, number, name and date in the draft against the articles. Remove or correct anything the "
+                "articles do not support. Make sure the quiz has exactly one correct option and that 'answer' points to it. "
+                "Make the headline sharp and specific, keep pointers to concrete facts, and cut filler and AI-sounding phrases. "
+                "Keep the same JSON shape and keys; return the corrected story only.\n\n"
+                f"{WRITE_RULES}\n\nDraft:\n{json.dumps(story, ensure_ascii=False)}\n\nArticles:\n\n" + "\n\n".join(parts),
+            ))
+            if checked:
+                checked["yearDefining"] = story.get("yearDefining", False) or checked.get("yearDefining", False)
+                story = checked
+            else:
+                print(f"  story {n}: editor pass failed, keeping the draft")
         if not story:
             story = auto_story(g, pool, texts)
         if not story["summary"] or story["headline"].lower() in have:
