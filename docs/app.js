@@ -407,6 +407,8 @@ function detailHTML(s, inline) {
 /* open a story inside its own card; the page stays where it is */
 function expandCard(card) {
   const s = st.list[+card.dataset.i]; if (!s) return;
+  // too narrow to read in place (week columns): use the reader instead
+  if (card.closest('.day')) { openSheet(st.list, +card.dataset.i); return; }
   const was = card.classList.contains('open');
   $$('#main .story.open').forEach(collapseCard);
   if (was) return;
