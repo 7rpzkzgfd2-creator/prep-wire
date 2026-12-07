@@ -1,6 +1,6 @@
 """Pull the latest headlines from public RSS feeds into docs/data/wire.json.
 No summaries here: this is the raw wire. Summaries come from the daily digest."""
-import json, re, sys, html, urllib.request, datetime as dt
+import json, re, sys, html, urllib.request, urllib.error, datetime as dt
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -37,11 +37,25 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 FETCHED = dt.datetime.now(IST).isoformat(timespec="minutes")
 GN_TAIL = re.compile(r"\s+-\s+[^-]{2,60}$")  # Google News adds " - Paper name" to titles
 
+import threading, time
+_gn_lock = threading.Lock()
+
+def fetch_gnews(url):
+    """Google News throttles bursts, so its feeds go one at a time, spaced out, with retries."""
+    with _gn_lock:
+        for attempt in range(4):
+            time.sleep(2 + attempt * 6)
+            try:
+                return fetch(url)
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or attempt == 3:
+                    raise
+
 def read_feed(feed):
     src, beat, url = feed
     out = []
-    root = ET.fromstring(fetch(url))
     gnews = "news.google.com" in url
+    root = ET.fromstring(fetch_gnews(url) if gnews else fetch(url))
     for it in root.iter("item"):
         title = clean(it.findtext("title"))
         if gnews:

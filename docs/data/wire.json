@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T07:31+05:30",
+"fetched": "2026-12-07T07:32+05:30",
 "feeds_ok": [
 "The Hindu national",
 "The Hindu world",
@@ -64,18 +64,17 @@
 "The Guardian ukraine",
 "The Guardian middle east",
 "Reuters conflicts",
+"DW world",
 "UN News world"
 ],
-"feeds_failed": [
-"DW world: HTTPError"
-],
+"feeds_failed": [],
 "items": [
 {
 "source": "PIB",
 "beat": "government",
 "title": "Prime Minister offers prayers at Arulmigu Subramaniyaswamy Temple, Thirupparankundram; hails the eternal flame of Bhakti and India’s civilisational glory",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346352",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -83,7 +82,7 @@
 "beat": "government",
 "title": "National Commission for Scheduled Castes Commemorates 71st Mahaparinirwan Diwas of Babasaheb Dr. B.R. Ambedkar at Symbiosis Law School, Nagpur",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346303",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -91,7 +90,7 @@
 "beat": "government",
 "title": "Ministry of Civil Aviation launches Hub & Spoke International Flight Operations from Guwahati",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346297",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -99,7 +98,7 @@
 "beat": "government",
 "title": "Day 9 of Kashi Tamil Sangamam 5.0: Batch 4 delegates comprising farmers and agriculture students visit spiritual sites in Prayagraj",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346293",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -107,7 +106,7 @@
 "beat": "government",
 "title": "Prime Minister expresses delight as girl cadets of Sainik School Vallaba present GI-tagged Madurai Sungudi turban and shawl upon his arrival in Madurai",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346290",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -115,7 +114,7 @@
 "beat": "government",
 "title": "PM presides over 61st All India Conference of DGsP/IGsP in Tirupati on 5-6 December in Tirupati",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346286",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -123,7 +122,7 @@
 "beat": "government",
 "title": "Prime Minister shares his divine experience of having an aerial Darshan of the sacred Deepathoon atop Thirupparankundram Hill in Madurai",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346275",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -131,7 +130,7 @@
 "beat": "government",
 "title": "Prime Minister greets the people of Madurai and Tamil Nadu upon arrival in Madurai",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346270",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -139,7 +138,7 @@
 "beat": "government",
 "title": "Union Minister of Textiles Shri Giriraj Singh visits Bharat Tex 2027 Pavilion at International Textile Machinery Exhibition (ITME) 2026",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346260",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -147,7 +146,7 @@
 "beat": "government",
 "title": "CHARACTER BUILDING IS FOUNDATION OF NATION BUILDING: LOK SABHA SPEAKER",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346243",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -155,7 +154,7 @@
 "beat": "government",
 "title": "Khelo India National Conclave for Sports Academies to be Held on December 8",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346242",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
 },
 {
@@ -163,8 +162,16 @@
 "beat": "government",
 "title": "Dr. Ambedkar Foundation Commemorates 71st Mahaparinirwan Diwas of Babasaheb Dr. B.R. Ambedkar at Prerna Sthal",
 "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346219",
-"time": "2026-12-07T07:31+05:30",
+"time": "2026-12-07T07:32+05:30",
 "desc": ""
+},
+{
+"source": "Mint",
+"beat": "opinion",
+"title": "Stepping up the battle against inflation: RBI-finance ministry teamwork can help",
+"url": "https://www.livemint.com/opinion/online-views/stepping-up-the-battle-against-inflation-rbi-finance-ministry-teamwork-can-help-11796571162393.html",
+"time": "2026-12-07T07:30+05:30",
+"desc": "The central bank will need the finance ministry’s support as it tries to bring prices under control, and anchor inflation expectations. Coordination on fiscal and monetary policy will help tame inflation faster."
 },
 {
 "source": "The Guardian",
@@ -1215,6 +1222,14 @@
 "desc": "The BJP showed the whole country how its majorities are made: with corporate money, captured agencies and broken parties"
 },
 {
+"source": "The Hindu",
+"beat": "sports",
+"title": "Is the Manchester United machine beyond repair?",
+"url": "https://www.thehindu.com/sport/football/is-the-manchester-united-machine-beyond-repair/article71784841.ece",
+"time": "2026-12-07T01:07+05:30",
+"desc": "The Red Devils must have understood ‘hard work beats talent when talent does not work hard’ the hard way. What is the point of bringing in big-money signings and having multiple internationals if they cannot even show the verve to dig the t"
+},
+{
 "source": "The Guardian",
 "beat": "middle east",
 "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
@@ -1975,6 +1990,14 @@
 "desc": "The former Tamil Nadu player has guided Baroda to the SMAT title barely four months after taking charge as head coach"
 },
 {
+"source": "DW",
+"beat": "world",
+"title": "Huge car bomb exploded near Pakistani copper mine, officials say",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FaS0RBS3hhd2R1WHBDLTFHYWdsNXl2WXVGTVVHWjNkYk9qeThXcmEtUVVmdUQtcXlKOVhwekVkQU5ibzlnNG9ocDJBUXhGdW1iR0dPMmJJYW5McnlwVzd5U1dVVFhCQlFqd3VRNTZHb3RHd0RKcm96U1FWUGtpakx4OWtHQUZRMlVyWDdlZ1N1QWJMVE5qb1A0WjjSAZwBQVVfeXFMT0pVMVNSd3FKa2V1U3FNcUJvbmVjV2F5ZFhsUWcyVFhURlFwV3hQQjBRTVJqVVVodmg0dy1sdl9BRndOaHY1UVQ3bXk5a3FJSC1OWkxjWU1YVTFTZnE4bXVpVkZkdDE0RUxJNm96dHo3eGZXdWxDWVhjWjBFNFRfbGR6azR0bzdTWGZrbnVrOVZDeFlXZ2QyU0RsVTVj?oc=5",
+"time": "2026-12-06T20:22+05:30",
+"desc": ""
+},
+{
 "source": "The Hindu",
 "beat": "world",
 "title": "Iran says women can have motorbike licences, must wear hijabs",
@@ -2127,14 +2150,6 @@
 "desc": "The long-delayed earnings reported on Sunday showed India’s oldest low-cost airline lost 38 paise for every rupee of revenue it earned in the financial year 2026 and is struggling to pay employees, small vendors and aircraft owner"
 },
 {
-"source": "The Hindu",
-"beat": "sports",
-"title": "Preview, Flight Of Fancy, Doncaster Belle and Maana excel",
-"url": "https://www.thehindu.com/sport/races/preview-flight-of-fancy-doncaster-belle-and-maana-excel/article71783960.ece",
-"time": "2026-12-06T19:11+05:30",
-"desc": ""
-},
-{
 "source": "Reuters",
 "beat": "world",
 "title": "The execution of Nidal Hasan: a Reuters eyewitness account",
@@ -2221,6 +2236,14 @@
 "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
 "time": "2026-12-06T18:28+05:30",
 "desc": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
+},
+{
+"source": "DW",
+"beat": "world",
+"title": "German car industry lags in international comparison",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGlfYi1MUmVwRTBfSmVEbTNYRkF5LTRvdnVDWHE0NWVycl8wdkFBdWxaVlFpMDlFZUJTQzJuSmhtTEtMdkF6RU94ZmIwbTA0QXFYM2ltd29qMlZ1T0lxRHZ0c0F0emxwYUlkeHhKUUE5T05rOGFzQVR3VUJLNmNmSUlwVUw1ZWRvTVhkTXJ30gGOAUFVX3lxTE93dHN0NmZDaVdwTDlVb2xxX0g1a1I0cTFueDlOSVM3N1owTlNoS25WX2tsS2pMOERaNUFWUnZoNHNsSUVBSmFTT2h6azdyYlBUWWF6MFFCSmd1MjZZaHRwTzVxSml3NGowX2NTSVRLb1BXU0ctZ2tpZXc2MmtBSUdFcGVINEJVYS1OUWZDNnc?oc=5",
+"time": "2026-12-06T18:27+05:30",
+"desc": ""
 },
 {
 "source": "The Hindu BusinessLine",
@@ -2381,6 +2404,14 @@
 "url": "https://www.thehindubusinessline.com/economy/agri-business/milma-cuts-500-ml-milk-pack-by-50-ml-price-unchanged-to-help-dairy-farmers/article71783516.ece",
 "time": "2026-12-06T16:24+05:30",
 "desc": "Dairy farmers in Keralam are facing an unprecedented crisis, mainly because of a shortage of cattle feed, Minister Bindhu Krishna says"
+},
+{
+"source": "DW",
+"beat": "world",
+"title": "Search resumes for missing MH370 plane, families say",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUHZQVUl5OS0xRUVweVgwMFZiSnlNQUVsMFQ1MkxURmFPY1p1LTA0ZExxaUcydzRRX3FidjFNQzZhQXc5QjhHNzNtc3B3NU5iaUFNOTlEU0NHYXVyUV9qMXR0bG82WDJ0SFY5NVdzRVEybE1YOW9NQlhXYS03eV95TWtDTkJ4TVlmX01jbtIBjAFBVV95cUxOSjNHbkp3QkZEd1NfcF9rbkJZQzF3dVNyTE53X0xqazRpNE9ORk45WWRzUVNJbEluZlU2NExjZF9PamVnMlFpVFYzNXFxSG82VFVHWGVTdFpNa3lwWGVnb3RoVFFMUjFrM0ZsZDE4eUpVbTJSZWQyZC00NGJENWVUNGowTEtvdEpWOWpoXw?oc=5",
+"time": "2026-12-06T16:23+05:30",
+"desc": ""
 },
 {
 "source": "Mint",
@@ -2959,6 +2990,14 @@
 "desc": ""
 },
 {
+"source": "DW",
+"beat": "world",
+"title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0l4TFFqTUxSYUZjVUpqdXlyaVBTYTQ0ZUFLaU9Ub1FtWVpvUGNWSkVEUEQ1a2ozZzNwV2QxSlJIZXhhZ0hCT2JkZ2J5Q2NQRzBLNnk5M2wyWlJLaHdJd2FWSHcxVXZfTHNLQTBRYUg2aWI0UDFRWERXMVJ6aG1kOWRnWGxDNEp2TDY1M0lwbnpwb2FDRDhjWkRSSDFLaVQ0Zk5tY0h3?oc=5",
+"time": "2026-12-06T08:11+05:30",
+"desc": ""
+},
+{
 "source": "The Guardian",
 "beat": "ukraine",
 "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
@@ -3103,6 +3142,22 @@
 "desc": ""
 },
 {
+"source": "DW",
+"beat": "world",
+"title": "US military executes 2009 Fort Hood shooter by firing squad",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3BYdE1rSkFUdzJyeHRHRXlFUDducEJyTzBIR190VDNEX2tVY1B3OE1EYTBsX1RzNGkyY0tKZ2hZSkJJaHBta3lxRlpGZEpmcUpKa21WU1NfTWFKUk9oNUE1am0zTWpvdWRDdHBiLTFKSU5RVzVacW1tQmlVdDREN1RKOUZWWHFhdjQ2RG8teDbSAZABQVVfeXFMTVllQ216UFVBMzFOVFNqTk5ON1QxX056ZXVSSGtQanI1Wmo3cUJvTTdMaHFJT2h1dmluLWxURmhNU19HeTNiaWhCUGx1NXZmU1Q5eDJGX1oxNkQwajBIWE5DeGtWRWE1cTNNU2hObzFBWURWS2xPN0h2TTBUVjR3OHhmTDlibHYydXJaS3NNQnlC?oc=5",
+"time": "2026-12-06T04:09+05:30",
+"desc": ""
+},
+{
+"source": "DW",
+"beat": "world",
+"title": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5",
+"time": "2026-12-06T03:51+05:30",
+"desc": ""
+},
+{
 "source": "New York Times",
 "beat": "world",
 "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
@@ -3143,12 +3198,28 @@
 "desc": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
 },
 {
+"source": "DW",
+"beat": "world",
+"title": "Pakistan: Three foreign nationals killed in mine attack",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkp0UlBwX0ItS3JSMTUxckl4N2Z3cGktc1IxbDZyZVVBT2VpazljajdjNkg3RmRMSHJHYTA4WG5PM1RmTUlBekUwNFpOeGFUbEtPb01uRHVqOVRhMXdnVGVxWHAxSDNOTURsUnpYckpVY0otQ0wxNEloWUZQQlhEd29pZWluU2hjenRjeDA0TE3SAZABQVVfeXFMTnBNekVDREU4WVo5b3hXUkhMdlBoTl9hNDhhNm9PVVlsbk5mODZPWHNYY2RRWHlmMXhtdUs3VUtQdWlQSm1GNE1Tdk43Ni1WUmJJQmFZUmZpeFdLbkhXYVJ5dENNVjFweHQ3R3pNdm95bkZXSGU5Q0M3QjVwZ3MxV01QNTNvM0laaVNWR1lETEdQ?oc=5",
+"time": "2026-12-06T01:32+05:30",
+"desc": ""
+},
+{
 "source": "The Hindu",
 "beat": "science",
 "title": "Early study shows proof of concept for rendering older eggs viable for pregnancy",
 "url": "https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece",
 "time": "2026-12-06T01:08+05:30",
 "desc": "Studies on mice eggs and human cells and donated egg cells show that it is possible with TALhesin"
+},
+{
+"source": "DW",
+"beat": "world",
+"title": "Pakistan: Militants storm mining project and take foreign hostages",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+"time": "2026-12-06T00:41+05:30",
+"desc": ""
 },
 {
 "source": "Indian Express",
@@ -3164,6 +3235,14 @@
 "title": "Mercedes reaches labour deal, taking German site closures off the table",
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
 "time": "2026-12-05T22:44+05:30",
+"desc": ""
+},
+{
+"source": "DW",
+"beat": "world",
+"title": "Germany news: German carmakers fall further behind rivals",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYXpzX3Bxc29aeXpiUFl4aHVkZDdGZTdEWmM3d3Y0QkV1TWhJS0ZFM3B4UnVHY3FmZllWSWpWbWYyeEtRZ2FCMnAzZUktZG1DQkRCLVA2cXNsUDh6UmU0clRibHNzUnB6UHNadUxGWjdjWEhwRG4yYjEzUWVMOUQ4QThPTllHX3oydWlHdHNReXdEWjNDdVU0?oc=5",
+"time": "2026-12-05T22:39+05:30",
 "desc": ""
 },
 {
@@ -3325,6 +3404,14 @@
 "url": "https://www.livemint.com/technology/huawei-takes-its-wide-screen-foldable-global-pura-x-max-set-for-december-10-debut-what-makes-it-different-11796475665962.html",
 "time": "2026-12-05T19:36+05:30",
 "desc": "Huawei will unveil the Pura X Max globally on December 10 in Istanbul. The book-style foldable features a wider, tablet-like design with 5.4-inch outer and 7.7-inch inner displays. International pricing, availability and final specification"
+},
+{
+"source": "DW",
+"beat": "world",
+"title": "UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks'",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTdLWTlqdzZfam5uVlRLVVJuWGFFQ0ZXcTZqdnBvNnNtTnhQQmlFZzY2RWZ4WmRXQ2RzTlJOdkJyMWNBSUhodF9od0RwckdMUnA2VnprTk8tQkZqREpWY2R0RW1oT3BhNmdILVRHbXExVGVfbi1DYU0tVi1YRjU2d0ptVDlqWEXSAYcBQVVfeXFMT1cxWXp4STJwZFkxb3lqRHVINGlKdXBRSHpzcG1zOTdMRFlDRUNaUTkzdG1Tc0syTXRObl9fZ3BCNlNTejZPYzRQNHpKQ3EzajJSZEZ1ZWV5TkNlNDJoanFsSzY1ZFNLa3FRbDNQcXpVZ0RGc1k2VFlIbmg3OWR6S1ZwemswejJv?oc=5",
+"time": "2026-12-05T19:18+05:30",
+"desc": ""
 },
 {
 "source": "Business Standard",
@@ -3535,6 +3622,14 @@
 "desc": "The Shillong-Silchar High-Speed Corridor from Mawlyngkhung in Meghalaya to Panchgram in Assam is estimated to cost ₹22,864 crore"
 },
 {
+"source": "DW",
+"beat": "world",
+"title": "Bland times for India's SpiceJet as airline temporarily halts flights over cash woes",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUE1aTFdldjd2YUZZdS1IZXBwVmNvN3ZNRW8tbU1sRkdJbkFWNVlUZ3JNNWxYbUxFanBUYXBuVWNOc2dDV2x4bHdZUmNRUHNvNlI4M295dEpLWXJIX3F1ZHE3c0FhbFdLYXZ1TUx3NFMzcnp4czlGLVhjSDlXNFFMc3NsUXR0UDZWc3VqaFVEWEozb3NrNUlZWU5vTUx4M3FoU2d0MUQzOA?oc=5",
+"time": "2026-12-05T15:13+05:30",
+"desc": ""
+},
+{
 "source": "Economic Times",
 "beat": "markets",
 "title": "Wall Street's big money-makers: These 11 S&P 500 stocks deliver up to 759% returns in 2026",
@@ -3567,108 +3662,12 @@
 "desc": "Bank of Baroda Economics Research expects the RBI to raise the repo rate by another 25-50 basis points in two hikes, taking it to 6.25-6.5%, amid rising inflation risks from El Nino conditions, geopolitical uncertainty and volatile commodit"
 },
 {
-"source": "Business Standard",
-"beat": "economy",
-"title": "RBI's 50 bps repo rate hike triggers an upswing in bank lending rates",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdlNjWHU4U1BCdU5kZE9vTjN4LTAxMW5lZ0xKNGpmTHplSDRlNXFqXzVwWWM1bWdOTGtZUWUtNll4SlhzQzN2N2drX2FCOFRvYUhXSGF5aVp3UkYzUl9fLWFKckNJV2xjb3lPZGxYSGhUZEVxVUg5ZlFWbnVZRHNUbGFqTG1HZC1jU2I5cFlTOTJsTktSTW9jUVE2azB0dkdGNDNyckNFM2g3OTR3eG5BaGxNTm40TzFfV3gwOVkyTGhyV182ODczR1ZVTW41b2_SAdQBQVVfeXFMUGN3NGU3cmlLNVo0SVJkU3BsT2NONEtuNE9qdXpSaThsS3htamo5dDVaOHFvWUg3Y0hzYkY1dEgzUk8tZG56cElyNGxub0ZkOVlyeWFIR2F6Uld6aThqZHZLdzFQV2FDcWxzU0hqa2RTdnJRM2MzUkJGdXZUcTJEWjZLdWlWZklzVW9BdU43MWFMZC0xbWY1NmZ2NE84eWgtTXNzNzA5TVV4bGY5Y2NHb3ZaVmtDYlFHSzZWZTdDRC0xdkdwSUVWMnpKbURQZXN5TDUzTVA?oc=5",
-"time": "2026-12-05T14:14+05:30",
+"source": "DW",
+"beat": "world",
+"title": "Germany news: Steinmeier calls for Middle East dialogue on final trip",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXc4aDRTbDJLVlVZVVBmYzVWRGJ5T1NKRHl1XzhPa0p2Z2NSbFN5eXUtOXdZRnNGSlhzMFFuRWRHUVY2c21BelZZdmRPTDgyWG1DMUhpbmlaaHNQeGl0OC1udFQwS1VSZzJYTDc3VFhOT0IwbjBUenlUT0xIdjUtSVI0SUIxdnktdGRrUExXZUpINDdOQmRTcm9RZ2hwSWJoTEI2TUFRNA?oc=5",
+"time": "2026-12-05T14:34+05:30",
 "desc": ""
-},
-{
-"source": "Indian Express",
-"beat": "explainers",
-"title": "How AI cameras can track vehicles even without number plates",
-"url": "https://indianexpress.com/article/explained/explained-ai/nvidia-ai-cameras-jetson-gpus-track-vehicles-without-number-plates-10992806/",
-"time": "2026-12-05T14:08+05:30",
-"desc": ""
-},
-{
-"source": "Indian Express",
-"beat": "explainers",
-"title": "Mike Waltz of ‘Signalgate’ fame named White House press secretary: How the role has changed",
-"url": "https://indianexpress.com/article/explained/explained-global/mike-waltz-white-house-press-secretary-role-duties-trump-explained-10992792/",
-"time": "2026-12-05T13:52+05:30",
-"desc": ""
-},
-{
-"source": "Business Standard",
-"beat": "companies",
-"title": "Once fugitives, India's Sandesara brothers build oil empire in Nigeria",
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZnYybXlLY1o0cjdzSXJUa1FMSUZvTENBaGxsNm93VlV0WGUxT29pQTRaZHBMSWVoZEVzOWdVeEhaLTNWY0Z0RlhTa1otenpPMkVzQXpBZUE5czFGSnNFV0d4WEpfWXRUTzJSaE1GWVVwdXFHckNGVVpUMklIUnZ3Um5iZC1aemhYRktJVGtyYW5nWGR3bkJOZVptUUhIUFlUX0NVOFJzT2k5QzhiM0lBMnZLMU9BaTR6SVhING90M3pNTGFJRGtVamJFUnlpSll5Q3BCR9IB2gFBVV95cUxOTkdPYWhfXzNTVTB0em9zbGVVNHFOSnJMVk94RDZkSFVSMHU0dkpSQ0hZLXFJYUEteFRTa3hlY3hpTmdpTVdTVzBvdG5pX0hteDFNZXRhZ3VFTXFOSzFnSWdHWmdQV0RwM3F1NGsxcFAtZ0dNdWxBdmViVjMyUGRRdDNnRW1zd1dwMUprV0liaUVsRWhRczdBNWRhRy16Y1NhajlmRVZuRlUxQXRrMzZ0aUxWb0tKcFpsbF9HdW80NmJQZHgwUzBwd2lVdE8tLXBIMWx5MFNHQTRJZw?oc=5",
-"time": "2026-12-05T13:25+05:30",
-"desc": ""
-},
-{
-"source": "ThePrint",
-"beat": "defence",
-"title": "Engine gap outlived tech transfer. But Rolls-Royce says its AMCA offer has ‘fundamental difference’",
-"url": "https://theprint.in/defence/engine-gap-outlived-tech-transfer-but-rolls-royce-says-its-amca-offer-has-fundamental-difference/3117688/",
-"time": "2026-12-05T13:18+05:30",
-"desc": "Rolls-Royce’s Alex Zino says a clean-sheet engine may be ready by mid-2030s if work begins soon. Firm offers co-design, proven tech, local IP, not just sharing production know-how."
-},
-{
-"source": "The Hindu",
-"beat": "technology",
-"title": "Google announces Android 18 Beta 1 with faster responsiveness, easier photo sharing",
-"url": "https://www.thehindu.com/sci-tech/technology/google-announces-android-18-beta-1-with-faster-responsiveness-easier-photo-sharing/article71780257.ece",
-"time": "2026-12-05T13:16+05:30",
-"desc": "Sameer Samat, President, Android Ecosystem, Google, noted that the company was bringing continuous improvements across quarterly updates, rather than one major annual drop"
-},
-{
-"source": "Economic Times",
-"beat": "markets",
-"title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-"url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
-"time": "2026-12-05T13:04+05:30",
-"desc": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%."
-},
-{
-"source": "The Hindu",
-"beat": "environment",
-"title": "Countries again delay decision on global fee for shipping emissions",
-"url": "https://www.thehindu.com/sci-tech/energy-and-environment/countries-again-delay-decision-on-global-fee-for-shipping-emissions/article71780172.ece",
-"time": "2026-12-05T12:58+05:30",
-"desc": "Several European and Pacific island governments want to keep a mandatory charge for emissions, in part to help countries most exposed to climate change"
-},
-{
-"source": "Indian Express",
-"beat": "explainers",
-"title": "The global race for critical technologies, and where India stands",
-"url": "https://indianexpress.com/article/explained/explained-ai/india-critical-tech-atlas-ai-semiconductors-global-technology-race-10992717/",
-"time": "2026-12-05T12:58+05:30",
-"desc": ""
-},
-{
-"source": "The Hindu",
-"beat": "economy",
-"title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
-"url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
-"time": "2026-12-05T12:57+05:30",
-"desc": "Why has the RBI raised interest rates? Are more rate hikes on the horizon? How will the hike impact new borrowers?"
-},
-{
-"source": "Economic Times",
-"beat": "markets",
-"title": "Coal India and Infosys among 5 stocks with highest dividend yield. Do you own any?",
-"url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
-"time": "2026-12-05T12:57+05:30",
-"desc": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)"
-},
-{
-"source": "The Hindu",
-"beat": "technology",
-"title": "How are wearable makers experimenting with screen-less gadgets? | Explained",
-"url": "https://www.thehindu.com/sci-tech/technology/how-are-wearable-makers-experimenting-with-screen-less-gadgets-explained/article71780144.ece",
-"time": "2026-12-05T12:51+05:30",
-"desc": "Wearable gadget makers are experimenting with building intentional limits into their technology, to fulfill a customer preference that has received less focus until now"
-},
-{
-"source": "Economic Times",
-"beat": "policy",
-"title": "What next after back-to-back rate hikes? Key triggers to watch",
-"url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-repo-rate-what-next-after-75-bps-of-hikes-key-triggers-to-watch-reserve-bank-of-india-mpc-loan-emi-gdp/articleshow/136473301.cms",
-"time": "2026-12-05T12:36+05:30",
-"desc": "Both consumer price inflation and core inflation have exceeded the RBI's targeted limits this year. Although the economy is expanding, households are facing increased expenses and higher loan costs. All eyes will now be on the lead-up to th"
 }
 ]
 }
