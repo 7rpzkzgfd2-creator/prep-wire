@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T05:53+05:30",
+"fetched": "2026-12-07T06:01+05:30",
 "feeds_ok": [
 "The Hindu national",
 "The Hindu world",
@@ -38,6 +38,30 @@
 "Indian Express upsc: HTTPError"
 ],
 "items": [
+{
+"source": "Mint",
+"beat": "markets",
+"title": "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
+"url": "https://www.livemint.com/market/fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-eases-earnings-improve-madhu-nair-11796533915044.html",
+"time": "2026-12-07T06:00+05:30",
+"desc": "Some non-banking financial companies (NBFCs) have flagged signs of stress and are building additional provisions in their rural loan books."
+},
+{
+"source": "Mint",
+"beat": "markets",
+"title": "Raja Venkatraman recommends three stocks for 7 December",
+"url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-7-december-11796447559446.html",
+"time": "2026-12-07T05:55+05:30",
+"desc": "Market expert Raja Venkatraman shares his top stock picks for 7 December. Here’s his technical outlook and trade strategy."
+},
+{
+"source": "Mint",
+"beat": "markets",
+"title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes",
+"url": "https://www.livemint.com/market/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes-11796603041057.html",
+"time": "2026-12-07T05:54+05:30",
+"desc": "Gold steadied after a three-day advance, as investors tracked the Federal Reserve’s appetite for interest-rate hikes ahead of the central bank’s final meeting of the year."
+},
 {
 "source": "Mint",
 "beat": "markets",
@@ -480,14 +504,6 @@
 },
 {
 "source": "Mint",
-"beat": "markets",
-"title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
-"url": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html",
-"time": "2026-12-06T21:50+05:30",
-"desc": "The revised framework changes how the closing price of eligible securities is determined and establishes a separate methodology for calculating final settlement prices for expiring derivatives contracts."
-},
-{
-"source": "Mint",
 "beat": "companies",
 "title": "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
 "url": "https://www.livemint.com/companies/people/warren-buffet-india-links-which-company-did-he-invest-in-who-was-his-biggest-connection-when-did-he-visit-new-delhi-11796569771183.html",
@@ -565,14 +581,6 @@
 "url": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece",
 "time": "2026-12-06T20:18+05:30",
 "desc": "Iranian law had not explicitly prohibited women from riding motorbikes and scooters, but until now, licences have only been available to men"
-},
-{
-"source": "Mint",
-"beat": "markets",
-"title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-"url": "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html",
-"time": "2026-12-06T20:15+05:30",
-"desc": "A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging markets. This time, they are staying put."
 },
 {
 "source": "The Hindu",
@@ -669,14 +677,6 @@
 "url": "https://www.livemint.com/economy/company-llp-registrations-november-2026-new-high-record-year-iran-war-11796549293339.html",
 "time": "2026-12-06T18:08+05:30",
 "desc": "Company incorporations jumped 52% in November from a year earlier to 21,166, aided by robust growth prospects and a favourable base effect, while LLP registrations rose 17.5% to 8,430, showed the latest corporate affairs ministry data. Only"
-},
-{
-"source": "Mint",
-"beat": "markets",
-"title": "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
-"url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html",
-"time": "2026-12-06T17:52+05:30",
-"desc": "Top stocks to buy: Kkunal V Parar, Vice-president of technical research and algo, Choice Broking has recommended three stocks to buy next week."
 },
 {
 "source": "Economic Times",
@@ -2081,6 +2081,22 @@
 {
 "source": "Times of India",
 "beat": "world",
+"title": "Tony Greig's widow won order forcing neighbour to prune hedges in 2022; now she must pay legal costs",
+"url": "https://timesofindia.indiatimes.com/world/australia/tony-greigs-widow-won-a-sydney-court-battle-in-2022-to-have-her-neighbours-hedges-pruned-four-years-later-a-judge-dismissed-her-challenge-to-the-neighbours-proposed-carport-and-ordered-her-to-pay-legal-costs/articleshow/136498283.cms",
+"time": null,
+"desc": "Vivian Greig has faced a setback in her legal battle against neighbor Dianne Wolff, as the court ruled that construction on a carport began before the necessary approval lapsed. This ruling dismissed Greig's claims, while also mandating tha"
+},
+{
+"source": "Times of India",
+"beat": "world",
+"title": "Three Indian-origin students at UC Berkeley helped design ways to protect California from wildfires",
+"url": "https://timesofindia.indiatimes.com/science/nature/three-indian-origin-students-at-uc-berkeley-helped-design-ways-to-protect-a-california-neighbourhood-from-wildfires-winning-honours-in-a-competition-that-awarded-18000-to-four-student-teams/articleshow/136482335.cms",
+"time": null,
+"desc": "A trio of Indian-origin students at UC Berkeley has devised innovative designs aimed at fortifying a fire-prone community in California. Participating in the Wildfire Ready Design Challenge, they presented creative solutions for enhancing w"
+},
+{
+"source": "Times of India",
+"beat": "world",
 "title": "Bird flies thousands of Miles Every Year to Reunite with his soulmate, Inspiring a Croatian Man to Appeal to a President Against Illegal Bird Hunting",
 "url": "https://timesofindia.indiatimes.com/science/wildlife/bird-flies-thousands-of-miles-every-year-to-reunite-with-the-love-of-his-life-inspiring-a-croatian-man-to-appeal-to-a-president-against-illegal-bird-hunting/articleshow/136453125.cms",
 "time": null,
@@ -2101,22 +2117,6 @@
 "url": "https://timesofindia.indiatimes.com/world/us/a-vermont-couple-married-in-2007-and-moved-twice-for-the-wifes-career-the-states-top-court-has-upheld-a-divorce-ruling-giving-her-the-family-home-and-denying-her-former-husbands-request-for-spousal-support/articleshow/136495574.cms",
 "time": null,
 "desc": "A Vermont man has lost his appeal against a divorce settlement that awarded his former wife their family home and denied his request for spousal support. The couple had married in 2007 and moved twice to accommodate her career as an air-tra"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "A Virginia teacher spent 33 years teaching third graders; following her death, her husband donated $12,000 to a book campaign in her memory, providing around 2,000 books for 815 children across three schools",
-"url": "https://timesofindia.indiatimes.com/world/us/a-virginia-teacher-spent-33-years-teaching-third-graders-following-her-death-her-husband-donated-12000-to-a-book-campaign-in-her-memory-providing-around-2000-books-for-815-children-across-three-schools/articleshow/136503811.cms",
-"time": null,
-"desc": "George Carter made a significant donation of $12,000 to a children's book campaign in Richmond, Virginia. This contribution aims to provide around 2,000 books to 815 students at three elementary schools. The donation honors his late wife, S"
-},
-{
-"source": "Times of India",
-"beat": "world",
-"title": "Five siblings who grew up working in their family's jewellery business in Indiana have decided to retire together, bringing an end to 67 years of serving customers across multiple generations",
-"url": "https://timesofindia.indiatimes.com/world/us/five-siblings-who-grew-up-working-in-their-familys-jewellery-business-in-indiana-have-decided-to-retire-together-bringing-an-end-to-67-years-of-serving-customers-across-multiple-generations/articleshow/136453014.cms",
-"time": null,
-"desc": "Will Jewellers in Indiana was founded in 1959 and has operated for 67 years under family ownership. The five siblings, who took over from their parents, are planning to retire together. The decision to close the store is not due to financia"
 }
 ]
 }
