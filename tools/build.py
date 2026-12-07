@@ -123,7 +123,8 @@ def main():
                 for j, o in enumerate(stories):
                     if abs((dt.date.fromisoformat(o["date"]) - dt.date.fromisoformat(s["date"])).days) <= 1:
                         ow = words(o["headline"])
-                        if hw and len(hw & ow) / len(hw | ow) >= 0.3 and o["category"] == s["category"]:
+                        sim = len(hw & ow) / len(hw | ow) if hw else 0
+                        if sim >= 0.3 and o["category"] == s["category"] or sim >= 0.4:
                             key = norm(o["headline"])[:48]
                             print("  merge:", s["headline"], "<=>", o["headline"])
                             break

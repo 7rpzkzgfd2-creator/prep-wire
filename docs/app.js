@@ -108,6 +108,7 @@ function vToday() {
   const note = ed.date && ed.date !== TODAY ? `Today's write-up isn't in yet. The morning refresh adds it; until then here's ${nice(ed.date)}.` : 'Ranked by how likely each story is to come up. Tick a story once you can explain it without looking.';
   $('#v-today').innerHTML = `<div class="vh"><div><h2>${esc(label)}</h2><p>${esc(note)}</p></div></div>${paper(ed.list)}
     ${ed.list.length < 6 ? `<div class="vh" style="margin-top:40px"><div><h2>Earlier this week</h2></div></div>${paper(inRange(7).filter(s => s.date !== ed.date).sort(byRank).slice(0, 8))}` : ''}`;
+  $('#v-today').insertAdjacentHTML('beforeend', threadsStrip());
   if (ed.list.length < 6) st.list = st.list.concat(inRange(7).filter(s => s.date !== ed.date).sort(byRank).slice(0, 8));
 }
 function vWeek() {
@@ -436,12 +437,12 @@ function show(v, scroll) {
   VIEWS.forEach(k => $('#v-' + k).hidden = k !== v);
   $$('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
   $('#tabs a.on')?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: reduce ? 'auto' : 'smooth' });
-  RENDER[v]();
+  RENDER[v](); reveal();
   if (ALL.length) renderHero();
   globe?.recolor();
   if (scroll) $('#main').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
 }
-function rerender() { renderHero(); RENDER[st.view](); updateProgress(); }
+function rerender() { renderHero(); RENDER[st.view](); updateProgress(); reveal(); }
 
 /* ---------- events ---------- */
 document.addEventListener('click', e => {
@@ -452,7 +453,8 @@ document.addEventListener('click', e => {
   if (card && !t.closest('a')) { openSheet(st.list, +card.dataset.i); return; }
   const dot = t.closest('.tl-dot');
   if (dot) { const s = ALL[+dot.dataset.g]; openSheet([s], 0); return; }
-  if (t.closest('#leadOpen') || t.closest('#leadH')) { openSheet(heroSet().list, 0); return; }
+  if (t.closest('#leadOpen')) { openBrief(heroSet().list, 0); return; }
+  if (t.closest('#leadH')) { openSheet(heroSet().list, 0); return; }
   const fb = t.closest('#filters button');
   if (fb) { st.exam = fb.dataset.x; $$('#filters button').forEach(b => b.classList.toggle('on', b === fb)); qs.deck = []; rerender(); return; }
   const day = t.closest('.cell[data-day]');
@@ -636,6 +638,171 @@ function makeGlobe(points) {
   recolor(); size(); wake();
   return { setArcs, recolor, focus };
 }
+
+/* ---------- brief: full-screen story player ---------- */
+const br = { list: [], i: 0, seen: new Set() };
+function openBrief(list, i = 0) {
+  if (!list.length) return;
+  br.list = list.slice(0, 40); br.i = i; br.seen = new Set();
+  $('#briefBars').innerHTML = br.list.map(() => '<i><b></b></i>').join('') + '<i><b></b></i>';
+  const b = $('#brief'); b.hidden = false; document.body.classList.add('lock');
+  requestAnimationFrame(() => b.classList.add('on'));
+  drawBrief(0);
+  $('#briefClose').focus({ preventScroll: true });
+}
+function closeBrief() {
+  const b = $('#brief'); b.classList.remove('on'); document.body.classList.remove('lock');
+  setTimeout(() => { b.hidden = true; }, reduce ? 0 : 380);
+}
+function drawBrief(dir) {
+  const n = br.list.length, end = br.i >= n, s = br.list[br.i];
+  $$('#briefBars i').forEach((el, k) => el.classList.toggle('done', k < br.i) || el.classList.toggle('now', k === br.i));
+  $$('#briefBars i').forEach((el, k) => el.classList.toggle('now', k === br.i));
+  $('#briefCount').textContent = end ? 'Done' : `${br.i + 1} of ${n}`;
+  const b = $('#brief');
+  if (end) {
+    const must = br.list.filter(x => x.importance === 3).length;
+    b.style.setProperty('--cc', 'var(--sec)');
+    $('#briefStage').innerHTML = `<div class="bcard end"><p class="bk">Brief finished</p>
+      <h2 class="bh">${n} stories, ${must} must know.</h2>
+      <p class="bsum">Lock them in: a quick quiz on these stories is the fastest way to remember them.</p>
+      <div class="bact"><a class="btn primary" href="#quiz" id="briefQuiz">Quiz me now</a><button class="btn ghost" type="button" id="briefAgain">Start over</button></div></div>`;
+    if (!br.done) { br.done = true; addXP(20, 'Brief finished. +20 XP'); }
+  } else {
+    br.seen.add(s.id);
+    b.style.setProperty('--cc', colOf(s));
+    const srcs = [...new Set(s.sources.map(x => x.name))];
+    $('#briefStage').innerHTML = `<article class="bcard">
+      <p class="bk">${s.importance === 3 ? '<span class="chip must">Must know</span>' : ''}<span>${esc(catOf(s)[0])}</span><span>${esc(nice(s.date))}</span>${s.thread ? `<span>Timeline · ${s.thread.ids.length}</span>` : ''}</p>
+      <h2 class="bh">${esc(s.headline)}</h2>
+      ${s.summary ? `<p class="bsum">${esc(s.summary)}</p>` : ''}
+      <ol class="bpts">${(s.pointers || []).slice(0, 4).map(p => `<li>${esc(p)}</li>`).join('')}</ol>
+      <p class="bsrc">${srcs.length > 1 ? `Reported by ${esc(srcs.join(', '))}` : `Source: ${esc(srcs[0] || 'not saved')}`}</p>
+      <div class="bact"><button class="btn primary" type="button" id="briefRead">Full story</button>
+        <button class="btn ghost" type="button" id="briefGot">${isRev(s) ? 'Revised ✓' : 'Got it'}</button>
+        ${s.sources[0] ? `<a class="btn ghost" href="${esc(s.sources[0].url)}" target="_blank" rel="noopener">Read in ${esc(s.sources[0].name)} ↗</a>` : ''}</div>
+    </article>`;
+  }
+  if (!reduce && window.gsap) {
+    const card = $('#briefStage .bcard');
+    gsap.fromTo(card, { x: dir * 60, opacity: 0 }, { x: 0, opacity: 1, duration: .45, ease: 'expo.out' });
+    gsap.fromTo($$('#briefStage .bh, #briefStage .bsum, #briefStage .bpts li, #briefStage .bsrc, #briefStage .bact'), { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: 'power3.out', stagger: .045, delay: .05 });
+  }
+}
+function briefGo(d) {
+  const ni = Math.max(0, Math.min(br.list.length, br.i + d));
+  if (ni === br.i) { if (d > 0) closeBrief(); return; }
+  br.i = ni; drawBrief(d);
+}
+(() => {
+  let x0 = null, y0 = 0, t0 = 0;
+  const b = $('#brief');
+  b.addEventListener('pointerdown', e => { if (e.target.closest('a,button:not(.brief-hit)')) return; x0 = e.clientX; y0 = e.clientY; t0 = Date.now(); });
+  b.addEventListener('pointerup', e => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) { briefGo(dx < 0 ? 1 : -1); e.preventDefault(); }
+    else if (dy > 120 && Math.abs(dy) > Math.abs(dx) * 1.5) closeBrief();
+  });
+})();
+
+/* ---------- search ---------- */
+function openSearch() {
+  const s = $('#search'); s.hidden = false; document.body.classList.add('lock');
+  requestAnimationFrame(() => s.classList.add('on'));
+  const i = $('#searchIn'); i.value = ''; runSearch(''); setTimeout(() => i.focus(), 30);
+}
+function closeSearch() { const s = $('#search'); s.classList.remove('on'); document.body.classList.remove('lock'); setTimeout(() => s.hidden = true, reduce ? 0 : 250); }
+let found = [];
+function runSearch(q) {
+  const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+  if (!terms.length) {
+    found = edition().list.concat(inRange(7)).filter((s, i, a) => a.indexOf(s) === i).slice(0, 12);
+    $('#searchRes').innerHTML = `<p class="sr-h">Latest stories</p>` + found.map(srItem).join('');
+    return;
+  }
+  const scored = [];
+  for (const s of ALL) {
+    const h = s.headline.toLowerCase();
+    const body = [s.summary, ...(s.pointers || []), s.upsc, s.examAngle, ...(s.keyTerms || []).map(k => k.term + ' ' + k.meaning), catOf(s)[0], s.thread?.title].join(' ').toLowerCase();
+    let sc = 0, all = true;
+    for (const t of terms) { const inH = h.includes(t), inB = body.includes(t); if (!inH && !inB) { all = false; break; } sc += inH ? 5 : 1; }
+    if (all) scored.push([sc + s.importance + (s.date >= ymd(addDays(new Date(), -30)) ? 2 : 0), s]);
+  }
+  scored.sort((a, b) => b[0] - a[0] || (b[1].date > a[1].date ? 1 : -1));
+  found = scored.slice(0, 40).map(x => x[1]);
+  $('#searchRes').innerHTML = found.length ? `<p class="sr-h">${scored.length} ${scored.length === 1 ? 'story' : 'stories'}</p>` + found.map(srItem).join('') : `<p class="sr-h">Nothing matches "${esc(q)}". Try one word, like a name or a scheme.</p>`;
+}
+const srItem = (s, i) => `<button type="button" class="sr" data-sr="${i ?? found.indexOf(s)}" style="--cc:${colOf(s)}"><span class="sr-m"><i></i>${esc(catOf(s)[0])} · ${esc(nice(s.date))}${s.thread ? ' · Timeline' : ''}</span><span class="sr-t">${esc(s.headline)}</span></button>`;
+$('#searchIn').addEventListener('input', e => runSearch(e.target.value.trim()));
+$('#searchIn').addEventListener('keydown', e => { if (e.key === 'Enter' && found[0]) { closeSearch(); openSheet(found, 0); } if (e.key === 'Escape') closeSearch(); if (e.key === 'ArrowDown') { e.preventDefault(); $('#searchRes .sr')?.focus(); } });
+
+/* ---------- developing stories (timelines) ---------- */
+function threadsStrip() {
+  const seen = new Set(), out = [];
+  for (const s of ALL) {
+    if (!s.thread || seen.has(s.thread.title)) continue;
+    seen.add(s.thread.title);
+    const items = tlItems(s); if (items.length < 2) continue;
+    if (st.exam !== 'all' && !items.some(x => x.exams.includes(st.exam))) continue;
+    out.push({ t: s.thread.title, items, last: items.at(-1) });
+  }
+  out.sort((a, b) => (b.last.date > a.last.date ? 1 : -1));
+  if (!out.length) return '';
+  THREADS = out;
+  return `<div class="vh" style="margin-top:56px"><div><h2>Developing stories</h2><p>Each one follows a story as it unfolds. Open it to walk through every step in order.</p></div></div>
+  <div class="threads scroll">${out.slice(0, 12).map((th, k) => `<button type="button" class="thread" data-thread="${k}" style="--cc:${colOf(th.last)}">
+    <span class="th-t">${esc(th.t)}</span>
+    <span class="th-line">${th.items.map(x => `<i title="${esc(nice(x.date))}"></i>`).join('')}</span>
+    <span class="th-m">${th.items.length} updates · latest ${esc(nice(th.last.date))}</span>
+    <span class="th-h">${esc(th.last.headline)}</span></button>`).join('')}</div>`;
+}
+let THREADS = [];
+
+/* ---------- scroll reveal: cards ease in as they reach the screen; anything already passed shows at once ---------- */
+let rvPending = [], rvTick = 0;
+function rvCheck() {
+  rvTick = 0;
+  const lim = innerHeight * .94;
+  rvPending = rvPending.filter(el => { if (!el.isConnected) return false; if (el.getBoundingClientRect().top < lim) { el.classList.add('in'); return false; } return true; });
+}
+function reveal() {
+  if (reduce) return;
+  rvPending = $$('#main .story:not(.in), #main .thread:not(.in)');
+  rvPending.forEach((el, k) => el.style.transitionDelay = `${Math.min(k % 6, 5) * 45}ms`);
+  requestAnimationFrame(rvCheck);
+}
+if (!reduce) {
+  document.documentElement.classList.add('rv');
+  addEventListener('scroll', () => { if (!rvTick && rvPending.length) rvTick = requestAnimationFrame(rvCheck); }, { passive: true });
+  addEventListener('resize', () => requestAnimationFrame(rvCheck));
+}
+
+document.addEventListener('click', e => {
+  const t = e.target;
+  if (t.closest('#searchOpen')) { openSearch(); return; }
+  if (t.closest('#searchClose') || t === $('#search')) { closeSearch(); return; }
+  const sr = t.closest('[data-sr]'); if (sr) { closeSearch(); openSheet(found, +sr.dataset.sr); return; }
+  const th = t.closest('[data-thread]'); if (th) { const x = THREADS[+th.dataset.thread]; if (x) openSheet(x.items, x.items.length - 1); return; }
+  if (t.closest('#briefClose')) { closeBrief(); return; }
+  if (t.closest('#briefNext')) { briefGo(1); return; }
+  if (t.closest('#briefPrev')) { briefGo(-1); return; }
+  if (t.closest('#briefAgain')) { br.done = false; openBrief(br.list, 0); return; }
+  if (t.closest('#briefQuiz')) { closeBrief(); return; }
+  if (t.closest('#briefGot')) { const s = br.list[br.i]; if (s && !isRev(s)) toggleRev(s); briefGo(1); return; }
+  if (t.closest('#briefRead')) { const l = br.list, i = br.i; closeBrief(); openSheet(l, i); return; }
+}, true);
+document.addEventListener('keydown', e => {
+  if ($('#brief').classList.contains('on')) {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); e.stopImmediatePropagation(); briefGo(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); e.stopImmediatePropagation(); briefGo(-1); }
+    else if (e.key === 'Escape') { e.stopImmediatePropagation(); closeBrief(); }
+    return;
+  }
+  if ($('#search').classList.contains('on')) { if (e.key === 'Escape') closeSearch(); return; }
+  if (e.target.matches('input,textarea')) return;
+  if ((e.key === '/' || (e.key.toLowerCase() === 'k' && (e.metaKey || e.ctrlKey))) && $('#sheet').hidden) { e.preventDefault(); openSearch(); }
+}, true);
 
 /* ---------- boot ---------- */
 const load = u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
