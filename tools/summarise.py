@@ -118,7 +118,13 @@ def ask(system, prompt, max_out=3500):
             "Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
-                data = json.loads(r.read())
+                raw = r.read()
+                ctype = r.headers.get("Content-Type", "")
+            try:
+                data = json.loads(raw)
+            except json.JSONDecodeError:
+                print(f"  {model}: non-JSON reply ({ctype}): {raw[:200]!r}")
+                raise
             text = data["choices"][0]["message"]["content"].strip()
             if text.startswith("```"):
                 text = text.strip("`").removeprefix("json").strip()
