@@ -133,11 +133,17 @@ def gemini_models():
         latest = 0 if n.endswith("-latest") else 1
         return (kind, -ver(n), stable, latest, n)
 
+    names = [n for n in names if "customtools" not in n]
     names.sort(key=rank)
+    pros = [n for n in names if "pro" in n]
+    flashes = [n for n in names if "flash" in n and "lite" not in n]
+    lites = [n for n in names if "lite" in n]
     want = os.environ.get("PREPWIRE_MODEL")
-    picks = ([want] if want else []) + [n for n in names if n != want]
-    print(f"  Gemini models available: {', '.join(names[:8])}")
-    return picks[:4]
+    # Pro first if the key has quota for it (the free tier usually has none), then the newest Flash models.
+    picks = ([want] if want else []) + pros[:1] + flashes[:3] + lites[:1]
+    picks = list(dict.fromkeys(picks))
+    print(f"  Gemini models to try: {', '.join(picks)}")
+    return picks
 
 
 _last = [0.0]
