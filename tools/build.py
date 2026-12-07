@@ -139,6 +139,27 @@ def main():
     stories.sort(key=lambda s: (s["date"], s["importance"]), reverse=True)
     match_wire(stories)
 
+    # timelines: groups of linked stories from data/threads.json, matched on headline or alias
+    tf = DATA / "threads.json"
+    n_threads = 0
+    if tf.exists():
+        byh = {norm(h)[:48]: s for s in stories for h in [s["headline"]] + s.get("aliases", [])}
+        for t in json.load(open(tf)).get("threads", []):
+            members, ids = [], set()
+            for h in t.get("headlines", []):
+                st = byh.get(norm(h)[:48])
+                if st and st["id"] not in ids:
+                    ids.add(st["id"])
+                    members.append(st)
+            if len(members) < 2:
+                continue
+            members.sort(key=lambda x: x["date"])
+            thread = {"title": t.get("title") or members[-1]["headline"], "ids": [m["id"] for m in members]}
+            n_threads += 1
+            for m in members:
+                if len(thread["ids"]) > len(m.get("thread", {}).get("ids", [])):
+                    m["thread"] = thread
+
     year_ids = []
     yf = DATA / "year.json"
     if yf.exists():
@@ -167,7 +188,7 @@ def main():
     idx = ROOT / "docs" / "index.html"
     v = dt.datetime.now().strftime("%Y%m%d%H%M")
     idx.write_text(re.sub(r'(style\.css|app\.js)\?v=[0-9]+', lambda m: f"{m.group(1)}?v={v}", idx.read_text()))
-    print(f"{len(stories)} stories, latest {meta['latest']}, year picks {len(year_ids)}")
+    print(f"{len(stories)} stories, latest {meta['latest']}, year picks {len(year_ids)}, timelines {n_threads}")
 
 
 if __name__ == "__main__":

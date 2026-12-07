@@ -66,11 +66,19 @@ const inRange = days => { const from = ymd(addDays(new Date(), -(days - 1))); re
 /* ---------- small renderers ---------- */
 const exDots = s => `<span class="exdots" title="${esc(s.exams.map(e => EXN[e]).join(', '))}">${s.exams.map(e => `<i class="dot ${esc(e)}"></i>`).join('')}</span>`;
 const srcLine = s => { const n = [...new Set(s.sources.map(x => x.name))]; return n.length ? `<span>${esc(n.slice(0, 2).join(', '))}${n.length > 2 ? ` +${n.length - 2}` : ''}</span>` : ''; };
+const BYID = {};
+const tlChip = s => s.thread ? `<span class="tlchip">Timeline · ${s.thread.ids.length}</span>` : '';
+const tlItems = s => s.thread ? s.thread.ids.map(id => BYID[id]).filter(Boolean) : [];
+const tlBlock = s => {
+  const items = tlItems(s);
+  if (items.length < 2) return '';
+  return `<div class="tl"><h4>Timeline: ${esc(s.thread.title)}</h4><ol>${items.map(x => `<li class="${x === s ? 'now' : ''}"><button type="button" data-tl="${esc(x.id)}"${x === s ? ' aria-current="true"' : ''}><time>${esc(nice(x.date))}</time><span>${esc(x.headline)}</span></button></li>`).join('')}</ol></div>`;
+};
 const chip = s => `<span class="chip" style="--cc:${colOf(s)}">${esc(catOf(s)[0])}</span>`;
 function storyCard(s, i, big) {
   const pts = (s.pointers || []).slice(0, big ? 4 : 2);
   return `<article class="story${big ? ' big' : ''}${isRev(s) ? ' done' : ''}" tabindex="0" data-i="${i}">
-    <div class="meta">${s.importance === 3 ? '<span class="chip must">Must know</span>' : ''}${chip(s)}${exDots(s)}<span>${esc(nice(s.date))}</span>${srcLine(s)}</div>
+    <div class="meta">${s.importance === 3 ? '<span class="chip must">Must know</span>' : ''}${chip(s)}${exDots(s)}<span>${esc(nice(s.date))}</span>${srcLine(s)}${tlChip(s)}</div>
     <h3>${esc(s.headline)}</h3>
     ${big ? `<p>${esc(s.summary)}</p>` : ''}
     ${pts.length ? `<ul>${pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
@@ -392,6 +400,7 @@ function openSheet(list, i) {
     <h2 id="sheetH">${esc(s.headline)}</h2>
     <p class="sum">${esc(s.summary)}</p>
     ${s.pointers?.length ? `<div><h4>Pointers to remember</h4><ol class="ptlist">${s.pointers.map(p => `<li>${esc(p)}</li>`).join('')}</ol></div>` : ''}
+    ${tlBlock(s)}
     ${s.examAngle ? `<div class="box"><h4>How it could be asked</h4><p>${esc(s.examAngle)}</p></div>` : ''}
     ${s.interviewQ ? `<div class="box ask"><h4>Interview or GD question</h4><p>${esc(s.interviewQ)}</p></div>` : ''}
     ${s.upsc ? `<div class="box up"><h4>UPSC link</h4><p>${esc(s.upsc)}</p></div>` : ''}
@@ -463,6 +472,8 @@ document.addEventListener('click', e => {
   if (t.closest('#fAgain')) { nextCard(false); return; }
   if (t.closest('#fOpen')) { openSheet([qs.deck[qs.i]], 0); return; }
   if (t.closest('#sheetClose') || t === $('#scrim')) { closeSheet(); return; }
+  const tl = t.closest('[data-tl]');
+  if (tl) { const items = tlItems(st.list[st.idx]); const k = items.findIndex(x => x.id === tl.dataset.tl); if (k >= 0) openSheet(items, k); return; }
   if (t.closest('#sheetNext')) { openSheet(st.list, Math.min(st.list.length - 1, st.idx + 1)); return; }
   if (t.closest('#sheetPrev')) { openSheet(st.list, Math.max(0, st.idx - 1)); return; }
   if (t.closest('#sRev')) { const s = st.list[st.idx]; toggleRev(s); openSheet(st.list, st.idx); $$(`#main [data-i="${st.idx}"]`).forEach(c => c.classList.toggle('done', isRev(s))); return; }
@@ -629,7 +640,7 @@ function makeGlobe(points) {
 /* ---------- boot ---------- */
 const load = u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 Promise.allSettled([load('data/stories.json'), load('data/exams.json'), load('data/wire.json'), load('data/globe.json')]).then(([a, b, c, d]) => {
-  if (a.status === 'fulfilled') { ALL = a.value.stories; META = a.value.meta; }
+  if (a.status === 'fulfilled') { ALL = a.value.stories; META = a.value.meta; ALL.forEach(s => BYID[s.id] = s); }
   if (b.status === 'fulfilled') EXAMS = b.value;
   if (c.status === 'fulfilled') WIRE = c.value;
   try { globe = makeGlobe(d.status === 'fulfilled' ? d.value : null); } catch (e) { console.warn('globe off', e); }

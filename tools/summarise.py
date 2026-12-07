@@ -57,7 +57,8 @@ AUDIENCE = (
     "IIMs and XLRI, and UPSC (12-16 current affairs questions in Prelims, plus Mains GS papers)."
 )
 
-PICK_RULES = """Pick 10 to 16 stories a SNAP GE-PI, XAT, MBA interview or UPSC candidate could be asked about.
+PICK_RULES = """Pick 20 to 30 stories: every major story a SNAP GE-PI, XAT, MBA interview or UPSC candidate could be asked
+about, plus a few smaller ones you judge likely to be asked (static-GK hooks: firsts, ranks, appointments, awards, places).
 Cover three kinds, roughly half Indian news and half global:
   1. Indian news: economy and RBI, budget, inflation, GDP, trade deals and tariffs; big business (M&A,
      IPOs, CEO changes, SEBI/RBI regulation); polity (Parliament, Supreme Court rulings, elections);
@@ -369,7 +370,7 @@ def auto_groups(pool):
         it = pool[c["items"][0]]
         text = f' {it["title"]} {it.get("desc", "")} '.lower()
         is_world = any(w in text for w in GLOBAL_WORDS) or it.get("beat") in ("world", "international")
-        if is_world and n_world >= 6 or not is_world and n_india >= 7:
+        if is_world and n_world >= 9 or not is_world and n_india >= 11:
             continue
         n_world += is_world
         n_india += not is_world
@@ -380,7 +381,7 @@ def auto_groups(pool):
                 idx.append(i)
         if idx:
             out.append(idx[:4])
-        if len(out) >= 12:
+        if len(out) >= 20:
             break
     return out
 
@@ -424,12 +425,61 @@ def auto_story(g, pool, texts):
 
 SKIP_BEATS = ("editorials", "opinion")
 
+LINK_RULES = """Below is every story on the site from the last few months, one per line as number|date|headline.
+Group stories that are part of the same developing story, where a later story is a direct continuation,
+follow-up or consequence of an earlier one: each step of a trade deal, successive RBI policy moves,
+stages of a war and its ceasefire, a bill moving through Parliament, an election from campaign to result,
+a court case from hearing to verdict. Only link stories that are directly connected, not ones that just
+share a topic. Each group needs at least 2 stories; a story belongs to at most one group. Give each group
+a short title (3-7 words) naming the thread, e.g. "India-US trade pact" or "RBI rate cycle 2026".
+Reply with JSON: {"threads":[{"title":"...","items":[numbers]}]}"""
+
+
+def link_threads():
+    """Ask the AI which stories continue each other; write data/threads.json (headlines, not ids)."""
+    cutoff = (NOW.date() - dt.timedelta(days=150)).isoformat()
+    rows = []
+    for f in sorted((ROOT / "data").glob("news-*.json")) + sorted((ROOT / "data" / "daily").glob("*.json")):
+        try:
+            for s in json.load(open(f)).get("stories", []):
+                if s.get("headline") and s.get("date", "") >= cutoff and not s.get("auto"):
+                    rows.append((s["date"], s["headline"]))
+        except Exception:
+            pass
+    rows = sorted(set(rows))[-400:]
+    if len(rows) < 4:
+        return
+    tf = ROOT / "data" / "threads.json"
+    old = json.load(open(tf)).get("threads", []) if tf.exists() else []
+    inwin = {h for _, h in rows}
+    keep = [t for t in old if not any(h in inwin for h in t.get("headlines", []))]  # threads now out of the window
+    print(f"Linking {len(rows)} stories into timelines...")
+    res = ask(AUDIENCE, LINK_RULES + "\n\n" + "\n".join(f"{i}|{d}|{h}" for i, (d, h) in enumerate(rows)))
+    if not res or not isinstance(res.get("threads"), list):
+        print("  no timeline reply; keeping the old timelines")
+        return
+    new, used = [], set()
+    for t in res["threads"]:
+        idx = []
+        for i in (t.get("items") or []) if isinstance(t, dict) else []:
+            try:
+                i = int(i)
+            except Exception:
+                continue
+            if 0 <= i < len(rows) and i not in used and i not in idx:
+                idx.append(i)
+        if len(idx) >= 2:
+            used.update(idx)
+            new.append({"title": str(t.get("title") or "")[:60], "headlines": [rows[i][1] for i in sorted(idx)]})
+    tf.write_text(json.dumps({"threads": keep + new}, ensure_ascii=False, indent=1))
+    print(f"  {len(new)} timelines linking {len(used)} stories")
+
 
 def main():
     wire = json.load(open(ROOT / "docs" / "data" / "wire.json"))
     items = [it for it in wire.get("items", []) if it.get("beat") not in SKIP_BEATS]
     window = NOW - dt.timedelta(hours=36)
-    pool = [it for it in items if (parse_time(it.get("time", "")) or NOW) >= window][:180]
+    pool = [it for it in items if (parse_time(it.get("time", "")) or NOW) >= window][:260]
     if len(pool) < 15:
         raise SystemExit(f"Only {len(pool)} recent wire items; the RSS fetch probably failed")
     if os.environ.get("GEMINI_API_KEY"):
@@ -467,7 +517,7 @@ def main():
                 idx.append(i)
         if idx:
             groups.append(idx[:5 if BIG else 4])
-    groups = groups[:16]
+    groups = groups[:30 if BIG else 16]
     print(f"  {len(groups)} stories picked")
 
     need = sorted({i for g in groups for i in g})
@@ -545,6 +595,12 @@ def main():
                 heads.append(h)
                 print(f"  added to year list: {h}")
         yp.write_text(json.dumps(year, ensure_ascii=False, indent=1))
+
+    if ai or BIG:
+        try:
+            link_threads()
+        except Exception as e:
+            print(f"  timeline linking failed: {e}")
 
     if added == 0:
         raise SystemExit("No new stories were written")
