@@ -489,6 +489,14 @@ def link_threads():
 
 
 def main():
+    if os.environ.get("SKIP_IF_DONE") and OUT.exists():
+        try:
+            done = [x for x in json.load(open(OUT)).get("stories", []) if not x.get("auto")]
+        except Exception:
+            done = []
+        if len(done) >= 12:
+            print(f"Today's stories are already written ({len(done)}); this backup run only refreshes the wire")
+            return
     wire = json.load(open(ROOT / "docs" / "data" / "wire.json"))
     items = [it for it in wire.get("items", []) if it.get("beat") not in SKIP_BEATS]
     window = NOW - dt.timedelta(hours=36)

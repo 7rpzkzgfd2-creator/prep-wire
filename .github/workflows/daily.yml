@@ -2,7 +2,12 @@ name: Daily refresh
 
 on:
   schedule:
-    - cron: "0 1 * * *"   # 06:30 IST
+    # GitHub delays or drops jobs set on the hour, so these use odd minutes.
+    # The first run writes the day's stories; the later ones are backups and skip if that is done.
+    - cron: "47 23 * * *"  # 05:17 IST
+    - cron: "41 0 * * *"   # 06:11 IST
+    - cron: "13 2 * * *"   # 07:43 IST
+    - cron: "29 4 * * *"   # 09:59 IST
   workflow_dispatch:
 
 permissions:
@@ -32,6 +37,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SKIP_IF_DONE: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: python3 tools/summarise.py
 
       - name: Build the site data
