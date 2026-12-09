@@ -1,25 +1,93 @@
 {
  "threads": [
   {
+   "title": "US-Iran war and Hormuz",
+   "headlines": [
+    "Iran war shuts Hormuz, sends Brent from $72 towards $120",
+    "US-Israel strikes on Iran kill Khamenei, start West Asia war",
+    "Pakistan-brokered truce pauses US-Iran war, but peace keeps slipping",
+    "Brent jumps 5% as tankers hit mines in Strait of Hormuz",
+    "Indian tanker MT Desh Viraat hit by projectile off Fujairah",
+    "Houthi drone hits Riyadh's Faisaliah Tower a day after warning",
+    "Iran says five tankers exploded in Strait of Hormuz",
+    "US disables Iran-linked tanker and strikes Caribbean vessel",
+    "US envoy links Iran to attacks on Indian seafarers in Hormuz",
+    "US military confirms F-16 downed near Strait of Hormuz by friendly aircraft",
+    "Houthi drone strikes hit Riyadh tower and Saudi Red Sea island power plant",
+    "Tankers hit mines in Hormuz as projectile strikes ship off UAE",
+    "Iran declares nationwide holiday over energy shortages and flu outbreak"
+   ]
+  },
+  {
+   "title": "Russia-Ukraine war",
+   "headlines": [
+    "Zelensky offers ceasefire on current front line after Abu Dhabi talks",
+    "Ukraine's Kyiv hit as Germany summons Russian envoy over embassy damage",
+    "Rubio doubts Putin wants peace as Ukraine pushes Black Sea truce",
+    "External power restored to Zaporizhzhia nuclear plant after truce",
+    "Zelenskyy questions Trump after exclusion from Miami G20 summit",
+    "Zelenskyy warns UK of Russian hybrid threats to financial markets",
+    "Zelensky urges US pressure on Russia as US shutdown threatens aid",
+    "Zelenskyy warns US troop pullout would weaken Russian deterrence"
+   ]
+  },
+  {
+   "title": "Israel-Gaza war",
+   "headlines": [
+    "Israeli strike kills Hamas military chief Nafez Sabih in Gaza",
+    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza"
+   ]
+  },
+  {
+   "title": "Eisenkot forms Israeli government",
+   "headlines": [
+    "Eisenkot nears coalition deal that could end Netanyahu era",
+    "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
+    "Gadi Eisenkot forms emergency coalition in bid to unseat Benjamin Netanyahu",
+    "Eisenkot nears Israeli government deal and pledges October 7 inquiry"
+   ]
+  },
+  {
    "title": "India-EU free trade agreement",
    "headlines": [
     "India and EU close free trade deal after nearly two decades",
-    "India and EU close free trade talks after 19 years"
+    "India and EU close free trade talks after 19 years",
+    "India challenges EU rules at WTO days before signing trade deal"
+   ]
+  },
+  {
+   "title": "India-US interim trade framework",
+   "headlines": [
+    "US cuts tariff on India to 18% under interim trade framework",
+    "US cuts tariff on Indian goods to 18% under interim trade framework",
+    "US slaps extra 10% Section 301 duty on Indian goods",
+    "India-US trade deal 'close to culmination', says Goyal",
+    "Goyal says first tranche of India-US trade pact will be finalised soon",
+    "India and US close to finalising first tranche of bilateral trade agreement"
    ]
   },
   {
    "title": "Union Budget 2026-27",
    "headlines": [
+    "Economic Survey pegs FY27 growth at 6.8-7.2%, potential at 7%",
     "Budget 2026-27 targets 4.3% fiscal deficit, launches ISM 2.0",
     "Budget 2026-27 trims fiscal deficit to 4.3%, capex at ₹12.2 lakh crore",
     "Budget bets on factories: ₹40,000 crore for electronics components"
    ]
   },
   {
-   "title": "US-India interim trade framework",
+   "title": "Pre-budget consultations for FY28",
    "headlines": [
-    "US cuts tariff on India to 18% under interim trade framework",
-    "US cuts tariff on Indian goods to 18% under interim trade framework"
+    "Sitharaman says LTCG and STT relief requests under study for Budget",
+    "Centre evaluates welfare scheme impact on poverty ahead of budget",
+    "Finance Minister holds pre-budget consultation with Gen Z representatives"
+   ]
+  },
+  {
+   "title": "US Supreme Court tariff ruling",
+   "headlines": [
+    "US Supreme Court rules Trump's emergency tariffs illegal",
+    "US Supreme Court strikes down Trump's IEEPA tariffs"
    ]
   },
   {
@@ -31,60 +99,40 @@
    ]
   },
   {
-   "title": "US Supreme Court IEEPA tariffs ruling",
-   "headlines": [
-    "US Supreme Court rules Trump's emergency tariffs illegal",
-    "US Supreme Court strikes down Trump's IEEPA tariffs"
-   ]
-  },
-  {
-   "title": "Micron Sanand chip facility",
+   "title": "Micron Sanand chip plant",
    "headlines": [
     "Micron's Sanand plant starts India's first commercial chip packaging",
     "Micron's Sanand plant starts India's first commercial chip production"
    ]
   },
   {
-   "title": "US-Iran war and Hormuz",
+   "title": "Cheetah reintroduction at Kuno",
    "headlines": [
-    "Iran war shuts Hormuz, sends Brent from $72 towards $120",
-    "US-Israel strikes on Iran kill Khamenei, start West Asia war",
-    "Pakistan-brokered truce pauses US-Iran war, but peace keeps slipping",
-    "Brent jumps 5% as tankers hit mines in Strait of Hormuz",
-    "Indian tanker MT Desh Viraat hit by projectile off Fujairah",
-    "Iran says five tankers exploded in Strait of Hormuz",
-    "US disables Iran-linked tanker and strikes Caribbean vessel",
-    "US envoy links Iran to attacks on Indian seafarers in Hormuz",
-    "US military confirms F-16 downed near Strait of Hormuz by friendly aircraft",
-    "Tankers hit mines in Hormuz as projectile strikes ship off UAE"
+    "Nine cheetahs from Botswana arrive at Kuno",
+    "Botswana-born cheetah gives birth to four cubs in Kuno"
    ]
   },
   {
-   "title": "World Chess Championship 2026",
+   "title": "Balen Shah premiership in Nepal",
    "headlines": [
-    "Sindarov wins Candidates to face Gukesh; Vaishali takes women's event",
-    "Sindarov leads Gukesh by two points after nine World Championship games",
-    "Gukesh misses winning chance in Game 10, trails Sindarov 4-6",
-    "Gukesh defeats Sindarov in Game 11 of World Chess Championship"
+    "Balen Shah, 36, sworn in as Nepal's youngest elected PM",
+    "India offers Nepal Rs 15,000 crore package during PM Balendra Shah's visit"
    ]
   },
   {
-   "title": "COP31 climate summit in Antalya",
+   "title": "RBI rate cycle 2026",
    "headlines": [
-    "COP31 in Antalya ends without a cover decision",
-    "COP31 in Antalya ends without a headline climate deal",
-    "COP31 in Antalya ends without an overarching deal"
+    "RBI holds repo at 5.25% for fourth straight meeting",
+    "RBI raises repo to 5.50%, first hike since 2023",
+    "Retail inflation breaches RBI's 6% ceiling at 6.09%",
+    "RBI hikes repo by 50 bps to 6% as inflation tops target band",
+    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%",
+    "Sensex snaps three-day slide, gains 430 points after RBI hike",
+    "Economists raise peak rate forecasts as RBI conducts liquidity auction"
    ]
   },
   {
-   "title": "India HDI and human development rank",
-   "headlines": [
-    "India enters 'high human development' group for the first time",
-    "India enters 'high human development' group, ranks 127 on HDI"
-   ]
-  },
-  {
-   "title": "Delimitation and women reservation bill",
+   "title": "132nd Constitutional Amendment Bill",
    "headlines": [
     "Lok Sabha passes delimitation and women's reservation package 363-166",
     "Parliament clears delimitation and women's quota package; states must ratify",
@@ -94,32 +142,17 @@
    ]
   },
   {
-   "title": "Monthly GST collections update",
+   "title": "World Chess Championship 2026",
    "headlines": [
-    "Gross GST collections rise 27.2% to Rs 2.16 lakh crore in November",
-    "November GST collections jump 27% to ₹2.16 lakh crore"
+    "Sindarov wins Candidates to face Gukesh; Vaishali takes women's event",
+    "Sindarov leads Gukesh by two points after nine World Championship games",
+    "Gukesh misses winning chance in Game 10, trails Sindarov 4-6",
+    "Gukesh defeats Sindarov in Game 11 of World Chess Championship",
+    "Sindarov takes 7-5 lead against Gukesh in World Chess Championship Game 12"
    ]
   },
   {
-   "title": "RBI repo rate hike cycle",
-   "headlines": [
-    "RBI raises repo to 5.50%, first hike since 2023",
-    "RBI hikes repo by 50 bps to 6% as inflation tops target band",
-    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%",
-    "Sensex snaps three-day slide, gains 430 points after RBI hike",
-    "Economists raise peak rate forecasts as RBI conducts liquidity auction"
-   ]
-  },
-  {
-   "title": "Israeli politics and Netanyahu government",
-   "headlines": [
-    "Eisenkot nears coalition deal that could end Netanyahu era",
-    "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
-    "Gadi Eisenkot forms emergency coalition in bid to unseat Benjamin Netanyahu"
-   ]
-  },
-  {
-   "title": "SpiceJet financial and operational crisis",
+   "title": "SpiceJet financial crisis",
    "headlines": [
     "Cash-strapped SpiceJet suspends scheduled flights from December 5 to 10",
     "SpiceJet auditor flags accounting irregularities, doubts survival",
@@ -128,32 +161,86 @@
    ]
   },
   {
-   "title": "Nvidia antitrust and US probe",
+   "title": "Nvidia US-China probe",
    "headlines": [
     "US Attorney General finds no criminal evidence against Nvidia CEO Jensen Huang",
-    "FBI probes Alice Huang under foreign agent act in Nvidia inquiry"
+    "FBI probes Alice Huang under foreign agent act in Nvidia inquiry",
+    "Nvidia agreed to non-public terms with China for Mellanox deal",
+    "US charges executive with routing Nvidia AI servers to China"
    ]
   },
   {
-   "title": "India-US bilateral trade deal talks",
+   "title": "Tata Sons IPO plans",
    "headlines": [
-    "India-US trade deal 'close to culmination', says Goyal",
-    "Goyal says first tranche of India-US trade pact will be finalised soon",
-    "India and US close to finalising first tranche of bilateral trade agreement"
+    "Tata Sons board backs listing; Noel Tata opposes",
+    "Tata Sons sets up IPO team, eyes June-August 2027 listing"
    ]
   },
   {
-   "title": "Houthi drone attacks on Saudi infrastructure",
+   "title": "Challenge to CEC appointment law",
    "headlines": [
-    "Houthi drone hits Riyadh's Faisaliah Tower a day after warning",
-    "Houthi drone strikes hit Riyadh tower and Saudi Red Sea island power plant"
+    "Five-judge Supreme Court bench to hear challenge to CEC appointment law",
+    "Supreme Court issues notice on plea challenging CEC and EC appointments"
    ]
   },
   {
-   "title": "Israel-Gaza war",
+   "title": "GST collections November 2026",
    "headlines": [
-    "Israeli strike kills Hamas military chief Nafez Sabih in Gaza",
-    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza"
+    "Gross GST collections rise 27.2% to Rs 2.16 lakh crore in November",
+    "November GST collections jump 27% to ₹2.16 lakh crore"
+   ]
+  },
+  {
+   "title": "COP31 climate summit",
+   "headlines": [
+    "COP31 in Antalya ends without a cover decision",
+    "COP31 in Antalya ends without a headline climate deal",
+    "COP31 in Antalya ends without an overarching deal"
+   ]
+  },
+  {
+   "title": "India HDI ranking",
+   "headlines": [
+    "India enters 'high human development' group for the first time",
+    "India enters 'high human development' group, ranks 127 on HDI"
+   ]
+  },
+  {
+   "title": "India GDP growth FY26",
+   "headlines": [
+    "GDP base shifts to 2022-23; FY26 growth revised to 7.6%",
+    "India grew 7.7% in FY26 despite war shock in last quarter",
+    "April-June GDP grows 7.8%, beating forecasts despite war",
+    "GDP grows 7.9% in July-September quarter, beats forecasts",
+    "GDP grows 7.9% in July-September, first-half growth at 7.9%"
+   ]
+  },
+  {
+   "title": "Agni missile test series",
+   "headlines": [
+    "India tests advanced Agni missile with MIRV warheads",
+    "Strategic Forces Command test-fires Agni-4 from Chandipur"
+   ]
+  },
+  {
+   "title": "Nipah virus outbreak 2026",
+   "headlines": [
+    "Telangana issues Nipah virus alert over contaminated palm toddy",
+    "Two confirmed dead from Nipah virus in southern India"
+   ]
+  },
+  {
+   "title": "Reko Diq mine attack",
+   "headlines": [
+    "Baloch militants attack Reko Diq mine; eight hostages killed",
+    "India rejects Pakistan's charge over Reko Diq mine attack; Barrick halts work"
+   ]
+  },
+  {
+   "title": "61st DGP-IGP conference",
+   "headlines": [
+    "PM Modi joins 61st DGP-IGP conference at IISER Tirupati",
+    "Modi asks states for 10-year road maps for modern policing"
    ]
   }
  ]

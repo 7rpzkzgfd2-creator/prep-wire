@@ -1,0 +1,1428 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-08",
+   "headline": "AfD takes power in Saxony-Anhalt, first German far-right state premier since WWII",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Lawmakers in the eastern German state of Saxony-Anhalt elected Ulrich Siegmund of the Alternative for Germany (AfD) as state premier, marking the first time a far-right party has taken control of a regional government since World War Two. Siegmund secured 44 votes after five mainstream legislators breached the longstanding political firewall to support him in a secret ballot. German Chancellor Friedrich Merz described the development as a profound turning point for the nation's liberal democracy.",
+   "pointers": [
+    "Ulrich Siegmund won the premiership in a second round of voting with 44 votes in the 83-seat state parliament, backed by five defecting mainstream lawmakers.",
+    "The victory shatters the post-war 'Brandmauer' (firewall), the policy of established democratic parties refusing to govern or ally with far-right groups.",
+    "In the September state elections, the AfD won nearly 44% of the vote and 39 seats, just three seats short of an absolute legislative majority.",
+    "The vote was met with walkouts by opposing politicians, a sounding fire alarm, and protests by more than 1,500 demonstrators in the capital Magdeburg.",
+    "Saxony-Anhalt's domestic intelligence agency has classified the state chapter of the AfD as an extreme-right entity."
+   ],
+   "examAngle": "Can be asked in UPSC GS2 or XAT GK regarding the rise of far-right political factions in Europe and the erosion of post-war political conventions.",
+   "interviewQ": "What does the dismantling of political firewalls against far-right parties in Europe signal for the stability of liberal democratic institutions?",
+   "upsc": "GS2: Effect of policies and politics of developed countries on democratic governance and global order",
+   "keyTerms": [
+    {
+     "term": "Brandmauer",
+     "meaning": "The German political 'firewall' or cordon sanitaire under which mainstream parties pledged never to cooperate or govern with the far right."
+    }
+   ],
+   "quiz": {
+    "q": "Ulrich Siegmund became the first far-right state premier in post-war Germany after being elected to lead which state?",
+    "options": [
+     "Bavaria",
+     "Saxony-Anhalt",
+     "Thuringia",
+     "Brandenburg"
+    ],
+    "answer": 1,
+    "explain": "Ulrich Siegmund of the Alternative for Germany (AfD) was elected state premier of Saxony-Anhalt in eastern Germany."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece"
+    }
+   ],
+   "id": "d20261209-001"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Afghanistan launches retaliatory airstrikes on Pakistani intelligence facility in Balochistan",
+   "category": "defence",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Afghanistan launched airstrikes against a Pakistani military and intelligence facility in the Nushki area of Balochistan, claiming 24 personnel were killed or wounded. Kabul described the action as retaliation for Pakistani strikes inside Afghan territory earlier in the week. The exchange follows an insurgent bomb attack on the Canadian-operated Reko Diq copper-gold mine project in Pakistan.",
+   "pointers": [
+    "Afghanistan's Defence Ministry reported conducting airstrikes targeting an Inter-Services Intelligence (ISI) facility in Nushki, Balochistan, at around 10:30 p.m.",
+    "Kabul asserted that 24 Pakistani intelligence officers and military personnel were killed or wounded in the operation.",
+    "The attack was in retaliation for cross-border Pakistani strikes launched two nights prior against suspected militant hideouts.",
+    "Border clashes intensified after a car-bomb strike on the Reko Diq mining project killed eight people, including two South Africans and one Australian.",
+    "While the separatist Baloch Liberation Front claimed responsibility for the Reko Diq attack, Pakistan accused India's RAW, an allegation New Delhi rejected."
+   ],
+   "examAngle": "Relevant for questions on South Asian security dynamics, Durand Line flare-ups, and cross-border insurgencies.",
+   "interviewQ": "How do escalating military skirmishes between Pakistan and Afghanistan alter regional security dynamics in South and Central Asia?",
+   "upsc": "GS2: India and its neighbourhood - relations and regional security dynamics",
+   "keyTerms": [
+    {
+     "term": "Reko Diq",
+     "meaning": "A major copper and gold mining project located in Balochistan, Pakistan, operated by Canada-based Barrick Mining."
+    }
+   ],
+   "quiz": {
+    "q": "Afghanistan carried out retaliatory airstrikes targeting an ISI-linked facility located in which area of Balochistan?",
+    "options": [
+     "Gwadar",
+     "Nushki",
+     "Quetta",
+     "Chaman"
+    ],
+    "answer": 1,
+    "explain": "The Afghan Defence Ministry stated that its forces struck a Pakistani intelligence and military facility in Nushki, Balochistan."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMllHbUxxQlRScEFWVFpEQ2pfaklDOWZIYWh6MVdkVmZrY0VYQXl5ZGpUakpERnRESzNISmx5eUxFamd4ME84aVQ0bWtTdGxLS2pxRkVuVlJTMW1INE8yWk1YdDJySEhyT29QS3RfWVktWVV6MnVlbnVQN29pQm5OamRJVnNnTnY5M3Q4Q3R3WU16UGJ0OVM3dnNyVS1oZ9IBngFBVV95cUxQTm9zcjFHMTczVExtRV9UcmtDRGhJVEZnQ2w3MTEzZTBocDFzcUgtUnkzc0pIQjItMEhUeXdRMXVxeGRyYWVsV0NpRW9qYUdaQS0wRURZLWlNby1JcFdRcUJSUnpwM1VKZUVDMmZweDdMY0VJbG9GT0c4Rk55cXFPWno2bjIwaVBnMnEzUUNpd3IxWnpSTjR4UkNzY185UQ?oc=5"
+    }
+   ],
+   "id": "d20261209-002"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Sindarov takes 7-5 lead against Gukesh in World Chess Championship Game 12",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Uzbekistan Grandmaster Javokhir Sindarov defeated defending champion D. Gukesh in Game 12 of the FIDE World Chess Championship in Geneva to take a 7-5 lead. Sindarov needs just a draw in the final two classical games to win the world title after punishing Gukesh's king blunders on move 25 and 26. The match also drew attention after Chess.com commentator Pepe Cuenca apologised for using an exaggerated Indian accent during Game 11 coverage.",
+   "pointers": [
+    "Sindarov won Game 12 with the black pieces playing the Petroff Defence, completing the victory on his 21st birthday with a queen sacrifice on move 33.",
+    "The result takes the best-of-14 classical match score to 7-5 in Sindarov's favour at the Fondation Martin Bodmer in Geneva.",
+    "Defending champion Gukesh must win both Game 13 and Game 14 to level the match and force rapid tiebreaks.",
+    "Chess.com commentator Pepe Cuenca issued an apology after facing backlash for imitating an Indian accent and making food references during the Game 11 broadcast.",
+    "FIDE Enterprises CEO Emil Sutovsky condemned the commentary remarks as tasteless and unacceptable."
+   ],
+   "examAngle": "Can feature in MBA sports GK sections covering world championship venues, grandmasters, and match standings.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Petroff Defence",
+     "meaning": "A classical chess opening for Black characterised by moves 1.e4 e5 2.Nf3 Nf6, offering solid symmetrical counterplay."
+    }
+   ],
+   "quiz": {
+    "q": "Where is the 2026 FIDE World Chess Championship match between D. Gukesh and Javokhir Sindarov being hosted?",
+    "options": [
+     "Madrid",
+     "Astana",
+     "Geneva",
+     "Singapore"
+    ],
+    "answer": 2,
+    "explain": "The 2026 World Chess Championship match between Gukesh and Sindarov is being played at Fondation Martin Bodmer in Geneva."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/world-chess-championship-game-12-live-updates-gukesh-vs-sindarov-december-8-2026/article71791149.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/birthday-bonanza-for-sindarov-as-gukesh-blunders/article71793075.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/world-chess-championship-spanish-commentator-apologisesfor-imitating-indian-accent/article71794167.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdjlIOWpONGljN25EcjYxLWVYS0dGcTJWb1U0SmI1bzVLdGZSTFoyc3J5dE04NVh1XzBKZG02MDVMcWhiUGJxQUhFQkE5clhRTUl6LWUtOGpIeWE1eUlUTGFhZFYyZmhYbU1KeTNlOWFxcGx0cURhQjFEaFdYbHRjbUFIaGN3OEFISjgtcGVUaVVFMHVCVXdHX0JjU3BFbWoteHctN1g2alBYdUY0WUlhNWc5V3p3YVNxeTZKTmpXUW0?oc=5"
+    }
+   ],
+   "id": "d20261209-003"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "India and Canada negotiate CEPA targeting $50 billion bilateral trade by 2030",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India and Canada are working to finalise a Comprehensive Economic Partnership Agreement (CEPA) to expand bilateral trade to $50 billion by 2030 from nearly $9 billion in 2024-25. Ahead of Prime Minister Narendra Modi's visit to Canada, New Delhi is seeking an investment commitment exceeding $100 billion in exchange for agricultural market access. The negotiations also encompass strategic energy supplies including LNG, LPG, and a C$2.6 billion uranium fuel agreement.",
+   "pointers": [
+    "The proposed CEPA sets a target to lift bilateral trade from nearly $9 billion in 2024-25 to $50 billion by 2030.",
+    "India wants Canada to match or exceed the $100 billion investment commitment over 15 to 20 years made by EFTA in return for agricultural concessions.",
+    "India is offering duty-free quotas for Canadian pulses, including lentils and yellow peas, at volumes below current annual shipments.",
+    "The Hindu reports talks might miss the visit deadline due to unresolved issues; Indian envoy Dinesh Patnaik said he is 99% confident of concluding negotiations during the trip.",
+    "PM Narendra Modi's trip to Canada on December 11-12 is his first bilateral visit to the country since 2015."
+   ],
+   "examAngle": "Directly relevant for questions on India's free trade agreements, bilateral targets, and strategic trade partnerships.",
+   "interviewQ": "How do investment-linked market access clauses in free trade agreements balance domestic agrarian sensitivities with capital inflow goals?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "CEPA",
+     "meaning": "Comprehensive Economic Partnership Agreement, a free trade pact covering goods, services, investment rules, and economic cooperation."
+    }
+   ],
+   "quiz": {
+    "q": "What bilateral trade target by 2030 is India seeking to achieve under the proposed CEPA with Canada?",
+    "options": [
+     "$25 billion",
+     "$75 billion",
+     "$50 billion",
+     "$100 billion"
+    ],
+    "answer": 2,
+    "explain": "The India-Canada CEPA aims to scale two-way trade from nearly $9 billion in 2024-25 to $50 billion by 2030."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/india-canada-cepa-to-target-50-billion-trade-by-2030-mea/article71792236.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-100-billion-investment-easier-visa-access-and-more-on-table/articleshow/136578214.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says/articleshow/136577008.cms"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5"
+    }
+   ],
+   "id": "d20261209-004"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Indian Customs eases release process for seized UK bulk Scotch whisky consignments",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Central Board of Indirect Taxes and Customs (CBIC) relaxed rules to provisionally release detained consignments of UK bulk Scotch whisky against a bond without demanding financial security. The move addresses the first trade dispute under the India-UK trade pact, which took effect on July 15, 2026. Indian customs had seized over 80 containers arguing that bulk concentrate was an industrial input taxed at 162.5% rather than finished whisky eligible for a 75% rate.",
+   "pointers": [
+    "CBIC permitted the provisional release of seized consignments under Section 110A of the Customs Act, 1962, on execution of a bond without bank guarantees.",
+    "Over 80 containers belonging to liquor giants including Diageo, Pernod Ricard, and Bacardi had been detained at Indian ports.",
+    "The row arose because customs treated bulk concentrate as an industrial raw material subject to a 162.5% effective tax, while importers claimed the 75% rate under tariff heading 2208.",
+    "BBC notes bulk whisky faced a 150% base duty that reached 162.5% with local levies; Times of India reports disputes centred on classification between heading 2208 and 2106.",
+    "Economist Montek Singh Ahluwalia cited the dispute as an example of bureaucratic silos undermining government policy intent and ease of doing business."
+   ],
+   "examAngle": "Useful for questions on trade pact administration, non-tariff friction, customs classification, and ease of doing business.",
+   "interviewQ": "How do administrative interpretation gaps and customs classification disputes threaten the intended economic gains of free trade agreements?",
+   "upsc": "GS3: Indian economy - issues relating to planning, mobilization of resources, and trade policy implementation",
+   "keyTerms": [
+    {
+     "term": "Section 110A of the Customs Act",
+     "meaning": "A statutory provision in Indian customs law allowing the provisional release of seized goods to the owner pending final adjudication upon executing a bond."
+    }
+   ],
+   "quiz": {
+    "q": "Under which section of the Customs Act, 1962, did the CBIC permit the provisional release of seized Scotch shipments without financial security?",
+    "options": [
+     "Section 110A",
+     "Section 132",
+     "Section 28",
+     "Section 149"
+    ],
+    "answer": 0,
+    "explain": "CBIC directed that detained Scotch whisky consignments be provisionally released under Section 110A of the Customs Act, 1962."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/in-major-breakthrough-indian-customs-eases-process-to-release-seized-uk-scotch-shipments/article71790204.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/customs-relief-for-scotch-importers/articleshow/136576346.cms"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeG1mN3MtazgxaEFXLUxweGxwVnB0U0lFMVhrUFhuNXBsWlB4ZkNTVFJBUEtVZ0dmaWp4dHlNWFZENnBFcm9GWEhCSFZyUVNjMmZFQ3ZPdXh1blRLamgtMEhUc2FKTTNMNl9yLS1QM3VvM2JUNWZkYkRnQmtLaGdUZHoyU0lSZ1MwVlpGeWtJc1VmakI4azU5YXpiYXJrTjVPb0xtYkdkUlZzZ3pCeVlMUXp6eXJ1VjVUYTlfd2xTTmcyT2hnOWpzc0hRa2FaWDloa2fSAdgBQVVfeXFMTUdyanp4eGlkX19SOHE1WktYSl9UZDFSWkdMek1FY1hzVXViQmEwRHV2Q3lHRjZpUGJPY2oxMnZVSWlVUWI1SFpTSG9PVkRnUHp1UENCdGM4alNLeUV0REZvT3d0Ni1Ia1BBeDdmUWhQZE5JMFBaa1llRFF4YlZ5SU5icWJfWWZ1STgzZFhZMVFoRnlWR1lncXk2NF9uZkVLRVhrQjNSVVNocUZjWk5XUWVFX3k4TGRtcmtpWV96OTJjVGx3M05IUU1SLVByNjhXRmhXckRWU2F6?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/economist-montek-singh-flags-bureaucratic-silos-compliance-burden-as-hurdles-to-ease-of-doing-business/article71793069.ece"
+    }
+   ],
+   "id": "d20261209-005"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "US Senate rejects motion to block Trump's Saudi nuclear agreement",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The US Senate voted 49-50 against a bipartisan resolution aimed at halting a 30-year civil nuclear pact with Saudi Arabia. The outcome allows the Trump administration to proceed with plans enabling American firms to supply nuclear reactors to Riyadh. Critics argue that omitting explicit bans on domestic uranium enrichment risks triggering a nuclear arms race in the Middle East.",
+   "pointers": [
+    "The 100-member Senate defeated the joint resolution of disapproval in a narrow 49-50 vote.",
+    "Republican senators Susan Collins, John Kennedy, and Rand Paul voted with Democrats to oppose the deal, while Democrat Chris Murphy was absent while recovering from a stroke.",
+    "The pact signed in July 2026 permits US firms to construct commercial reactors in Saudi Arabia, potentially generating tens of billions of dollars.",
+    "The agreement does not require Saudi Arabia to adopt the IAEA Additional Protocol or renounce uranium enrichment, mandating instead a two-year commercial feasibility study.",
+    "The administration classified two side letters accompanying the pact, drawing objections from lawmakers in both parties."
+   ],
+   "examAngle": "Questions may assess nuclear non-proliferation frameworks, including the IAEA Additional Protocol and 123 Agreements governing US civil nuclear cooperation.",
+   "interviewQ": "Should civil nuclear agreements permit recipient nations to retain domestic uranium enrichment rights?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Additional Protocol",
+     "meaning": "An expanded legal framework granting the IAEA broader rights of physical access to nuclear sites and information on state nuclear fuel cycles."
+    },
+    {
+     "term": "Joint resolution of disapproval",
+     "meaning": "A legislative tool used by the US Congress to nullify specific executive branch actions or foreign agreements."
+    }
+   ],
+   "quiz": {
+    "q": "What requirement did the United States waive for Saudi Arabia that was previously accepted by the UAE in its 2009 nuclear pact?",
+    "options": [
+     "Mandatory membership in the United Nations Security Council",
+     "Purchasing only European-designed nuclear reactors",
+     "Renouncing domestic uranium enrichment and spent fuel reprocessing",
+     "Signing the Abraham Accords prior to reactor delivery"
+    ],
+    "answer": 2,
+    "explain": "Unlike the UAE's 2009 agreement, the Saudi pact does not require Riyadh to renounce uranium enrichment or fuel reprocessing."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+    }
+   ],
+   "id": "d20261209-006"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Hezbollah calls nationwide strike following Lebanese explosives probe",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Hezbollah supporters blocked primary roads across Beirut and the Bekaa valley after Lebanese authorities referred a major explosives seizure to the country's top security court. The group called for a nationwide shutdown, protesting against the legal proceedings. The political confrontation follows state efforts initiated last year to disarm armed factions within Lebanon.",
+   "pointers": [
+    "Lebanese President Joseph Aoun signed a decree sending the case of a half-tonne explosives seizure from October to the Judicial Council.",
+    "Authorities reported that several days of clashes injured over 115 security personnel as demonstrators blocked transit corridors.",
+    "Hezbollah called for a general shutdown and demonstrations starting at 07:00 GMT on December 9.",
+    "The state has moved forward with prosecuting 13 individuals over the seized munitions.",
+    "The mobilisation represents the largest street action by Hezbollah since Lebanon committed last year to disarm the group."
+   ],
+   "examAngle": "Exams can test knowledge of West Asian geopolitics, state authority versus non-state armed actors, and Lebanese political institutions.",
+   "interviewQ": "How do non-state armed groups impact sovereignty and political stability in fragmented states like Lebanon?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Judicial Council",
+     "meaning": "Lebanon's highest judicial authority dedicated to handling major state security crimes and national security threats."
+    }
+   ],
+   "quiz": {
+    "q": "Which development prompted Hezbollah to call for a nationwide strike in Lebanon in December 2026?",
+    "options": [
+     "The referral of a half-tonne explosives seizure case to the Judicial Council",
+     "A hike in fuel tariffs across the Bekaa valley",
+     "The cancellation of municipal parliamentary elections",
+     "A unilateral ceasefire agreement with neighbouring states"
+    ],
+    "answer": 0,
+    "explain": "The protests erupted after President Joseph Aoun referred the October seizure of a half-tonne of explosives to the Judicial Council."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss"
+    }
+   ],
+   "id": "d20261209-007"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "US charges executive with routing Nvidia AI servers to China",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The US Department of Justice unsealed an indictment charging Chinese businessman Shuwei Shao with illegally diverting high-performance servers powered by Nvidia chips to China. The scheme allegedly utilised Singapore-based firm Megaspeed International to evade US semiconductor export controls. The charges compound regulatory scrutiny on Nvidia, whose chief executive Jensen Huang recently faced congressional questioning over compliance practices.",
+   "pointers": [
+    "A federal indictment in Manhattan charged Chinese citizen Shuwei 'Sam' Shao, alongside two men previously tied to server maker Super Micro Computer, Yih-Shyan 'Wally' Liaw and Ruei-Tsang 'Steven' Chang.",
+    "Shao's electronics firm, which is affiliated with the Chinese military, manufactures parts for radar and missile systems.",
+    "Prosecutors stated defendants presented non-functional dummy servers during physical compliance checks while routing functional hardware to China.",
+    "Megaspeed became an Nvidia customer in 2023, purchasing billions of dollars in processors before becoming the subject of export violation inquiries.",
+    "Nvidia delayed filing its quarterly 10-Q financial disclosure with the US SEC while reviewing export compliance records."
+   ],
+   "examAngle": "Questions may explore global supply chain controls, technological decoupling between the US and China, and corporate export compliance.",
+   "interviewQ": "How should technology companies balance shareholder value against rigorous dual-use export control compliance?",
+   "upsc": "GS3: Indigenisation of technology and developing new technology; security challenges and their management",
+   "keyTerms": [
+    {
+     "term": "Export control",
+     "meaning": "Government regulations that restrict the international transfer of sensitive technologies and dual-use hardware on national security grounds."
+    },
+    {
+     "term": "Form 10-Q",
+     "meaning": "A mandatory comprehensive quarterly financial performance report submitted by publicly traded companies to the US SEC."
+    }
+   ],
+   "quiz": {
+    "q": "Which Singapore-based company is named in US court filings as the intermediary for diverting restricted Nvidia technology to China?",
+    "options": [
+     "Super Micro Computer Inc.",
+     "Purl Technologies",
+     "Taiwan Semiconductor Manufacturing",
+     "Megaspeed International Pte. Ltd."
+    ],
+    "answer": 3,
+    "explain": "The US indictment alleges Megaspeed International facilitated the illegal procurement and onward diversion of Nvidia-powered servers to Chinese entities."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/business/daily-nvidia-revelations-expose-jensen-huangs-deep-failure-nvidia-china-chip-smuggling-megaspeed-ai-chips-10-q/articleshow/136578875.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/business/three-charged-in-us-over-alleged-conspiracy-to-divert-nvidia-powered-servers-worth-billions-to-china/articleshow/136577219.cms"
+    }
+   ],
+   "id": "d20261209-008"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Zelenskyy warns US troop pullout would weaken Russian deterrence",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Ukrainian President Volodymyr Zelenskyy argued that American troops stationed in Europe remain essential to deter Russian military advances. His remarks followed threats from US President Donald Trump to withdraw troops and cut foreign aid if Congress fails to pass a budget by December 11. European leaders, including NATO officials, voiced support for maintaining trans-Atlantic alliances amid the US spending dispute.",
+   "pointers": [
+    "Trump threatened on Truth Social to pull troops from Europe, Asia, and Africa, and stop foreign aid if a federal government shutdown occurs after December 11.",
+    "A draft memo prepared by US Defence Secretary Pete Hegseth outlined preparations to halt Ukraine aid and drawdown European troop deployments.",
+    "Zelenskyy secured €115 million ($125 million) in funding for protective civil shelters during an international summit hosted in Finland.",
+    "Kiel Institute tracking shows new US assistance to Ukraine declined by 99% after 2024, leaving European states to purchase US-made hardware via NATO's Purl programme.",
+    "Poland currently hosts between 6,500 and 7,000 rotational US troops and acts as the transit hub for over 90% of Western aid sent to Ukraine."
+   ],
+   "examAngle": "Questions may assess NATO security architecture, US-European alliance dynamics, and the geopolitical fallout of shifting military commitments.",
+   "interviewQ": "Can European nations establish strategic autonomy and provide credible deterrence without US military backing?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Government shutdown",
+     "meaning": "The cessation of non-essential US federal government operations resulting from a failure by Congress to enact regular appropriations legislation."
+    }
+   ],
+   "quiz": {
+    "q": "What proportion of Western aid to Ukraine transits through Poland?",
+    "options": [
+     "Roughly 50%",
+     "Approximately 25%",
+     "More than 90%",
+     "Under 10%"
+    ],
+    "answer": 2,
+    "explain": "Poland serves as the transit route for more than 90% of all Western aid moving into Ukraine."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-says-us-troops-in-europe-vital-to-deter-russia-after-trump-threatens-pullout/article71793967.ece"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmpuRWRFWkZ0dHhlSTdPV244ZXRPblpLMGJLUkk1eG93R1p3SnZxdDF0SFg3RklnMVZWaVowd3NXWnAxYnczX1dqSzFsZzJYZFBtUy15MHdJeThEcFNtR3FjWG5pS0VkcjA0NVNaXzBJM3FXamxvc2dxSnNheDg2TXNIbkJmbVFKdFVZUmVTLVFnNThsY09qRmt3d3dpZw?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+    }
+   ],
+   "id": "d20261209-009"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Opposition leader Gadi Eisenkot moved toward forming a new coalition to replace Benjamin Netanyahu as Israel's prime minister. Eisenkot reached an agreement with ultra-Orthodox factions concerning military exemptions and announced that his administration will establish a state commission of inquiry into the October 7, 2023 attacks within its first week in office.",
+   "pointers": [
+    "Eisenkot notified President Isaac Herzog three hours before his mandate expired that he was ready to bring a proposed government to parliament.",
+    "Eisenkot committed to forming a statutory state commission of inquiry into October 7 security failures during his initial week in power.",
+    "The Knesset voted 65 to 50 in favour of a bill advancing an official inquiry into the 2023 security lapses.",
+    "To build the governing bloc, Eisenkot conceded on ultra-Orthodox demands seeking exemptions from compulsory military service.",
+    "Netanyahu faces ongoing corruption charges alongside an outstanding arrest warrant issued by the International Criminal Court."
+   ],
+   "examAngle": "Current affairs tests frequently cover political transitions in West Asia and governance structures within coalition-based parliamentary democracies.",
+   "interviewQ": "How do domestic political compromises in coalition governments constrain a country's defense and foreign policy?",
+   "upsc": "GS2: Comparison of the Indian constitutional scheme with that of other countries; international relations",
+   "keyTerms": [
+    {
+     "term": "State commission of inquiry",
+     "meaning": "An independent, quasi-judicial investigative body appointed under Israeli law to probe significant institutional or national security failures."
+    }
+   ],
+   "quiz": {
+    "q": "What policy concession did Gadi Eisenkot make to secure ultra-Orthodox coalition backing in his bid to replace Benjamin Netanyahu?",
+    "options": [
+     "Allocating cabinet control over foreign affairs to religious factions",
+     "Exempting ultra-Orthodox religious students from mandatory military conscription",
+     "Authorising new settlement construction across the entire West Bank",
+     "Withdrawing all Israeli claims to the E1 corridor immediately"
+    ],
+    "answer": 1,
+    "explain": "Eisenkot prioritized replacing Netanyahu by agreeing to demands from ultra-Orthodox parties to exempt religious students from military service."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-says-will-form-october-7-commission-of-inquiry-in-first-week-as-pm/article71793102.ece"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/08/the-guardian-view-on-gadi-eisenkot-ending-netanyahu-rule-is-only-a-start"
+    }
+   ],
+   "id": "d20261209-010"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "India weighs tax breaks on corporate debt for foreign investors",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Indian government is considering extending tax exemptions to foreign portfolio investors in corporate bonds, including scrapping capital gains and withholding taxes. The proposal aims to draw overseas capital following over $30 billion in foreign equity outflows across 2025 and 2026. It builds on recent Reserve Bank of India moves that removed the 15% investment cap on foreign holdings in corporate debt.",
+   "pointers": [
+    "Foreign portfolio investors currently hold around Rs 2.5 lakh crore ($27 billion) in Indian corporate bonds.",
+    "Total foreign holding in Indian debt stands at roughly Rs 7 lakh crore ($77 billion), with Rs 4.5 lakh crore in government securities.",
+    "In June 2026, the government exempted foreign investments in government securities from capital gains and withholding taxes.",
+    "Policymakers are considering eliminating the 20% withholding tax on External Commercial Borrowings or restoring the 5% concessional rate.",
+    "The Reserve Bank of India recently removed the 15% cap on foreign holdings in outstanding corporate debt stock."
+   ],
+   "examAngle": "Questions can cover FPI limits in Indian corporate debt, tax treatments like capital gains and withholding tax, or external commercial borrowing norms.",
+   "interviewQ": "Should India eliminate withholding tax on foreign portfolio investments in corporate bonds to stabilize currency volatility?",
+   "upsc": "GS3: Indian economy - Mobilization of resources and capital markets",
+   "keyTerms": [
+    {
+     "term": "Withholding Tax",
+     "meaning": "A tax deducted at source by the payer when making payments to non-resident entities."
+    },
+    {
+     "term": "Foreign Portfolio Investment",
+     "meaning": "Investments made by foreign entities in financial assets such as stocks and bonds without direct management control."
+    }
+   ],
+   "quiz": {
+    "q": "What is the current withholding tax rate applicable on interest payments for External Commercial Borrowings (ECBs) in India, prior to proposed reforms?",
+    "options": [
+     "5%",
+     "10%",
+     "15%",
+     "20%"
+    ],
+    "answer": 3,
+    "explain": "Interest payments on External Commercial Borrowings currently attract a 20% withholding tax, though lower rates may apply under tax treaties."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWxqT2c3V1BjUzAydnB3cXc0alp2Vmx3bDZEMGRIWGxub0RpMVN6UnpjVWNvY3Nha1BRVElaRGx0U2tQdGFSTWd1SVhXcUJfMkhlNWs2NTFqYXhCWHlySUx4R1NtbDMzVWdGQml1aXoxVzZPak8yeHBtc0tqaHlUUG5Td3g5NVB2TkxKSkd3QUQ0UXVpV2cyTi12OV9xbDdyNWxJMHBsNnQwX0U2cHh3RW9QNDNTemgxMGMybnF3?oc=5"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb2ZCOEdMMlZ1eGFfUVNjNDVWM1VibEQwMmZheWFiZjJmQnZUZDZXek5nUi1yMmhiQzJfTGs4WV9fYWx3bmp2R3FZWExmMl9IcmlQa2FIU1FYWlhBcW9zSmR2Ukg0b2hTTUpSa21OV01IZzVVTFBfeVd4M0hHeWNWNEgycklHR1ZZa19UWGFIRXFHa2xPSEQ3TWFqa1BzVUtwS3g1OW9nQVQ1cTdkek5KM3JFTGdGdm5yLWR0WjJSWko5WS1UNkRZbWhCMnc2Q1FsLWfSAdcBQVVfeXFMUGxsYy1nTzluZFMxbTJQbEtJeFFCeHRWYUNKMU9wWmphdUs3OFZYcHB0OHpRLUlseWllWjBmb3NLTEVPangtYlNnS1pNMnA2NkpLSXFpd205eURZWlVBR055U0NSUFRwc1lYSDN5Mm9uODc2cUlITzJWX0pIZS1HVkZqN1N4XzlXTFFQYmdhRG5tLUQ0RnhwZS1LUG9Rb2VtSVRqWkNfcWg2c0kwT0NQbnRLeUhUaENqSUtUaXVzZTUzNExnWGYySS1iRkdOaHJnZE1LOXhXNWM?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/india-may-extend-government-bond-tax-benefits-to-foreign-corporate-debt-investors-report-says-what-s-in-the-works-11796725839211.html"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/india-may-cut-taxes-to-bring-more-foreign-money-into-corporate-bonds-report/articleshow/136552634.cms"
+    }
+   ],
+   "id": "d20261209-011"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "RBI proposes uniform loan interest rate disclosure rules for all lenders",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Reserve Bank of India released draft directions proposing a unified interest rate disclosure framework for all regulated financial entities. Lenders will be required to explicitly disclose fixed versus floating rates, underlying benchmark details, reset frequency, and spreads in borrower sanction letters and Key Facts Statements. The proposed rules aim to increase transparency and standardise loan pricing disclosures across commercial banks, NBFCs, and microfinance institutions.",
+   "pointers": [
+    "Draft directions apply to commercial banks, SFBs, UCBs, RRBs, NBFCs, and All India Financial Institutions.",
+    "Lenders must publish quarterly minimum, maximum, and weighted average interest rates on websites and mobile apps.",
+    "Microfinance lenders must submit quarterly interest rate data to their Self-Regulatory Organisations (SROs).",
+    "Public comments on the draft directions are open until December 29, 2026.",
+    "The proposed regulations are slated to come into force on April 1, 2027."
+   ],
+   "examAngle": "Exams may test RBI consumer protection measures, Key Facts Statement guidelines, or regulated entity classifications.",
+   "interviewQ": "How will mandatory reset frequency and benchmark disclosures in loan sanction letters protect retail borrowers from hidden costs?",
+   "upsc": "GS3: Indian economy - Banking regulation and monetary policy execution",
+   "keyTerms": [
+    {
+     "term": "Key Facts Statement",
+     "meaning": "A standardized document given to loan applicants highlighting critical terms such as interest rate, charges, and repayment schedule."
+    },
+    {
+     "term": "Spread",
+     "meaning": "The margin added by a lender to a benchmark rate to determine the effective floating interest rate."
+    }
+   ],
+   "quiz": {
+    "q": "By what date has the Reserve Bank of India proposed bringing into effect the harmonised loan interest rate disclosure directions?",
+    "options": [
+     "December 29, 2026",
+     "April 1, 2027",
+     "January 1, 2027",
+     "March 31, 2027"
+    ],
+    "answer": 1,
+    "explain": "The Reserve Bank of India proposes to bring the revised disclosure requirements into effect from April 1, 2027, after receiving public comments until December 29, 2026."
+   },
+   "sources": [
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-proposes-uniform-loan-interest-rate-disclosure-norms-for-banks-and-other-regulated-entities/articleshow/136565096.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-new-loan-rules-banks-may-soon-have-to-reveal-how-your-interest-rate-is-calculated-what-makes-it-change-how-frequently-it-is-reset/articleshow/136564183.cms"
+    }
+   ],
+   "id": "d20261209-012"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "ADB raises India GDP growth forecast to 7.1% for FY 2026",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Asian Development Bank raised its fiscal year 2026 growth forecast for India to 7.1%, citing resilient domestic demand, strong household spending, and capital spending on infrastructure. The lender retained its FY 2027 growth projection at 7.1%, noting that robust industrial activity supported growth despite global economic headwinds. However, ADB warned that financial market volatility and a slowdown in artificial intelligence spending pose regional risks.",
+   "pointers": [
+    "ADB raised India's FY26 GDP growth forecast to 7.1% while maintaining the FY27 projection at 7.1%.",
+    "Real GDP grew 7.9% in Q2 (July-September) of FY26, following 7.8% growth in Q1.",
+    "October 2026 Index of Industrial Production expanded 13.2% year-on-year, driven by 14.3% manufacturing growth.",
+    "Retail inflation reached 6.09% in October 2026, prompting the RBI MPC to raise the repo rate by 50 bps to 6%.",
+    "Developing Asia and the Pacific is projected to grow by 5% in both 2026 and 2027 under ADB President Masato Kanda."
+   ],
+   "examAngle": "Questions can ask for GDP growth forecasts by multilateral agencies like ADB, October 2026 CPI/IIP metrics, or MPC repo rate revisions.",
+   "interviewQ": "Is high economic growth sustainable in India when retail inflation breaches the RBI's 6% upper tolerance limit?",
+   "upsc": "GS3: Indian economy - Growth, development and inflation management",
+   "keyTerms": [
+    {
+     "term": "Asian Development Outlook",
+     "meaning": "The flagship economic report published by the Asian Development Bank analyzing regional growth and macroeconomic trends."
+    },
+    {
+     "term": "Index of Industrial Production",
+     "meaning": "An index that tracks output growth in key industrial sectors including manufacturing, mining, and electricity."
+    }
+   ],
+   "quiz": {
+    "q": "What was India's real GDP growth rate for the July-September quarter (Q2) of FY 2026-27 according to official data cited by ADB?",
+    "options": [
+     "7.9%",
+     "7.1%",
+     "7.8%",
+     "6.09%"
+    ],
+    "answer": 0,
+    "explain": "India's real GDP grew 7.9% in the July-September quarter (Q2) of FY 2026-27, following 7.8% growth in Q1."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/adb-raises-indias-growth-forecast-to-71-on-household-spending-infra-investment/article71794284.ece"
+    }
+   ],
+   "id": "d20261209-013"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Supreme Court reaffirms EWS quota must come from general category",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Supreme Court reiterated that the 10% quota for Economically Weaker Sections must be carved out exclusively from the 50% unreserved general category. A bench of Justices Manmohan and Vijay Bishnoi set aside a Patna High Court ruling, ruling that groups already benefiting from affirmative action under SC, ST, or OBC categories cannot receive additional EWS reservation benefits. The ruling affirms the framework established in the 2022 landmark Janhit Abhiyan judgment.",
+   "pointers": [
+    "A bench of Justices Manmohan and Vijay Bishnoi set aside a Patna High Court order and remanded the matter for fresh hearing.",
+    "The ruling reaffirmed the 2022 landmark Janhit Abhiyan v. Union of India Constitution Bench verdict on the 103rd Amendment.",
+    "Articles 15(4), 15(5), and 16(4) govern existing reservation benefits for SC, ST, and OBC categories.",
+    "The Supreme Court held that groups receiving affirmative action under SC/ST/OBC quotas cannot claim EWS benefits.",
+    "The 10% EWS quota must be carved out exclusively from the 50% open general category pool."
+   ],
+   "examAngle": "Questions may cover the 103rd Constitutional Amendment Act, Articles 15 and 16 provisions, or Supreme Court reservation precedents.",
+   "interviewQ": "Does carving the EWS quota exclusively out of the unreserved category maintain social balance without diluting existing affirmative action?",
+   "upsc": "GS2: Constitutional amendments, fundamental rights, and affirmative action policies",
+   "keyTerms": [
+    {
+     "term": "103rd Constitutional Amendment",
+     "meaning": "The 2019 constitutional amendment introducing 10% reservation for Economically Weaker Sections in jobs and education."
+    },
+    {
+     "term": "Unreserved Category",
+     "meaning": "The open merit pool in recruitment and admissions that is not allocated to SC, ST, or OBC reserved quotas."
+    }
+   ],
+   "quiz": {
+    "q": "Which landmark Supreme Court judgment upheld the 103rd Constitutional Amendment and established that EWS quota applies outside SC, ST, and OBC categories?",
+    "options": [
+     "Indra Sawhney v. Union of India",
+     "Kesavananda Bharati v. State of Kerala",
+     "Janhit Abhiyan v. Union of India",
+     "M. Nagaraj v. Union of India"
+    ],
+    "answer": 2,
+    "explain": "The Supreme Court upheld the 103rd Constitutional Amendment and EWS quota structure in the 2022 Janhit Abhiyan v. Union of India ruling."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-561729"
+    }
+   ],
+   "id": "d20261209-014"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Government mandates daily SIM binding for messaging apps by 2027",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Department of Telecommunications has set a December 31, 2026 compliance deadline for eight popular messaging platforms to implement mandatory SIM binding. Under rules effective January 1, 2027, apps such as WhatsApp, Telegram, and Signal must perform automated checks at least once every 24 hours to confirm that the registered SIM is physically present in the device. The measure targets digital fraud, online impersonation, and remote cybercrime operations.",
+   "pointers": [
+    "The DoT deadline for eight messaging platforms to implement SIM binding is December 31, 2026.",
+    "The rules, effective January 1, 2027, cover WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh, and JioChat.",
+    "Messaging apps must perform automated checks at least once every 24 hours to confirm the registered SIM is in the device.",
+    "A Home Ministry-chaired panel rejected Meta's proposal to apply SIM binding only to 3-4% high-risk accounts.",
+    "Overseas users using Indian numbers must keep the registered SIM in the same phone with active international roaming."
+   ],
+   "examAngle": "Questions can address cybersecurity regulations by DoT, SIM-binding mandates, or digital fraud prevention mechanisms.",
+   "interviewQ": "Does mandatory daily SIM binding effectively curb cyber fraud, or does it impose excessive technical and privacy burdens on legitimate users?",
+   "upsc": "GS3: Internal security - Cyber security threats and regulatory frameworks for digital communications",
+   "keyTerms": [
+    {
+     "term": "SIM Binding",
+     "meaning": "A security technique linking a digital application account to the physical presence and active status of its registered SIM card in the device."
+    },
+    {
+     "term": "Department of Telecommunications",
+     "meaning": "The executive department under India's Ministry of Communications responsible for telecom policy and regulatory directives."
+    }
+   ],
+   "quiz": {
+    "q": "Under the Department of Telecommunications directive, how frequently must messaging platforms check that the registered SIM card is present in the device?",
+    "options": [
+     "Once every 6 hours",
+     "Once every 7 days",
+     "Only upon initial app login",
+     "At least once in 24 hours"
+    ],
+    "answer": 3,
+    "explain": "The Department of Telecommunications directive requires messaging platforms to verify the presence of the registered SIM in the device at least once every 24 hours."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/tech-news/whatsapp-telegram-signal-users-must-follow-new-sim-binding-rules-from-1-january-2027-whats-changing-11796718669534.html"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/tech-news/whatsapp-sim-binding-rule-indians-in-uae-may-need-to-keep-registered-indian-sim-in-same-phone-heres-what-it-means-11796792688892.html"
+    }
+   ],
+   "id": "d20261209-015"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "SEBI and Meta launch WhatsApp scam alert feature for investors",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "SEBI has partnered with Meta to introduce an optional Scam Alert feature on WhatsApp to protect Indian investors from online financial fraud. The feature flags suspicious messages from unknown numbers that offer unsolicited stock tips or promise unrealistically high returns. SEBI Chairman Tuhin Kanta Pandey announced the initiative in Mumbai to prevent first-time retail investors from falling prey to digital scams.",
+   "pointers": [
+    "SEBI Chairman Tuhin Kanta Pandey announced the partnership in Mumbai on December 8, 2026",
+    "The Scam Alert feature identifies suspicious messages from unknown sender numbers",
+    "It displays sender details including location and shared group memberships before users respond",
+    "SEBI shared typical fraud trends such as guaranteed returns and unsolicited stock tips",
+    "This follows SEBI's March 2026 deal with Google to verify investment apps on Play Store"
+   ],
+   "examAngle": "Questions can cover SEBI investor protection initiatives and regulatory measures against digital financial fraud.",
+   "interviewQ": "How effective are digital platform partnerships in protecting retail investors from financial fraud compared to strict regulatory enforcement?",
+   "upsc": "GS3: Indian economy - regulatory framework and financial markets",
+   "keyTerms": [
+    {
+     "term": "Scam Alert",
+     "meaning": "An optional messaging app feature that flags potentially fraudulent messages from unfamiliar numbers."
+    }
+   ],
+   "quiz": {
+    "q": "Which technology firm collaborated with SEBI in December 2026 to launch a WhatsApp 'Scam Alert' feature?",
+    "options": [
+     "Alphabet",
+     "Meta",
+     "Microsoft",
+     "Telegram"
+    ],
+    "answer": 1,
+    "explain": "SEBI partnered with WhatsApp parent Meta to launch the Scam Alert feature aimed at protecting Indian investors from financial fraud."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/apps/sebi-partners-with-whatsapp-to-flag-investment-scams-in-india-heres-how-the-new-alert-feature-works-11796714258246.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-meta-join-hands-to-launch-scam-alert-on-whatsapp/articleshow/136576526.cms"
+    }
+   ],
+   "id": "d20261209-016"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Supreme Court panel rejects 100-metre elevation rule for Aravalli hills",
+   "category": "environment",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A High Powered Committee appointed by the Supreme Court recommended against defining the Aravalli hills strictly by an elevation of 100 metres or higher. The panel noted that the 100-metre threshold captures only 17 percent of the Aravalli region and leaves most mapped water bodies unprotected. It advised against making general assumptions about sustainable mining and recommended an integrated management plan by ICFRE.",
+   "pointers": [
+    "The High Powered Committee (HPC) submitted its report to the Supreme Court on December 1, 2026",
+    "Applying the 100m elevation definition covered only 41,439 sq km, or 17 percent of the Aravalli region",
+    "Only 7.4 percent of mapped water bodies were included under the strict 100m cutoff",
+    "HPC stated no general presumption of sustainable mining should apply under the 100m criteria",
+    "The committee recommended an integrated management plan by the Indian Council of Forestry Research and Education (ICFRE)"
+   ],
+   "examAngle": "UPSC can test ecological protection frameworks, mountain conservation, and judicial committees on environmental protection.",
+   "interviewQ": "Should environmental conservation rely on fixed physical metrics like elevation, or on broader ecological assessments?",
+   "upsc": "GS3: Conservation, environmental pollution and degradation, environmental impact assessment",
+   "keyTerms": [
+    {
+     "term": "Local Relief",
+     "meaning": "The vertical difference in elevation between the highest and lowest points within a specific local area."
+    }
+   ],
+   "quiz": {
+    "q": "What percentage of the Aravalli region did the Supreme Court panel find was covered by the 100-metre elevation definition?",
+    "options": [
+     "25%",
+     "51%",
+     "17%",
+     "7.4%"
+    ],
+    "answer": 2,
+    "explain": "The High Powered Committee found that a 100-metre elevation definition covered only 17 percent of the Aravalli region."
+   },
+   "sources": [
+    {
+     "name": "Mongabay India",
+     "url": "https://india.mongabay.com/short-article/2026/12/aravallis-need-landscape-wide-protection-says-supreme-court-panel/"
+    }
+   ],
+   "id": "d20261209-017"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Torrent Power acquires 49 percent stake in L&T green hydrogen project",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Torrent Power has agreed to invest Rs 130 crore to acquire a 49 percent stake in Larsen & Toubro's Panipat Green Hydrogen project in Haryana. L&T will retain a 51 percent majority stake through its subsidiary L&T Energy GreenTech while sharing project governance equally. The plant will produce around 10,000 tonnes of green hydrogen annually at Indian Oil Corporation's Panipat refinery under the SIGHT scheme.",
+   "pointers": [
+    "Torrent Power will pay Rs 130 crore for a 49 percent stake in Panipat Green Hydrogen",
+    "L&T Energy GreenTech retains 51 percent majority control",
+    "The plant aims to produce about 10,000 tonnes of green hydrogen annually",
+    "The project is located at Indian Oil Corporation's Panipat refinery in Haryana",
+    "It was awarded under the Strategic Interventions for Green Hydrogen Transition (SIGHT) scheme",
+    "Torrent Power will supply or develop the required renewable electricity for the plant"
+   ],
+   "examAngle": "Questions may cover the National Green Hydrogen Mission, SIGHT scheme, and public-private partnerships in renewable energy.",
+   "interviewQ": "How significant is green hydrogen in achieving India's target of net-zero carbon emissions by 2070?",
+   "upsc": "GS3: Infrastructure - energy, clean technology and green hydrogen",
+   "keyTerms": [
+    {
+     "term": "SIGHT Scheme",
+     "meaning": "A financial incentive scheme under the National Green Hydrogen Mission supporting electrolyser manufacturing and green hydrogen production."
+    }
+   ],
+   "quiz": {
+    "q": "What annual production capacity of green hydrogen is planned for the Panipat Green Hydrogen project?",
+    "options": [
+     "5,000 tonnes",
+     "25,000 tonnes",
+     "50,000 tonnes",
+     "10,000 tonnes"
+    ],
+    "answer": 3,
+    "explain": "The Panipat plant aims to produce approximately 10,000 tonnes of green hydrogen per year at IOC's Panipat refinery."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQVlfVWpNSVpLakpqUHlGMkN0Uy1wQlMzcVdwRFI3MHQzN1d1OFhJeDU0R2UxN1pOT09FY1c1TFB4NnBwQ2tzQlNWU3pzcHFRZDBXekFxWXFCOXpUd3dkRldIbERHQlhKVnFUbDBfRE1VM1BuZGI2TnZjc2ZEV284bmpjN2c4N1VQUXZNZHNKb2h6VUFvTlJvTTZVdjVzak9JdlZHb2M0N2RHVXZqN2VGNzFpaEdVczNabzBFcWg2X0hUdHo2WS1McjRsRHk0YmVJeW1sTXNR0gHbAUFVX3lxTE1KQlhOTVVPU0hsTmJnSXk0VHo5ekczMHkxT3o2cmxtYTNKTF9KVkw5dl9WdGRHWlRLMzY5dXp2b3g2bXlocXA1ak00cUw1YkxCVzZNXzg3N3k3bHE3aUsxYnVKMzhIR1BERzdwX0s5VkxtNU1ycmJxR2V0MkNYeVM3UmJqdFdaMW9FWTVQN3ZRS2ZTc1hnNkpJbms1TF9pQm1DM04yNWMtX3loRHZqeS05Tlk0N00zekkwVC1MZV8wUUZlQlE1YmlpdnZoeTZXU2gyODFjQy1FWXBUQQ?oc=5"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/torrent-takes-49-of-lts-panipat-unit/articleshow/136576596.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWXBCYXZid3E4OHJoXy1tdUVnNHJTeUxKVW9IWHpFTWI1NGNRNm9YT1dJTHpwdUpkTldJbTFBaDBmeDdDc2NtOVJUWlNSZEZwQjVRZTBfNHBYeWVlYTd2YlBSM3J6OXFoOF9RX1ZMdWhqc2VuX0pCc3J5ZTByZzg2elpYZTZla0JoTWNYZzYwV3dVYkRIbklBTWtKV0IzVlBXNkhDZzc3cW8yNWthNzJqakV3eWd1djREUVhKdEFZSTRBaXI1cjFKSXVvT2xfTDVXTVI1NEJn0gHbAUFVX3lxTFBtTjg0QmUzYnB0WFA1aUhvWHlEVmcyZ0VtTVpuNzhJSWRwbUZtdTdNMTlmZnRjbEotZGxwUG54Y0hqbUUtbGdQZ2EzUm1scGVjOEI2QTA3U3lQMW1TbmdPYU5wekpQdnBCanBZbGpWQ21KNF9jTFphcHNGY25yczFvOUdzblVUYTZ2YWFRZXZtUEFOdll3MWJLam1peDFDZFdNZzU1cE5PZkJQSkNiYVFMQWtyZkUyZXJZR1pCQWp6Wk5WRU4zOEZYaFhvVEJIRktLc1FCc3VxLU9DOA?oc=5"
+    }
+   ],
+   "id": "d20261209-018"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Microsoft urges mandatory government safety evaluations for advanced AI models",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Microsoft President Brad Smith called on governments to pass mandatory legislation requiring safety evaluations of frontier AI models prior to their release. Concurrently, Anthropic updated its usage policy to prohibit using its Claude models to break cryptographic standards following warnings from the US National Security Agency. Tech leaders warned that rapidly improving AI mathematical capabilities could enable autonomous self-improvement and severe cyberattacks on critical infrastructure.",
+   "pointers": [
+    "Microsoft President Brad Smith urged US legislation for mandatory pre-release AI safety evaluations",
+    "Smith warned AI could enable attacks on critical infrastructure like water supplies by 2027",
+    "Anthropic updated policies banning Claude models (Fable 5.2, Opus 5.5, Mythos 5.2) from breaking encryption",
+    "OpenAI and Anthropic previously reported internet cryptography vulnerabilities to the US government",
+    "The US NSA urged organizations to adopt post-quantum cryptography to withstand AI-driven threats",
+    "Microsoft proposed 'Know Your Customer' requirements for cloud service providers offering frontier AI compute"
+   ],
+   "examAngle": "Exams may test AI governance, cybersecurity threats, post-quantum cryptography, and regulatory mechanisms.",
+   "interviewQ": "Should governments have the legal authority to block or delay the public deployment of frontier artificial intelligence models?",
+   "upsc": "GS3: Cyber security, developments in science and technology - artificial intelligence",
+   "keyTerms": [
+    {
+     "term": "Post-Quantum Cryptography",
+     "meaning": "Cryptographic algorithms designed to be secure against breaking by both quantum computers and advanced AI."
+    }
+   ],
+   "quiz": {
+    "q": "Which AI firm updated its usage policy in December 2026 to explicitly ban using its Claude models to break encryption standards?",
+    "options": [
+     "Anthropic",
+     "OpenAI",
+     "DeepMind",
+     "Mistral AI"
+    ],
+    "answer": 0,
+    "explain": "Anthropic updated its policy to restrict users from attempting to break cryptographic algorithms using its Claude models."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/microsoft-wants-governments-to-have-power-to-block-dangerous-ai-models-before-launch/article71792840.ece"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-prohibits-use-of-claude-to-break-encryption/article71794060.ece"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/microsoft-president-urges-mandatory-safety-testing-for-advanced-ai-11796736922040.html"
+    }
+   ],
+   "id": "d20261209-019"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Australia arrests accountant in Sydney accused of spying for China",
+   "category": "international",
+   "exams": [
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Australian Federal Police arrested a 40-year-old accountant in Sydney for allegedly spying on behalf of China's Ministry of State Security. Authorities accuse him of hiring a private investigator to compile information on exiled Hong Kong pro-democracy activist Ted Hui, as well as gathering dossiers on religious leaders and government officials. The arrest highlights growing concerns over transnational repression and foreign interference within democratic nations.",
+   "pointers": [
+    "The Australian Federal Police (AFP) arrested the 40-year-old Australian citizen in central Sydney",
+    "The suspect is accused of contacting China's Ministry of State Security to conduct surveillance",
+    "Targets included exiled Hong Kong pro-democracy activist Ted Hui, who lives in Adelaide",
+    "Hui fled to Australia in 2021 and was targeted with a HK$1 million bounty by Hong Kong in 2023",
+    "Dossiers were also compiled on religious leaders, government officials, and high office holders",
+    "The investigation had been active since August 2025"
+   ],
+   "examAngle": "UPSC questions can touch upon transnational repression, foreign interference, and international security challenges.",
+   "interviewQ": "How should democratic nations address transnational repression and foreign interference while preserving diplomatic relations?",
+   "upsc": "GS2: International relations - effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Transnational Repression",
+     "meaning": "Actions by foreign governments to stalk, intimidate, or harm dissidents and activists living abroad in exile."
+    }
+   ],
+   "quiz": {
+    "q": "Which exiled Hong Kong activist was reportedly targeted in the Sydney foreign interference case in December 2026?",
+    "options": [
+     "Joshua Wong",
+     "Nathan Law",
+     "Ted Hui",
+     "Jimmy Lai"
+    ],
+    "answer": 2,
+    "explain": "The suspect allegedly hired a private investigator to gather personal details on Adelaide-based Hong Kong activist Ted Hui."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261209-020"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Iran declares nationwide holiday over energy shortages and flu outbreak",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Iran declared a nationwide public holiday on Wednesday to save energy and curb an influenza outbreak amid worsening fuel shortages. US and Israeli military strikes on key infrastructure have damaged natural gas production as cold winter temperatures set in. Officials warned that daily natural gas deficits could reach up to 430 million cubic metres on peak winter days.",
+   "pointers": [
+    "Government spokeswoman Fatemeh Mohajerani announced the one-day shutdown of public institutions and schools.",
+    "Iran's natural gas deficit reaches 250 million to 300 million cubic metres daily during peak cold, potentially rising to 430 million.",
+    "US Treasury Secretary Scott Bessent said US sanctions under Operation Economic Outcast were accelerating Iran's economic pressure.",
+    "Foreign Minister Abbas Araghchi stated Ayatollah Ali Khamenei's fatwa against nuclear weapons ceased to exist following his assassination.",
+    "The conflict began on 28 February when the US and Israel launched joint attacks on Iranian targets."
+   ],
+   "examAngle": "Questions may cover Middle East energy security, international sanctions regimes, and geopolitical conflict impacts on global energy markets.",
+   "interviewQ": "How do targeted infrastructure strikes and trade blockades affect a nation's internal governance and energy distribution during wartime?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Naval Blockade",
+     "meaning": "The deployment of warships to block maritime access to an enemy state's ports and interrupt fuel supplies or trade."
+    }
+   ],
+   "quiz": {
+    "q": "According to the National Iranian Gas Company, what is the maximum estimated daily gas shortfall on peak cold winter days?",
+    "options": [
+     "100 million cubic metres",
+     "250 million cubic metres",
+     "430 million cubic metres",
+     "600 million cubic metres"
+    ],
+    "answer": 2,
+    "explain": "Saeed Tavakoli of the National Iranian Gas Company warned that the daily gas shortfall could reach 430 million cubic metres during extreme winter cold."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-declares-nationwide-holiday-to-save-energy-as-war-deepens-gas-shortage/articleshow/136579301.cms"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/khameneis-fatwa-no-longer-exists-but-nuclear-deal-still-possible-irans-abbas-araghchi/article71790272.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
+    }
+   ],
+   "id": "d20261209-021"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "SAT orders SEBI to allow Jane Street inspection of additional documents",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Securities Appellate Tribunal directed market regulator SEBI to allow US quantitative trading firm Jane Street access to additional internal documents. Jane Street requested the files to build its defence against market manipulation charges that led to a temporary trading ban in July 2025. Following the ban, the firm deposited Rs 484 crore ($523 million) into an escrow account while appealing the order.",
+   "pointers": [
+    "Jane Street deposited Rs 484 crore ($523 million) in an escrow account following SEBI's interim ban in July 2025.",
+    "The Securities Appellate Tribunal (SAT) permitted Jane Street to inspect specific SEBI records and internal emails.",
+    "Requested files included communications between former SEBI member Ananth Narayan and Dubai-based trader Mayank Bansal.",
+    "SEBI argued it had already shared 10 GB of investigative data and that sharing more would hamper an ongoing probe."
+   ],
+   "examAngle": "Questions may focus on capital market regulatory frameworks, algorithmic trading oversight, and the appellate powers of SAT.",
+   "interviewQ": "Should financial regulators be required to grant full access to internal investigative files to foreign high-frequency trading firms during ongoing probes?",
+   "upsc": "GS3: Indian Economy - Statutory regulatory bodies and capital markets framework",
+   "keyTerms": [
+    {
+     "term": "Securities Appellate Tribunal",
+     "meaning": "A statutory judicial body that hears appeals against decisions made by SEBI, PFRDA, and IRDAI."
+    },
+    {
+     "term": "Escrow Account",
+     "meaning": "A financial arrangement where a third party holds funds securely until specified legal or regulatory obligations are fulfilled."
+    }
+   ],
+   "quiz": {
+    "q": "How much money did Jane Street deposit into an escrow account following SEBI's interim ban order?",
+    "options": [
+     "Rs 250 crore",
+     "Rs 484 crore",
+     "Rs 620 crore",
+     "Rs 850 crore"
+    ],
+    "answer": 1,
+    "explain": "Jane Street deposited Rs 484 crore ($523 million) into an escrow account to comply with SEBI's interim order."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/jane-street-wins-some-relief-in-india-market-manipulation-case-11796800357164.html"
+    }
+   ],
+   "id": "d20261209-022"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Two confirmed dead from Nipah virus in southern India",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Health authorities in southern India have launched emergency containment measures following two confirmed deaths from the Nipah virus. State officials are tracing contacts and isolating suspected cases after two additional deaths were linked to the infection. Nipah is a high-fatality zoonotic virus with fruit bats serving as its natural host reservoir.",
+   "pointers": [
+    "Two deaths have been officially confirmed due to Nipah virus in southern India.",
+    "Two additional deaths are suspected to be linked to the same outbreak cluster.",
+    "Local public health teams have deployed active contact tracing and quarantine measures.",
+    "Nipah virus is transmitted to humans from animals such as fruit bats or through contaminated food."
+   ],
+   "examAngle": "Questions may cover public health administration, zoonotic disease transmission mechanisms, and epidemiology under science and technology.",
+   "interviewQ": null,
+   "upsc": "GS3: Science and Technology - Developments in health, medicine, and disease control",
+   "keyTerms": [
+    {
+     "term": "Zoonotic Disease",
+     "meaning": "An infectious disease caused by a pathogen that has jumped from a non-human animal to humans."
+    }
+   ],
+   "quiz": {
+    "q": "Which animal serves as the primary natural reservoir host for the Nipah virus?",
+    "options": [
+     "Fruit bats",
+     "Rodents",
+     "Mosquitoes",
+     "Pigs"
+    ],
+    "answer": 0,
+    "explain": "Fruit bats of the Pteropodidae family are the natural reservoir hosts of the Nipah virus."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2NPcDFWaWh1eEdIWjB2eDE1SFZhQ2RUbTd5LW5KSklFcmVXNGx0NklLOGRhM0Z4QUhEdVBKRHNpa1FoTW5ZaTl6ZTBUckhEMVRlbVJTMHlMWUVmcmZSZGRMVTNKbFF1OU00b3dURlgzbEs2X0ZQRkRybkRlby1OWmFkOEVyaUZLLW5rdWxKVTRfa3RuY0N5elVtNXFvUjVVbElxMUpQWDNqR3J0QndGVUNqSm9QTFZaUjJkT0VGWWFodw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5"
+    }
+   ],
+   "id": "d20261209-023"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "New Zealand High Court rules government climate reduction plan unlawful",
+   "category": "environment",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "New Zealand's High Court ruled the coalition government's 2026–2030 emissions reduction plan unlawful, finding its policy details insufficient and vague. High Court Justice David Boldt directed Climate Change Minister Simon Watts to reconsider the framework to ensure compliance with legal targets. The decision arrived a day after official projections revealed the country is set to miss its 2050 net-zero greenhouse gas target.",
+   "pointers": [
+    "High Court Justice David Boldt declared the 2026-2030 emissions reduction plan legally insufficient.",
+    "The lawsuit was initiated by Lawyers for Climate Action NZ and the Environmental Law Initiative, representing over 300 lawyers.",
+    "New Zealand established a statutory commitment to reach net-zero greenhouse gas emissions by 2050 under a 2019 law.",
+    "Official ministry projections released a day prior showed current policies would fail to meet the 2050 target.",
+    "Since 2023, the government reversed policies such as the offshore oil and gas exploration ban and electric-car subsidies."
+   ],
+   "examAngle": "Questions may assess environmental law, international climate litigation trends, and net-zero commitments.",
+   "interviewQ": "Can judicial mandates effectively drive national climate policy without encroaching on the policy-making mandate of elected governments?",
+   "upsc": "GS3: Environment - Conservation, environmental pollution, degradation, and climate change policies",
+   "keyTerms": [
+    {
+     "term": "Net-Zero Emissions",
+     "meaning": "Achieving an overall balance between greenhouse gas emissions produced and greenhouse gases removed from the atmosphere."
+    },
+    {
+     "term": "Emissions Budget",
+     "meaning": "A legally defined ceiling on the total volume of greenhouse gases a nation may emit over a set period."
+    }
+   ],
+   "quiz": {
+    "q": "Who filed the successful legal challenge against New Zealand's emissions reduction plan?",
+    "options": [
+     "Greenpeace Aotearoa",
+     "Lawyers for Climate Action NZ and Environmental Law Initiative",
+     "Environmental Defence Society",
+     "Climate Commission of New Zealand"
+    ],
+    "answer": 1,
+    "explain": "Lawyers for Climate Action NZ and the Environmental Law Initiative filed the lawsuit on behalf of over 300 lawyers."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz"
+    }
+   ],
+   "id": "d20261209-024"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Graphic novel author and artist Frank Miller dies at 69",
+   "category": "books",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Influential comic book writer, artist, and filmmaker Frank Miller passed away at age 69 in New York. He died from atherosclerotic cardiovascular disease, leaving behind a legacy that reshaped graphic storytelling. Miller was celebrated for creating works like Sin City and 300, as well as redefining superhero sagas like Batman and Daredevil.",
+   "pointers": [
+    "Frank Miller died at age 69 in a New York hospital due to atherosclerotic cardiovascular disease.",
+    "He created graphic novels including Sin City and 300, both adapted into feature films.",
+    "Miller co-directed the 2005 film adaptation of Sin City alongside director Robert Rodriguez.",
+    "He authored comic storylines including Batman: The Dark Knight Returns, Batman: Year One, and Marvel's Daredevil.",
+    "His memoir, Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling, was published earlier in 2026."
+   ],
+   "examAngle": "Static general knowledge questions related to modern literature, graphic novels, and prominent cultural figures.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Graphic Novel",
+     "meaning": "A narrative work in which the story is conveyed to the reader using sequential graphic art, published as a book."
+    }
+   ],
+   "quiz": {
+    "q": "Which graphic novel created by Frank Miller did he co-direct as a feature film in 2005 alongside Robert Rodriguez?",
+    "options": [
+     "300",
+     "Watchmen",
+     "V for Vendetta",
+     "Sin City"
+    ],
+    "answer": 3,
+    "explain": "Frank Miller co-directed the 2005 movie adaptation of his graphic novel Sin City alongside Robert Rodriguez."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/articleshow/136581059.cms"
+    }
+   ],
+   "id": "d20261209-025"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Delhi High Court rejects Novo Nordisk plea against Torrent Pharma oral semaglutide",
+   "category": "scitech",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The Delhi High Court dismissed Novo Nordisk's plea seeking an injunction to stop Torrent Pharmaceuticals from manufacturing and selling oral semaglutide tablets. While Novo Nordisk's basic compound patent expired in India on 20 March 2026, the Danish firm claims patent protection over the oral formulation until 2031. The court directed Torrent Pharma to maintain monthly manufacturing and sales records while the main suit proceeds.",
+   "pointers": [
+    "Justice Purushaindra Kumar Kaurav dismissed the interim injunction applications against Torrent Pharmaceuticals.",
+    "Novo Nordisk's primary compound patent over semaglutide expired in India on 20 March 2026, opening the market to generic alternatives.",
+    "Torrent Pharma sells oral semaglutide under brand names Semalix and Sembolic in 3 mg, 7 mg, and 14 mg tablet strengths.",
+    "Torrent stated its product contains 0.53 mmol of SNAC, placing it outside Novo Nordisk's patented concentration range of 0.6–2.1 mmol.",
+    "Torrent Pharma held a 38% share of India's generic semaglutide market in May 2026, supported by generic launches priced 50% to 90% below original brands."
+   ],
+   "examAngle": "Questions may test secondary patenting disputes, generic drug regulation, and Intellectual Property Rights (IPR) under Indian patent law.",
+   "interviewQ": "Should Indian courts enforce secondary formulation patents for foreign pharmaceutical firms, or prioritize affordable generic drug access for public health?",
+   "upsc": "GS3: Science and Technology - Intellectual Property Rights (IPR) and pharma innovation",
+   "keyTerms": [
+    {
+     "term": "SNAC",
+     "meaning": "Salcaprozate sodium, an absorption enhancer that enables stomach lining absorption of oral peptide drugs like semaglutide."
+    },
+    {
+     "term": "Interlocutory Application",
+     "meaning": "A temporary application filed during an ongoing legal dispute requesting specific relief before final judgment."
+    }
+   ],
+   "quiz": {
+    "q": "In the patent dispute between Novo Nordisk and Torrent Pharma over oral semaglutide, which ingredient's concentration was the key subject of non-infringement claims?",
+    "options": [
+     "Metformin",
+     "SNAC",
+     "Dapagliflozin",
+     "Liraglutide"
+    ],
+    "answer": 1,
+    "explain": "Torrent Pharma argued its oral semaglutide formulation used 0.53 mmol of SNAC, staying below Novo Nordisk's patented range of 0.6–2.1 mmol."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/novo-nordisk-plea-vs-torrent-oral-semaglutide-weight-loss-drug-11796800484838.html"
+    }
+   ],
+   "id": "d20261209-026"
+  }
+ ]
+}
