@@ -1,0 +1,1452 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-11",
+   "headline": "India and Czech Republic elevate ties to Strategic Partnership during Prague visit",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Prime Minister Narendra Modi visited Prague on December 10–11, marking the first visit by an Indian Prime Minister to the Czech Republic since its establishment in 1993. The two countries elevated their bilateral relations to a Strategic Partnership and set a target to triple bilateral trade over the next five years.",
+   "pointers": [
+    "Prime Minister Narendra Modi held bilateral talks with Czech Prime Minister Andrej Babiš in Prague.",
+    "The visit was the first by an Indian Prime Minister to the Czech Republic since 1993; Rajiv Gandhi previously visited Prague in 1986.",
+    "Bilateral trade stood at around $4 billion in 2025, having doubled over the prior five years, with a new target to triple it in five years.",
+    "India will be the official Partner Country at the International Engineering Fair in Brno in 2027.",
+    "Signed pacts covered environmental cooperation, nuclear energy research between GCNEP and UJV Rez, sports, health, and defence industry collaboration between SIDM and AOBP."
+   ],
+   "examAngle": "Questions may focus on India's diplomatic outreach to Central and Eastern Europe and regional groupings like the Visegrad Four (V4).",
+   "interviewQ": "How does expanding bilateral partnerships in Central Europe benefit India's broader strategic and trade interests with the European Union?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Visegrad Group (V4)",
+     "meaning": "A cultural and political alliance of four Central European states: the Czech Republic, Hungary, Poland, and Slovakia."
+    }
+   ],
+   "quiz": {
+    "q": "Which trade event will feature India as the official Partner Country in 2027 following PM Modi's visit to Prague?",
+    "options": [
+     "Hannover Messe",
+     "International Engineering Fair in Brno",
+     "IMTEX Bangalore",
+     "Geneva Motor Show"
+    ],
+    "answer": 1,
+    "explain": "India was confirmed as the official Partner Country for the 2027 International Engineering Fair in Brno during the bilateral summit."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348114"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348112"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348111"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/pm-modi-begins-landmark-czech-republic-visit-whats-on-the-agend/articleshow/136629605.cms"
+    }
+   ],
+   "id": "d20261211-001"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "India and United States launch bilateral Energy Security Partnership",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India and the United States formally launched the India-U.S. Energy Security Partnership to broaden commercial trade, investment, and supply chain diversification. The initiative establishes four technical pillars covering fossil energy, power systems, emerging fuels, and critical minerals.",
+   "pointers": [
+    "Petroleum and Natural Gas Minister Hardeep Singh Puri and U.S. Energy Secretary Chris Wright launched the partnership virtually on December 10, 2026.",
+    "The framework covers four technical pillars: Oil and Gas, Power, Emerging Fuels and Technologies, and Critical Minerals.",
+    "Both governments are negotiating three MoUs covering coal gasification, strategic petroleum reserves (SPRs), and methane hydrates research.",
+    "The ministers announced the Innovation, Incubation, and Investment Knowledge Network (I3KN) to connect energy startups, investors, and researchers.",
+    "The joint dialogue welcomed the enactment of India's SHANTI Act, 2025, and reiterated cooperation under the 123 Civil Nuclear Agreement for small modular reactors."
+   ],
+   "examAngle": "Questions may assess the strategic pillars of India-U.S. energy diplomacy and bilateral critical mineral supply chain pacts.",
+   "interviewQ": "Why is securing critical mineral supply chains becoming central to bilateral energy partnerships between India and major Western economies?",
+   "upsc": "GS2: Bilateral agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Strategic Petroleum Reserve (SPR)",
+     "meaning": "Emergency crude oil stockpiles maintained by countries to safeguard against unforeseen supply disruptions."
+    },
+    {
+     "term": "Methane Hydrates",
+     "meaning": "Crystalline solid compounds of water ice trapping large volumes of methane inside molecular cages, found under sea sediments and permafrost."
+    }
+   ],
+   "quiz": {
+    "q": "Which of the following is the newly added fourth pillar under the India-U.S. Energy Security Partnership launched in December 2026?",
+    "options": [
+     "Solar Photovoltaics",
+     "Biofuel Mandates",
+     "Critical Minerals",
+     "Nuclear Non-Proliferation"
+    ],
+    "answer": 2,
+    "explain": "The ESP set four technical pillars: Oil and Gas, Power, Emerging Fuels and Technologies, and a new pillar on Critical Minerals."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/india-us-launch-energy-security-pact-to-deepen-trade-investment/article71801130.ece"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348000"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/india-us-energy-security-partnership-focuses-on-oil-gas-emerging-tech-critical-minerals/article71800960.ece"
+    }
+   ],
+   "id": "d20261211-002"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Telecom ministry relaxes mandatory SIM-binding timeline for messaging apps",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Department of Telecommunications dropped its strict rule requiring apps like WhatsApp, Telegram, and Signal to stop functioning immediately whenever a registered SIM card is removed from a phone. Following pushback from technology companies, the government instructed platforms to adopt a graded, non-intrusive transition instead.",
+   "pointers": [
+    "The Department of Telecommunications issued instructions on December 10, 2026, relaxing the SIM-binding mandate introduced in November 2025.",
+    "Users actively using messaging platforms by December 31, 2026, can continue accessing their accounts even if the registered physical SIM is not in the phone.",
+    "Companies are now required to take graded steps, including automated verification, in-app guidance, and mobile alerts rather than an abrupt shutoff.",
+    "The mandate was designed to curb digital financial scams where fraudsters operated Indian numbers overseas after discarding the SIM cards.",
+    "WhatsApp, with over 50 crore Indian users, had objected to the blanket requirement and previously offered to apply it to only 3% to 4% of accounts."
+   ],
+   "examAngle": "Tests could ask about regulatory attempts by India's telecom authorities to mandate SIM binding to address online financial cybercrime.",
+   "interviewQ": "How can governments balance digital security and cybersecurity fraud prevention with user convenience and technological friction?",
+   "upsc": "GS3: Basics of cyber security; role of media and social networking sites in internal security challenges",
+   "keyTerms": [
+    {
+     "term": "SIM Binding",
+     "meaning": "A security protocol tying access to an app or service directly to the active presence of the registered SIM card inside the user's mobile device."
+    }
+   ],
+   "quiz": {
+    "q": "What revised approach did the Department of Telecommunications mandate for messaging apps regarding SIM-binding rules?",
+    "options": [
+     "Mandatory daily OTP verification via SMS",
+     "Immediate deactivation of accounts lacking physical SIMs by December 31",
+     "A graded, phased approach with user alerts and in-app guidance",
+     "Complete exemption for foreign messaging services"
+    ],
+    "answer": 2,
+    "explain": "The ministry advised a graded, non-intrusive framework allowing continued access for existing users alongside alerts and automated verification."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVjNGbVl3dGVSV2R6MGU4ZmJOOHdNTThlVGpnaDQ4VklBd25VQlp3Mi1SLWNDV3hfZ2o1b3FXQXBXdno4aU9CZkp3Q2JoM2ZZNkJRelltOUszZXZBVFkxYV9xZ0xpT01mYVRBRklCUk1xaHpGaklqSEV4X3BPZFRsVlVoYlpUUThiczVxcVBERGM4Vi1Dam1mTGxBUWVxTnpnblNRWUZKVm1ZbnFpa3E1RDJjWkp1OWF2Yy10TmNGNlFzUGs?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/india-drops-mandatory-sim-binding-plan-for-whatsapp-other-apps-amid-metas-opposition-11796916038630.html"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348099"
+    }
+   ],
+   "id": "d20261211-003"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "NCB and US DEA bust overseas pharma trafficking under Operation Monsoon Thunder",
+   "category": "polity",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's Narcotics Control Bureau and the United States Drug Enforcement Administration dismantled five cross-border pharmaceutical trafficking syndicates in follow-up actions under Operation Monsoon Thunder. Enforcement teams arrested 16 individuals and recovered over 41 lakh narcotic pills alongside cash and cryptocurrency assets.",
+   "pointers": [
+    "Enforcement operations conducted between November 19 and December 7, 2026, spanned Delhi, Bengaluru, Raipur, Mumbai, and Dehradun.",
+    "Officers seized 41,15,320 tablets and capsules weighing 712.293 kg, recovered Rs 1.84 crore in cash, and tracked over 300 export consignments.",
+    "A call centre on Bannerghatta Road in Bengaluru was uncovered taking orders from overseas customers for illegal pharmaceutical supplies.",
+    "U.S. authorities intercepted two shipments carrying 96,000 Tapentadol tablets based on Indian intelligence leads.",
+    "Seized digital assets included 16,231 USDT, 3,138 TRON, and 0.0512 Ethereum; PIB reported 0.2557 Bitcoin seized while The Hindu reported 0.0134 Bitcoin."
+   ],
+   "examAngle": "Current affairs tests frequently ask for codenames of joint international law enforcement operations like Operation Monsoon Thunder.",
+   "interviewQ": "Why are transnational pharmaceutical drug networks and darknet call centres becoming harder to regulate through traditional policing alone?",
+   "upsc": "GS3: Security challenges and their management; linkages of organized crime with terrorism",
+   "keyTerms": [
+    {
+     "term": "Tapentadol",
+     "meaning": "A centrally acting opioid analgesic prescribed for moderate to severe pain, frequently diverted and abused as a recreational psychotropic narcotic."
+    }
+   ],
+   "quiz": {
+    "q": "What is the name of the joint anti-narcotics campaign conducted by India's NCB and the US DEA targeting illicit pharmaceutical supply chains?",
+    "options": [
+     "Operation Chakra",
+     "Operation Garuda",
+     "Operation Monsoon Thunder",
+     "Operation Clean Sweep"
+    ],
+    "answer": 2,
+    "explain": "The joint NCB-DEA operation cracking down on illicit transnational pharmaceutical drug networks was titled Operation Monsoon Thunder."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/16-arrests-crypto-seizures-amit-shah-reveals-details-of-india-us-operation-against-drug-networks-operation-monsoon-thunder-ncb-dea-raids-101796912855632.html"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348011"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/karnataka/narcotics-control-bureau-busts-international-online-drug-trafficking-network-in-bengaluru-call-centre-unearthed/article71800995.ece"
+    }
+   ],
+   "id": "d20261211-004"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Constitution 132nd Amendment Bill reaches ratification threshold with fourteen state assemblies",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Constitution (132nd Amendment) Bill, 2026 crossed the mandatory fifty percent state ratification barrier after Uttarakhand, Gujarat, Odisha, and West Bengal passed resolutions. The legislation combines a 33 percent women's reservation quota with a 50 percent increase in Lok Sabha and state assembly seats, expanding the Lower House up to 850 seats.",
+   "pointers": [
+    "Fourteen state assemblies have ratified the bill, satisfying the constitutional requirement of approval by half of the 28 states.",
+    "Uttarakhand, Gujarat, Odisha, and West Bengal ratified the bill on December 10, 2026, while the Kerala Assembly passed a statutory resolution rejecting it.",
+    "The legislation provides for a 50 percent expansion of Lok Sabha seats, raising total potential strength from 543 to 850 seats, frozen until 2051.",
+    "State legislative assemblies will also expand by 50 percent, with one-third of all seats reserved for women.",
+    "The Delimitation Commission will be headed by a serving or retired Supreme Court judge, alongside election commissioners and state representatives."
+   ],
+   "examAngle": "Expect questions on Article 368 ratification requirements, the constitutional amendment number, and seat-freezing provisions up to 2051.",
+   "interviewQ": "What are the arguments for and against tying women's legislative quotas directly to a nationwide delimitation and seat-expansion formula?",
+   "upsc": "GS2: Parliament and State Legislatures—structure, functioning, conduct of business, powers & privileges; constitutional amendments",
+   "keyTerms": [
+    {
+     "term": "Delimitation",
+     "meaning": "The process of redrawing boundaries of parliamentary and assembly constituencies based on population changes to ensure equal representation."
+    },
+    {
+     "term": "Article 368 Ratification",
+     "meaning": "Constitutional requirement where amendments altering federal structures or legislative representation must be ratified by resolutions passed by at least half of the state legislatures."
+    }
+   ],
+   "quiz": {
+    "q": "Under the Constitution (132nd Amendment) Bill, 2026, what will be the maximum strength of the Lok Sabha following the 50 percent expansion?",
+    "options": [
+     "750 seats",
+     "850 seats",
+     "888 seats",
+     "1,000 seats"
+    ],
+    "answer": 1,
+    "explain": "The bill provides for a 50 percent increase in parliamentary constituencies, raising the Lok Sabha strength from 543 to a maximum of 850 seats."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/womens-quota-delimitation-clears-another-step-as-14-states-ratify-bill-presidents-assent-likely-within-a-week/articleshow/136633300.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/odisha-west-bengal-and-uttarakhand-assemblies-ratify-bill-linked-to-delimitation/article71800139.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/gujarat-assembly-ratifies-women-s-quota-bill-congress-walks-out-over-delimitation-debate-101796919832397.html"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTREVU0xV1hUTVVTejY0OTNHUHRBa0sxUkNFWW5IZ1cwUEc4YkN0LTFQQXJrSTdyRTJmZVBzQk9YejhqcEMxekZPZEtXT083cHBBdU5DYVJTRWFES2lIOXhKSU1qcW5oakwzOGhncXRzcUtleXMwcGM2bVM5VklVbjdrTnFmSHN2Q2t3SFlYMlNoNkFhRHNCb3E3M29BMkl6dW9JbFlmdC1VMTdNUjRqRUt4YzJhRDEyaGVSRdIBwwFBVV95cUxPS09XM0Jhd1NMdF95ak1CYmdORU1oelJGS3BtZHZoQkdDRFd6VVJabzdKeVItOUxlbTRna1RObkVxcnhxallMUVU5VTRlbXFhTkZiLXI0SVlBbHV4S1pDY19UYjUtR05IR3JpZDdNZENGdWxmdzZsVkNncnppX3VCT3VQU2k4blVHaURoMWtqWmRfTFo0dEtLZ25ENjZDUGRuX3hwWnFraktXNDVjc1M5NEN0RWVuTkFKV0ZIRFhSUzVCOTQ?oc=5"
+    }
+   ],
+   "id": "d20261211-005"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Cabinet approves classified intelligence pact with Canada ahead of Modi visit",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The Union Cabinet cleared an agreement with Canada to protect and exchange classified information, setting the stage for Prime Minister Narendra Modi's visit on December 11–12. The diplomatic reset follows strained relations after allegations in 2023 surrounding the killing of Hardeep Singh Nijjar. Alongside security safeguards, both sides are working toward a Comprehensive Economic Partnership Agreement targeting USD 50 billion in bilateral trade by 2030.",
+   "pointers": [
+    "The agreement establishes formal safeguards to exchange sensitive intelligence and security details, strictly limiting use to specified purposes.",
+    "Prime Minister Narendra Modi is visiting Canada on December 11–12, 2026, marking his first bilateral visit to the country since 2015.",
+    "Canada's foreign policy document 'North Star' categorised India as a 'trusted partner' in its effort to build strategic autonomy and avoid overreliance on the US.",
+    "Canadian Prime Minister Mark Carney decided to skip Modi's planned diaspora rally of 30,000 people in Toronto on December 11, scheduling their bilateral meeting for December 12 in Ottawa.",
+    "Economic Times reports bilateral trade in goods and services reached USD 21.3 billion in 2025; The Hindu notes bilateral trade was USD 9 billion in 2024-25."
+   ],
+   "examAngle": "Useful for questions on India-Canada bilateral relations, free trade negotiations, and strategic intelligence cooperation.",
+   "interviewQ": "How can India balance trade and security resets with Western partners like Canada while firmly protecting its core sovereignty concerns?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India",
+   "keyTerms": [
+    {
+     "term": "CEPA",
+     "meaning": "Comprehensive Economic Partnership Agreement, a broad trade pact covering goods, services, investment, and economic cooperation."
+    }
+   ],
+   "quiz": {
+    "q": "What bilateral trade target have India and Canada set for 2030 under the proposed Comprehensive Economic Partnership Agreement (CEPA)?",
+    "options": [
+     "USD 50 billion",
+     "USD 30 billion",
+     "USD 75 billion",
+     "USD 100 billion"
+    ],
+    "answer": 0,
+    "explain": "India and Canada are negotiating a CEPA targeting an increase in bilateral trade to approximately USD 50 billion by 2030."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/cabinet-clears-classified-infosharing-pact-with-canada/articleshow/136632815.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-seek-intelligence-sharing-safeguards-after-2023-diplomatic-rupture-pact-likely-during-modi-visit/articleshow/136617518.cms"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRTQwdWQyQnZPUUFtYkFxZW9xZWdhN2ZPLVJualV4MG1VYUV1VkVQemZFMHAzamo4ZTAyTkRLRmdqNHh0aWgwTUw1ell1bnRvV0h0eS1vRHhYNU83RU4xeXQ4dFZHSjY1Z2pYVGZSeE5WYm5sVUtGLVN1amx3NVJqNGNNOFpOZTl2c1FYYVpHamNyU2VBZHBHRUZOQkVFU3V0UXh0NVJNMG8wUVFSRkhnNVJpaU03ZGZUbkw4?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/canada-wants-a-us-alternative-is-india-the-answer-modi-visit-puts-trade-deal-in-focus/articleshow/136615718.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/canada-calls-india-trusted-partner-ahead-of-modis-visit-in-first-foreign-policy-framework-in-over-two-decades/article71799134.ece"
+    }
+   ],
+   "id": "d20261211-006"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "United States terminates Temporary Protected Status for eleven thousand Lebanese nationals",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The US Department of Homeland Security terminated Temporary Protected Status for Lebanese nationals, stating that security conditions in Lebanon have sufficiently improved. The decision affects an estimated 11,000 Lebanese immigrants, who must depart within 60 days unless they hold another lawful status. The measure was announced even as the US State Department maintained its Level 4 'Do Not Travel' advisory for Lebanon.",
+   "pointers": [
+    "Homeland Security Secretary Markwayne Mullin declared that Lebanon no longer meets the legal requirements for TPS designation.",
+    "The decision affects roughly 11,000 Lebanese nationals who will have 60 days following Federal Register publication to leave the US.",
+    "Lebanon was originally granted TPS in November 2024 under the Biden administration due to armed conflict.",
+    "The Department of Homeland Security noted that armed conflict in southern Lebanon has eased since June 2026, removing serious personal safety threats for returning citizens.",
+    "The decision runs parallel to a US State Department Level 4 travel advisory warning Americans not to travel to Lebanon for any reason."
+   ],
+   "examAngle": "Useful for questions concerning US immigration enforcement, humanitarian visas, and Middle East geopolitics.",
+   "interviewQ": null,
+   "upsc": "GS2: Effect of policies and politics of developed countries on international affairs",
+   "keyTerms": [
+    {
+     "term": "Temporary Protected Status",
+     "meaning": "A US statutory humanitarian status offering temporary deportation relief and work permits to foreign nationals unable to safely return home due to ongoing conflict or disasters."
+    }
+   ],
+   "quiz": {
+    "q": "Under US immigration law, what does Temporary Protected Status (TPS) grant to eligible foreign nationals?",
+    "options": [
+     "A direct route to US permanent residency and citizenship",
+     "An emergency visa category reserved solely for foreign diplomats",
+     "Temporary protection from deportation and employment authorisation",
+     "Exemption from all federal income tax requirements during foreign wars"
+    ],
+    "answer": 2,
+    "explain": "TPS provides eligible foreign nationals temporary relief from deportation and permission to work in the US, but does not provide permanent residency or citizenship."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/trump-administration-ends-lebanons-tps-despite-ongoing-armed-conflict-gives-immigrants-60-days-to-leave-us/articleshow/136635575.cms"
+    }
+   ],
+   "id": "d20261211-007"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "United Kingdom halts visitor visas for Eritreans over deportation dispute",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The United Kingdom suspended all visitor visa processing for Eritrean citizens after the east African government refused to accept deported failed asylum seekers and foreign offenders. Home Secretary Shabana Mahmood announced the measure under the Nationality and Borders Act 2022, marking the first time the UK has barred visas for an entire nation. The move deepens a protracted dispute over emergency travel documents and Channel boat crossings.",
+   "pointers": [
+    "The Home Office suspended all visitor visas for Eritreans, blocking entry for tourism, family visits, and business travel.",
+    "Powers under the Nationality and Borders Act 2022 were invoked to impose the nationwide visa suspension.",
+    "Eritreans constitute nearly one in six small-boat arrivals across the English Channel, making them the most common nationality on that route.",
+    "Eritrea had an 84% asylum approval rate in the UK, the second highest of any nationality.",
+    "Between 2024 and March 2026, an agreement had enabled emergency travel documents for deportees before Eritrea halted cooperation.",
+    "In the year to June, only 269 tourist visas, 77 work visas, and 33 study visas were granted to Eritreans."
+   ],
+   "examAngle": "Applicable to questions regarding UK border control legislation, global asylum trends, and deportation dispute mechanisms.",
+   "interviewQ": "Does penalising ordinary visa applicants from an entire country represent an effective diplomatic tool to force foreign compliance on asylum returns?",
+   "upsc": "GS2: Effect of policies of developed nations on global migration and human rights",
+   "keyTerms": [
+    {
+     "term": "Nationality and Borders Act 2022",
+     "meaning": "A UK law that grants the government statutory authority to restrict visa processing for countries that do not cooperate on the removal of their nationals."
+    }
+   ],
+   "quiz": {
+    "q": "Which country became the first to face a blanket UK visitor visa suspension over a dispute regarding failed asylum seeker deportations?",
+    "options": [
+     "Somalia",
+     "Sudan",
+     "Angola",
+     "Eritrea"
+    ],
+    "answer": 3,
+    "explain": "The UK suspended all visitor visas for nationals of Eritrea after its government refused to accept returned failed asylum seekers and criminals."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+    }
+   ],
+   "id": "d20261211-008"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "United States to extend trade truce with China ahead of G20 summit",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "US President Donald Trump announced that the United States will extend its trade truce with China beyond its scheduled January 10 expiration. Under the agreement, Washington maintains lowered tariffs while Beijing continues to ease rare earth mineral supply restrictions and commit to large agricultural purchases, including soybeans. The decision comes ahead of a planned fourth meeting between Trump and Chinese President Xi Jinping at the G20 summit in Florida.",
+   "pointers": [
+    "The bilateral trade agreement, set to expire on January 10, will be extended with commitments for China to purchase more US agricultural goods.",
+    "Under the existing arrangement, the US eased import tariffs and chip technology curbs, while Beijing suspended export restrictions on rare earth minerals.",
+    "The announcement precedes the G20 summit scheduled for December 14–15 in Miami, Florida, marking the fourth Trump-Xi meeting in 2026.",
+    "Al Jazeera reports the initial truce was agreed in Busan last year; Times of India reports it was reached in June 2025.",
+    "The extension comes amid friction over US investigations into Nvidia chip smuggling and newly proposed US tariffs of 15% to 35% on several trade partners."
+   ],
+   "examAngle": "Relevant for questions on US-China tariff negotiations, critical mineral supply chains, and G20 diplomatic engagements.",
+   "interviewQ": "How does the ongoing trade friction and temporary truce between the US and China affect India's manufacturing and export ambitions?",
+   "upsc": "GS3: Effects of liberalisation on the economy, changes in industrial policy and their effects on industrial growth",
+   "keyTerms": [
+    {
+     "term": "Rare Earth Minerals",
+     "meaning": "A group of 17 metallic elements essential for manufacturing semiconductors, green energy hardware, and defence systems."
+    }
+   ],
+   "quiz": {
+    "q": "Under the extended US-China trade agreement, what key concession did Beijing provide alongside purchasing American agricultural products?",
+    "options": [
+     "Eliminating all domestic subsidies on steel and solar exports",
+     "Easing restrictions on the supply of critical rare earth minerals",
+     "Permitting unmonitored sales of foreign artificial intelligence chips",
+     "Revaluing its currency against the US dollar within an agreed band"
+    ],
+    "answer": 1,
+    "explain": "Under the truce terms, Beijing agreed to ease supply restrictions on rare earth minerals and increase purchases of US agricultural goods such as soybeans."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/international-business/theyre-going-to-buy-a-lot-more-soybeans-trump-says-us-china-to-extend-trade-deal-expiring-in-january/articleshow/136629900.cms"
+    }
+   ],
+   "id": "d20261211-009"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A Ukrainian drone strike on the southern Russian port city of Taganrog killed at least 14 people and left 69 hospitalised. The Ukrainian military stated it targeted a facility that develops and manufactures combat drones to sever frontline supply chains. Russian authorities reported that the strike damaged multiple civilian properties, an equipment plant, and a local mechanical college.",
+   "pointers": [
+    "Rostov region Governor Yuri Slyusar confirmed 14 deaths, 9 people missing, and 69 hospitalised following the drone attack.",
+    "Ukraine's military confirmed targeting a factory that develops and produces combat drones in order to disrupt Russian supply lines.",
+    "Russian regional officials reported damage to an academic building of the Taganrog Mechanical College and adjacent commercial sites.",
+    "Taganrog, situated along the Sea of Azov in Russia's Rostov region, has experienced multiple strikes, including in July and November.",
+    "The strike is among the deadliest inside Russia since the 2022 invasion began, following strikes in Belgorod in late 2023 (25 killed) and Nizhnekamsk (13 killed).",
+    "According to United Nations figures, more than 3,000 civilians have been killed in Ukraine in 2026, the highest annual civilian toll since 2022."
+   ],
+   "examAngle": "Relevant for questions regarding drone warfare developments, conflict geography in the Black Sea/Azov region, and the Russia-Ukraine war.",
+   "interviewQ": null,
+   "upsc": "GS2: International relations - Russia-Ukraine conflict and its geopolitical repercussions",
+   "keyTerms": [
+    {
+     "term": "Combat Drones",
+     "meaning": "Unmanned aerial vehicles equipped to carry out reconnaissance and deploy precision strikes against strategic or military assets."
+    }
+   ],
+   "quiz": {
+    "q": "The Russian port city of Taganrog, hit by a major Ukrainian drone strike in December 2026, is located in which administrative region?",
+    "options": [
+     "Kursk Oblast",
+     "Belgorod Oblast",
+     "Rostov Oblast",
+     "Bryansk Oblast"
+    ],
+    "answer": 2,
+    "explain": "Taganrog is a port city located along the Sea of Azov in Russia's southern Rostov Oblast."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd21GZDFDMXp2WFktOTlrUnM3dXBlSnd4UUd5Zkt4MXBuQk45cVhKWXhsMmY4dG9sYUVBdnczcnhVWHIyM0FVRWVGcTRUYnJDdjh6NTRVLTFwUExvU181U1BaMUJVODhCY3pwWm5Ib29NZUtESVZ4YTgxYS1wdU9LRVVVbzNUOGZZNFlYSG84eWZiekI0dDd3emluRk8waUlxOFk0RXpsVWJybHFOWFE?oc=5"
+    }
+   ],
+   "id": "d20261211-010"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Canada to create its first dedicated foreign intelligence agency",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Prime Minister Mark Carney announced that Canada is establishing its first dedicated foreign spy service to gather intelligence independently. Canada is currently the only G7 country without an external human intelligence agency and relies heavily on allies.",
+   "pointers": [
+    "Prime Minister Mark Carney revealed that Canada has begun building a covert foreign intelligence network.",
+    "Canada is the only G7 nation and one of few OECD members lacking a dedicated foreign human spy agency.",
+    "The new unit will initially operate inside the Canadian Security Intelligence Service (CSIS) before potentially becoming a standalone agency.",
+    "Carney confirmed that Canadian operatives will focus strictly on intelligence gathering and will not hold a licence to kill.",
+    "Legislation formally establishing the service will go before Canada's Parliament in early 2027, with full operations targeted by 2030."
+   ],
+   "examAngle": "Questions on foreign intelligence agencies and intelligence-sharing alliances like Five Eyes frequently appear in current affairs tests.",
+   "interviewQ": "How does heavy reliance on foreign allies for security intelligence affect a nation's diplomatic and strategic autonomy?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Five Eyes",
+     "meaning": "An intelligence-sharing alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States."
+    },
+    {
+     "term": "CSIS",
+     "meaning": "The Canadian Security Intelligence Service, Canada's primary domestic security and counter-intelligence agency."
+    }
+   ],
+   "quiz": {
+    "q": "Which G7 nation announced the creation of its first dedicated foreign intelligence service in December 2026?",
+    "options": [
+     "Germany",
+     "Italy",
+     "Canada",
+     "Japan"
+    ],
+    "answer": 2,
+    "explain": "Canada announced plans to establish its first dedicated foreign spy service, ending its status as the only G7 nation without one."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss"
+    }
+   ],
+   "id": "d20261211-011"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "DeepSeek targets $250 billion valuation in planned Shanghai IPO",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Chinese artificial intelligence firm DeepSeek is seeking a valuation of about $250 billion for its upcoming public listing. The company plans to submit its filing in early February 2027 for a debut on Shanghai's STAR Market.",
+   "pointers": [
+    "Hangzhou-based DeepSeek aims to file its initial public offering papers by February 6, 2027.",
+    "The targeted $250 billion valuation represents a near threefold jump from its October funding round valuation of over 600 billion yuan ($90 billion).",
+    "DeepSeek plans to list its shares on the Shanghai Stock Exchange's sci-tech STAR Market by mid-2027.",
+    "The company introduced its premium V4 Pro model in August 2026 to drive institutional revenue and move away from a low-cost image.",
+    "DeepSeek's public listing plans proceed amid tight US chip export curbs on advanced processors."
+   ],
+   "examAngle": "Business awareness sections test major tech startup valuations and listings on prominent bourses like the STAR Market.",
+   "interviewQ": "Can low-cost software innovation overcome severe hardware and semiconductor export curbs in the global AI race?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "STAR Market",
+     "meaning": "The Science and Technology Innovation Board of the Shanghai Stock Exchange, designed for emerging high-tech companies."
+    },
+    {
+     "term": "Model Distillation",
+     "meaning": "A machine learning technique where a smaller, efficient AI model is trained using outputs generated by a larger, advanced model."
+    }
+   ],
+   "quiz": {
+    "q": "On which stock exchange board is Chinese AI firm DeepSeek planning to file for its proposed 2027 IPO?",
+    "options": [
+     "Shanghai STAR Market",
+     "Hong Kong Stock Exchange",
+     "Nasdaq",
+     "Shenzhen ChiNext"
+    ],
+    "answer": 0,
+    "explain": "DeepSeek is targeting a listing on the Shanghai Stock Exchange's Nasdaq-style STAR Market around the middle of 2027."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-challenger-is-turning-investor-interest-into-valuation-gains-11796924630288.html"
+    }
+   ],
+   "id": "d20261211-012"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Nvidia chief Jensen Huang accepts one dollar salary after board reinstatement",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Nvidia CEO Jensen Huang agreed to draw an annual base salary of $1 and relinquished $189 million in stock awards following code-of-conduct violations. The company also warned investors of potential legal penalties linked to suspected chip diversion to China.",
+   "pointers": [
+    "Jensen Huang resigned on November 11, 2026, over personal misconduct and forfeited $189 million in unvested equity awards.",
+    "The Nvidia board reinstated Huang on November 23 following intervention by US President Donald Trump.",
+    "The Hindu reports interim CEO Colette Kress served for 12 days; BBC states her interim tenure lasted 11 days.",
+    "Huang agreed to take a $1 base salary and will receive no cash bonuses or new equity awards through fiscal 2028.",
+    "Nvidia disclosed a federal grand jury subpoena received in December 2025 regarding whether Singapore-based Megaspeed diverted restricted microchips to China."
+   ],
+   "examAngle": "Corporate governance scandals, executive compensation shifts, and trade compliance issues feature regularly in MBA interviews.",
+   "interviewQ": "Is reducing an executive's salary to a symbolic $1 sufficient accountability when corporate compliance and ethics are compromised?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Unvested Stock Awards",
+     "meaning": "Shares granted to an employee that cannot be sold or transferred until specific time or performance milestones are met."
+    }
+   ],
+   "quiz": {
+    "q": "How much in unvested equity awards did Jensen Huang forfeit upon his initial resignation from Nvidia in November 2026?",
+    "options": [
+     "$35 million",
+     "$109 million",
+     "$250 million",
+     "$189 million"
+    ],
+    "answer": 3,
+    "explain": "Huang forfeited unvested stock awards valued at approximately $189 million when he resigned in November 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPODZWSGhsQmZQMVVDWVNENVRBWDQ4VXlFWmhrOVgxRFJIUHAyZWtqNWlnSVFEd2NhLWMzM0dGRDJQNGUwM1NwVTBmdVVKY3VOWUltNzNDS3dsNTNIemlVRW90MjNyWEJhcFExRi10YW1lWGM2Y05Va3pzS1BONGNGSC0teVJiQdIBhgFBVV95cUxNU1duaVcwRnZkMUVFVzZMS3B4WURNNXpGSDVuR1dzRklPQURzaXdZMm9jLXFQYU8yNkxlcnNEaVE5VDA3QWN0djdOMHJIam0tdGJyc0NkVzlmOXlLbnpWTmo4WlNvV0FSdXh0eGRIb3lhODBnWF9ESzFHX1k0bnZzbFlWMExOUQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261211-013"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Nobel peace laureate Navi Pillay urges European protection for ICC",
+   "category": "awards",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "South African jurist Navi Pillay accepted the 2026 Nobel Peace Prize in Oslo and condemned foreign sanctions targeting the International Criminal Court. She urged European nations to provide direct financial and technical avenues to keep the tribunal running.",
+   "pointers": [
+    "Navi Pillay received the 2026 Nobel Peace Prize on December 10, 2026, at Oslo City Hall.",
+    "Pillay called on ICC member states to provide banking networks and digital infrastructure to bypass US sanctions.",
+    "The United States imposed sanctions on the ICC in October 2026 over disputes regarding jurisdiction over non-member nationals.",
+    "On December 7, 2026, all 125 ICC member states approved a resolution setting terms for diplomatic engagement with Washington.",
+    "Born in Durban in 1941 to Indian Tamil parents, Pillay was the first non-white female judge on South Africa's High Court and previously served on the ICC."
+   ],
+   "examAngle": "Questions on Nobel Prize recipients, their background, and international institutions like the ICC are staples in UPSC Prelims and XAT GK.",
+   "interviewQ": "How do unilateral economic sanctions by major powers undermine the credibility and operation of international courts?",
+   "upsc": "GS2: Important International institutions, agencies and fora - their structure, mandate",
+   "keyTerms": [
+    {
+     "term": "International Criminal Court",
+     "meaning": "A permanent international tribunal seated in The Hague, established in 2002 to prosecute genocide, crimes against humanity, and war crimes."
+    }
+   ],
+   "quiz": {
+    "q": "Where was the 2026 Nobel Peace Prize presentation ceremony held for laureate Navi Pillay?",
+    "options": [
+     "The Hague",
+     "Oslo",
+     "Geneva",
+     "Stockholm"
+    ],
+    "answer": 1,
+    "explain": "The Nobel Peace Prize ceremony takes place annually at City Hall in Oslo, Norway, on December 10."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/born-to-indian-parents-nobel-peace-prize-laureate-navi-pillay-recalls-struggle-discrimination-under-apartheid-in-south-africa-101796913293032.html"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWw2OXJEM2VNUTZqekk1cV9icVdNLVRnaWhpQTZZR3U5aXN6UVVKMUNQOWZkR0YxS19hZTh1d1JHc3VjUHc0LXVPNzRfeERNZGZNWWRObmlMZkNwU1ZwV25YTk5YblpZTnVTNEQ0UlVOenp0bndNckJwMjQ4X0VuR1lMcXJoMGhtLVZqZVlRRFAwZGtnZmJhadIBmAFBVV95cUxQQ1lWUzNuOGx2QV96TWMxUGJnX2Vld1lyV2dyOXRsQkRoZE1XVlNyb3ZENmxGNW1Pc1pFQTJPdjRfVm03QnJkS0Fab2ZfbHlyQkQwNzNVbDVHODdwOGM1VExOWnlTN1Z6UFR1SmoxdThpVTlENnZQd0dlVUl1bHdreVhLNzZlUTk0aFdVcWh5M3NJU25sandySA?oc=5"
+    }
+   ],
+   "id": "d20261211-014"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Sindarov takes World Chess Championship lead against Gukesh in record-breaking match",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Uzbek grandmaster Javokhir Sindarov moved within half a point of winning the World Chess Championship against defending champion D. Gukesh ahead of game 13. FIDE confirmed that the title contest in Geneva has become the most watched championship in chess history.",
+   "pointers": [
+    "Javokhir Sindarov reached the brink of dethroning D. Gukesh, requiring only a draw in game 13 to claim the world title.",
+    "Sindarov bounced back with an immediate victory over Gukesh after suffering his first defeat of the match.",
+    "FIDE reported that the Geneva match is the most followed World Championship ever, recording over 14 million hours of streaming.",
+    "Indian viewers drove significant traffic, with YouTube channel ChessBase India recording over 18 million views.",
+    "Live coverage featured prominent commentary from Grandmasters Peter Leko, Peter Svidler, and Judit Polgar."
+   ],
+   "examAngle": "Competitive sports milestones and title holders frequently appear in MBA entrance exams like SNAP and XAT.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "FIDE",
+     "meaning": "The International Chess Federation, the governing body that oversees international chess competition and the World Championship."
+    }
+   ],
+   "quiz": {
+    "q": "Who challenged defending champion D. Gukesh in the record-breaking World Chess Championship match in Geneva?",
+    "options": [
+     "Ding Liren",
+     "Hikaru Nakamura",
+     "Javokhir Sindarov",
+     "Anish Giri"
+    ],
+    "answer": 2,
+    "explain": "Uzbek grandmaster Javokhir Sindarov challenged India's D. Gukesh for the World Chess Championship title in Geneva."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/gukesh-vs-sinarov-world-chess-championship-game-13-live-updates/article71799994.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/gukesh-and-sindarov-the-cynosure-of-the-chess-world/article71801186.ece"
+    }
+   ],
+   "id": "d20261211-015"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "RBI proposes tighter ownership and control rules for NBFC investors",
+   "category": "banking",
+   "exams": [
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Reserve Bank of India has issued draft directions to tighten rules governing the acquisition of shareholding and control in non-banking financial companies. The proposals aim to enforce stricter fit-and-proper standards for investors as the NBFC sector grows in systemic scale. Regulated entities and the public can submit feedback until December 31, 2026.",
+   "pointers": [
+    "RBI issued the draft Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026.",
+    "The proposed norms aim to streamline approvals and ensure NBFC acquirers and major shareholders satisfy fit-and-proper standards.",
+    "The central bank noted that rapid sector growth has led multiple NBFCs to assume systemic significance, driving higher investor acquisition interest.",
+    "Feedback can be submitted by December 31, 2026, through the RBI's 'Connect 2 Regulate' portal or via email."
+   ],
+   "examAngle": "Questions may test RBI regulatory norms for shadow banks and fit-and-proper governance criteria for non-bank lenders.",
+   "interviewQ": "Why is the RBI tightening ownership norms for NBFCs rather than focusing solely on commercial banks?",
+   "upsc": "GS3: Indian economy - growth, development and regulation of financial institutions",
+   "keyTerms": [
+    {
+     "term": "Fit-and-proper criteria",
+     "meaning": "Regulatory benchmarks evaluating the integrity, financial soundness, track record, and competence of key shareholders and directors."
+    }
+   ],
+   "quiz": {
+    "q": "By what date has the Reserve Bank of India invited public comments on its draft NBFC acquisition directions?",
+    "options": [
+     "December 15, 2026",
+     "December 31, 2026",
+     "January 15, 2027",
+     "January 24, 2027"
+    ],
+    "answer": 1,
+    "explain": "The RBI asked regulated entities and the public to submit feedback on the draft directions on or before December 31, 2026."
+   },
+   "sources": [
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-tightens-screws-on-nbfc-investors-new-proposal-seeks-stricter-checks-on-who-can-buy-stakes-or-take-control-of-lenders/articleshow/136626586.cms"
+    }
+   ],
+   "id": "d20261211-016"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Sebi proposes standalone regulations and lower capital norms for ESG raters",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Markets regulator Sebi has proposed standalone regulations for ESG Rating Providers to lower entry barriers and encourage competition. The draft framework replaces the existing two-tier classification with a single category and reduces minimum net worth requirements to Rs 50 lakh for new entrants. The regulator has also offered flexible routes for foreign rating firms to enter the Indian market.",
+   "pointers": [
+    "Sebi issued a consultation paper proposing standalone regulations for ESG Rating Providers (ERPs), carving them out from Credit Rating Agencies Regulations.",
+    "The existing two-tier classification covering 19 registered ERPs (5 in Category I and 14 in Category II) will merge into a single category.",
+    "Minimum net worth for new applicants is proposed at Rs 50 lakh at registration, rising to Rs 1 crore within five years.",
+    "Existing Category I ERPs must currently hold Rs 5 crore in liquid net worth, while Category II requires Rs 10 lakh.",
+    "Foreign ERPs may enter via an Indian subsidiary, a local branch office, or a contractual tie-up with a registered domestic rating provider.",
+    "Providers will no longer be mandated to offer six predefined rating products; comments on the paper are open until January 24, 2027."
+   ],
+   "examAngle": "Questions could test Sebi regulatory reforms for credit rating agencies, ESG disclosures, and net worth thresholds.",
+   "interviewQ": "How will lowering capital barriers and deregulating rating products impact the credibility of ESG disclosures in India?",
+   "upsc": "GS3: Indian economy - capital market regulation and environmental governance",
+   "keyTerms": [
+    {
+     "term": "ESG Rating Provider (ERP)",
+     "meaning": "An entity registered to assess and score companies on environmental, social, and governance practices."
+    }
+   ],
+   "quiz": {
+    "q": "What is the initial minimum net worth proposed by Sebi for new applicants seeking registration as ESG Rating Providers?",
+    "options": [
+     "Rs 10 lakh",
+     "Rs 25 lakh",
+     "Rs 50 lakh",
+     "Rs 1 crore"
+    ],
+    "answer": 2,
+    "explain": "Sebi proposed a minimum net worth of Rs 50 lakh at registration, which must scale to Rs 1 crore within five years."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/sebi-plans-standalone-rules-for-esg-rating-providers-eases-eligibility-norms-11796910821469.html"
+    }
+   ],
+   "id": "d20261211-017"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "India's balance of payments deficit widens to $21.1 billion in October",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India recorded an overall balance of payments deficit of $21.1 billion in October 2026, widening sharply from $9.9 billion a year earlier. Equity outflows, elevated oil prices, and net outflows in external debt repayments weighed heavily on the external account. The current account deficit stood at $18.9 billion, while the merchandise trade deficit reached $39.6 billion.",
+   "pointers": [
+    "India's overall balance of payments deficit reached $21.1 billion in October 2026, compared to $9.9 billion in October 2025.",
+    "The current account deficit was $18.9 billion in October 2026, compared to $20 billion in the year-ago period.",
+    "The merchandise trade deficit for October 2026 stood at $39.6 billion, down from $43.3 billion a year earlier.",
+    "Foreign portfolio investments recorded outflows of $2.2 billion in October 2026, reversing inflows of $10 billion in October 2025.",
+    "External commercial borrowings logged net outflows of $6.1 billion as Indian companies drew domestic credit to retire foreign debt."
+   ],
+   "examAngle": "Questions may assess external sector dynamics, balance of payments components, and capital outflow pressures.",
+   "interviewQ": "Why are Indian companies using domestic borrowings to repay external commercial borrowings, and how does this affect foreign exchange reserves?",
+   "upsc": "GS3: Indian economy - issues relating to growth, external sector, balance of payments",
+   "keyTerms": [
+    {
+     "term": "Balance of Payments (BoP)",
+     "meaning": "A systematic record of all economic transactions between residents of a country and the rest of the world over a specific time frame."
+    },
+    {
+     "term": "External Commercial Borrowing (ECB)",
+     "meaning": "Commercial debt raised by domestic businesses from non-resident lenders, usually denominated in foreign currency."
+    }
+   ],
+   "quiz": {
+    "q": "What was India's overall balance of payments deficit in October 2026, according to RBI preliminary data?",
+    "options": [
+     "$9.9 billion",
+     "$18.9 billion",
+     "$21.1 billion",
+     "$39.6 billion"
+    ],
+    "answer": 2,
+    "explain": "Central bank data showed India's overall balance of payments deficit stood at $21.1 billion in October 2026."
+   },
+   "sources": [
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/indias-october-balance-of-payments-deficit-widens-to-211-billion-on-trade-equity-outflows/article71800046.ece"
+    }
+   ],
+   "id": "d20261211-018"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Time magazine names Anthropic CEO Dario Amodei as 2026 Person of the Year",
+   "category": "awards",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Time magazine named Dario Amodei, chief executive of artificial intelligence firm Anthropic, as its 2026 Person of the Year. The publication cited his leading role in rapid AI capability growth through Anthropic's Claude models. Amodei has publicly advocated for industry-wide guardrails while rejecting calls to surrender human self-determination to autonomous systems.",
+   "pointers": [
+    "Time magazine selected Dario Amodei, co-founder and CEO of Anthropic, as its 2026 Person of the Year.",
+    "Anthropic is the developer of the Claude family of foundation models, built within six years of the firm's founding.",
+    "The recognition follows the 2025 title given to the collective group 'Architects of AI'.",
+    "Amodei has argued for pacing AI development through sector-wide regulation rather than voluntary corporate pauses.",
+    "Time noted recent developments where Claude was used to prove the 160-year-old Riemann Hypothesis and detected core internet encryption flaws."
+   ],
+   "examAngle": "SNAP and XAT GK sections often ask direct identification questions regarding Time Person of the Year recipients and heads of prominent global tech firms.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "Who was named Time magazine's Person of the Year for 2026?",
+    "options": [
+     "Sam Altman",
+     "Marc Benioff",
+     "Dario Amodei",
+     "Volodymyr Zelenskyy"
+    ],
+    "answer": 2,
+    "explain": "Time magazine selected Anthropic CEO Dario Amodei as its 2026 Person of the Year."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece"
+    }
+   ],
+   "id": "d20261211-019"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Infosys signs agreement with Sri Lanka for Unique Digital Identity project",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Infosys has signed an agreement with the Sri Lankan government to serve as the Master Systems Integrator for its Unique Digital Identity (SL-UDI) project. India increased its grant assistance for the programme from Rs 300 crore to Rs 700 crore, while Sri Lanka will invest around Rs 200 crore. Running from 2026 to 2030, the project will cover roughly 17.5 million citizens aged 15 and above using the open-source MOSIP architecture.",
+   "pointers": [
+    "Infosys signed the agreement on December 9, 2026, after winning an open tender under a 2022 bilateral government pact.",
+    "India increased its grant support for the project from an initial Rs 300 crore to Rs 700 crore to match updated costs.",
+    "The Sri Lankan government will allocate around Rs 200 crore toward the initiative.",
+    "The identity system is built on the Modular Open Source Identity Platform (MOSIP) framework.",
+    "The rollout will take place between 2026 and 2030, targeting around 17.5 million Sri Lankan citizens aged 15 and above.",
+    "Sri Lanka's e-NIC project has been merged into SL-UDI, with data protections anchored in the Registration of Persons Act and the Personal Data Protection Act."
+   ],
+   "examAngle": "Exams frequently test India's neighbourhood grant assistance, digital public infrastructure partnerships, and bilateral technical cooperation.",
+   "interviewQ": "How can India use open-source Digital Public Infrastructure to strengthen bilateral diplomacy in South Asia?",
+   "upsc": "GS2: India and its neighbourhood - relations; GS3: Technology development and digital public infrastructure",
+   "keyTerms": [
+    {
+     "term": "MOSIP",
+     "meaning": "Modular Open Source Identity Platform, an open-source framework developed to help governments establish national digital identity systems."
+    }
+   ],
+   "quiz": {
+    "q": "What open-source software platform powers Sri Lanka's Unique Digital Identity (SL-UDI) project awarded to Infosys?",
+    "options": [
+     "Aadhaar Core",
+     "MOSIP",
+     "OpenID Connect",
+     "GovTech Stack"
+    ],
+    "answer": 1,
+    "explain": "Sri Lanka's SL-UDI project is built on the Modular Open Source Identity Platform (MOSIP)."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/infosys-signs-agreement-with-sri-lankan-government-for-unique-digital-identity-project/article71799859.ece"
+    }
+   ],
+   "id": "d20261211-020"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "US CPI inflation remains at 3.7% in November as petrol prices drop",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "US consumer price inflation remained unchanged at 3.7% year-on-year in November 2026, driven down on a monthly basis by an 8.6% drop in petrol prices. Core CPI rose to 2.9% year-on-year from 2.8% in October, while grocery and rent costs remained elevated. The Federal Reserve raised its benchmark interest rate by 25 basis points to keep pressure on persistent inflation.",
+   "pointers": [
+    "US annual CPI inflation stood at 3.7% in November 2026, while monthly CPI eased 0.1%.",
+    "Petrol prices dropped 8.6% during November, serving as the single largest contributor to the monthly decline in costs.",
+    "Core CPI, excluding volatile food and energy costs, rose 2.9% year-on-year in November compared to 2.8% in October.",
+    "The Federal Reserve, led by Chair Kevin Warsh, raised key interest rates by 0.25 percentage points.",
+    "BBC reports average EIA gasoline prices at $3.82 per gallon in November; Times of India cites petrol prices at $3.46 per gallon on Wednesday."
+   ],
+   "examAngle": "Questions can test US Federal Reserve rate decisions, target inflation rates, and the distinction between headline and core CPI.",
+   "interviewQ": "How do interest rate decisions by the US Federal Reserve influence capital flows and currency valuations in emerging market economies like India?",
+   "upsc": "GS3: Indian economy - inflation, monetary policy and global economic spillover",
+   "keyTerms": [
+    {
+     "term": "Core CPI",
+     "meaning": "An inflation metric that excludes volatile items such as food and energy prices to reflect underlying price trends."
+    },
+    {
+     "term": "Headline Inflation",
+     "meaning": "The raw inflation figure calculated using the entire basket of consumer goods and services, including food and fuel."
+    }
+   ],
+   "quiz": {
+    "q": "What was the year-on-year US CPI inflation rate reported for November 2026?",
+    "options": [
+     "3.2%",
+     "3.7%",
+     "4.1%",
+     "2.9%"
+    ],
+    "answer": 1,
+    "explain": "US annual inflation remained at 3.7% in November 2026, matching September levels as falling petrol prices offset gains in core costs."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/us-inflation-cools-to-3-7-in-november-as-gas-prices-fall-but-food-and-rent-costs-remain-high/articleshow/136629169.cms"
+    }
+   ],
+   "id": "d20261211-021"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "UK announces £500 million deals with India as Scotch tariff row eases",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "At the 14th India-UK Economic and Financial Dialogue in New Delhi, Britain announced trade and investment agreements worth over £500 million. Both nations also moved to resolve a customs classification dispute over Scotch whisky under their trade agreement. India cleared around 50,000 litres of impounded Scotch and agreed to return financial guarantees.",
+   "pointers": [
+    "The India-UK Comprehensive Economic and Trade Agreement (CETA) formally came into force on July 15, 2026.",
+    "India released the first two containers containing nearly 50,000 litres of impounded Scotch whisky.",
+    "Under CETA, tariffs on bottled whisky under code 220830 drop from 150% to 75% immediately, while bulk spirits under 220890 reduce to 110%.",
+    "UK Chancellor John Healey led a delegation of 20 businesses to the 14th Economic and Financial Dialogue in New Delhi.",
+    "Business Standard reports the UK deals at £550 million; Times of India reports over £500 million."
+   ],
+   "examAngle": "Questions may focus on the India-UK CETA implementation timeline, customs classification codes, or bilateral tariff structures.",
+   "interviewQ": "What are the primary operational challenges countries face when implementing zero-tariff or reduced-tariff clauses under bilateral Free Trade Agreements?",
+   "upsc": "GS3: Indian economy - bilateral trade agreements and tariff structures",
+   "keyTerms": [
+    {
+     "term": "Customs Tariff Heading",
+     "meaning": "A standardized numerical code used by customs authorities to categorize traded goods and determine import duties."
+    },
+    {
+     "term": "Free Trade Agreement",
+     "meaning": "A pact between nations to reduce tariffs, duties, and trade barriers on imported goods and services."
+    }
+   ],
+   "quiz": {
+    "q": "When did the India-UK Comprehensive Economic and Trade Agreement (CETA) formally come into force?",
+    "options": [
+     "July 15, 2026",
+     "January 1, 2026",
+     "July 15, 2025",
+     "December 10, 2026"
+    ],
+    "answer": 0,
+    "explain": "The India-UK CETA formally came into force on July 15, 2026, following its initial signing in July 2025."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU1dRRWtSTXREdzBQVUprcENibkhBSjdGTWZSeXRvMVpwRlpMaWgxckFneU1IcG9EVkNzWjBubTRVTERpVVpRS0FiUUhmU241aVpaMnoxcFVNVlI5WHQ2R0RadUxMOE0yMEtOZzRfbmpuSU5DZkRWbzdCT3VGV0JPZk0waFg2azhlaFE3MWwwdmhIcGZJZEU0WnpOSHoyclNLUndfd194NFM4VmpIYy1ZOERPNFRERGo3azRvV2YxZjdaWG8wTlRNVmlsdDh0bmJ2ZXR4RUIxc9IB3AFBVV95cUxNWVp3OEJUaWNzc3R3cVN0aVF1UmZmdGRZNmVGbHlwcVJ4MTNEcEJuQ05HRkFTdERxU0FTdGU5aHBCcTh1V2Q2RG80UUEyMUdqcm1kT0tTMEFMX0JUSXBGMVh2TVh2Y09KUjlrTDRCZkRJZFJYRC1lX0lsZ1VjaTMwWm5Jd3BLTnUwejRTUzgwZHhZTTZzcHl0b0VSMTFCam1naTEzMkJaZU9KcEYtWnBhSXpDVnQ3d0VVLTB6anVZT3VrY1FEZ2ZRcWNVYzVhaE4wMDNKbjhJU0NLaDVm?oc=5"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/india-uk-trade-ties-gets-bigger-britain-announces-new-deals-worth-over-500-million-eyes-2500-jobs/articleshow/136613865.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/dispute-over-scotch-imports-from-uk-under-fta-to-be-resolved-very-soon/articleshow/136635336.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORlFNUWdKNnN5cjFsZlhpZnZDcDJ0OU5mSm5GVmRXMWdpWFpTeTRLdXFuOGhmV1pJd1E3U1RmeVdVSlh6LVBjd1I1ZGRqbFpOWmdiZW1lYzBDd3RfOFFWeWhsR0VGQ2RJeV91UUZXRTAyNDFLYWhoc0thZExMaE1ScmRaR2xjejNjSnBVdnZiNmQ0M2prWnlNRWhkaHZBMml2bC04VVpxRGJPdFlfWTJYa04zdnNXVW9PdXlXZlV2QmVmQUx3RWZwZTJGSDNMREJLazNZS3Fn0gHbAUFVX3lxTE0wenFTM1R5akw5eWNmd3l5TTB4alFhaV9GeDY2Sm1hYUZZY1RmR29ZRF9ia0NZeFpoVWwtSjBtXy1vMFA4c09GS3RMaHhRV01YU3dfYVJKOVE2VVM3NmRfSERQbzdXVXl1X0FQR3JrQ3NzNnQ4MzhVaG0wckc2ZkNVb2hOV2xHVnRaMEFySlF0M2FhTy05cl9NN2FrelRMa2ZXZlZxb2dyVnNETHNHOFVUeUM5MC1ndVZkSm55ckFTaFEyWHZ0SzcwdmRKOTliQjZHZHk4RUQ4VUVabw?oc=5"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/india-uk-fully-engaged-in-resolving-bulk-scotch-import-issues-solution-to-be-out-soon/article71800612.ece"
+    }
+   ],
+   "id": "d20261211-022"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Karnataka Assembly passes Bill to repeal 2022 anti-conversion law",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Karnataka Legislative Assembly passed the Karnataka Protection of Right to Freedom of Religion (Repeal) Bill, 2026, to scrap the anti-conversion law enacted in 2022. The state government stated that provisions requiring 30-day advance notice for conversions infringed upon constitutional rights under Articles 21 and 25. The repeal Bill passed amid opposition protests and will now move to the Legislative Council.",
+   "pointers": [
+    "The Karnataka Protection of Right to Freedom of Religion (Repeal) Bill, 2026, repeals the 2022 Act passed by the previous government.",
+    "Section 8 of the 2022 law required a 30-day advance declaration to the district magistrate before any religious conversion.",
+    "The state government noted that Section 3 exempted reconversion to a previous religion, creating non-neutral differential treatment.",
+    "The 2022 Act penalized mass conversions with 3 to 10 years imprisonment and fines of up to Rs 1 lakh.",
+    "Minister Krishna Byre Gowda introduced the repeal Bill on behalf of Home Minister Priyank Kharge."
+   ],
+   "examAngle": "Exams can test constitutional provisions relating to Article 25 (freedom of religion) and Article 21 (right to privacy).",
+   "interviewQ": "Should state governments regulate personal religious conversions, or do public declaration requirements violate constitutional privacy?",
+   "upsc": "GS2: Indian Constitution - fundamental rights and state legislation",
+   "keyTerms": [
+    {
+     "term": "Article 25",
+     "meaning": "A constitutional fundamental right granting freedom of conscience and free profession, practice, and propagation of religion."
+    },
+    {
+     "term": "Burden of Proof",
+     "meaning": "The legal obligation on a party to prove an assertion; the 2022 law placed this burden on the accused."
+    }
+   ],
+   "quiz": {
+    "q": "Which constitutional right did the Karnataka government cite as being violated by the 30-day advance notice requirement in the 2022 anti-conversion law?",
+    "options": [
+     "Right to Equality under Article 14",
+     "Right to Freedom of Religion under Article 25",
+     "Right to Education under Article 21A",
+     "Right to Privacy under Article 21"
+    ],
+    "answer": 3,
+    "explain": "The government stated that 30-day advance public notices violated individual right to privacy protected under Article 21."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/karnataka-assembly-passes-bill-to-repeal-anti-conversion-law-bjp-calls-it-death-warrant-for-hindus-101796922292890.html"
+    }
+   ],
+   "id": "d20261211-023"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Zen Technologies launches autonomous drone interceptor VYOMRAK in Hyderabad",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Hyderabad-based Zen Technologies launched 'VYOMRAK', an AI-powered autonomous drone-killer, at Raksha Expo 2026. The 2.7 kg carbon-fibre quad-rotor interceptor is built to pursue and neutralize hostile drones and swarms without needing direct physical impact. The launch expands Zen's counter-unmanned aerial systems portfolio into autonomous hard-kill operations.",
+   "pointers": [
+    "VYOMRAK was introduced by Zen Technologies at Raksha Expo 2026 in Hyderabad.",
+    "The quad-rotor interceptor weighs 2.7 kg and carries a payload capacity of approximately 600 grams.",
+    "It features a telemetry range of 6 km, a top speed of 40 metres per second, and flight endurance exceeding 10 minutes.",
+    "It utilizes intelligent sensor-based neutralization to operate in GPS-denied environments.",
+    "Zen Technologies is led by Chairman and Managing Director Ashok Atluri."
+   ],
+   "examAngle": "Questions can focus on indigenous defence technology, counter-drone systems, and autonomous weapons capabilities.",
+   "interviewQ": "How is the emergence of counter-drone technology altering modern air defence strategies against cheap, swarming unmanned systems?",
+   "upsc": "GS3: Security - indigenisation of technology and counter-unmanned aerial systems (C-UAS)",
+   "keyTerms": [
+    {
+     "term": "Hard-Kill System",
+     "meaning": "A weapon mechanism designed to physically destroy incoming aerial targets, contrasting with soft-kill electronic jamming."
+    },
+    {
+     "term": "Drone Swarm",
+     "meaning": "Multiple autonomous drones operating collaboratively through shared network communications to perform combat operations."
+    }
+   ],
+   "quiz": {
+    "q": "What is the name of the autonomous counter-drone interceptor introduced by Zen Technologies at Raksha Expo 2026?",
+    "options": [
+     "STING",
+     "NETRA",
+     "VYOMRAK",
+     "Gaganyaan"
+    ],
+    "answer": 2,
+    "explain": "Zen Technologies launched 'VYOMRAK', an autonomous quad-rotor counter-drone interceptor capable of hard-kill strikes against drone swarms."
+   },
+   "sources": [
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/defence/hyderabad-firm-unveils-autonomous-drone-killer-that-can-take-on-swarms-claims-a-1st-for-india/3122458/"
+    }
+   ],
+   "id": "d20261211-024"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Google signs deal to install first commercial quantum computer at MIT",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Google Quantum AI signed its first commercial on-premises quantum computing agreement with the Massachusetts Institute of Technology (MIT). Google will deploy, operate, and maintain the system inside MIT's new Quantum Systems Laboratory starting next year. CEO Sundar Pichai stated the agreement marks a critical step toward bringing fault-tolerant quantum hardware out of research labs.",
+   "pointers": [
+    "This marks the first time MIT is paying for dedicated on-site access to a commercial quantum system, with installation beginning in 2027.",
+    "The computer will be housed in MIT's Quantum Systems Laboratory in Cambridge, Massachusetts, co-led by Professor Isaac Chuang.",
+    "The system runs on Google's newest superconducting processor and incorporates technology from its Willow quantum chip.",
+    "It utilizes the Quantum Echoes algorithm to conduct beyond-classical simulations of chemical structures.",
+    "Target research applications include life sciences (under the REPLIQA project), green energy, battery design, and fusion reactors."
+   ],
+   "examAngle": "Exams can test concepts in quantum computing, quantum error correction, and commercial applications of superconducting processors.",
+   "interviewQ": "What structural challenges remain before quantum computing can transition from academic research to widespread commercial adoption?",
+   "upsc": "GS3: Science & Technology - developments in quantum computing and real-world applications",
+   "keyTerms": [
+    {
+     "term": "Quantum Error Correction",
+     "meaning": "Algorithms and techniques used to protect quantum information from errors caused by environmental noise."
+    },
+    {
+     "term": "Superconducting Processor",
+     "meaning": "A quantum processing unit that uses superconducting circuits operated at temperatures near absolute zero to generate qubits."
+    }
+   ],
+   "quiz": {
+    "q": "Which Google quantum chip demonstrated exponential error suppression as qubit arrays scaled up?",
+    "options": [
+     "Sycamore",
+     "Bristlecone",
+     "Tensor",
+     "Willow"
+    ],
+    "answer": 3,
+    "explain": "Google's Willow quantum chip demonstrated that quantum error correction can exponentially suppress operational errors as physical qubit arrays expand."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/tech-news/google-to-install-its-first-commercial-on-premises-quantum-computer-at-mit-sundar-pichai-hails-pact-as-critical-step-11796904758458.html"
+    }
+   ],
+   "id": "d20261211-025"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "SC: Runner-up can be declared winner without fresh poll in corrupt cases",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Supreme Court ruled that when an election is set aside due to corrupt practices, the runner-up can be declared elected without holding fresh polls. A bench of Justices J.B. Pardiwala and K. Vinod Chandran stated that votes obtained through corrupt practices are excluded under Section 101(b) of the Representation of the People Act, 1951. The ruling upheld a High Court order declaring Ramniwas Rawat elected after Mukesh Malhotra's election from MP's Vijaypur seat was invalidated.",
+   "pointers": [
+    "SC bench comprised Justices J.B. Pardiwala and K. Vinod Chandran",
+    "Ruling pertained to Section 101(b) of the Representation of the People Act, 1951",
+    "Case arose from 2024 by-election to Vijaypur Assembly constituency in Madhya Pradesh",
+    "MP High Court set aside Mukesh Malhotra's election over false Form 26 criminal disclosures",
+    "SC relied on 1968 Constitution Bench precedent Viswanatha Reddy v. Konappa Rudrappa Nadgouda",
+    "Section 101(b) excludes tainted votes to determine if runner-up obtained a valid majority"
+   ],
+   "examAngle": "Questions can test Section 101 of the Representation of the People Act, 1951, and conditions for declaring candidates elected without fresh polls.",
+   "interviewQ": "Should defeated candidates be declared elected when the winner is disqualified for corrupt practices, or should fresh elections always be held?",
+   "upsc": "GS2: Representation of People's Act, election disputes and judicial interventions",
+   "keyTerms": [
+    {
+     "term": "Corrupt Practice",
+     "meaning": "Electoral offenses defined under the RP Act, including bribery, undue influence, or false declarations in affidavits."
+    },
+    {
+     "term": "Form 26",
+     "meaning": "An affidavit filed by candidates disclosing assets, liabilities, educational qualifications, and criminal antecedents."
+    }
+   ],
+   "quiz": {
+    "q": "Under which section of the Representation of the People Act, 1951 can a court exclude votes obtained by corrupt practice and declare another candidate elected?",
+    "options": [
+     "Section 123",
+     "Section 101(b)",
+     "Section 100",
+     "Section 125"
+    ],
+    "answer": 1,
+    "explain": "Section 101(b) of the RP Act, 1951 allows courts to exclude votes obtained via corrupt practices and declare another candidate duly elected without fresh polls."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/supreme-court/votes-secured-through-corrupt-practice-must-be-excluded-runner-up-can-be-declared-winner-without-fresh-poll-supreme-court-561988"
+    }
+   ],
+   "id": "d20261211-026"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "UN and report warn of severe hunger in Sudan and South Sudan",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "A report by the Centre for Information Resilience highlighted the deliberate weaponisation of hunger by warring factions in Sudan. UN agencies placed Sudan, South Sudan, and Somalia among major hunger spots, appealing for $2.8 billion in relief. South Sudan recorded 8.7 million people experiencing severe hunger, with five counties facing famine risk.",
+   "pointers": [
+    "UK Africa Minister Kirsty McNeill condemned the use of starvation as a war tactic in Sudan",
+    "Report by Centre for Information Resilience implicated both SAF and RSF in blocking humanitarian aid",
+    "UN FAO and WFP appealed for $2.8 billion in humanitarian relief for hunger hotspots",
+    "South Sudan recorded 8.7 million people facing severe hunger, with 5 counties at risk of famine",
+    "At least 71 aid workers were killed in Sudan in 2025 alone according to the CIR report",
+    "IPC committee is evaluating famine risk in Dilling (South Kordofan) and El Obeid (North Kordofan)"
+   ],
+   "examAngle": "Questions can focus on international humanitarian law provisions regarding starvation in war and UN hunger classification systems like IPC.",
+   "interviewQ": "How should international bodies respond when warring factions use starvation as a deliberate military tactic?",
+   "upsc": "GS2: International relations - human rights, food security and international humanitarian law",
+   "keyTerms": [
+    {
+     "term": "IPC",
+     "meaning": "Integrated Food Security Phase Classification, a standardized UN scale used to measure food insecurity and famine severity."
+    },
+    {
+     "term": "RSF",
+     "meaning": "Rapid Support Forces, a paramilitary group fighting the regular Sudanese Armed Forces (SAF) in Sudan."
+    }
+   ],
+   "quiz": {
+    "q": "How many people in South Sudan face severe hunger according to recent UN estimates?",
+    "options": [
+     "5.2 million",
+     "10.1 million",
+     "8.7 million",
+     "6.4 million"
+    ],
+    "answer": 2,
+    "explain": "UN estimates show a record 8.7 million people in South Sudan face severe hunger."
+   },
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tWXZUS1BqM3diZmVvdUZrR0hUT000R3h3YUUwSmtnOGN1VzJtS1QweFlNNnViZm9mVkEyNWV5MkFWbU5fdTBVVGdSemRkSkFZV0NqZmlfRQ?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
+    }
+   ],
+   "id": "d20261211-027"
+  }
+ ]
+}

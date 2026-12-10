@@ -10,22 +10,36 @@
    ]
   },
   {
-   "title": "US-India trade and tariffs",
+   "title": "India-US bilateral trade agreement",
    "headlines": [
     "US cuts tariff on India to 18% under interim trade framework",
     "US cuts tariff on Indian goods to 18% under interim trade framework",
-    "US slaps extra 10% Section 301 duty on Indian goods",
     "India-US trade deal 'close to culmination', says Goyal",
     "Goyal says first tranche of India-US trade pact will be finalised soon",
     "India and US close to finalising first tranche of bilateral trade agreement"
    ]
   },
   {
-   "title": "AI Impact Summit in Delhi",
+   "title": "Union Budget 2026-27",
+   "headlines": [
+    "Budget 2026-27 targets 4.3% fiscal deficit, launches ISM 2.0",
+    "Budget 2026-27 trims fiscal deficit to 4.3%, capex at ₹12.2 lakh crore",
+    "Budget bets on factories: ₹40,000 crore for electronics components"
+   ]
+  },
+  {
+   "title": "Delhi AI Impact Summit 2026",
    "headlines": [
     "AI Impact Summit in Delhi ends with 88-member New Delhi Declaration",
     "AI Impact Summit in Delhi ends with New Delhi Declaration",
     "Delhi AI Impact Summit draws $200-250 billion in investment pledges"
+   ]
+  },
+  {
+   "title": "US Supreme Court strikes down tariffs",
+   "headlines": [
+    "US Supreme Court rules Trump's emergency tariffs illegal",
+    "US Supreme Court strikes down Trump's IEEPA tariffs"
    ]
   },
   {
@@ -36,11 +50,35 @@
     "Pakistan-brokered truce pauses US-Iran war, but peace keeps slipping",
     "Brent jumps 5% as tankers hit mines in Strait of Hormuz",
     "Indian tanker MT Desh Viraat hit by projectile off Fujairah",
+    "Houthi drone hits Riyadh's Faisaliah Tower a day after warning",
     "Iran says five tankers exploded in Strait of Hormuz",
     "US disables Iran-linked tanker and strikes Caribbean vessel",
     "US envoy links Iran to attacks on Indian seafarers in Hormuz",
     "US military confirms F-16 downed near Strait of Hormuz by friendly aircraft",
-    "Tankers hit mines in Hormuz as projectile strikes ship off UAE"
+    "Houthi drone strikes hit Riyadh tower and Saudi Red Sea island power plant",
+    "Tankers hit mines in Hormuz as projectile strikes ship off UAE",
+    "Houthi projectile strikes Riyadh's Kingdom Tower, injuring 13 people"
+   ]
+  },
+  {
+   "title": "Micron Sanand chip plant operations",
+   "headlines": [
+    "Micron's Sanand plant starts India's first commercial chip packaging",
+    "Micron's Sanand plant starts India's first commercial chip production"
+   ]
+  },
+  {
+   "title": "Cheetah reintroduction project in Kuno",
+   "headlines": [
+    "Nine cheetahs from Botswana arrive at Kuno",
+    "Botswana-born cheetah gives birth to four cubs in Kuno"
+   ]
+  },
+  {
+   "title": "Balen Shah premiership and India visit",
+   "headlines": [
+    "Balen Shah, 36, sworn in as Nepal's youngest elected PM",
+    "India offers Nepal Rs 15,000 crore package during PM Balendra Shah's visit"
    ]
   },
   {
@@ -50,63 +88,55 @@
     "Sindarov leads Gukesh by two points after nine World Championship games",
     "Gukesh misses winning chance in Game 10, trails Sindarov 4-6",
     "Gukesh defeats Sindarov in Game 11 of World Chess Championship",
-    "Sindarov takes 7-5 lead against Gukesh in World Chess Championship Game 12"
+    "Sindarov takes 7-5 lead against Gukesh in World Chess Championship Game 12",
+    "Sindarov takes World Chess Championship lead against Gukesh in record-breaking match"
    ]
   },
   {
-   "title": "Constitutional Amendment for Lok Sabha and Women's Quota",
-   "headlines": [
-    "Lok Sabha passes delimitation and women's reservation package 363-166",
-    "Parliament clears delimitation and women's quota package; states must ratify",
-    "Rajya Sabha clears 132nd Amendment: bigger Lok Sabha, women's quota",
-    "At least 13 states line up sessions to ratify 132nd Amendment",
-    "Assam, Bihar, MP, and Andhra Pradesh ratify 132nd Constitutional Amendment Bill"
-   ]
-  },
-  {
-   "title": "RBI monetary policy and rate hikes",
+   "title": "RBI monetary policy rate cycle",
    "headlines": [
     "RBI holds repo at 5.25% for fourth straight meeting",
     "RBI raises repo to 5.50%, first hike since 2023",
     "RBI hikes repo by 50 bps to 6% as inflation tops target band",
-    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%",
-    "Economists raise peak rate forecasts as RBI conducts liquidity auction"
+    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%"
    ]
   },
   {
-   "title": "SpiceJet financial crisis and suspension",
+   "title": "US Federal Reserve interest rate hikes",
    "headlines": [
-    "Cash-strapped SpiceJet suspends scheduled flights from December 5 to 10",
-    "SpiceJet auditor flags accounting irregularities, doubts survival",
-    "SpiceJet reports Rs 1,843 crore FY26 loss as auditors flag survival doubts",
-    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
-    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT"
+    "US Fed raises rates for first time since 2023",
+    "US Fed raises interest rates to 4-4.25% despite pressure from Trump"
    ]
   },
   {
-   "title": "Israel political crisis and Netanyahu ouster",
+   "title": "Navi Pillay Nobel Peace Prize",
    "headlines": [
-    "Eisenkot nears coalition deal that could end Netanyahu era",
-    "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
-    "Gadi Eisenkot forms emergency coalition in bid to unseat Benjamin Netanyahu",
-    "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
-    "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal"
+    "Former UN rights chief Navi Pillay wins Nobel Peace Prize",
+    "South African jurist Navi Pillay receives Nobel Peace Prize",
+    "Nobel peace laureate Navi Pillay urges European protection for ICC"
    ]
   },
   {
-   "title": "Tata Sons listing debate",
+   "title": "COP31 climate summit in Antalya",
+   "headlines": [
+    "COP31 in Antalya ends without a cover decision",
+    "COP31 in Antalya ends without a headline climate deal",
+    "COP31 in Antalya ends without an overarching deal"
+   ]
+  },
+  {
+   "title": "India Q2 GDP growth figures",
+   "headlines": [
+    "GDP grows 7.9% in July-September quarter, beats forecasts",
+    "GDP grows 7.9% in July-September, first-half growth at 7.9%"
+   ]
+  },
+  {
+   "title": "Tata Sons IPO and listing plans",
    "headlines": [
     "Tata Sons board backs listing; Noel Tata opposes",
     "Tata Sons sets up IPO team, eyes June-August 2027 listing",
     "Tata Sons to inform RBI it will list within six months of nod"
-   ]
-  },
-  {
-   "title": "Nipah virus outbreak in southern India",
-   "headlines": [
-    "Telangana issues Nipah virus alert over contaminated palm toddy",
-    "Two confirmed dead from Nipah virus in southern India",
-    "Nipah virus death toll hits five in southern India"
    ]
   },
   {
@@ -121,16 +151,121 @@
     "Zelensky urges US pressure on Russia as US shutdown threatens aid",
     "Zelenskyy warns US troop pullout would weaken Russian deterrence",
     "Putin holds annual year-end news conference amid ongoing Ukraine conflict",
-    "Rubio calls Zelenskyy ungrateful as US-Ukraine tensions rise"
+    "Rubio calls Zelenskyy ungrateful as US-Ukraine tensions rise",
+    "Ukrainian drone strike on Russian city of Taganrog kills fourteen people"
    ]
   },
   {
-   "title": "Nvidia US-China compliance probe",
+   "title": "November 2026 GST collection figures",
+   "headlines": [
+    "Gross GST collections rise 27.2% to Rs 2.16 lakh crore in November",
+    "November GST collections jump 27% to ₹2.16 lakh crore"
+   ]
+  },
+  {
+   "title": "India enters high human development group",
+   "headlines": [
+    "India enters 'high human development' group for the first time",
+    "India enters 'high human development' group, ranks 127 on HDI"
+   ]
+  },
+  {
+   "title": "132nd Constitutional Amendment Bill passage",
+   "headlines": [
+    "Lok Sabha passes delimitation and women's reservation package 363-166",
+    "Parliament clears delimitation and women's quota package; states must ratify",
+    "Rajya Sabha clears 132nd Amendment: bigger Lok Sabha, women's quota",
+    "At least 13 states line up sessions to ratify 132nd Amendment",
+    "Assam, Bihar, MP, and Andhra Pradesh ratify 132nd Constitutional Amendment Bill",
+    "Constitution 132nd Amendment Bill reaches ratification threshold with fourteen state assemblies"
+   ]
+  },
+  {
+   "title": "Eisenkot replaces Netanyahu as Israeli PM",
+   "headlines": [
+    "Eisenkot nears coalition deal that could end Netanyahu era",
+    "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
+    "Gadi Eisenkot forms emergency coalition in bid to unseat Benjamin Netanyahu",
+    "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
+    "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal"
+   ]
+  },
+  {
+   "title": "SpiceJet financial crisis and flight suspension",
+   "headlines": [
+    "Cash-strapped SpiceJet suspends scheduled flights from December 5 to 10",
+    "SpiceJet auditor flags accounting irregularities, doubts survival",
+    "SpiceJet reports Rs 1,843 crore FY26 loss as auditors flag survival doubts",
+    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
+    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT"
+   ]
+  },
+  {
+   "title": "Balochistan Reko Diq mine attack",
+   "headlines": [
+    "Baloch militants attack Reko Diq mine; eight hostages killed",
+    "India rejects Pakistan's charge over Reko Diq mine attack; Barrick halts work"
+   ]
+  },
+  {
+   "title": "China Tianwen-2 asteroid sample mission",
+   "headlines": [
+    "China becomes third nation to collect samples from an asteroid",
+    "China's Tianwen-2 mission collects samples from asteroid Kamoʻoalewa"
+   ]
+  },
+  {
+   "title": "Supreme Court challenge to CEC appointment law",
+   "headlines": [
+    "Five-judge Supreme Court bench to hear challenge to CEC appointment law",
+    "Supreme Court issues notice on plea challenging CEC and EC appointments"
+   ]
+  },
+  {
+   "title": "Israel-Gaza war",
+   "headlines": [
+    "Israeli strike kills Hamas military chief Nafez Sabih in Gaza",
+    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza"
+   ]
+  },
+  {
+   "title": "Nvidia and Jensen Huang investigations",
    "headlines": [
     "US Attorney General finds no criminal evidence against Nvidia CEO Jensen Huang",
     "FBI probes Alice Huang under foreign agent act in Nvidia inquiry",
     "Nvidia agreed to non-public terms with China for Mellanox deal",
-    "US charges executive with routing Nvidia AI servers to China"
+    "US charges executive with routing Nvidia AI servers to China",
+    "Nvidia chief Jensen Huang accepts one dollar salary after board reinstatement"
+   ]
+  },
+  {
+   "title": "Sudan civil war",
+   "headlines": [
+    "Human Rights Watch accuses UAE of training mercenaries for Sudan war",
+    "UN and report warn of severe hunger in Sudan and South Sudan"
+   ]
+  },
+  {
+   "title": "Prime Minister Modi visit to Canada",
+   "headlines": [
+    "Modi visits Canada on Dec 11-12; Carney likely at Toronto rally",
+    "India and Canada negotiate CEPA targeting $50 billion bilateral trade by 2030",
+    "Cabinet approves classified intelligence pact with Canada ahead of Modi visit"
+   ]
+  },
+  {
+   "title": "Nipah virus outbreak in southern India",
+   "headlines": [
+    "Telangana issues Nipah virus alert over contaminated palm toddy",
+    "Two confirmed dead from Nipah virus in southern India",
+    "Nipah virus death toll hits five in southern India"
+   ]
+  },
+  {
+   "title": "SIM-binding mandate for messaging apps",
+   "headlines": [
+    "Government mandates daily SIM binding for messaging apps by 2027",
+    "Telecom ministry relaxes mandatory SIM-binding timeline for messaging apps"
    ]
   }
  ]
