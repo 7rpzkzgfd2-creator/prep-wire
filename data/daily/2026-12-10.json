@@ -1,0 +1,1543 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-10",
+   "headline": "EU Council clears India-EU FTA; signing set for Dec 16 in Brussels",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Council of the European Union has authorized the signing of a free trade agreement with India that eliminates or reduces tariffs on over 90% of traded goods. Prime Minister Narendra Modi is scheduled to sign the pact in Brussels on December 16.",
+   "pointers": [
+    "Annual bilateral trade between India and the EU stands at approximately €180 billion.",
+    "The agreement aims to remove or reduce tariffs on more than 90% of traded goods.",
+    "European exporters are projected to save around €4 billion annually in customs duties.",
+    "The EU is India's largest investor, with European companies having invested nearly €140 billion and employing about 3 million people in India.",
+    "Trade negotiations were relaunched in June 2022 and concluded politically at the 16th EU-India Summit in New Delhi on January 27, 2026.",
+    "Prime Minister Modi's four-nation tour covers the Czech Republic, Canada, the United States, and Belgium from December 10 to 17."
+   ],
+   "examAngle": "Questions can focus on the scope of the India-EU FTA, the value of annual bilateral trade, and the target percentage of tariff eliminations.",
+   "interviewQ": "How will the newly signed India-EU Free Trade Agreement impact bilateral economic ties given that the EU is already a major trading partner?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+   "keyTerms": [
+    {
+     "term": "Free Trade Agreement (FTA)",
+     "meaning": "An international treaty between two or more economies to reduce or eliminate import and export barriers."
+    },
+    {
+     "term": "Geographical Indications (GIs)",
+     "meaning": "Signs used on products that have a specific geographical origin and possess qualities or a reputation due to that origin."
+    }
+   ],
+   "quiz": {
+    "q": "What percentage of traded goods are targeted for tariff removal or reduction under the India-EU Free Trade Agreement?",
+    "options": [
+     "Over 75%",
+     "Over 80%",
+     "Over 90%",
+     "Over 95%"
+    ],
+    "answer": 2,
+    "explain": "The India-EU FTA aims to remove or reduce tariffs on more than 90% of traded goods between the two economic blocs."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/mother-of-all-deals-cleared-for-takeoff-eu-council-authorises-landmark-india-eu-fta-ahead-of-pm-modis-visit/articleshow/136609394.cms"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-eu-cabinet-mother-of-all-deals-pm-modi-to-sign-pact-in-brussels-on-december-16/articleshow/136608902.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMTBNaG5YQV9CM1ZrbGJYTTRCamh3RjJDVWNPZGY4Y25OZUlLUUNnMDA0SC1YcDAySGdyd0ZWQnpfRkVNWS15ZG4wVDRYcUlkZU1tSC05NFZ1QlljMXZwUmxvUDFNTURacDljRGpoWW84UzF1X19TSTZ2RThaWWswUUxLZnpHcFRRSGxleGpvNUJheVZwT0doQW12a2kyWkJLaFJ3MmlJUHgwSDg4NGtyRkxBR2VVbnFVczNjSUNlYk0xalBOMlBhUWZzc09vcU55dktQSF9XQdIB3AFBVV95cUxPZzNwMHduTVctbTBBdWdYa2FVbDVqYVJ0TkRsdHJCLXZJSThHekM0QVhWbThocWx6Y0dtVDVqVWlSdWVLR0VPVW5SaHEzaTRSWl9zNlRtU3pfTHEtMUJ3b0ZXM0xKTnlEci1RU0VaZTNTbHVaU3VLS29HXzMta2gxQXp3MVg5NFI1SklOUTc4YkQ5MWl1RnYwMk5HNGsxSnk0OHN2M1ZSQXVvMkhkbnJpQ20zbzMtb1V2bjdzMGZjX3NpQXgxOHp5dTdwM0lqQjBXSFJxYlBhdHhRQllk?oc=5"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/modi-begins-four-nation-tour-india-eu-fta-signing-canada-cepa-push-g20-in-miami-on-agenda/article71798995.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece"
+    }
+   ],
+   "id": "d20261210-001"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "US Fed raises interest rates to 4-4.25% despite pressure from Trump",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The US Federal Reserve voted unanimously to raise interest rates to a target range of 4.00% to 4.25% to combat elevated inflation, defying public and private pressure from President Donald Trump who demanded rate cuts.",
+   "pointers": [
+    "The 12-member Federal Open Market Committee (FOMC) voted unanimously for the 25 basis point rate hike.",
+    "The Fed's preferred inflation gauge, the personal consumption expenditure price index, stood at 3.84% in October.",
+    "US annualised economic growth reached 4.3% in the three months to September.",
+    "On the Multi Commodity Exchange (MCX), gold futures for February 2027 delivery fell ₹400 to ₹1,29,701 per 10 grams following the announcement."
+   ],
+   "examAngle": "Aspirants should note the interplay between central bank independence, inflation targeting, and fiscal pressures in major advanced economies like the US.",
+   "interviewQ": "To what extent should central banks compromise monetary policy independence when faced with intense pressure from the executive branch of government?",
+   "upsc": "GS3: Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+   "keyTerms": [
+    {
+     "term": "Federal Open Market Committee (FOMC)",
+     "meaning": "The branch of the US Federal Reserve System that determines the direction of monetary policy."
+    },
+    {
+     "term": "Basis Points (bps)",
+     "meaning": "A unit that is equal to 1/100th of 1%, commonly used for changes in interest rates."
+    }
+   ],
+   "quiz": {
+    "q": "Following the December 2026 meeting, what is the new target range for the US federal funds rate set by the FOMC?",
+    "options": [
+     "3.50% to 3.75%",
+     "4.00% to 4.25%",
+     "4.50% to 4.75%",
+     "5.00% to 5.25%"
+    ],
+    "answer": 1,
+    "explain": "The FOMC voted unanimously to raise rates to a target range between 4.00% and 4.25% to tackle elevated inflation."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYlJfVDVSd2hOWFdVajI5MFZzVFVoLUplVkN0RjhUVm9TNWcyWTNraDVnc09IdVhlMXZXNTB0NnN5VDBEdXhEcjBHSS1uYUNPam9yTnlicU1MWEJvcGJ0alBtem9rWUpnQXZaQlo5ZGF0SGhJY3dCU2Q0bXFMQU5EcmpRLWMwT2tWNFBReENXZjl5bDRXSmJSbUIydnVTWVZjWTU1QkF4Sm1WOVFObE4wVVg2dk16WkQ3TE14SkJ1VGYtal8wTXBTMHNucS1TSkNFd1HSAdcBQVVfeXFMTmJtNjNSbWVVX2JvMkpCSXhST1p5MjE0b20zUEh4aUYwYUw3MENiTVNRU1V6RVoxUk9UeGZDbGpPMmxIbzlHdm82eXA2MFVsdW4zSDg2TW80QnpLeUhRbkctLU9hcnE2emczTEJ0R29MdEI5V3ZVS0lpY2xGRm90X3RiOE1xRUt2bzhYVW0wZVFHakliQmZPalJHQi14Qndsck0tZEprVW1YdlBoR2t2aTZldGdJRmVOZ0ZtTEtCXzJJVTRLY0l1a1hQOHhucUNFX3hWQUpJX1U?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-bullion-rally-to-rs-1-36-lakh-10g-after-us-fed-rate-hike-fxempire-identifies-3-upside-targets-11796899274060.html"
+    }
+   ],
+   "id": "d20261210-002"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Former Israeli military chief Gadi Eisenkot secured a coalition agreement with an ultra-Orthodox Jewish party, paving the way for a parliamentary confidence vote to replace Benjamin Netanyahu as prime minister.",
+   "pointers": [
+    "Gadi Eisenkot leads the centre-right Yashar party.",
+    "His prospective coalition holds 54 of the 120 parliamentary seats.",
+    "Eisenkot is poised to become Israel's first Mizrahi prime minister.",
+    "Key coalition commitments include establishing a state commission of inquiry into the security failures preceding the October 7, 2023 attacks within two weeks of taking office."
+   ],
+   "examAngle": "Questions can test knowledge of Israeli parliamentary politics, coalition dynamics, and major political shifts in West Asia.",
+   "interviewQ": "How might a change in Israeli leadership under Gadi Eisenkot alter West Asian geopolitics and regional peace plans?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [
+    {
+     "term": "Mizrahi Jew",
+     "meaning": "Jews originating from communities in the Middle East and North Africa."
+    },
+    {
+     "term": "Knesset",
+     "meaning": "The unicameral legislature of the State of Israel."
+    }
+   ],
+   "quiz": {
+    "q": "Which party does opposition leader Gadi Eisenkot lead in Israel?",
+    "options": [
+     "Likud",
+     "Yashar",
+     "Yesh Atid",
+     "Yisrael Beiteinu"
+    ],
+    "answer": 1,
+    "explain": "Gadi Eisenkot leads the centre-right Yashar party, which means 'straight' in Hebrew."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemNEanFPTFZHUlhqNUV6MkNCemRhay1wcmpnZjVXMW9yX1lzT1RKUzIwbVpvMDhaRXVIWmpwZWd4OEo2alNMVkZUc2hrN2V2dXRrS2RNcERRQVBzajZhTmJjSVEyMld4UGtRZFNYc3ktT3ZTYUFReVlNeEtFWHJiOTNldTNjNWNvYWhqMzcyR0tRbzJWTnJ6dERSZnlwUlFFaUhrY3ZteGRmZnRIXzdnMG1OVm9TVDBabEdfYkpWMm1UdFptVm5F?oc=5"
+    }
+   ],
+   "id": "d20261210-003"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Putin holds annual year-end news conference amid ongoing Ukraine conflict",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Russian President Vladimir Putin held his traditional end-of-year televised news conference, addressing domestic economic challenges, military strategy in Ukraine, and international relations.",
+   "pointers": [
+    "Putin claimed that asset seizures of foreign companies inside Russia represent anti-corruption measures rather than nationalisation.",
+    "He revealed that US President Donald Trump had asked Russia not to take control of Coca-Cola's Russian assets, a request Moscow accommodated.",
+    "Putin stated that Russia hopes to work with the next French president to restore bilateral partnerships following France's upcoming election.",
+    "He reiterated that Moscow has no plans to attack Europe while demanding tangible and legally binding security guarantees."
+   ],
+   "examAngle": "Useful for understanding Russia's official stance on geopolitical security, sanctions, and economic resilience in current affairs tests.",
+   "interviewQ": "How do prolonged conflicts like the war in Ukraine reshape global energy supply chains and diplomatic alignments among major powers?",
+   "upsc": "GS2: Important International institutions, agencies and fora - their structure, mandate.",
+   "keyTerms": [
+    {
+     "term": "War of Attrition",
+     "meaning": "A military campaign designed to wear down an enemy to the point of collapse through continuous losses in personnel and material."
+    }
+   ],
+   "quiz": {
+    "q": "Which major US company did Vladimir Putin reveal had its Russian assets spared following a request from Donald Trump?",
+    "options": [
+     "PepsiCo",
+     "McDonald's",
+     "Coca-Cola",
+     "Starbucks"
+    ],
+    "answer": 2,
+    "explain": "Putin revealed that US President Donald Trump asked him not to take control over Coca-Cola's assets in Russia, which Moscow accommodated."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+    }
+   ],
+   "id": "d20261210-004"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Houthi projectile strikes Riyadh's Kingdom Tower, injuring 13 people",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Thirteen people were injured when a projectile launched by Yemen's Houthi movement struck the Kingdom Tower in Riyadh, marking the second skyscraper hit in the Saudi capital within a week.",
+   "pointers": [
+    "The attack on Kingdom Tower injured seven Saudi citizens and six residents, causing material damage.",
+    "Kingdom Tower is owned by Saudi billionaire Alwaleed bin Talal via Kingdom Holding Company.",
+    "The Houthis currently control the Bab al-Mandab strait, through which up to 10% of global maritime trade passes.",
+    "The conflict in Yemen has displaced 4.5 million people over 12 years, with acute food insecurity affecting more than 18 million individuals."
+   ],
+   "examAngle": "Aspirants should track maritime security choke points like the Bab al-Mandab strait and regional stability in the Middle East.",
+   "interviewQ": "In what ways do non-state actors like the Houthis threaten critical global trade routes, and what are the limits of military coalitions in countering asymmetrical maritime threats?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+   "keyTerms": [
+    {
+     "term": "Bab al-Mandab Strait",
+     "meaning": "A critical sea choke point connecting the Red Sea to the Gulf of Aden and the Indian Ocean."
+    },
+    {
+     "term": "Asymmetrical Warfare",
+     "meaning": "Warfare between belligerents whose relative military power differs significantly."
+    }
+   ],
+   "quiz": {
+    "q": "Which prominent Riyadh skyscraper was damaged in a projectile attack by the Houthis, injuring 13 people?",
+    "options": [
+     "Burj Riyadh",
+     "Kingdom Tower",
+     "Al Faisaliah Center",
+     "PIF Tower"
+    ],
+    "answer": 1,
+    "explain": "The Kingdom Tower in Riyadh was struck by a Houthi projectile, causing material damage and injuring 13 people."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+    }
+   ],
+   "id": "d20261210-005"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
+   "category": "schemes",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Union Cabinet approved the Sagarmala 2.0 scheme with an outlay of ₹8,872.85 crore for ten years from FY 2026-27 to FY 2035-36. The programme aims to augment port-led infrastructure, add 160 million tonnes per annum of port capacity, and execute 18 island development projects.",
+   "pointers": [
+    "Financial outlay is ₹8,872.85 crore for a ten-year period from FY 2026-27 to FY 2035-36.",
+    "Aims to add about 160 million tonnes per annum (MTPA) of additional port capacity.",
+    "Includes 18 island development projects across Andaman and Nicobar and Lakshadweep islands.",
+    "Phase 1 of Sagarmala launched in March 2015 has undertaken about 845 projects totaling ₹6.06 lakh crore.",
+    "The scheme covers five core pillars including port modernisation, connectivity, and industrialisation."
+   ],
+   "examAngle": "Questions can be asked on the financial outlay, duration, and core objectives of the Sagarmala 2.0 scheme in government schemes sections.",
+   "interviewQ": "How does port-led development under schemes like Sagarmala reduce logistics costs for Indian manufacturing?",
+   "upsc": "GS3: Infrastructure: Ports, Roads, Airports, Railways",
+   "keyTerms": [
+    {
+     "term": "Sagarmala Programme",
+     "meaning": "An initiative by the Ministry of Ports, Shipping and Waterways to harness India's coastline for port-led economic development."
+    },
+    {
+     "term": "MTPA",
+     "meaning": "Million tonnes per annum, a standard unit for measuring port cargo handling capacity."
+    }
+   ],
+   "quiz": {
+    "q": "What is the total financial outlay approved for the Sagarmala 2.0 scheme?",
+    "options": [
+     "₹5,000 crore",
+     "₹8,872.85 crore",
+     "₹12,500 crore",
+     "₹1.57 lakh crore"
+    ],
+    "answer": 1,
+    "explain": "The Union Cabinet approved Sagarmala 2.0 with an outlay of ₹8,872.85 crore for ten years starting FY 2026-27."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347867"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/what-is-the-sagarmala-scheme-all-about-explainer/article71798706.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/sagarmala-2-0-how-8872-crore-plan-aims-to-transform-indias-maritime-economy/videoshow/136616677.cms"
+    }
+   ],
+   "id": "d20261210-006"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "West Bengal Assembly passes resolution to rename state as Paschimbanga",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The West Bengal Legislative Assembly unanimously passed a resolution under Rule 169 to rename the state as Paschimbanga across all languages. The proposal will now be forwarded to the Union government for parliamentary approval.",
+   "pointers": [
+    "Resolution tabled by Minister of Parliamentary Affairs Shankar Ghosh under Rule 169.",
+    "Proposes a uniform name of 'Paschimbanga' in English and Hindi, and 'পশ্চিমবঙ্গ' in Bengali.",
+    "Passed unanimously with support from both treasury benches and opposition parties.",
+    "Requires approval by the Parliament by a simple majority to officially amend state nomenclature."
+   ],
+   "examAngle": "UPSC aspirants should note the constitutional procedure for renaming states under Article 3 of the Indian Constitution.",
+   "interviewQ": "What is the constitutional process involved when a state legislature passes a resolution to change its name?",
+   "upsc": "GS2: Indian Constitution - Features, amendments and territorial changes",
+   "keyTerms": [
+    {
+     "term": "Article 3",
+     "meaning": "Empowers Parliament to alter the boundaries, areas, or names of existing states by law."
+    }
+   ],
+   "quiz": {
+    "q": "Under which constitutional article does Parliament enact legislation to alter the name of a state?",
+    "options": [
+     "Article 1",
+     "Article 2",
+     "Article 3",
+     "Article 368"
+    ],
+    "answer": 2,
+    "explain": "Article 3 grants Parliament the authority to form new states and alter areas, boundaries, or names of existing states."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga/article71799318.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/why-bjp-is-keen-to-associate-paschim-with-banga-in-its-new-rechristening-exercise-of-the-state-explained/article71737680.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga-in-all-languages-101796897896355.html"
+    }
+   ],
+   "id": "d20261210-007"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "RBI issues voluntary framework for responsible adoption of AI in finance",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Reserve Bank of India released the Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026. The framework mandates human oversight, kill switches, and continued access to conventional banking channels for customers.",
+   "pointers": [
+    "Covers banks, NBFCs, fintechs, and third-party AI model developers.",
+    "Demands effective intervention mechanisms, override options, and kill-switches for agentic AI.",
+    "Financial institutions remain fully accountable for third-party AI system outcomes.",
+    "Mandates that customers must be informed when interacting with AI and provided non-AI alternatives."
+   ],
+   "examAngle": "Important for questions on financial regulation, fintech compliance, and central bank guidelines on emerging technologies.",
+   "interviewQ": "How can financial institutions balance the efficiency gains of artificial intelligence with accountability and risk management?",
+   "upsc": "GS3: Indian Economy - Mobilization of resources, banking reforms, and technology adaptation",
+   "keyTerms": [
+    {
+     "term": "Agentic AI",
+     "meaning": "AI systems capable of executing independent actions with minimal ongoing human supervision."
+    },
+    {
+     "term": "Kill-switch",
+     "meaning": "A mechanism designed to immediately shut down or disable an autonomous system in emergencies."
+    }
+   ],
+   "quiz": {
+    "q": "Who is ultimately accountable for decisions taken by third-party AI systems deployed by a financial institution under the new RBI guidance?",
+    "options": [
+     "The third-party technology vendor",
+     "The deploying financial institution",
+     "The Reserve Bank of India",
+     "The end customer"
+    ],
+    "answer": 1,
+    "explain": "The RBI guidance states that the entity deploying a third-party AI system remains fully accountable to customers for its use and outcomes."
+   },
+   "sources": [
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-seeks-human-oversight-kill-switches-as-lenders-embrace-artificial-intelligence/articleshow/136621212.cms"
+    }
+   ],
+   "id": "d20261210-008"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Tata Sons to inform RBI it will list within six months of nod",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Tata Sons is set to inform the RBI that it plans to list its shares within six months of securing shareholder approval. The move comes as regulatory pressure mounts under central bank rules requiring upper-layer NBFCs to go public.",
+   "pointers": [
+    "Classified as an upper-layer non-banking financial company and core investment company by the RBI.",
+    "Standalone assets stood at ₹2.01 lakh crore as of March 2026.",
+    "Tata Trusts holds a 66% stake through multiple entities, while the SP Group holds 18.4%.",
+    "The RBI rejected Tata Sons' application to surrender its core investment company registration."
+   ],
+   "examAngle": "Useful for business awareness and case studies on corporate governance, regulatory compliance, and non-banking financial regulations.",
+   "interviewQ": "What are the regulatory implications for a core investment company classified as an upper-layer NBFC by the RBI?",
+   "upsc": "GS3: Indian Economy - Banking regulation and financial markets",
+   "keyTerms": [
+    {
+     "term": "Core Investment Company (CIC)",
+     "meaning": "A non-banking financial company carrying out acquisition of shares and securities with certain asset holding conditions."
+    }
+   ],
+   "quiz": {
+    "q": "As which category of financial institution has Tata Sons been classified by the Reserve Bank of India, triggering mandatory listing rules?",
+    "options": [
+     "Payment Bank",
+     "Upper-layer Non-Banking Financial Company",
+     "Housing Finance Company",
+     "Asset Reconstruction Company"
+    ],
+    "answer": 1,
+    "explain": "Tata Sons was classified as an upper-layer NBFC in 2022, subjecting it to strict regulatory requirements including public listing."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/articleshow/136593188.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/why-is-indias-tata-sons-facing-pressure-to-list-on-stock-markets-tata-ipo-noel-tata-chandrasekaran-problems-rbi-listing-rules-deadline/articleshow/136616949.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-vs-tata-trusts-the-rules-leadership-rift-and-battle-over-a-potential-ipo/articleshow/136616733.cms"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRm1NdTZyR2xzWkVCWnZTLWdBUU1pVGJ1S1lRWmNRckpVTTFEX18za0o0eEx2SGJmZFpxbnBrSmptODg3THRTdGJLSVlnX2VFUHFCa2RPWTFLWmt2aGpTazhTLVA5N0Mxb2RPSU5iaGlUcEV1ZW81VHVSc0tvbTNKbEVCWENpVzlyb3RNMFgweERLRjlGa09pZUk4cll5U1NGZVB0cEs5RExSblFqTWZSQlZISk8yT1V1RDVz?oc=5"
+    }
+   ],
+   "id": "d20261210-009"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Nationwide cybercrime crackdown busts network, 49 arrested",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Indian Cyber Crime Coordination Centre (I4C), in coordination with state police forces, arrested 49 individuals across 38 locations in eight states. The syndicate used malicious Android APK files disguised as government apps and utility tools to siphon funds.",
+   "pointers": [
+    "Operations executed across 8 states including Bihar, Jharkhand, Rajasthan, Uttar Pradesh, and Delhi.",
+    "Syndicates distributed malicious Android APK files disguised as government services or bill payment tools.",
+    "National Cyber Crime Reporting Portal recorded 26,268 APK-related complaints with losses around ₹133 crore in 2026.",
+    "Seized 98 mobile phones, 10 laptops, and other digital devices during the raids."
+   ],
+   "examAngle": "Relevant for questions on internal security, cyber threats, and institutional mechanisms like the I4C.",
+   "interviewQ": "How do digital arrest scams and malicious APK distribution networks exploit technological vulnerabilities, and what countermeasures are needed?",
+   "upsc": "GS3: Internal Security - Cybersecurity challenges and institutional response",
+   "keyTerms": [
+    {
+     "term": "I4C",
+     "meaning": "Indian Cyber Crime Coordination Centre, established under the Ministry of Home Affairs to handle cybercrime comprehensively."
+    },
+    {
+     "term": "APK File",
+     "meaning": "Android Package Kit, the file format used by the Android operating system for distribution and installation of mobile apps."
+    }
+   ],
+   "quiz": {
+    "q": "Which agency under the Ministry of Home Affairs coordinated the multi-state crackdown against malicious APK cyber syndicates?",
+    "options": [
+     "National Investigation Agency",
+     "Indian Cyber Crime Coordination Centre (I4C)",
+     "Central Bureau of Investigation",
+     "Enforcement Directorate"
+    ],
+    "answer": 1,
+    "explain": "The I4C under the Union Home Ministry coordinated the pan-India enforcement operation across eight states."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/major-criminal-network-busted-49-arrested-in-major-crackdown-on-cybercrime-amit-shah-101796901588208.html"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347847"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/cybercrime-crackdown-nearly-50-arrested-across-8-states-in-major-op-govt-flags-fake-apps/articleshow/136621036.cms"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/delhi-police-stop-10-cyber-fraud-attempts-across-6-states-prevent-additional-losses-of-5-35-crore-101796898783971.html"
+    }
+   ],
+   "id": "d20261210-010"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Allahabad HC quashes journalist Satyam Verma's NSA detention and orders compensation",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "The Allahabad High Court quashed the preventive detention of journalist Satyam Verma under the National Security Act, citing personal bias by Noida District Magistrate Medha Roopam. The court ordered ₹10 lakh in compensation to be recovered from responsible officials and directed the withdrawal of NSA detention powers from the DM.",
+   "pointers": [
+    "The bench comprised Justice Atul Sreedharan and Justice Achal Sachdev.",
+    "The court ordered ₹10 lakh in compensation to be paid within 30 days, recoverable from official salaries.",
+    "Verma was detained under the NSA in connection with the April 2026 Noida workers' protest.",
+    "The petition argued an ironclad alibi, showing Verma was 500 km away in Lucknow at the time of the incident.",
+    "The state was directed to forthwith withdraw NSA preventive detention powers from Noida DM Medha Roopam."
+   ],
+   "examAngle": "Important for UPSC Prelims (National Security Act provisions) and Mains GS2 on the judiciary, misuse of preventive detention, and fundamental rights.",
+   "interviewQ": "How do you balance national security with individual liberty in the context of preventive detention laws like the NSA?",
+   "upsc": "GS2: Indian Constitution - historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+   "keyTerms": [
+    {
+     "term": "National Security Act (NSA), 1980",
+     "meaning": "An act providing for preventive detention in certain cases and for connected matters."
+    },
+    {
+     "term": "Habeas Corpus",
+     "meaning": "A writ requiring a person under arrest to be brought before a judge or into court, especially to secure the person's release unless lawful grounds are shown for their detention."
+    }
+   ],
+   "quiz": {
+    "q": "Under which constitutional provision is a writ of Habeas Corpus primarily issued by the Supreme Court to challenge illegal detention?",
+    "options": [
+     "Article 14",
+     "Article 19",
+     "Article 21",
+     "Article 32"
+    ],
+    "answer": 3,
+    "explain": "Article 32 provides the right to constitutional remedies, empowering the Supreme Court to issue writs such as Habeas Corpus."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/allahabad-hc-quashes-satyam-verma-nsa-detention-compensation-561970"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/allahabad-hc-orders-withdrawal-of-noida-dm-medha-roopams-nsa-detention-powers-highest-degree-derision-journalist-satyam-verma-101796900672911.html"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/allahabad-hc-satyam-verma-nsa-detention-withdraws-powers-noida-dm-medha-roopam-561978"
+    }
+   ],
+   "id": "d20261210-011"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Supreme Court bars flag-hoisting at disputed tree on Thiruparankundram hill",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Supreme Court permitted the Sikandar Badushah Dargah to proceed with preparations for the Urs and Sandanakoodu festival but barred ceremonial flag hoisting at the disputed Kallathi tree. The court permitted temporary flag hoisting inside the Dargah premises under CRPF supervision and banned non-vegetarian food and animal sacrifice on the hill.",
+   "pointers": [
+    "The bench comprised Justices Aravind Kumar and Vipul M. Pancholi.",
+    "The Dargah was permitted to conduct its annual Urs and Sandanakoodu festivities.",
+    "Flag hoisting at the disputed Kallathi tree near the Deepathoon was prohibited; temporary hoisting inside the Dargah was allowed under CRPF supervision.",
+    "Animal sacrifice, carrying meat, and cooking or carrying non-vegetarian food from the base to the top of Thiruparankundram hill were banned.",
+    "Following the order, Dargah counsel stated that the management would not hoist the flag anywhere else."
+   ],
+   "examAngle": "Useful for UPSC Mains GS1 and GS2 regarding communal harmony, freedom of religion under Article 25, and judicial management of places of worship disputes.",
+   "interviewQ": "How should the state balance competing religious claims over shared or disputed sacred spaces?",
+   "upsc": "GS1: Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times.",
+   "keyTerms": [
+    {
+     "term": "Urs Festival",
+     "meaning": "An annual festival held to commemorate the death anniversary of a Sufi saint."
+    },
+    {
+     "term": "Deepathoon",
+     "meaning": "A stone pillar atop Thiruparankundram hill used for lighting lamps during specific festivals."
+    }
+   ],
+   "quiz": {
+    "q": "Freedom of conscience and free profession, practice and propagation of religion is guaranteed under which Article of the Indian Constitution?",
+    "options": [
+     "Article 19",
+     "Article 21",
+     "Article 25",
+     "Article 29"
+    ],
+    "answer": 2,
+    "explain": "Article 25 of the Constitution guarantees freedom of conscience and the right freely to profess, practice, and propagate religion to all persons in India."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-bars-thiruparankundram-dargah-from-hoisting-flag-at-tree-for-urs-festival-561947"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-allows-urs-bars-flag-hoisting/article71798859.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/unacceptable-madurai-dargah-refuses-scs-alternative-to-hoist-flag-away-from-disputed-tree/articleshow/136618370.cms"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/our-stand-vindicated-tamil-nadu-bjp-welcomes-sc-ruling-restricting-flag-hoisting-at-disputed-site-atop-madurai-hill-101796892897088.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/thiruparankundram-row-sc-bars-animal-sacrifice-non-veg-food-during-urs-festival-what-it-told-dargah-panel/articleshow/136615375.cms"
+    }
+   ],
+   "id": "d20261210-012"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "US confirms FBI Director Kash Patel made unannounced trip to Moscow",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "US Attorney General Todd Blanche confirmed that FBI Director Kash Patel made an unannounced visit to Moscow for discussions with Russian counterparts. It marks the first visit by an FBI director to Russia since 2013, amid ongoing diplomatic negotiations concerning the Ukraine war.",
+   "pointers": [
+    "FBI Director Kash Patel traveled to Moscow in an unannounced visit over the weekend.",
+    "Attorney General Todd Blanche stated the visit involved coordination, cybersecurity, and counterterrorism discussions.",
+    "This is the first visit by an FBI director since Robert Mueller traveled to Moscow in 2013.",
+    "Media reports indicated Patel met with Alexander Bortnikov, head of Russia's Federal Security Service (FSB).",
+    "A Justice Department Boeing 757 was tracked flying into Moscow and St Petersburg during the trip."
+   ],
+   "examAngle": "Relevant for UPSC International Relations and international current affairs in management entrance tests.",
+   "interviewQ": "How do backchannel intelligence contacts impact ongoing geopolitical conflicts like the Russia-Ukraine war?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [
+    {
+     "term": "Federal Bureau of Investigation (FBI)",
+     "meaning": "The domestic intelligence and security service of the United States."
+    },
+    {
+     "term": "Federal Security Service (FSB)",
+     "meaning": "The principal security agency of the Russian Federation."
+    }
+   ],
+   "quiz": {
+    "q": "Who was the last FBI Director prior to Kash Patel to visit Russia officially in 2013?",
+    "options": [
+     "James Comey",
+     "Christopher Wray",
+     "Robert Mueller",
+     "Director John Brennan"
+    ],
+    "answer": 2,
+    "explain": "Robert Mueller traveled to Moscow in 2013 to discuss joint investigations into the Boston Marathon bombing."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaERWQ0tJUXRLck1nUWtxekNwcGl0TF9LTHB5RzlaYlFZQlZmemNJbGNNRFFnYUU3UThQVW1nQkdkMEtSTjRWQVpNX2dlcHVlNjUzZjRDTHFyV0NTMUVLLXM2YktYRGowTGdPZWNQTEpaNHhEUWZVRVZ3bDRHSEhtVU9PeXh0LXhacTE4WGYwTERSeE1OUGhxYjc2TGpPbC1NV3JncnBjdnNNbzUySGYzRG8xSnpGZw?oc=5"
+    }
+   ],
+   "id": "d20261210-013"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
+   "category": "business",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "The Bombay Stock Exchange suspended trading in SpiceJet shares due to delayed financial results, prompting the airline to appeal before the Securities Appellate Tribunal. Meanwhile, the cash-strapped carrier extended its flight suspension and sought emergency government financial assistance.",
+   "pointers": [
+    "BSE suspended trading in SpiceJet shares for non-compliance with financial reporting regulations.",
+    "SpiceJet reported a standalone net loss of approximately ₹1,843 crore for FY26.",
+    "The airline moved the Securities Appellate Tribunal against the trading suspension.",
+    "SpiceJet extended its scheduled flight operations suspension until December 17, 2026.",
+    "Mint reported a bailout request of $195 million seeking tax refunds and loan relief, alongside a proposed ₹5,500 crore fund raise."
+   ],
+   "examAngle": "Important for business awareness, corporate governance, SEBI regulations, and economic current affairs in MBA entrance exams.",
+   "interviewQ": "What systemic risks do financial distress and grounding of major airlines pose to the Indian aviation sector?",
+   "upsc": "GS3: Indian Economy - growth, development and employment.",
+   "keyTerms": [
+    {
+     "term": "Securities Appellate Tribunal (SAT)",
+     "meaning": "A statutory body established to hear appeals against orders passed by SEBI or stock exchanges."
+    },
+    {
+     "term": "Going Concern",
+     "meaning": "An accounting term for a business that has enough resources to continue operating indefinitely without the threat of liquidation."
+    }
+   ],
+   "quiz": {
+    "q": "What is the primary function of the Securities Appellate Tribunal (SAT) in India?",
+    "options": [
+     "To formulate monetary policy for commercial banks",
+     "To hear appeals against orders passed by SEBI and stock exchanges",
+     "To regulate foreign direct investment inflows",
+     "To audit annual financial statements of all listed companies"
+    ],
+    "answer": 1,
+    "explain": "SAT is a statutory tribunal created to hear and dispose of appeals against orders passed by the Securities and Exchange Board of India or stock exchanges."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/bse-suspends-trading-in-shares-of-cash-strapped-spicejet/article71798395.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/spicejet-seeks-195-million-govt-bailout-through-loans-tax-refunds-as-crisis-deepens-flights-suspended-till-17-dec-11796898569991.html"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0t6Zl91REFaZXpmRnlIcmY3MHZsYXFRbVdrZXdzcDUtRHhqSm82OUpKd2tJRXoxNU5pd1dWN0hVQ1hheEJsU25udE1BV25GM2N4MlBVQWVlWmI0Qlc4ajJKVVFOYnJtUHd2VGhfblJwSmIxWGxTLVA2eU82bENfN0NiLWhmbnNmQkFjbnlIMjVZTWkxcno2cEJqSmtGTzdSMFJXeEp5TTBONjZYVk1hY01WN01uWU8xb1pvT9IBwwFBVV95cUxQMkJTZFlpeHpRLXFDdE5SdVh5aVZ0eTR5bWlxeUhTV3RkaDVtLVB1bVZ6NDNPVlpEVC10RXlLZ05IcGlQblJKVVh5MlhvdGJIdlFWTHlJZVlzRGhwMmlBanljVTUwNS1PTElZRjBFc21NSFd3TTNpNm9scEpxblFUOV9NakdUQ2daRGdmUWMza2tNaWlwS0Zwc0Y2bF9IZldOSXpibi0wbnBaVmdxZS1DUFVlX09fVHZINERhSjBQV2NDQkk?oc=5"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/bse-suspends-trading-in-spicejet-stock/article71798349.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUJxZ0FDemI2emF6Q1pCRVRyMGFnbUFvODdTcDZOQVZWZkZ6Zks3aVJzeTVTUjAxNTJKeFhvQ1VHNTBjR3Myb1lOczlsaW9oVUpYRlZOdnZTZmM0Z20tR2VFVmVPeWYtanZGc216cDNZVmN4ZFZEd3VLWW5DUGJnYjdycEJ4alctQnFqUzRFeGpod1l0aFpIaGw1MUo5U2habmpiU1FINVU?oc=5"
+    }
+   ],
+   "id": "d20261210-014"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "NSE market capitalization crosses historic ₹6 lakh crore milestone",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "The National Stock Exchange saw its market capitalization surpass ₹6 lakh crore for the first time as its shares rallied to a 52-week high, bucking broader market losses. The exchange ranks as India's ninth most valuable listed company following its September IPO debut.",
+   "pointers": [
+    "NSE shares climbed 1.55% to a 52-week high of ₹2,432 apiece on the BSE.",
+    "Total market capitalization crossed ₹6 lakh crore (specifically ₹6.01 to ₹6.02 lakh crore) for the first time.",
+    "The stock has gained approximately 36% to 38% over its IPO issue price of ₹1,785.",
+    "The milestone was achieved despite broader benchmark indices like the BSE Sensex and NSE Nifty recording losses.",
+    "NSE made its trading debut on the BSE on September 24 following a ₹22,569-crore initial public offering."
+   ],
+   "examAngle": "Useful for questions on Indian capital markets, financial sector performance, and major corporate milestones in entrance tests.",
+   "interviewQ": "What factors contribute to the stellar valuation and retail investor interest in stock exchange listings in India?",
+   "upsc": "GS3: Indian Economy - mobilization of resources, growth and development.",
+   "keyTerms": [
+    {
+     "term": "Market Capitalization",
+     "meaning": "The total dollar market value of a company's outstanding shares of stock."
+    },
+    {
+     "term": "Initial Public Offering (IPO)",
+     "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
+    }
+   ],
+   "quiz": {
+    "q": "When did the National Stock Exchange make its trading debut following its major initial public offering?",
+    "options": [
+     "August 2026",
+     "September 2026",
+     "October 2026",
+     "November 2026"
+    ],
+    "answer": 1,
+    "explain": "The National Stock Exchange made its trading debut on the BSE on September 24 following its ₹22,569-crore IPO."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/nse-hits-rs-6-lakh-crore-milestone-as-shares-rally-to-record-high-despite-market-wide-losses/articleshow/136618217.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/markets/nses-market-value-tops-6-lakh-crore-on-record-rally/article71799241.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/elite-entry-nse-enters-rs-6-lakh-crore-m-cap-club-9th-most-valuable-company-now-top-10-list-up-38-from-ipo-price-11796894070475.html"
+    }
+   ],
+   "id": "d20261210-015"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "South Korea parliament impeaches Supreme Court chief justice Jo Hee-de",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "South Korea's parliament voted to impeach Supreme Court Chief Justice Jo Hee-de over his handling of cases linked to former president Yoon Suk Yeol's 2024 martial law declaration. This marks the first time in modern South Korean history that a chief justice has faced impeachment, setting up a trial at the Constitutional Court.",
+   "pointers": [
+    "The impeachment motion passed with 169 votes in favour out of 180 participating lawmakers.",
+    "Jo Hee-de is 69 years old and due to retire next year upon reaching the mandatory retirement age of 70.",
+    "An earlier impeachment motion in 1985 during military rule failed to clear parliament.",
+    "The motion cited six grounds, including judicial independence concerns and the handling of election law cases."
+   ],
+   "examAngle": "Important for understanding constitutional crises, judicial independence, and comparative political institutions in East Asia.",
+   "interviewQ": "How do constitutional mechanisms like impeachment safeguard democratic institutions during executive overreach, as seen in South Korea?",
+   "upsc": "GS2: International relations - Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests / Polity",
+   "keyTerms": [
+    {
+     "term": "Martial Law",
+     "meaning": "Temporary rule by military authorities of designated civilian areas, usually during times of emergency or civil crisis."
+    }
+   ],
+   "quiz": {
+    "q": "Which South Korean official became the first chief justice in modern history to face parliamentary impeachment in December 2026?",
+    "options": [
+     "Yoon Suk Yeol",
+     "Jo Hee-de",
+     "Han Duck-soo",
+     "Lee Jae Myung"
+    ],
+    "answer": 1,
+    "explain": "South Korea's parliament voted to impeach Supreme Court Chief Justice Jo Hee-de over his handling of martial law-related cases."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/south-koreas-parliament-impeaches-supreme-court-chief-justice-in-historic-first/articleshow/136618254.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece"
+    }
+   ],
+   "id": "d20261210-016"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Year 2027 virtually certain to be world's hottest on record, Met Office warns",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "The UK Met Office has forecast that 2027 will be the hottest year on record globally, driven by human-induced climate change stacked on top of a powerful El Niño event. Meanwhile, the EU's Copernicus Climate Change Service confirmed that November 2026 marked the first month where global temperatures averaged more than 2°C above pre-industrial levels.",
+   "pointers": [
+    "Global temperatures in 2027 are forecast to be between 1.58°C and 1.82°C above pre-industrial averages (1850-1900).",
+    "November 2026 recorded global daily surface temperatures at or above 2°C for 15 days, including 12 consecutive days.",
+    "The exceptionally strong El Niño in the tropical Pacific is pushing sea surface temperatures to record highs.",
+    "The Paris Agreement aims to limit global warming to 1.5°C above pre-industrial levels."
+   ],
+   "examAngle": "Vital for questions on climate change milestones, El Niño impacts, global warming thresholds, and international environmental agreements like the Paris Accord.",
+   "interviewQ": "How do natural climate cycles like El Niño interact with anthropogenic global warming to accelerate extreme weather events?",
+   "upsc": "GS3: Environment - Conservation, environmental pollution and degradation, environmental impact assessment",
+   "keyTerms": [
+    {
+     "term": "El Niño",
+     "meaning": "A climate pattern characterized by warming of surface waters in the eastern tropical Pacific Ocean, impacting global weather."
+    }
+   ],
+   "quiz": {
+    "q": "According to the UK Met Office forecast released in December 2026, which year is predicted to be the world's hottest on record?",
+    "options": [
+     "2026",
+     "2027",
+     "2028",
+     "2030"
+    ],
+    "answer": 1,
+    "explain": "The Met Office predicted that 2027 will surpass previous records, with temperatures averaging around 1.7°C above pre-industrial levels."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/global-daily-temperatures-remained-above-the-2c-threshold-for-12-consecutive-days-towards-november-end/article71798718.ece"
+    }
+   ],
+   "id": "d20261210-017"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Supreme Court reserves verdict on Revanth Reddy's plea in 2015 cash-for-vote case",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Supreme Court reserved its judgment on Telangana Chief Minister A. Revanth Reddy's petition seeking to quash the 2015 cash-for-vote case against him. The bench emphasized that it would examine whether an offer made by a bribe-giver simpliciter attracts an abetment charge under the Prevention of Corruption Act.",
+   "pointers": [
+    "The case stems from a 2015 incident where Revanth Reddy was accused of offering a bribe of ₹50 lakh to nominated MLA Elvis Stephenson during MLC elections.",
+    "The bench was headed by Chief Justice of India Surya Kant, alongside Justices Joymalya Bagchi and V. Mohana.",
+    "The court stated it would not allow courts to become a playground for political rivalries and score-settling.",
+    "Parties were directed to file brief written submissions by December 18, 2026."
+   ],
+   "examAngle": "Useful for questions regarding the scope of the Prevention of Corruption Act, electoral malpractices, and the intersection of politics and judicial proceedings in India.",
+   "interviewQ": "To what extent do prolonged legal battles involving high-profile political figures affect public trust in anti-corruption laws?",
+   "upsc": "GS2: Polity - Judiciary, statutory and regulatory bodies",
+   "keyTerms": [
+    {
+     "term": "Abetment",
+     "meaning": "The act of instigating, encouraging, or intentionally aiding someone to commit a crime."
+    }
+   ],
+   "quiz": {
+    "q": "The 2015 cash-for-vote case involving Telangana CM A. Revanth Reddy primarily relates to elections for which legislative body?",
+    "options": [
+     "Lok Sabha",
+     "Rajya Sabha",
+     "Legislative Council (MLC)",
+     "Municipal Corporation"
+    ],
+    "answer": 2,
+    "explain": "The case involves allegations of bribing a nominated MLA during the Telangana Legislative Council (MLC) elections in 2015."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-telangana-chief-minister-a-revanth-reddy-plea-for-quashing-2015-cash-for-votes-scam-case-bribe-corruption-legislative-council-elections-561963"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/2015-cash-for-vote-case-wont-allow-this-matter-to-become-political-battle-in-court-says-supreme-court/article71799380.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/courts-not-playground-for-political-battles-sc-tells-rivals-reserves-order-on-revanth-reddy-plea-101796900448902.html"
+    }
+   ],
+   "id": "d20261210-018"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "US House approves bipartisan legislation to ban imports of Chinese automobiles",
+   "category": "business",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The US House of Representatives passed the Connected Vehicle Security Act of 2026 to ban imports of Chinese automobiles and automotive technology. Lawmakers framed the measure as an economic and national security necessity to protect domestic manufacturing against heavily subsidized Chinese state enterprises.",
+   "pointers": [
+    "The House bill advanced without opposition amidst heightened congressional scrutiny.",
+    "Proponents argued American automakers face unfair competition from China's state-subsidized industrial policy.",
+    "Critics and environmental advocates contended the ban restricts access to affordable electric vehicles.",
+    "The legislation's prospects in the Senate remain uncertain as the legislative session draws to a close."
+   ],
+   "examAngle": "Important for studying US-China trade tensions, protectionism, supply chain security, and the global electric vehicle market.",
+   "interviewQ": "How do trade restrictions and tariffs on electric vehicles impact global climate goals and supply chain diversification?",
+   "upsc": "GS3: Economy - Growth, development and employment / International trade",
+   "keyTerms": [
+    {
+     "term": "Protectionism",
+     "meaning": "Government actions and policies that restrict international trade to protect domestic businesses and jobs from foreign competition."
+    }
+   ],
+   "quiz": {
+    "q": "What is the primary objective of the Connected Vehicle Security Act passed by the US House in December 2026?",
+    "options": [
+     "To ban imports of Chinese automobiles and vehicle technology",
+     "To subsidize US exports of electric vehicles to China",
+     "To eliminate all tariffs on international auto parts",
+     "To mandate autonomous driving standards nationwide"
+    ],
+    "answer": 0,
+    "explain": "The bill aims to block Chinese vehicles and automotive technology from entering the US market to protect domestic manufacturing."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/business/us-house-of-representatives-passes-bill-to-ban-imports-of-chinese-autos/articleshow/136609434.cms"
+    }
+   ],
+   "id": "d20261210-019"
+  },
+  {
+   "date": "2026-10-09",
+   "headline": "South African jurist Navi Pillay receives Nobel Peace Prize",
+   "category": "awards",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "South African jurist of Indian origin Navanethem 'Navi' Pillay received the 2026 Nobel Peace Prize for her lifelong commitment to international law, human rights, and accountability. The award recognizes her extensive judicial career, including serving on the International Criminal Court and as UN High Commissioner for Human Rights.",
+   "pointers": [
+    "Navi Pillay is an 85-year-old jurist whose grandparents were brought from India to South Africa as indentured labourers.",
+    "She was the first woman to open a law practice in Natal province in 1967, defending anti-apartheid activists and political prisoners.",
+    "She served as president of the International Criminal Tribunal for Rwanda, delivering landmark rulings on rape as a weapon of genocide.",
+    "She also served as the UN High Commissioner for Human Rights from 2008 to 2014."
+   ],
+   "examAngle": "Essential for current affairs questions on Nobel laureates, international humanitarian law, and prominent persons of Indian origin globally.",
+   "interviewQ": "What role do international courts and tribunals play in enforcing accountability for human rights violations in modern geopolitics?",
+   "upsc": "GS2: International relations - Important international institutions, agencies and fora",
+   "keyTerms": [
+    {
+     "term": "International Criminal Court (ICC)",
+     "meaning": "A permanent international tribunal that prosecutes individuals for genocide, crimes against humanity, war crimes, and the crime of aggression."
+    }
+   ],
+   "quiz": {
+    "q": "Navi Pillay, winner of the 2026 Nobel Peace Prize, previously served in which prominent United Nations role?",
+    "options": [
+     "UN Secretary-General",
+     "UN High Commissioner for Human Rights",
+     "President of the UN General Assembly",
+     "Director-General of UNESCO"
+    ],
+    "answer": 1,
+    "explain": "Navi Pillay served as the UN High Commissioner for Human Rights from 2008 to 2014."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/navi-pillay-the-jurist-and-a-redemption/article71569258.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nobel-prize-2026-date-timings-ist-how-to-watch/article71546193.ece"
+    }
+   ],
+   "id": "d20261210-020"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Nipah virus death toll hits five in southern India",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Authorities in southern India have escalated surveillance and containment measures as the Nipah virus death toll rises to five. The zoonotic infection carries a high fatality rate, prompting urgent public health interventions.",
+   "pointers": [
+    "Death toll reached five in southern India",
+    "Authorities accelerated surveillance and containment protocols",
+    "Nipah virus is a zoonotic pathogen with high fatality rates",
+    "Reports issued on December 9 and 10, 2026"
+   ],
+   "examAngle": "Important for public health questions on zoonotic diseases, outbreak management, and epidemic surveillance in India.",
+   "interviewQ": "How can India better balance emergency containment measures with public communication during emerging viral outbreaks like Nipah?",
+   "upsc": "GS3: Disaster management and public health",
+   "keyTerms": [
+    {
+     "term": "Zoonotic disease",
+     "meaning": "An infectious disease that jumps from non-human animals to humans."
+    }
+   ],
+   "quiz": {
+    "q": "The Nipah virus is primarily classified as which type of pathogen?",
+    "options": [
+     "Waterborne bacterial infection",
+     "Zoonotic viral infection",
+     "Airborne fungal spore",
+     "Vector-borne protozoan parasite"
+    ],
+    "answer": 1,
+    "explain": "Nipah virus is a zoonotic virus that can be transmitted to humans from animals such as bats and pigs, as well as through contaminated food."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWVQVDJ1dFBQYUhlRXQxT3FZQVgwSEc0Y0gwdHc2TWRLTWtHNFdhQ2NwT0FYT3hpdU1OV3YxanNNdjdIYnZuLVVfWlJFcHZLMHBVWnFKU0EzdVBrdHFmVHQ0bHR0ZHFzTk40ZGFxdHhBQkxFWDIxazE0NFNETWEzaE9kck1ueGZhQU54bHAtc3pfV2xnNlN2dzdXX0ZhVnQzVktRZWtzU016VmFjbkRELS1UaFh0RUxrb1ctNUZVT3pFSG81RERPT1p6TE1jQkRjR3ZsZm5SV1ZSYXctTnc?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5"
+    }
+   ],
+   "id": "d20261210-021"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "RBI advances Q-SAFE and SETU to future-proof banking",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Reserve Bank of India is advancing its Q-SAFE and SETU frameworks to protect financial institutions against emerging quantum computing and AI decryption threats. An RBI committee survey of 80 financial institutions highlighted significant preparedness gaps in handling post-quantum cryptography.",
+   "pointers": [
+    "RBI committee survey covered 80 financial institutions",
+    "Q-SAFE is the overarching initiative; SETU is the proposed implementation framework",
+    "C-DOT Chairman Rajkumar Upadhyay warned that AI and quantum computing can expose weaknesses in legacy encryption like RSA and ECC",
+    "National Quantum Mission supports indigenous QKD and PQC developments",
+    "C-DOT has developed close to 20 products in quantum communication"
+   ],
+   "examAngle": "Relevant for questions on cybersecurity in banking, digital infrastructure resilience, and India's readiness for quantum technology.",
+   "interviewQ": "How should commercial banks prioritize capital expenditure between immediate digital banking expansion and long-term quantum-safe cryptographic upgrades?",
+   "upsc": "GS3: Science and Technology - developments and applications",
+   "keyTerms": [
+    {
+     "term": "Post-Quantum Cryptography",
+     "meaning": "Cryptographic algorithms designed to be secure against a quantum computer."
+    },
+    {
+     "term": "Quantum Key Distribution",
+     "meaning": "A secure communication method using quantum mechanics to exchange cryptographic keys."
+    }
+   ],
+   "quiz": {
+    "q": "What do the acronyms Q-SAFE and SETU, introduced by the RBI, primarily aim to address?",
+    "options": [
+     "Retail loan default tracking",
+     "Quantum-secure and adaptive financial infrastructure",
+     "Rural agricultural credit integration",
+     "Foreign portfolio investment limits"
+    ],
+    "answer": 1,
+    "explain": "Q-SAFE and SETU are RBI initiatives designed to guide financial institutions through the transition to quantum-safe cryptographic systems."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/q-safe-indias-bid-to-build-quantum-safe-financial-infrastructure-ahead-of-global-peers/article71798400.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-ceo-cdot-11796879257277.html"
+    }
+   ],
+   "id": "d20261210-022"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "India's 11th agriculture census shows rising cropped area and women's land ownership",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Released by Agriculture Minister Shivraj Singh Chouhan, the 11th Agricultural Census for 2021-22 indicates growth in gross cropped area, irrigation coverage, and women's land ownership. However, operational landholdings continue to fragment, with average farm sizes shrinking.",
+   "pointers": [
+    "Total cultivated area rose 2.64% to 161.99 million hectares",
+    "Gross cropped area increased 10.24% to 211.39 million hectares",
+    "Share of landholdings registered in women's names rose to 19.50% from 13.96%",
+    "Average farm size shrank from 1.08 hectare to 0.96 hectare",
+    "Share of irrigated land rose to 62.76% from 48.73%"
+   ],
+   "examAngle": "Essential for questions on agrarian structure, land reforms, landholding fragmentation, and women's economic empowerment in rural India.",
+   "interviewQ": "How does the increasing fragmentation of landholdings impact the viability of smallholder farming and the adoption of modern agricultural technology in India?",
+   "upsc": "GS3: Indian Economy and issues relating to planning, mobilization of resources, growth and development",
+   "keyTerms": [
+    {
+     "term": "Gross Cropped Area",
+     "meaning": "The total area sown once and/or more than once in a particular year."
+    },
+    {
+     "term": "Operational Landholding",
+     "meaning": "All land used wholly or partly for agricultural production and operated as one technical unit."
+    }
+   ],
+   "quiz": {
+    "q": "According to the 11th Agricultural Census (2021-22), what percentage of operational landholdings are registered in women's names?",
+    "options": [
+     "13.96%",
+     "19.50%",
+     "25.82%",
+     "62.76%"
+    ],
+    "answer": 1,
+    "explain": "The share of landholdings registered in women's names increased to 19.50% in the 2021-22 census, up from 13.96% in 2015-16."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece"
+    }
+   ],
+   "id": "d20261210-023"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Real Madrid defeats Arsenal 4-2 in Champions League thriller",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Real Madrid secured a 4-2 victory against Arsenal at the Emirates Stadium in a high-scoring UEFA Champions League match featuring two goals from Kylian Mbappé. The win preserved Madrid's 100% record in the league phase and secured their place in the round of 16.",
+   "pointers": [
+    "Real Madrid defeated Arsenal 4-2 at the Emirates Stadium",
+    "Kylian Mbappé scored twice in the opening 20 minutes",
+    "Other goalscorers included Yan Diomandé and Jude Bellingham for Madrid",
+    "Martin Odegaard and Viktor Gyokeres scored for Arsenal",
+    "The result maintained Madrid's perfect record in the current Champions League phase"
+   ],
+   "examAngle": "Useful for sports trivia sections in MBA entrance exams covering international football tournaments.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which team did Real Madrid defeat 4-2 away in the Champions League group phase match highlighted by two goals from Kylian Mbappé?",
+    "options": [
+     "Bayern Munich",
+     "Inter Milan",
+     "Arsenal",
+     "Borussia Dortmund"
+    ],
+    "answer": 2,
+    "explain": "Real Madrid beat Arsenal 4-2 at the Emirates Stadium in a match where Kylian Mbappé scored twice in the first half."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/football/champions-league-real-madrid-beats-arsenal-in-six-goal-thriller-liverpool-shocked-by-porto/article71799397.ece"
+    }
+   ],
+   "id": "d20261210-024"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Colombian president says helicopter targeted in fatal drone attack",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Colombian President Abelardo de la Espriella stated that his helicopter was the target of a drone attack in the city of Pasto. The drone missed the aircraft but struck a nearby house, killing one woman and injuring another, prompting strong condemnation from US officials.",
+   "pointers": [
+    "Incident occurred in Pasto, capital of the Nariño department bordering Ecuador",
+    "President Abelardo de la Espriella blamed dissident Farc faction Jacobo Arenas",
+    "Drone strike missed the helicopter, hitting a house and killing one woman",
+    "US Secretary of State Marco Rubio and Defense Secretary Pete Hegseth condemned the attack",
+    "Official figures note a sharp rise in drone attacks in Colombia since 2024"
+   ],
+   "examAngle": "Relevant for international relations, asymmetric warfare, and security challenges in Latin America.",
+   "interviewQ": "How do asymmetrical threats like drone attacks by non-state armed groups alter traditional counter-insurgency and state security doctrines?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Asymmetric Warfare",
+     "meaning": "Warfare between belligerents whose relative military power differs significantly."
+    }
+   ],
+   "quiz": {
+    "q": "In which Colombian city did the alleged drone attack targeting the president's helicopter take place?",
+    "options": [
+     "Bogota",
+     "Medellin",
+     "Pasto",
+     "Cali"
+    ],
+    "answer": 2,
+    "explain": "The incident occurred in Pasto, the capital of the Nariño department in southern Colombia."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261210-025"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Rubio calls Zelenskyy ungrateful as US-Ukraine tensions rise",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "US Secretary of State Marco Rubio criticized Ukrainian President Volodymyr Zelenskyy as ungrateful after Zelenskyy asserted that the Trump administration does not want Ukraine to win the war. Rubio also offered a grim assessment, stating that an end to the nearly five-year conflict is not imminent.",
+   "pointers": [
+    "Marco Rubio labeled Volodymyr Zelenskyy's comments ungrateful at a State Department news conference.",
+    "Zelenskyy had stated in a Politico interview that the US administration does not want Ukraine to emerge victorious.",
+    "UN data shows that 2026 has seen the highest civilian deaths in Ukraine since the 2022 full-scale invasion.",
+    "Special envoys Steve Witkoff and Jared Kushner previously expressed optimism regarding postwar security architecture.",
+    "Rubio cautioned that the war, ongoing for almost five years, is not on the verge of resolution."
+   ],
+   "examAngle": "Important for UPSC GS Paper 2 on International Relations, US foreign policy shifts, and the ongoing Russia-Ukraine war dynamics.",
+   "interviewQ": "How do recent US diplomatic stances under the Trump administration impact the multilateral consensus on the Russia-Ukraine conflict?",
+   "upsc": "GS2: International Relations - Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Hybrid threats",
+     "meaning": "Coordinated and synchronized hostile actions that combine military and non-military methods."
+    }
+   ],
+   "quiz": {
+    "q": "Which US official called Ukrainian President Volodymyr Zelenskyy ungrateful in December 2026?",
+    "options": [
+     "Jared Kushner",
+     "Marco Rubio",
+     "Todd Blanche",
+     "Kash Patel"
+    ],
+    "answer": 1,
+    "explain": "US Secretary of State Marco Rubio publicly reprimanded Zelenskyy during a year-end news conference at the State Department."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine-war/articleshow/136609985.cms"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMmZLOHRJMFVGd1d2YWxmWnNxdWhpX0xOcG1nZHNkZEtkTjdPdHZLWkNzbWtjSDFNcWMxdzFGRU84MjdieEdySC1BRHJpU2VGb3g0LXV5MUxyUm1tMDNfWEhfY1Z4bnZ2MEZFV1hfVXRrOEsyVXk4U2tYRUo2Mm15aHlucGZjcEFtWDkyRUZpbm53QdIBkgFBVV95cUxQRTIyanhFWVpjS2FnbTlxLTlOdDR2ZVZ3akZqeFByUkZ4YjRfd2tsbXY0UUR6dEJyYno0YlVoN3pnUzZMMFFjeVNldjc1SWVEQ2QtNXlCakZRQ0JoVlVkenlaMDlYUi1RYUYtWGlac2xFemVqeDU1bkNwNjJfZzhxcVpqenpmaExRd24tQ2VMbWFYdw?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261210-026"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Bengaluru North civic body raises Rs 199.99 crore in bond issue",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The Bengaluru North City Corporation successfully raised Rs 199.99 crore through municipal bonds, marking the city's return to the bond market after nearly three decades. The funds will provide viability gap funding for two major elevated corridor projects in the Greater Bengaluru Area.",
+   "pointers": [
+    "The issue received bids worth Rs 707.98 crore against a base size of Rs 100.03 crore, getting fully subscribed in under five minutes.",
+    "The bonds carry an annual interest rate of 8.47%.",
+    "The issue is rated AA+ with a stable outlook by CARE Ratings and India Ratings and Research.",
+    "This marks the first municipal bond issuance by a Bengaluru civic body since 1997.",
+    "The bond placement makes the civic body eligible for around Rs 26 crore in incentives under the Union government's AMRUT 2.0 scheme."
+   ],
+   "examAngle": "Relevant for UPSC GS Paper 3 on municipal financing, urban local bodies, and infrastructure funding mechanisms in India.",
+   "interviewQ": "Why have Indian urban local bodies traditionally avoided municipal bond markets, and what does the success of Bengaluru's recent issue signify?",
+   "upsc": "GS3: Indian Economy - Resource mobilization, growth, and development",
+   "keyTerms": [
+    {
+     "term": "Municipal bonds",
+     "meaning": "Debt instruments issued by local governments to fund public infrastructure projects."
+    },
+    {
+     "term": "Viability gap funding",
+     "meaning": "A grant to support infrastructure projects that are economically justified but financially non-viable."
+    }
+   ],
+   "quiz": {
+    "q": "How much did the Bengaluru North City Corporation raise through its municipal bond issue in December 2026?",
+    "options": [
+     "Rs 100.03 crore",
+     "Rs 125.00 crore",
+     "Rs 199.99 crore",
+     "Rs 707.98 crore"
+    ],
+    "answer": 2,
+    "explain": "The BNCC successfully raised Rs 199.99 crore on the day bidding opened, hitting its borrowing target."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/cities/bangalore/after-29-years-bengaluru-civic-body-returns-to-bond-market-bncc-bonds-subscribed-in-less-than-5-mins/article71796520.ece"
+    }
+   ],
+   "id": "d20261210-027"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "China's Tianwen-2 mission collects samples from asteroid Kamoʻoalewa",
+   "category": "scitech",
+   "exams": [
+    "upsc",
+    "snap",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "China has become the third nation to successfully collect material from an asteroid after touching down on Kamoʻoalewa under the Tianwen-2 mission. Scientists suspect the quasi-moon is a fragment ejected from the Moon's Giordano Bruno crater millions of years ago.",
+   "pointers": [
+    "The Tianwen-2 spacecraft touched down on asteroid 469219 Kamoʻoalewa on December 5, 2026.",
+    "China follows Japan's Hayabusa missions and NASA's OSIRIS-REx in successfully sampling an asteroid.",
+    "Kamoʻoalewa is a quasi-moon that orbits the Sun while closely shadowing Earth's path.",
+    "Previous studies suggest the asteroid's mineralogy matches pyroxene-rich material from the lunar far side's Giordano Bruno crater.",
+    "The spacecraft is scheduled to return the collected asteroid samples to Earth by the end of 2027."
+   ],
+   "examAngle": "Important for UPSC GS Paper 3 under Science and Technology for updates on space exploration and deep space missions.",
+   "interviewQ": "How do asteroid sample return missions contribute to our understanding of the early solar system and planetary formation?",
+   "upsc": "GS3: Science and Technology - Awareness in space technology and planetary missions",
+   "keyTerms": [
+    {
+     "term": "Quasi-moon",
+     "meaning": "An asteroid that orbits the Sun while staying close to Earth, appearing from our viewpoint to loop around the planet."
+    },
+    {
+     "term": "Regolith",
+     "meaning": "A layer of loose, heterogeneous superficial deposits covering solid rock on a celestial body."
+    }
+   ],
+   "quiz": {
+    "q": "Under which space mission did China collect samples from the near-Earth asteroid Kamoʻoalewa?",
+    "options": [
+     "Chang'e 6",
+     "Tianwen-2",
+     "Shenzhou-19",
+     "Zhurong-1"
+    ],
+    "answer": 1,
+    "explain": "The samples were gathered by China's Tianwen-2 mission using a touch-and-go sampling method."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/science/space/a-chinese-spacecraft-has-collected-samples-from-an-asteroid-that-follows-earth-around-the-sun-scientists-hope-the-mysterious-quasi-moon-could-reveal-whether-it-is-a-lost-piece-of-our-moon/articleshow/136596520.cms"
+    }
+   ],
+   "id": "d20261210-028"
+  }
+ ]
+}
