@@ -1,0 +1,1401 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-12",
+   "headline": "Explosion at Serbian explosives plant kills 11 and injures over 1,700",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A chain of explosions ripped through the Prva Iskra defence and chemical plant in Barič near Belgrade, killing 11 people and injuring more than 1,700. Serbian authorities declared a state of emergency and three days of national mourning, while investigators said sabotage has not been ruled out.",
+   "pointers": [
+    "Detonations began at 03:14 local time on 12 December at the Prva Iskra-Namenska Proizvodnja plant in Barič.",
+    "Seismologists recorded more than 10 detonations in 15 minutes, generating tremors equivalent to a 2.8 magnitude earthquake.",
+    "BBC puts the injured count at 1,772; France 24 reports around 1,600 injured and notes a firefighter was among the 11 dead.",
+    "Most of Barič's 6,000 residents were evacuated, and interim President Aleksandar Čupić warned people not to return home prematurely.",
+    "Serbian acting Defence Minister Bratislav Gašić confirmed an inquiry is underway and sabotage remains a possibility."
+   ],
+   "examAngle": "Current affairs sections test locations of major industrial disasters, national infrastructure facilities, and key heads of state.",
+   "interviewQ": null,
+   "upsc": "GS3: Disaster management - industrial and chemical disasters",
+   "keyTerms": [
+    {
+     "term": "State of emergency",
+     "meaning": "A temporary legal framework granting executive authorities extraordinary powers to manage a major crisis or disaster."
+    }
+   ],
+   "quiz": {
+    "q": "The Prva Iskra explosives plant, where a deadly blast triggered a 2.8 magnitude tremor in December 2026, is located in which country?",
+    "options": [
+     "Bulgaria",
+     "Serbia",
+     "Slovakia",
+     "Croatia"
+    ],
+    "answer": 1,
+    "explain": "The explosions occurred at the Prva Iskra-Namenska Proizvodnja factory in Barič, near the Serbian capital Belgrade."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261213-001"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Belgian Prime Minister Bart De Wever resigns after budget talks collapse",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Belgian Prime Minister Bart De Wever resigned after his five-party coalition reached an impasse over finding €10 billion in budget savings. King Philippe accepted the resignation and asked De Wever to lead a caretaker government while parties seek a coalition or face fresh elections.",
+   "pointers": [
+    "Prime Minister Bart De Wever submitted his resignation to King Philippe on 12 December 2026.",
+    "The five-party coalition fractured when the socialist Vooruit party rejected the austerity package agreed upon by the other four partners.",
+    "The proposed budget sought €10 billion in savings, while Vooruit demanded higher taxes on the wealthy and protections for healthcare and pensions.",
+    "King Philippe asked the government to stay on in a caretaker capacity to handle day-to-day administrative affairs.",
+    "Belgium holds the peacetime record for the longest period without an elected government, having gone 541 days without one in 2010–2011."
+   ],
+   "examAngle": "Exams test key European heads of government, political transitions, and fiscal challenges facing heavily indebted European Union member states.",
+   "interviewQ": "How do coalition governments balance fiscal austerity demands with conflicting ideological priorities among their coalition partners?",
+   "upsc": "GS2: Comparison of the Indian constitutional scheme with that of other countries - parliamentary systems and coalition governance",
+   "keyTerms": [
+    {
+     "term": "Caretaker government",
+     "meaning": "An interim administration tasked with managing routine governance without taking major policy decisions until a new government takes office."
+    }
+   ],
+   "quiz": {
+    "q": "Why did Belgian Prime Minister Bart De Wever tender his resignation in December 2026?",
+    "options": [
+     "Loss of a confidence vote on immigration quotas",
+     "A major defense procurement scandal",
+     "A prolonged deadlock over a €10 billion austerity budget",
+     "Disagreements over the timeline for European Union treaty changes"
+    ],
+    "answer": 2,
+    "explain": "De Wever resigned after his five-party coalition failed to agree on a €10 billion austerity budget when the socialist Vooruit party rejected proposed spending cuts."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261213-002"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "US Congress passes stopgap spending bill to avert federal shutdown",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "US President Donald Trump signed a stopgap spending bill into law after the Senate approved the measure in an 82-14 vote to avoid an impending federal shutdown. The legislation extends temporary funding for most government agencies into March, giving lawmakers time to negotiate a broader long-term budget.",
+   "pointers": [
+    "The Senate passed the stopgap funding measure 82–14 late on 11 December, hours before the midnight funding deadline.",
+    "President Donald Trump signed the continuing resolution on 12 December, confirming the government would stay open.",
+    "BBC reports the stopgap funds most federal agencies until 19 March, while Al Jazeera states it extends funding until March 2027.",
+    "Funding for veterans' affairs programmes, military construction, and the legislative branch was fully approved through 30 September.",
+    "Senate Majority Leader John Thune abandoned an earlier 'mega bill' after it failed a procedural vote on Thursday.",
+    "The measure omitted Democratic amendments that sought to ban Pentagon funding for military strikes on Iran."
+   ],
+   "examAngle": "Questions may test US governance terminology, such as continuing resolutions and legislative mechanisms used to avoid government shutdowns.",
+   "interviewQ": null,
+   "upsc": "GS2: Comparison of the Indian constitutional scheme with that of other countries - legislative procedures and fiscal supply",
+   "keyTerms": [
+    {
+     "term": "Continuing resolution",
+     "meaning": "A temporary funding measure enacted by the US Congress to keep federal agencies operating when annual appropriations bills are delayed."
+    }
+   ],
+   "quiz": {
+    "q": "What mechanism did the US Congress use in December 2026 to avert a midnight federal government shutdown?",
+    "options": [
+     "A continuing resolution funding agencies into March",
+     "A comprehensive full-year omnibus spending act",
+     "A presidential executive order allocating emergency reserve funds",
+     "A debt ceiling suspension bill"
+    ],
+    "answer": 0,
+    "explain": "Congress passed a continuing resolution, a stopgap spending measure extending agency funding into March to avert a shutdown."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
+    }
+   ],
+   "id": "d20261213-003"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
+   "category": "defence",
+   "exams": [
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A booby-trapped car bombing in central Kyiv killed Brigadier General Serhii Sirchenko alongside two senior officers, marking a rare high-profile assassination inside the Ukrainian capital. On the same day, Russian strikes killed 25 passengers across two public buses in Zaporizhzhia, prompting Ukrainian President Volodymyr Zelenskyy to condemn the attacks as savage.",
+   "pointers": [
+    "Brigadier General Serhii Sirchenko, deputy commander of northern ground forces and a recipient of the Hero of Ukraine title, died in a Kyiv car blast.",
+    "Lieutenant Colonel Bogdan Kalyniuk and Major Viktor Romaniuk were also killed in the Kyiv explosion outside a business centre.",
+    "In Zaporizhzhia, a missile strike on municipal bus number 18 crossing the Balkovyi bridge over the Dnipro river killed 20 people and injured 11.",
+    "An earlier drone strike on a public minibus in Zaporizhzhia killed five people and injured seven, bringing the city's bus strike toll to 25.",
+    "Ukraine's State Security Service (SBU) opened a terrorism inquiry, stating it had thwarted 152 acts of sabotage and terrorism during 2026."
+   ],
+   "examAngle": "Questions may assess major strategic events and notable officer casualties in the ongoing Russia-Ukraine war.",
+   "interviewQ": "How do targeted assassinations of high-ranking military leaders in national capitals impact wartime intelligence dynamics and public morale?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "FPV drone",
+     "meaning": "First-Person View drone, an unmanned aerial craft piloted remotely via an onboard camera video feed, commonly used for precision strikes."
+    }
+   ],
+   "quiz": {
+    "q": "Which Ukrainian general was killed in a car bombing in central Kyiv in December 2026?",
+    "options": [
+     "Bogdan Kalyniuk",
+     "Viktor Romaniuk",
+     "Serhii Sirchenko",
+     "Mykhailo Semikin"
+    ],
+    "answer": 2,
+    "explain": "Brigadier General Serhii Sirchenko, deputy commander of northern ground forces and a Hero of Ukraine, was killed alongside two officers in the Kyiv car blast."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa2R4dGZ2QWdYOXdCRkdRX25GLXcwbGEtV21FaVhFck45Unl0bWV0RUdtMG1WVkd6aGhlS0ZYVmdRdUtTUXBya3dXQUM4RmlKYi10NF8wY2hOSVpRWmNCa1E3VDRpTEdUOWJqTnhKTVhYcXhmSjVJNDJRV0ZORnU1RGI5eWdfWUlYNjMtcVFjdUstRUFW0gGUAUFVX3lxTE9odFlxdHl1QVd3NWxNZDNtUHVMN0swY1l2cWJqOEYxYkNRNUFHRldfb3NndnFKeWw5RDlXNngyMGRzaDgzQVVBSTdvSjhGV2FQVkRKbHBJWld6VUszSld3LV9iVXlqWTR6RGJmblFWaHUxdzZXSlV1S2s0dWF3RnFjNjhkbjVvcUV6Wmo2V3NzZmZ1NFg?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+    }
+   ],
+   "id": "d20261213-004"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Israeli Prime Minister Gadi Eisenkot names Ron Prosor as US ambassador",
+   "category": "appointments",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Israel's new Prime Minister Gadi Eisenkot appointed veteran diplomat Ron Prosor as the country's next ambassador to the United States. The move comes immediately after Eisenkot's government took office following a 58–50 Knesset vote that ended Benjamin Netanyahu's premiership.",
+   "pointers": [
+    "Prime Minister Gadi Eisenkot announced on 12 December 2026 that Ron Prosor will replace Yechiel Leiter as Israeli ambassador to Washington.",
+    "Prosor, 68, has served as Israel's ambassador to Germany since August 2022 and was permanent representative to the United Nations from 2011 to 2015.",
+    "He previously served as ambassador to the United Kingdom (2007–2011) and director-general of the Ministry of Foreign Affairs (2004–2007).",
+    "Eisenkot took office after the Knesset approved his government 58 to 50 on 10 December, ending Benjamin Netanyahu's tenure.",
+    "Outgoing ambassador Yechiel Leiter, a former chief of staff to Netanyahu, was appointed in 2024 and plans to step down in the coming weeks."
+   ],
+   "examAngle": "Management and civil service tests frequently include questions on major international diplomatic appointments and government leadership transitions in West Asia.",
+   "interviewQ": null,
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Knesset",
+     "meaning": "The 120-member unicameral national parliament of Israel that passes legislation and votes to install or dissolve coalition governments."
+    }
+   ],
+   "quiz": {
+    "q": "Who was appointed as Israel's ambassador to the United States by Prime Minister Gadi Eisenkot in December 2026?",
+    "options": [
+     "Yechiel Leiter",
+     "Ahmad Tibi",
+     "Hazem Qassem",
+     "Ron Prosor"
+    ],
+    "answer": 3,
+    "explain": "Gadi Eisenkot named veteran diplomat Ron Prosor, who had served as ambassador to Germany and the UN, to succeed Yechiel Leiter as envoy to Washington."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+    }
+   ],
+   "id": "d20261213-005"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Saudi-led airstrike on Yemen prison kills 55 as fighting escalates",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "An airstrike blamed on the Saudi-led coalition hit a detention facility in northern Yemen, killing 55 people and wounding 27 others. The strike came amid escalating regional clashes, which also included a drone attack on Aden's coastguard headquarters and renewed battles in Taiz.",
+   "pointers": [
+    "A security and intelligence correctional facility in Saada, the Houthi birthplace, was hit by an airstrike on December 11, 2026.",
+    "The New York Times reported that the prison strike killed more than 50 people, while The Hindu and France 24 cited Houthi officials confirming 55 dead.",
+    "In Aden, the seat of Yemen's recognised government, three suicide drones struck the coastguard headquarters, killing four people.",
+    "Local authorities in besieged Taiz reported that over 16 lakh (1.6 million) civilians faced shortages after Houthis shut entry routes for three days.",
+    "The Saudi-led coalition stated it intercepted ballistic missiles and drones launched by Houthis towards Riyadh."
+   ],
+   "examAngle": "Questions may test knowledge of West Asian conflict dynamics, key Yemeni cities, and regional choke points.",
+   "interviewQ": "How does the renewed conflict in Yemen affect maritime transport and regional security in the Red Sea and Gulf of Aden?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Houthis",
+     "meaning": "An armed political and religious movement from northern Yemen aligned with Iran."
+    }
+   ],
+   "quiz": {
+    "q": "In which Yemeni province was the correctional facility located that was struck by an airstrike in December 2026?",
+    "options": [
+     "Aden",
+     "Taiz",
+     "Saada",
+     "Hadramout"
+    ],
+    "answer": 2,
+    "explain": "The correctional facility hit by the airstrike is located in Saada province, the birthplace of the Houthis."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+    }
+   ],
+   "id": "d20261213-006"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "A Marshall Islands-flagged oil and chemical tanker carrying 19 Indian crew members came under a projectile attack in the Strait of Hormuz. All Indian seafarers were reported unharmed in what was the third attack on commercial vessels carrying Indian nationals in the waterway within two weeks.",
+   "pointers": [
+    "The tanker MT CAPTAIN LEON, carrying 19 Indian seafarers, was targeted by an unidentified projectile on December 11, 2026.",
+    "Union Minister for Ports, Shipping and Waterways Sarbananda Sonowal confirmed on X that all 19 crew members were safe without injuries.",
+    "Earlier in December 2026, projectile and drone attacks targeted MT GLASGOW with two Indians and MT LEADER with ten Indians in the same corridor.",
+    "The Gulf region supplies 20% to 30% of India's urea imports, 30% of its DAP imports, and substantial volumes of LNG.",
+    "In May 2026, the Union Cabinet approved a Rs 37,500-crore scheme to support coal and lignite gasification to reduce energy import reliance."
+   ],
+   "examAngle": "Questions can focus on strategic maritime choke points, Indian trade routes, and input supply risks to India's fertiliser sector.",
+   "interviewQ": "Why does volatility in the Strait of Hormuz pose a direct challenge to India's energy and food security?",
+   "upsc": "GS3: Security challenges and their management in border and coastal areas",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow sea passage connecting the Persian Gulf to the Gulf of Oman, handling a large share of the world's petroleum trade."
+    }
+   ],
+   "quiz": {
+    "q": "Which waterway connects the Persian Gulf to the Gulf of Oman and serves as a major route for Indian energy imports?",
+    "options": [
+     "Strait of Malacca",
+     "Bab-el-Mandeb",
+     "Strait of Hormuz",
+     "Palk Strait"
+    ],
+    "answer": 2,
+    "explain": "The Strait of Hormuz connects the Persian Gulf and the Gulf of Oman and is a primary corridor for global oil and gas transit."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/tanker-carrying-19-indian-seafarers-targeted-in-projectile-attack-in-strait-of-hormuz-all-crew-safe-minister-101797091568767.html"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/the-strait-of-hormuz-crisis-why-indias-food-security-is-also-a-financial-security-challenge/article71805457.ece"
+    }
+   ],
+   "id": "d20261213-007"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "India and Canada sign mobility agreement and target $70 billion trade",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "India and Canada signed an agreement to facilitate the movement of students, skilled workers, and business professionals, alongside pacts on customs and food safety. Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney also set a bilateral trade target of $70 billion by 2030 as they close in on a trade treaty.",
+   "pointers": [
+    "Indian High Commissioner Dinesh K Patnaik and Canadian Deputy Minister Ted Gallivan signed the migration and mobility agreement.",
+    "Economic Times and Business Standard report a trade target of $70 billion by 2030, while The Hindu BusinessLine specifies C$70 billion.",
+    "Bilateral accords were also signed on customs mutual assistance, mutual recognition of authorised economic operators, and food safety between FSSAI and CFIA.",
+    "Canadian foreign direct investment in India rose tenfold over the last 12 years, from $500 million to nearly $5 billion (over Rs 45,000 crore).",
+    "The visit by PM Modi on December 11-12, 2026, marked his first bilateral trip to Canada in more than ten years."
+   ],
+   "examAngle": "Look for questions on India-Canada bilateral relations, CEPA negotiations, or cross-border mobility agreements.",
+   "interviewQ": "How significant is the mobility and trade reset between India and Canada given the diplomatic friction over recent years?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Authorised Economic Operator",
+     "meaning": "A customs accreditation given to businesses that meet security standards to secure faster clearance of shipments."
+    },
+    {
+     "term": "CEPA",
+     "meaning": "Comprehensive Economic Partnership Agreement, a bilateral pact lowering barriers across goods, services, and investments."
+    }
+   ],
+   "quiz": {
+    "q": "Which Canadian agency signed an agreement with the Food Safety and Standards Authority of India (FSSAI) in December 2026?",
+    "options": [
+     "Health Canada",
+     "Canadian Food Inspection Agency",
+     "Public Health Agency of Canada",
+     "Canada Border Services Agency"
+    ],
+    "answer": 1,
+    "explain": "The Canadian Food Inspection Agency (CFIA) signed a memorandum of understanding with FSSAI to strengthen food safety cooperation."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/india-canada-sign-student-worker-mobility-pact/article71807107.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-sign-pact-to-ease-movement-of-students-skilled-workers-and-professionals/articleshow/136674912.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLTh0TzQtSjhUODQ4TWgyaTJFU2dYaFhYZ0NhV2steHFKZ2lKZDZhaHpaWXJPNUY2WUphd0ZSalRMY0ZjRl8xeDZtRjhWVXFVclB1VEJOaXhKR0gtbU9KT2RBX0lwU1hucWc1Q0UzT0VzWS1aUmEtdU1LWVUwa1NRUTVqNjU3dS00T182eWZncjRZbHZNb0J5ekVITXBxRlAzWmh1dWVXSXEwa29NdS1LRGY4V0I4WVlncWdVVnRialcwZm1KcWVxQmIzbDgwbW_SAdQBQVVfeXFMT1YtWElkVTdrOHVSMVVxR183Ri1VR1JIUEoxcVl6TDljdHVxaEJJZFZZbTFiNFRhMk9MbFVvZ1Y0Qnh2ZGNJd0tuczducGo2eXZLNEJkNF9xQ21aeTBOQ2VsQXRwOEpLVlhGQ1h1TlY1b3hVQWFoQUJ0MGREc1NCZGNZcU1UM1FJc2plMzNKRlZkWkxrN1BDRXVpLXBOSTBuQnRUbUxubDFHbzZ6Q2FEaGMtNG5hNFBNYjM1QWxJRm5qaHF2QlBWODBSV19QU2QxVFdjNHc?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/70-billion-india-canada-trade-target-by-2030-says-pm-modi-during-toronto-address/articleshow/136671060.cms"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/we-dream-we-deliver-modi-says-india-canada-trade-pact-in-final-stages/article71807061.ece"
+    }
+   ],
+   "id": "d20261213-008"
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Trump confirms Modi meeting at G20 as trade talks advance",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "US President Donald Trump confirmed that he will hold bilateral talks with Prime Minister Narendra Modi during the G20 Leaders' Summit in Miami. Both nations are working toward the substantial completion of a bilateral trade pact aiming for $500 billion in two-way trade by 2030.",
+   "pointers": [
+    "US President Donald Trump confirmed at the White House that he will meet PM Modi and said the trade deal with India is 'going fine'.",
+    "An earlier report in Hindustan Times said a formal bilateral meeting was unlikely, but subsequent reporting confirmed Trump's direct affirmation.",
+    "The 21st G20 Leaders' Summit will take place in Miami, Florida, on December 14-15, 2026.",
+    "US Ambassador to India Sergio Gor noted negotiators are pushing toward the 'Mission 500' goal of $500 billion in trade by 2030.",
+    "A proposed US tariff of up to 25% on Indian goods would fall to 17% once the bilateral trade deal is finalised."
+   ],
+   "examAngle": "Questions may focus on the venue of the 21st G20 Summit in Miami, the Mission 500 target, or India-US tariff negotiations.",
+   "interviewQ": "What are the primary structural differences that complicate negotiations for a full India-US bilateral trade agreement?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Bilateral Trade Agreement",
+     "meaning": "A commercial treaty between two sovereign countries that lowers tariffs and coordinates regulatory standards."
+    }
+   ],
+   "quiz": {
+    "q": "Which US city is hosting the 21st G20 Leaders' Summit in December 2026?",
+    "options": [
+     "Washington D.C.",
+     "New York",
+     "Miami",
+     "Chicago"
+    ],
+    "answer": 2,
+    "explain": "The 21st G20 Leaders' Summit is taking place in Miami, Florida, on December 14-15, 2026."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/trade-deal-is-going-fine-trump-confirms-meeting-with-pm-modi-at-miami-g20-summit-101797099893453.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/miami-g20-visit-trump-confirms-bilateral-meeting-with-pm-modi-says-india-us-trade-deal-going-fine/articleshow/136687596.cms"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/trump-officials-say-india-us-can-announce-trade-deal-during-modi-visit-g20-summit-meeting-florida-101797091194357.html"
+    }
+   ],
+   "id": "d20261213-009"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "India and European Union to sign free trade agreement in Brussels",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "European Commission President Ursula von der Leyen confirmed that India and the European Union will formally sign their long-negotiated Free Trade Agreement on December 16, 2026. The pact covers bilateral trade worth 180 billion euros annually and eliminates or reduces tariffs on more than 90% of goods.",
+   "pointers": [
+    "The Council of the European Union authorised the signature and provisional application of the India-EU Free Trade Agreement on December 9, 2026.",
+    "Prime Minister Narendra Modi will sign the pact in Brussels on December 16 during the final stop of his four-nation tour.",
+    "The trade deal covers over 90% of goods and is projected to save European exporters roughly 4 billion euros annually in duties.",
+    "Negotiations were relaunched in June 2022 and reached a conclusion at the India-EU Summit in New Delhi on January 27, 2026.",
+    "Together, India and the European Union account for nearly a fourth of the world's population and roughly one-fifth of global trade."
+   ],
+   "examAngle": "Direct questions on the terms, timeline, and economic coverage of the India-EU Free Trade Agreement.",
+   "interviewQ": "How will duty reductions under the India-EU FTA influence domestic manufacturing sectors like textiles and automobiles?",
+   "upsc": "GS3: Indian economy - trade agreements and external sector; GS2: Bilateral groupings and agreements",
+   "keyTerms": [
+    {
+     "term": "Free Trade Agreement",
+     "meaning": "A treaty between economies that reduces or removes customs duties and non-tariff barriers on goods and services."
+    },
+    {
+     "term": "Geographical Indication",
+     "meaning": "An intellectual property tag granted to products having a specific geographical origin and reputation tied to that region."
+    }
+   ],
+   "quiz": {
+    "q": "When did India and the European Union formally conclude negotiations for their Free Trade Agreement before its planned signing in December 2026?",
+    "options": [
+     "June 2022",
+     "December 2024",
+     "January 2026",
+     "May 2025"
+    ],
+    "answer": 2,
+    "explain": "Negotiations concluded at the India-EU Summit held in New Delhi on January 27, 2026, ahead of the formal signing in December 2026."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-von-der-leyen-confirms-signing-mother-of-all-deals-next-week-with-pm-modi/articleshow/136673496.cms"
+    }
+   ],
+   "id": "d20261213-010"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Two Alang ship recycling yards gain European Union approval",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "European Union member states approved the inclusion of two Indian ship recycling yards at Alang in Gujarat to the European List of approved facilities. This decision overrides an earlier objection by the European Parliament and marks the first time yards outside OECD countries have gained EU approval. The move gives Indian recyclers direct access to decommissioned EU-flagged vessels.",
+   "pointers": [
+    "The approved yards are Shree Ram Vessel Scrap and YSI Recyclers, situated at the Alang-Sosiya shipbreaking belt in Gujarat.",
+    "The decision adds India to the European List under the EU Ship Recycling Regulation, expanding the total approved facilities from 41 to 43.",
+    "The current list of 41 facilities includes 30 in Europe, 10 in Türkiye, and one in the United States.",
+    "According to UNCTAD, India overtook Bangladesh as the world's largest ship recycler in 2025, taking 35.4% of the global market.",
+    "The Hindu BusinessLine and TOI note 35 Indian yards have applied for EU listing, while The Hindu reports more than 30 are undergoing audits."
+   ],
+   "examAngle": "Questions may focus on the environmental standards of the EU Ship Recycling Regulation and India's position in global shipbreaking.",
+   "interviewQ": "How can India balance the economic gains of the Alang shipbreaking industry with stringent international environmental and labour safety norms?",
+   "upsc": "GS3: Environmental pollution and degradation - industrial waste management and international conventions",
+   "keyTerms": [
+    {
+     "term": "European List of Approved Facilities",
+     "meaning": "A register of ship recycling yards compliant with EU environmental and safety standards where EU-flagged commercial vessels must be dismantled."
+    },
+    {
+     "term": "Beaching method",
+     "meaning": "A ship dismantling practice where vessels are driven onto tidal mudflats during high tide to be cut and recycled."
+    }
+   ],
+   "quiz": {
+    "q": "Which Indian ship recycling hub hosts the two facilities recently approved under the European Union Ship Recycling Regulation?",
+    "options": [
+     "Beypore, Kerala",
+     "Alang, Gujarat",
+     "Paradip, Odisha",
+     "Cochin, Kerala"
+    ],
+    "answer": 1,
+    "explain": "The two approved facilities, Shree Ram Vessel Scrap and YSI Recyclers, are located at Alang-Sosiya in Bhavnagar district, Gujarat."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/two-alang-ship-recycling-yards-set-to-join-european-list-of-approved-facilities/article71807108.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/in-a-first-2-alang-yards-approved-for-inclusion-on-european-recycling-list/article71808337.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/european-union-backing-puts-alang-on-global-ship-recycling-map/articleshow/136681660.cms"
+    }
+   ],
+   "id": "d20261213-011"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Former Catalan leader Carles Puigdemont returns to Spain from exile",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Former Catalan regional president Carles Puigdemont returned to Barcelona after nine years of self-imposed exile in Belgium. His return follows a Spanish Supreme Court ruling that lifted his arrest warrant under a contentious amnesty law. Addressing the Catalan regional parliament, Puigdemont reiterated his demand for Catalonia's independence from Spain.",
+   "pointers": [
+    "Puigdemont fled Spain to Belgium in 2017 after organising an independence referendum that led Madrid to impose direct rule.",
+    "BBC notes Spain's Supreme Court ruled in October to lift his arrest warrant, while France 24 reports the ruling occurred in November.",
+    "His party, Together for Catalonia (JxCat), previously supported Prime Minister Pedro Sánchez in exchange for the amnesty law.",
+    "Recent Spanish elections saw the conservative People's Party and far-right Vox win a majority, with both parties pledging to scrap the amnesty law.",
+    "Puigdemont was elected to the European Parliament in 2019 and to the Catalan parliament in 2024."
+   ],
+   "examAngle": "Questions may test knowledge of European regional separatism, constitutional crises, and the legal status of self-determination referendums.",
+   "interviewQ": null,
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Self-imposed exile",
+     "meaning": "An individual's deliberate decision to live outside their native country, often to evade political prosecution or legal arrest."
+    }
+   ],
+   "quiz": {
+    "q": "Carles Puigdemont, who recently returned from a nine-year exile, led the 2017 independence referendum in which Spanish region?",
+    "options": [
+     "Catalonia",
+     "Basque Country",
+     "Galicia",
+     "Andalusia"
+    ],
+    "answer": 0,
+    "explain": "Carles Puigdemont served as president of Catalonia and led the region's unilateral secession attempt in 2017."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261213-012"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Indian whisky Royal Stag caught in India-UK trade dispute",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "India's Royal Stag whisky, manufactured by Pernod Ricard, has become embroiled in an India-UK tariff row over bulk Scotch concentrate imports. Although the India-UK trade agreement slashed tariffs on bottled Scotch, Indian customs levied a 162.5% duty on bulk Scotch imports by classifying them as beverage preparations. The disagreement led to dozens of bulk Scotch shipping containers being halted at Indian ports.",
+   "pointers": [
+    "Royal Stag sold around 40 crore (400 million) bottles in 2025, outselling global leader Johnnie Walker by 60% by volume.",
+    "Indian whiskies blend domestic grain spirits, water, caramel, and imported Scotch malt concentrate rather than aging spirits in wooden casks.",
+    "The India-UK Comprehensive Economic and Trade Agreement took effect on July 15, 2026, cutting bottled Scotch duty from 150% to 75%.",
+    "Customs classified bulk Scotch as compound alcoholic preparations, drawing a 150% basic customs duty and 5% levy, totaling 162.5%.",
+    "More than 80 containers were stranded at ports before India released the first two consignments totaling 50,000 litres following bilateral talks."
+   ],
+   "examAngle": "Exams can test provisions of the India-UK free trade pact, rules of origin, and customs tariff classifications.",
+   "interviewQ": "How do tariff classification disputes undermine the intended benefits of bilateral free trade agreements?",
+   "upsc": "GS3: Indian economy - trade agreements, customs duties, and manufacturing",
+   "keyTerms": [
+    {
+     "term": "Compounded alcoholic preparations",
+     "meaning": "Intermediate alcohol-based mixtures or concentrates used in manufacturing final beverages, often taxed at higher industrial rates."
+    },
+    {
+     "term": "CETA",
+     "meaning": "Comprehensive Economic and Trade Agreement, the bilateral trade deal between India and the United Kingdom."
+    }
+   ],
+   "quiz": {
+    "q": "What effective customs duty did Indian authorities apply to bulk Scotch concentrate shipments, triggering a dispute with the UK?",
+    "options": [
+     "75%",
+     "40%",
+     "150%",
+     "162.5%"
+    ],
+    "answer": 3,
+    "explain": "Customs classified bulk Scotch as compound alcoholic preparations, combining a 150% basic duty with a 5% levy to total 162.5%."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/royal-stag-outsells-johnnie-walker-by-60-globally-why-is-the-indian-whisky-brand-facing-an-india-uk-tariff-row-11797087810160.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeE5BS3hkY281LW8zbkxmMG8wVUloZFFVSXJSTEc0dk9ReGcxeVQyekU4X0VHWWtPRW5yRkstMHlkZzB3dE9wVlg1am9aaG93bWlLaHYyQmF3UnRibEVMZGE4Z3I2Y1lCc25tWEN1WjIzVzlvc2drZDdFZDdfZktyMjRGOEhsMEZpNURKa0xhVlpRaThpZXNFd0NPZERrNVVsd2xuZ2JOUjMyTkdRZHNHZ1hDekQ5Z0VIQ28zd3BiSFNuekozVFZzUFZkLWNxOFFNeW1CZXNlRURwZ9IB3wFBVV95cUxOd3haRVhqcndnNXJWUFM2QVZ6NW1rVFFyLUY3Q0tpeVZmUUcteFZqSHpmT2t2TXZCRDBkdWl3S203SjROU3E4V2xiRVBBWUVYbTBrWGtyeDJrMWJtX1FGekZnaVZLaW5NY1BfemYwUzhzencybWxvMWdJRUFFbFVLMVBaYzlCeVNyYjk3NTdqb2hteWVrUjdhRnFzZzhmRG82UjdDY0k0ems0UF9Mal9tNVBWc0w2dVpxckZRY1NUbkR5SWtTc2QwSWFoZGRGeVdRN3dnbWV1dU5WQXZwc21j?oc=5"
+    }
+   ],
+   "id": "d20261213-013"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Government mandates SIM binding for messaging apps from January 2027",
+   "category": "scitech",
+   "exams": [
+    "upsc",
+    "interview",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "The Ministry of Communications has mandated SIM binding for new messaging app accounts starting January 1, 2027, requiring the registered SIM card to remain in the active device. Existing accounts must be verified through automated checks, with apps required to follow a phased and non-intrusive approach before logging out non-compliant users. The rule seeks to stop cybercriminals from opening accounts and running them after discarding the SIM card.",
+   "pointers": [
+    "Major communication apps such as WhatsApp, Telegram, Signal, Arattai, ShareChat, and JioChat must implement the system by December 31, 2026.",
+    "From January 1, 2027, all new accounts can only be set up after verifying that the registered SIM is inside the handset.",
+    "For accounts active before December 31, 2026, platforms will conduct automated checks and may apply phased restrictions before any logout.",
+    "Web and desktop versions can still be operated without a SIM card in the computer, provided they stay linked to the bound smartphone.",
+    "Logged-out users will not face permanent bans and can regain access by satisfying the SIM-binding rules."
+   ],
+   "examAngle": "Questions may assess cybersecurity regulations, telecom fraud mitigation frameworks, and the balance between digital privacy and law enforcement.",
+   "interviewQ": "Will mandatory SIM binding on messaging apps effectively curb cyber fraud, or does it impose excessive friction on everyday consumers?",
+   "upsc": "GS3: Basics of cyber security; role of media and social networking sites in internal security challenges",
+   "keyTerms": [
+    {
+     "term": "SIM binding",
+     "meaning": "A security mechanism ensuring an application functions only when the physical or electronic SIM linked to the account is present in the device."
+    }
+   ],
+   "quiz": {
+    "q": "Under the Ministry of Communications notification, from which date is SIM binding compulsory for all new messaging app accounts in India?",
+    "options": [
+     "December 31, 2026",
+     "November 28, 2025",
+     "January 1, 2027",
+     "July 15, 2027"
+    ],
+    "answer": 2,
+    "explain": "The Ministry of Communications set January 1, 2027, as the mandatory enforcement date for SIM binding on new messaging accounts."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZERHNjRqR0R3MzdmU3ctR1gtV05WVldKaDAteGN5b2RjTE84ZVM3NnVZdkpjUWRyeF81NlFmSHJWMVJodGlWVjlZRTlaTHM3RF9sNEhxWU9wM0xKZkJIMjBSTkNWREtTZWVyRU9RT2poTUlvR2k1Q0pxbDJRZFMtVW1acExmZWFWNFo3b0JJcnFGTkdZa0R3UmhZTmFRb3lHYk5hdWRVZ3k5R3JHV0lzbzgtY09vSzNnemJvb3g4M3BtV0xzY3h0SzNYZw?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/sim-binding-mandatory-for-new-whatsapp-other-messaging-app-accounts-from-jan-1-existing-users-face-phased-logout-11797089343829.html"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/messaging-apps-must-require-sim-binding-for-new-accounts-starting-2027-govt-101797088991390.html"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/messaging-apps-to-enforce-sim-binding-for-new-and-existing-accounts-from-january-1-11797081263156.html"
+    }
+   ],
+   "id": "d20261213-014"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Iran Supreme Leader Mojtaba Khamenei declines rank of Marja",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Iran's supreme leader, Ayatollah Mojtaba Khamenei, announced he will not accept the position of Marja, the highest religious authority in Shia Islam. In a statement on state television, he cited the presence of existing qualified scholars and other personal considerations for turning down appeals from clerics. Mojtaba Khamenei was named supreme leader in March 2026 following the tenure of his father, Ayatollah Ali Khamenei.",
+   "pointers": [
+    "A Marja is a top-ranking Shia jurist whose interpretations of Islamic law and fatwas are followed by adherents in matters of religious ritual.",
+    "Mojtaba Khamenei was chosen as supreme leader by Iran's clerical Assembly of Experts in March 2026.",
+    "He has not made a public appearance since taking office, delivering official decisions exclusively via written statements broadcast on state media.",
+    "His father and predecessor, Ayatollah Ali Khamenei, held both the supreme leader role and the position of Marja.",
+    "The announcement comes amid broader state restructuring, including a reorganization of the Intelligence Ministry following the death of minister Esmail Khatib in March 2026."
+   ],
+   "examAngle": "Questions may test political and religious governance structures in West Asia, particularly the distinction between religious authority and state leadership in Iran.",
+   "interviewQ": null,
+   "upsc": "GS2: Salient features of political systems and leadership dynamics in West Asia",
+   "keyTerms": [
+    {
+     "term": "Marja",
+     "meaning": "A high-ranking Shia grand ayatollah recognised as a source of emulation whose rulings guide believers on theology and religious law."
+    },
+    {
+     "term": "Assembly of Experts",
+     "meaning": "The Iranian deliberative body of Islamic theologians tasked with selecting, supervising, and dismissing the Supreme Leader."
+    }
+   ],
+   "quiz": {
+    "q": "In Shia Islam, what does the title 'Marja' designate?",
+    "options": [
+     "The supreme commander of the national armed forces",
+     "A senior religious scholar who serves as a source of authority and emulation",
+     "The speaker of the national parliament",
+     "The head of the intelligence and security services"
+    ],
+    "answer": 1,
+    "explain": "A Marja is a senior religious scholar serving as a source of guidance and authority on Islamic theology and rituals."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iran-supreme-leader-declines-leading-religious-rank/article71808813.ece"
+    }
+   ],
+   "id": "d20261213-015"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Malaysia repatriates 1,450 Myanmar nationals despite UN safety concerns",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Malaysia repatriated 1,450 Myanmar nationals by sea to Yangon, completing its second large-scale naval transfer in less than three months. The operation proceeded despite warnings from the UN refugee agency that returnees face conflict, persecution, and forced military conscription in Myanmar. Malaysia classifies refugees as undocumented migrants because it is not a signatory to the 1951 UN Refugee Convention.",
+   "pointers": [
+    "A group of 1,450 Myanmar nationals, comprising 1,265 men, 152 women, 26 boys, and seven girls, reached southern Yangon aboard two naval vessels and a hospital ship on December 12, 2026.",
+    "The transfer marks the second sea-based repatriation between the two nations since October 2026, when 1,476 nationals were returned.",
+    "Malaysian Prime Minister Anwar Ibrahim informed Parliament of plans to repatriate 6,803 Myanmar nationals in December, with 1,500 by sea and 5,303 by air.",
+    "Malaysia hosts around 215,600 UNHCR-registered refugees, including approximately 126,000 Rohingya, but is not a party to the UN Refugee Convention.",
+    "Myanmar's Foreign Ministry stated it repatriated 14,516 nationals from Asian and Middle Eastern countries during 2026."
+   ],
+   "examAngle": "Questions may focus on the principle of non-refoulement, international refugee conventions, and the geopolitical fallout of Myanmar's internal conflict on ASEAN member states.",
+   "interviewQ": "How should Southeast Asian countries balance domestic immigration enforcement with international humanitarian obligations toward asylum seekers?",
+   "upsc": "GS2: International relations - effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Non-refoulement",
+     "meaning": "A fundamental international legal principle forbidding countries from returning asylum seekers to a country where they face serious threats to life or freedom."
+    },
+    {
+     "term": "UN Refugee Convention",
+     "meaning": "A 1951 multilateral treaty defining who is a refugee and setting out the rights of individuals granted asylum and obligations of host states."
+    }
+   ],
+   "quiz": {
+    "q": "Which international treaty on refugee rights has Malaysia not ratified, leading it to classify refugees as undocumented migrants?",
+    "options": [
+     "1951 Refugee Convention",
+     "Geneva Convention of 1949",
+     "Bangkok Principles of 1966",
+     "Universal Declaration of Human Rights"
+    ],
+    "answer": 0,
+    "explain": "Malaysia is not a party to the 1951 UN Convention Relating to the Status of Refugees and treats asylum seekers as undocumented migrants."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/1450-myanmar-nationals-arrive-from-malaysia-in-2nd-sea-based-repatriation-despite-safety-concerns/article71808607.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss"
+    }
+   ],
+   "id": "d20261213-016"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "JSW Group raises MG Motor India stake to 47.5%",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "JSW Group has increased its equity holding in JSW MG Motor India from 35% to 47.5%, overtaking China's SAIC Motor as the venture's single largest shareholder. SAIC Motor's stake has been trimmed from 49% to 38.7%, bringing total Indian ownership in the venture to 61.3%. The restructuring will inject fresh capital to expand production capacity at the Halol plant in Gujarat and deepen localisation.",
+   "pointers": [
+    "JSW Group raised its stake in JSW MG Motor India to 47.5% from 35%, while SAIC Motor's equity dropped from 49% to 38.7%.",
+    "The transaction is estimated to be worth around Rs 1,750 crore, according to sources reported by Reuters.",
+    "Indian shareholders, including IndoEdge India, employees, and dealers, now hold a combined 61.3% ownership in the venture.",
+    "Capacity at the Halol manufacturing plant in Gujarat will expand from 1.1 lakh vehicles to 1.6 lakh units by March 2027 and 2.2 lakh units by January 2028.",
+    "JSW Group aims to achieve combined annual sales of one million vehicles by 2030 through JSW MG Motor India and its standalone JSW Motors unit."
+   ],
+   "examAngle": "Questions could target major corporate restructuring deals, FDI dynamics surrounding Chinese firms in India, or expansion targets in the Indian electric and passenger vehicle industry.",
+   "interviewQ": "Why are Indian conglomerates partnering with established Chinese auto brands rather than building electric vehicle ecosystems entirely from scratch?",
+   "upsc": "GS3: Indian economy - changes in industrial policy and their effects on industrial growth",
+   "keyTerms": [
+    {
+     "term": "Joint venture",
+     "meaning": "A commercial enterprise undertaken jointly by two or more businesses that agree to pool resources and share risks, rewards, and control."
+    },
+    {
+     "term": "New energy vehicles (NEVs)",
+     "meaning": "Automobiles powered predominantly by alternative energy sources, including battery electric, plug-in hybrid, and fuel cell electric vehicles."
+    }
+   ],
+   "quiz": {
+    "q": "Where is the vehicle manufacturing plant of JSW MG Motor India located?",
+    "options": [
+     "Sanand, Gujarat",
+     "Halol, Gujarat",
+     "Sriperumbudur, Tamil Nadu",
+     "Chakan, Maharashtra"
+    ],
+    "answer": 1,
+    "explain": "JSW MG Motor India operates its manufacturing facility at Halol in Gujarat, with plans to expand capacity to 2.2 lakh units by 2028."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/jsw-group-raises-stake-in-mg-motor-india-to-47-5-dilutes-chinese-partner-saic-s-holding-11797072782115.html"
+    }
+   ],
+   "id": "d20261213-017"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "India building two nuclear attack submarines, says Navy Chief Admiral Swaminathan",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Chief of the Naval Staff Admiral Krishna Swaminathan confirmed that the government has sanctioned the construction of two nuclear-powered attack submarines (SSNs). Addressing national security challenges in New Delhi, the Navy chief warned that third-party ports aiding foreign navies during hostilities become legitimate military targets. He also outlined India's mission-based deployments across seven strategic zones in the Indian Ocean Region.",
+   "pointers": [
+    "The central government has approved the construction of two nuclear-powered attack submarines (SSNs) equipped with conventional arms.",
+    "Unlike SSBNs under the Strategic Forces Command, SSNs are classified as mobile and fast tactical implements of war designed for large ocean expanses.",
+    "Admiral Swaminathan warned that nations harbouring foreign military forces during hostilities would themselves become belligerents under international law.",
+    "The Indian Navy has identified seven mission areas in the Indian Ocean Region, maintaining deployments off the Malacca Strait, Sunda Strait, north Bay of Bengal, and the southern Indian Ocean.",
+    "The Navy chief noted that China has one sovereign military base in the region at Djibouti, whereas other regional facilities are dual-use commercial ports."
+   ],
+   "examAngle": "Exams frequently test Indian naval doctrine, the distinction between SSNs and SSBNs, choke points in the Indian Ocean, and India's maritime security architecture.",
+   "interviewQ": "How do nuclear-powered attack submarines (SSNs) alter India's maritime posture compared to conventional diesel-electric submarines?",
+   "upsc": "GS3: Security challenges and their management in border areas; various security forces and agencies and their mandate",
+   "keyTerms": [
+    {
+     "term": "SSN",
+     "meaning": "Ship Submersible Nuclear; a nuclear-powered general-purpose attack submarine carrying conventional torpedoes and cruise missiles."
+    },
+    {
+     "term": "Mission-based deployments",
+     "meaning": "An operational strategy of prepositioning warships along primary maritime trade routes and choke points to ensure rapid response."
+    }
+   ],
+   "quiz": {
+    "q": "Where is China's only sovereign overseas military base in the Indian Ocean Region located?",
+    "options": [
+     "Gwadar",
+     "Hambantota",
+     "Djibouti",
+     "Kyaukpyu"
+    ],
+    "answer": 2,
+    "explain": "Navy Chief Admiral Swaminathan noted that China has only one pure sovereign military base in the region, situated in Djibouti."
+   },
+   "sources": [
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/defence/building-2-nuclear-attack-subs-not-hard-to-target-ports-if-they-aid-china-in-conflict-navy-chief/3124621/"
+    }
+   ],
+   "id": "d20261213-018"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Supreme Court judges call for regulating AI in legal practice",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Speaking at a legal conference in Odisha, Chief Justice of India Surya Kant asserted that artificial intelligence cannot replace human lawyers, who remain responsible for defining what law ought to be. Fellow Supreme Court judges Justice P.S. Narasimha and Justice Manmohan emphasised the need to legitimise and regulate AI use in litigation. They highlighted operational issues such as automated draft filings, conflicts of interest, and liability.",
+   "pointers": [
+    "Chief Justice of India Surya Kant addressed the Global Conference on Artificial Intelligence in Litigation organised by SCAORA and the Government of Odisha.",
+    "CJI Surya Kant remarked that while AI can identify historical legal patterns, imagining what the law ought to become remains an exclusively human responsibility.",
+    "Justice P.S. Narasimha stated that many petitions and judgments are already being drafted using AI, urging institutions to regulate rather than reject the technology.",
+    "Justice Manmohan raised concerns about liability when AI errors occur, as well as ethics questions when the same AI tool advises opposing parties in legal agreements.",
+    "Justice Manmohan also cited profiling risks, mentioning tools such as SCOTUSbot creating digital twins of United States Supreme Court judges."
+   ],
+   "examAngle": "Questions may assess judicial administration reforms, ethical governance of artificial intelligence, and the application of technology in the Indian legal framework.",
+   "interviewQ": "If automated AI tools assist judges and advocates in drafting rulings and petitions, who should bear legal and professional liability when errors arise?",
+   "upsc": "GS2: Structure, organisation and functioning of the Judiciary; GS3: Awareness in the field of IT and Computers",
+   "keyTerms": [
+    {
+     "term": "Digital twin",
+     "meaning": "A virtual model designed to replicate the behaviours, decisions, and characteristics of a real-world entity or person."
+    },
+    {
+     "term": "Downstream consequence",
+     "meaning": "Secondary or subsequent effects that occur further along a process after an initial action, such as data mining beyond original consent."
+    }
+   ],
+   "quiz": {
+    "q": "Which body co-hosted the Global Conference on Artificial Intelligence in Litigation alongside the Government of Odisha?",
+    "options": [
+     "Bar Council of India",
+     "Law Commission of India",
+     "National Legal Services Authority",
+     "Supreme Court Advocates on Record Association"
+    ],
+    "answer": 3,
+    "explain": "The conference was organised by the Supreme Court Advocates on Record Association (SCAORA) in collaboration with the Government of Odisha."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/cji-surya-kant-advent-of-artificial-intelligence-does-not-diminish-importance-of-lawyers-562315"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-justice-manmohan-artificial-intelligence-562311"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/must-legitimise-ai-usage-in-legal-profession-many-petitions-judgments-are-being-drafted-with-ai-justice-ps-narasimha-562299"
+    }
+   ],
+   "id": "d20261213-019"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "BSF foils infiltration attempt along International Border in Samba",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "The Border Security Force foiled an infiltration bid by suspected terrorists along the International Border in the Ghagwal sector of Samba district in Jammu and Kashmir. Troops opened fire after detecting suspicious movements in darkness, accompanied by two loud explosions. Authorities placed the entire 198 km stretch of the International Border on high alert following the incident.",
+   "pointers": [
+    "Around 8:30 pm on December 12, 2026, BSF personnel intercepted three to four suspected infiltrators moving near Chak Sadda village in Samba district.",
+    "The operation took place in the Ghagwal sector opposite the Shakkargarh area of Narowal district in Pakistan's Punjab province.",
+    "Locals and security officials reported two powerful explosions alongside intermittent gunfire during the interception.",
+    "A high alert was sounded across the 198 km International Border in Jammu and Kashmir.",
+    "The incident follows attacks in Kulgam and Kishtwar districts in November 2026, which claimed the lives of two special police officers."
+   ],
+   "examAngle": "Questions may test border management agencies, security apparatus along the Indo-Pak International Border, and district geography of Jammu and Kashmir.",
+   "interviewQ": null,
+   "upsc": "GS3: Security challenges and their management in border areas",
+   "keyTerms": [
+    {
+     "term": "International Border (IB)",
+     "meaning": "The internationally recognised boundary separating India and Pakistan, distinct from the Line of Control (LoC) in Jammu and Kashmir."
+    },
+    {
+     "term": "Special Police Officer (SPO)",
+     "meaning": "Auxiliary personnel engaged by state police forces to support local counter-insurgency and intelligence operations."
+    }
+   ],
+   "quiz": {
+    "q": "Along which sector of Jammu and Kashmir's Samba district did the Border Security Force thwart an infiltration attempt in December 2026?",
+    "options": [
+     "RS Pura sector",
+     "Hiranagar sector",
+     "Ghagwal sector",
+     "Arnia sector"
+    ],
+    "answer": 2,
+    "explain": "The BSF engaged suspected infiltrators near Chak Sadda village in the Ghagwal sector of Samba district."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/bsf-foils-infiltration-bid-by-suspected-terrorists-along-j-ks-samba-border-101797096607095.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/blasts-and-gunfire-as-bsf-foils-major-infiltration-bid-at-jk-border/articleshow/136684788.cms"
+    }
+   ],
+   "id": "d20261213-020"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Citigroup injects $2.4 billion to expand Indian banking operations",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Citigroup has injected $2.4 billion into its India operations to support business expansion, Bloomberg News reported. The fresh capital infusion marks a significant bet by the US lender on expanding its institutional and corporate presence in India.",
+   "pointers": [
+    "Citigroup infused $2.4 billion into its India operations, according to a report by Bloomberg News.",
+    "The expansion move was reported on December 11, 2026.",
+    "The capital infusion is directed at scaling the lender's operational footprint across the Indian market.",
+    "The development was reported by Reuters citing Bloomberg News."
+   ],
+   "examAngle": "Questions may test foreign direct investment trends and capital infusion by foreign banks expanding within India.",
+   "interviewQ": "Why are global investment banks expanding their capital base in India even as retail banking footprints face consolidation?",
+   "upsc": "GS3: Indian economy - mobilisation of resources and banking sector",
+   "keyTerms": [
+    {
+     "term": "Capital injection",
+     "meaning": "An infusion of fresh equity or funds into a business or subsidiary to finance expansion or meet balance sheet requirements."
+    }
+   ],
+   "quiz": {
+    "q": "How much capital did Citigroup inject to expand its operations in India, according to a December 2026 Bloomberg News report?",
+    "options": [
+     "$1.2 billion",
+     "$1.8 billion",
+     "$2.4 billion",
+     "$3.5 billion"
+    ],
+    "answer": 2,
+    "explain": "Citigroup injected $2.4 billion to expand its operations in India, according to Bloomberg News."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkhBalh6N3hDVVhqUHZtcEc5QlFDVkNvUEtNVjVhVmZ4RVNQTzJ4ZFV4UDFneVJWcUx5elJZM3NEa25nLXVjVFVZNTJNU0xOb0tNSlJsNHRuLUpGNnJabHFNNzRkUGMybWs3QXBKanB6UVBIZmFYLUxPV1JHVnV4ZFhubUhrTi1MblFGQWJ2NmZ2ZE1hamdVSS1QWTVCNzhJV3VjOXJhQU51TFFrR19lN3Fzc2xabW8?oc=5"
+    }
+   ],
+   "id": "d20261213-021"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "IMF clears $1.2 billion payout for Pakistan under ongoing programmes",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The International Monetary Fund approved about $1.2 billion in funding for Pakistan after completing reviews of two lending programmes. The disbursement provides vital support to Islamabad but comes with warnings about external vulnerabilities, including Middle East disruptions.",
+   "pointers": [
+    "The IMF executive board approved disbursements allowing Pakistan to draw about $1 billion and a further $205 million on December 11, 2026.",
+    "The latest release brings total funding drawn under Pakistan's loan programmes to approximately $6 billion.",
+    "Pakistan secured a $7 billion bailout programme from the IMF in 2024 to support its economy and public finances.",
+    "IMF Deputy Managing Director Nigel Clarke commended Pakistan's policy performance in maintaining stability despite Middle East disruptions.",
+    "The Fund cautioned on risks from volatile energy prices and geopolitical tensions, advising the central bank to tighten policy if inflation risks emerge."
+   ],
+   "examAngle": "Questions may assess South Asian economic stability, IMF balance of payments support, and external debt dynamics.",
+   "interviewQ": "How do recurring IMF bailouts impact structural economic reforms and fiscal sovereignty in developing South Asian economies?",
+   "upsc": "GS2: India and its neighbourhood - relations; GS3: Indian economy and issues relating to planning, mobilisation of resources",
+   "keyTerms": [
+    {
+     "term": "Bailout programme",
+     "meaning": "A financial package provided to a country or institution facing severe financial distress or balance of payments difficulties to prevent default."
+    },
+    {
+     "term": "Exchange rate flexibility",
+     "meaning": "A monetary policy framework allowing a domestic currency's exchange value to adjust freely based on foreign exchange market demand and supply."
+    }
+   ],
+   "quiz": {
+    "q": "What total disbursement figure did Pakistan reach under its ongoing loan programmes following the latest $1.2 billion IMF approval in December 2026?",
+    "options": [
+     "Around $4 billion",
+     "Nearly $6 billion",
+     "Around $8 billion",
+     "Nearly $10 billion"
+    ],
+    "answer": 1,
+    "explain": "The latest approval of $1.2 billion raised total disbursements to Pakistan under the lending programmes to approximately $6 billion."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/international-business/imf-approves-1-2-billion-funding-for-pakistan-even-as-economic-risks-remain-high/articleshow/136671393.cms"
+    }
+   ],
+   "id": "d20261213-022"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Alice Huang ran Megaspeed affiliate after exit amid Nvidia chip probe",
+   "category": "business",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Investigations into the alleged diversion of advanced Nvidia AI chips into China revealed that former Megaspeed executive Alice Huang secretly ran an affiliated Shanghai company for months after stepping down. Meanwhile, US lawmakers questioned Nvidia CEO Jensen Huang over security lapses and delayed enforcement against smuggling networks.",
+   "pointers": [
+    "Alice Huang stepped down from Singapore-based Megaspeed on August 30, 2025, but reportedly continued managing operations at Shanghai-based Longteng Zhisuan Data Group until May 2026.",
+    "Employees at the Shanghai firm addressed Huang as 'Boss Huang' as she handled server orders and client relationships until a dispute with executive Wang Chu over the corporate seal.",
+    "Megaspeed was placed on the US Entity List in November 2025 following allegations of diverting advanced AI chips to China in breach of export controls.",
+    "Nvidia had placed Megaspeed on its internal 'no sell' list in October 2025.",
+    "Former Commerce Department officials alleged that efforts to blacklist Megaspeed were delayed under Commerce Secretary Howard Lutnick and his deputy Kessler.",
+    "Nvidia cut CEO Jensen Huang's pay to $1, while a federal indictment tied a Megaspeed agent to an alleged $2.5 billion chip-smuggling conspiracy."
+   ],
+   "examAngle": "Questions may focus on semiconductor supply chains, US export controls, and technology transfer restrictions involving China.",
+   "interviewQ": "How do technology export controls reshape corporate governance and compliance requirements for global chip manufacturers?",
+   "upsc": "GS3: Effects of liberalisation on the economy, awareness in the fields of IT, computers, and national security challenges",
+   "keyTerms": [
+    {
+     "term": "Entity List",
+     "meaning": "A trade restriction list maintained by the US Department of Commerce that limits foreign entities from obtaining sensitive US technology."
+    },
+    {
+     "term": "Export controls",
+     "meaning": "Government regulations that restrict the cross-border sale and transfer of sensitive goods, software, and technologies to protect national security."
+    }
+   ],
+   "quiz": {
+    "q": "Which Singapore-based cloud-computing firm was placed on the US Entity List in November 2025 amid allegations of smuggling Nvidia chips into China?",
+    "options": [
+     "Megaspeed",
+     "CoreWeave",
+     "Longteng Data",
+     "Microchip"
+    ],
+    "answer": 0,
+    "explain": "Singapore-based Megaspeed was added to the US Entity List in November 2025 over the diversion of advanced Nvidia chips to China."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/people/did-alice-huang-continue-to-control-megaspeed-linked-chinese-firm-after-exit-new-claims-surface-amid-investigation-11797099348956.html"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/nvidia-scandal-how-alice-huang-and-megaspeed-stayed-off-the-us-blacklist-despite-red-flags-11797047803532.html"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261213-023"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Anthropic to join Nasdaq 100 index following record $81-billion IPO",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Artificial intelligence developer Anthropic will join the tech-heavy Nasdaq 100 index on December 21, barely a month after its market debut. The Claude maker raised $81.31 billion in November, marking the largest initial public offering in history.",
+   "pointers": [
+    "Nasdaq announced that Anthropic will enter the Nasdaq 100 index on December 21, 2026.",
+    "Other companies joining the index include General Motors, Hilton Worldwide, Kimberly-Clark, and Medline.",
+    "The newcomers replace CoreWeave, Alnylam Pharmaceuticals, DexCom, Microchip Technology, and Old Dominion Freight Line.",
+    "Anthropic debuted on Nasdaq on November 19, 2026, under the ticker ANT, pricing at $83 per share after an initial $70-78 range.",
+    "The firm raised $81.31 billion in the largest IPO in history, surpassing SpaceX's $75 billion fundraise and achieving a $1.5 trillion valuation."
+   ],
+   "examAngle": "Questions could test knowledge of record global IPOs, market indices composition, or artificial intelligence business milestones.",
+   "interviewQ": "What implications does the public listing and rapid index inclusion of foundational AI developers have for broader tech market valuations?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Nasdaq 100",
+     "meaning": "A stock market index of 100 of the largest non-financial companies listed on the Nasdaq stock exchange."
+    },
+    {
+     "term": "Initial Public Offering (IPO)",
+     "meaning": "The process by which a private company offers shares to the public for the first time to raise capital."
+    }
+   ],
+   "quiz": {
+    "q": "How much capital did Anthropic raise in its record November 2026 IPO before its Nasdaq 100 inclusion?",
+    "options": [
+     "$75.00 billion",
+     "$68.50 billion",
+     "$92.40 billion",
+     "$81.31 billion"
+    ],
+    "answer": 3,
+    "explain": "Anthropic raised $81.31 billion in its November 2026 IPO, surpassing SpaceX's previous record of $75 billion."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/international-business/from-record-ipo-to-nasdaq-100-anthropic-to-join-tech-heavy-index-on-december-21/articleshow/136675546.cms"
+    }
+   ],
+   "id": "d20261213-024"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Cyclone Kaani strikes Maldives as rare twin storms swirl across equator",
+   "category": "environment",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Severe Cyclone Kaani made landfall on the eastern coast of the Maldives near Kadhdhoo, prompting the government to declare a state of national disaster. The storm formed part of a rare twin cyclone setup across the equator alongside Cyclone Bertrand.",
+   "pointers": [
+    "Severe Cyclone Kaani crossed near Kadhdhoo in the Maldives between 1:30 am and 2:30 am on December 11, 2026.",
+    "The system packed sustained wind speeds of 110-120 km/hr with gusts reaching 130 km/hr, according to the India Meteorological Department.",
+    "Maldivian President Mohamed Muizzu declared a state of national disaster, and around 4,000 residents were moved to temporary shelters.",
+    "Kaani earlier triggered extensive rain, flooding, and landslides in Sri Lanka before tracking toward the Maldives.",
+    "Kaani and Cyclone Bertrand operated simultaneously on opposite sides of the equator, a rare meteorological configuration in the Indian Ocean."
+   ],
+   "examAngle": "Questions may assess tropical cyclogenesis in the equatorial Indian Ocean, twin cyclone phenomena, and regional disaster management.",
+   "interviewQ": null,
+   "upsc": "GS1: Important Geophysical phenomena - cyclones; GS3: Disaster and disaster management",
+   "keyTerms": [
+    {
+     "term": "Twin cyclones",
+     "meaning": "Tropical cyclones that form simultaneously at roughly the same longitude on opposite sides of the equator, driven by equatorial westerly wind bursts."
+    },
+    {
+     "term": "Landfall",
+     "meaning": "The intersection of a tropical cyclone's surface centre with a coastline."
+    }
+   ],
+   "quiz": {
+    "q": "Which cyclone swirled concurrently with Cyclone Kaani on the opposite side of the equator in December 2026?",
+    "options": [
+     "Cyclone Remal",
+     "Cyclone Biparjoy",
+     "Cyclone Bertrand",
+     "Cyclone Michaung"
+    ],
+    "answer": 2,
+    "explain": "Cyclone Kaani and Cyclone Bertrand swirled simultaneously on opposite sides of the equator in the Indian Ocean."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/imd-update-severe-cyclone-kaani-crosses-maldives-coast-heavy-rain-winds-to-persist/article71802835.ece"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261213-025"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Bharti Airtel emerges as India's biggest wealth creator in Motilal Oswal study",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Bharti Airtel retained its position as India's biggest wealth creator between 2021 and 2026, adding about Rs 8 lakh crore in shareholder value. Motilal Oswal Financial Services' Annual Wealth Creation Study showed that India's top 100 wealth creators added Rs 122 lakh crore over the five-year span. State Bank of India and ICICI Bank took the second and third spots respectively.",
+   "pointers": [
+    "Bharti Airtel led the rankings for the second consecutive year by generating Rs 8.01 lakh crore in shareholder wealth between 2021 and 2026.",
+    "State Bank of India ranked second with Rs 6.13 lakh crore, while ICICI Bank took third place with Rs 4.81 lakh crore and Larsen & Toubro was fourth with Rs 3.14 lakh crore.",
+    "Total wealth created by the top 100 companies stood at Rs 122 lakh crore, clocking a 23% CAGR compared to 8% for the Sensex.",
+    "GE Vernova T&D emerged as the fastest wealth creator, delivering a 99% total return CAGR over the five years.",
+    "CG Power and Bharat Electronics topped the most consistent wealth creators list, both recording a 58% total return CAGR."
+   ],
+   "examAngle": "Business awareness sections in XAT and SNAP often test rankings of top corporate wealth creators and leading market-cap gainers.",
+   "interviewQ": "Public sector undertakings feature prominently among India's top wealth creators in recent years. What factors have driven this turnaround in PSU valuations?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Wealth Creation",
+     "meaning": "The net increase in a company's market capitalisation over a specified period, reflecting value added for shareholders."
+    },
+    {
+     "term": "Compound Annual Growth Rate (CAGR)",
+     "meaning": "The mean annual growth rate of an investment over a specified period longer than one year, assuming annual compounding."
+    }
+   ],
+   "quiz": {
+    "q": "According to the Motilal Oswal 2021–2026 Wealth Creation Study, which company emerged as India's biggest wealth creator?",
+    "options": [
+     "State Bank of India",
+     "ICICI Bank",
+     "Bharti Airtel",
+     "Larsen & Toubro"
+    ],
+    "answer": 2,
+    "explain": "Bharti Airtel topped the study by generating approximately Rs 8.01 lakh crore in shareholder wealth over the five-year period."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/airtel-sbi-icici-bank-l-t-to-sun-pharma-10-stocks-that-turned-into-biggest-wealth-creators-over-five-years-11797067185531.html"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/10-stocks-that-delivered-the-most-consistent-returns-over-5-years-with-up-to-58-cagr/slideshow/136677579.cms"
+    }
+   ],
+   "id": "d20261213-026"
+  }
+ ]
+}
