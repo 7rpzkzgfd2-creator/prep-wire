@@ -39,7 +39,8 @@
     "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
     "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
     "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
-    "Trump presses Zelenskyy on peace deal as prisoner swap agreed"
+    "Trump presses Zelenskyy on peace deal as prisoner swap agreed",
+    "European leaders challenge Vladimir Putin over Ukraine during remote G20 address"
    ]
   },
   {
@@ -53,7 +54,8 @@
     "US military confirms F-16 downed near Strait of Hormuz by friendly aircraft",
     "Tankers hit mines in Hormuz as projectile strikes ship off UAE",
     "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
-    "Iran says five tankers caught fire from mines in Strait of Hormuz"
+    "Iran says five tankers caught fire from mines in Strait of Hormuz",
+    "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base"
    ]
   },
   {
@@ -75,14 +77,7 @@
    ]
   },
   {
-   "title": "Sudan civil war",
-   "headlines": [
-    "Human Rights Watch accuses UAE of training mercenaries for Sudan war",
-    "UN and report warn of severe hunger in Sudan and South Sudan"
-   ]
-  },
-  {
-   "title": "Eisenkot forms Israeli government",
+   "title": "Eisenkot replaces Netanyahu as PM",
    "headlines": [
     "Eisenkot nears coalition deal that could end Netanyahu era",
     "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
@@ -95,7 +90,17 @@
    ]
   },
   {
-   "title": "Delimitation and women's reservation bill",
+   "title": "India-US trade pact",
+   "headlines": [
+    "India-US trade deal 'close to culmination', says Goyal",
+    "Goyal says first tranche of India-US trade pact will be finalised soon",
+    "India and US close to finalising first tranche of bilateral trade agreement",
+    "Trump confirms Modi meeting at G20 as trade talks advance",
+    "Donald Trump announces India-US trade deal framework at Miami G20 summit"
+   ]
+  },
+  {
+   "title": "Constitution 132nd Amendment passage",
    "headlines": [
     "Lok Sabha passes delimitation and women's reservation package 363-166",
     "Parliament clears delimitation and women's quota package; states must ratify",
@@ -107,7 +112,7 @@
    ]
   },
   {
-   "title": "2026 World Chess Championship",
+   "title": "World Chess Championship 2026",
    "headlines": [
     "Sindarov leads Gukesh by two points after nine World Championship games",
     "Gukesh misses winning chance in Game 10, trails Sindarov 4-6",
@@ -129,25 +134,7 @@
    ]
   },
   {
-   "title": "RBI rate cycle 2026",
-   "headlines": [
-    "RBI holds repo at 5.25% for fourth straight meeting",
-    "RBI raises repo to 5.50%, first hike since 2023",
-    "RBI hikes repo by 50 bps to 6% as inflation tops target band",
-    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%"
-   ]
-  },
-  {
-   "title": "India-US trade pact",
-   "headlines": [
-    "India-US trade deal 'close to culmination', says Goyal",
-    "Goyal says first tranche of India-US trade pact will be finalised soon",
-    "India and US close to finalising first tranche of bilateral trade agreement",
-    "Trump confirms Modi meeting at G20 as trade talks advance"
-   ]
-  },
-  {
-   "title": "India-Canada trade and security pacts",
+   "title": "Modi visit to Canada",
    "headlines": [
     "Modi visits Canada on Dec 11-12; Carney likely at Toronto rally",
     "India and Canada negotiate CEPA targeting $50 billion bilateral trade by 2030",
@@ -176,7 +163,7 @@
    ]
   },
   {
-   "title": "US investigation into Nvidia and China",
+   "title": "Nvidia US probe and China ties",
    "headlines": [
     "US Attorney General finds no criminal evidence against Nvidia CEO Jensen Huang",
     "FBI probes Alice Huang under foreign agent act in Nvidia inquiry",
@@ -187,15 +174,7 @@
    ]
   },
   {
-   "title": "SIM binding mandate for messaging apps",
-   "headlines": [
-    "Government mandates daily SIM binding for messaging apps by 2027",
-    "Telecom ministry relaxes mandatory SIM-binding timeline for messaging apps",
-    "Government mandates SIM binding for messaging apps from January 2027"
-   ]
-  },
-  {
-   "title": "South India Nipah virus outbreak",
+   "title": "Southern India Nipah virus outbreak",
    "headlines": [
     "Telangana issues Nipah virus alert over contaminated palm toddy",
     "Two confirmed dead from Nipah virus in southern India",
@@ -203,31 +182,48 @@
    ]
   },
   {
-   "title": "Vandalur zoo tiger escape",
+   "title": "Mandatory SIM binding regulations",
    "headlines": [
-    "Escaped tiger at Vandalur zoo evades capture despite tranquiliser dart",
-    "Escaped Bengal tiger GFD22 recaptured alive near Chennai rescue centre"
+    "Government mandates daily SIM binding for messaging apps by 2027",
+    "Telecom ministry relaxes mandatory SIM-binding timeline for messaging apps",
+    "Government mandates SIM binding for messaging apps from January 2027"
    ]
   },
   {
-   "title": "China Tianwen-2 asteroid mission",
+   "title": "RBI rate cycle 2026",
    "headlines": [
-    "China becomes third nation to collect samples from an asteroid",
-    "China's Tianwen-2 mission collects samples from asteroid Kamoʻoalewa"
+    "RBI raises repo to 5.50%, first hike since 2023",
+    "RBI hikes repo by 50 bps to 6% as inflation tops target band",
+    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%",
+    "Economists raise peak rate forecasts as RBI conducts liquidity auction"
    ]
   },
   {
-   "title": "Supreme Court CEC appointment law challenge",
+   "title": "US Federal Reserve rate hikes",
+   "headlines": [
+    "US Fed raises rates for first time since 2023",
+    "US Fed raises interest rates to 4-4.25% despite pressure from Trump"
+   ]
+  },
+  {
+   "title": "Reko Diq mine militant attack",
+   "headlines": [
+    "Baloch militants attack Reko Diq mine; eight hostages killed",
+    "India rejects Pakistan's charge over Reko Diq mine attack; Barrick halts work"
+   ]
+  },
+  {
+   "title": "Plea against CEC appointment law",
    "headlines": [
     "Five-judge Supreme Court bench to hear challenge to CEC appointment law",
     "Supreme Court issues notice on plea challenging CEC and EC appointments"
    ]
   },
   {
-   "title": "Twin cyclones Kaani and Bertrand",
+   "title": "61st DGP-IGP conference",
    "headlines": [
-    "Cyclone Kaani strikes Maldives as rare twin storms swirl across equator",
-    "Twin tropical cyclones Kaani and Bertrand form near equator in Indian Ocean"
+    "PM Modi joins 61st DGP-IGP conference at IISER Tirupati",
+    "Modi asks states for 10-year road maps for modern policing"
    ]
   },
   {
@@ -238,17 +234,55 @@
    ]
   },
   {
-   "title": "Balochistan Reko Diq mine attack",
+   "title": "Colombia rebel conflict escalation",
    "headlines": [
-    "Baloch militants attack Reko Diq mine; eight hostages killed",
-    "India rejects Pakistan's charge over Reko Diq mine attack; Barrick halts work"
+    "Colombian president says helicopter targeted in fatal drone attack",
+    "Colombian airstrike kills 20 FARC dissidents in Gulf Clan camp",
+    "At least 13 killed in southwestern Colombia shooting amid rebel escalation"
    ]
   },
   {
-   "title": "US Federal Reserve rate cycle",
+   "title": "India-UK Scotch whisky dispute",
    "headlines": [
-    "US Fed raises rates for first time since 2023",
-    "US Fed raises interest rates to 4-4.25% despite pressure from Trump"
+    "Indian Customs eases release process for seized UK bulk Scotch whisky consignments",
+    "UK announces £500 million deals with India as Scotch tariff row eases",
+    "Indian whisky Royal Stag caught in India-UK trade dispute"
+   ]
+  },
+  {
+   "title": "Vandalur zoo tiger escape",
+   "headlines": [
+    "Escaped tiger at Vandalur zoo evades capture despite tranquiliser dart",
+    "Escaped Bengal tiger GFD22 recaptured alive near Chennai rescue centre"
+   ]
+  },
+  {
+   "title": "Miami G20 summit",
+   "headlines": [
+    "PM Modi to visit four nations for G20 and trade talks",
+    "Modi arrives in Miami for 21st G20 summit and Trump talks",
+    "PM Modi proposes DEEP, FAIR, and FAST initiatives at G20 summit"
+   ]
+  },
+  {
+   "title": "China Tianwen-2 asteroid mission",
+   "headlines": [
+    "China becomes third nation to collect samples from an asteroid",
+    "China's Tianwen-2 mission collects samples from asteroid Kamoʻoalewa"
+   ]
+  },
+  {
+   "title": "US midterm elections 2026",
+   "headlines": [
+    "Democrats win both Houses of Congress in US midterms",
+    "Republicans win final Louisiana runoffs as Democrats retain US House majority"
+   ]
+  },
+  {
+   "title": "Twin cyclones Kaani and Bertrand",
+   "headlines": [
+    "Cyclone Kaani strikes Maldives as rare twin storms swirl across equator",
+    "Twin tropical cyclones Kaani and Bertrand form near equator in Indian Ocean"
    ]
   }
  ]
