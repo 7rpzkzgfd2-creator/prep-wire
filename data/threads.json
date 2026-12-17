@@ -24,51 +24,11 @@
    ]
   },
   {
-   "title": "Navi Pillay Nobel Peace Prize",
-   "headlines": [
-    "Former UN rights chief Navi Pillay wins Nobel Peace Prize",
-    "South African jurist Navi Pillay receives Nobel Peace Prize",
-    "Nobel peace laureate Navi Pillay urges European protection for ICC"
-   ]
-  },
-  {
    "title": "COP31 climate summit outcomes",
    "headlines": [
     "COP31 in Antalya ends without a cover decision",
     "COP31 in Antalya ends without a headline climate deal",
     "COP31 in Antalya ends without an overarching deal"
-   ]
-  },
-  {
-   "title": "Delimitation and 132nd Constitutional Amendment",
-   "headlines": [
-    "Lok Sabha passes delimitation and women's reservation package 363-166",
-    "Parliament clears delimitation and women's quota package; states must ratify",
-    "Rajya Sabha clears 132nd Amendment: bigger Lok Sabha, women's quota",
-    "At least 13 states line up sessions to ratify 132nd Amendment",
-    "Assam, Bihar, MP, and Andhra Pradesh ratify 132nd Constitutional Amendment Bill",
-    "Constitution 132nd Amendment Bill reaches ratification threshold with fourteen state assemblies",
-    "President gives assent to 107th Constitutional Amendment and Delimitation Act"
-   ]
-  },
-  {
-   "title": "RBI rate hike cycle 2026",
-   "headlines": [
-    "Retail inflation breaches RBI's 6% ceiling at 6.09%",
-    "RBI hikes repo by 50 bps to 6% as inflation tops target band",
-    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%",
-    "Sensex snaps three-day slide, gains 430 points after RBI hike",
-    "Economists raise peak rate forecasts as RBI conducts liquidity auction"
-   ]
-  },
-  {
-   "title": "India-US trade deal",
-   "headlines": [
-    "India-US trade deal 'close to culmination', says Goyal",
-    "Goyal says first tranche of India-US trade pact will be finalised soon",
-    "India and US close to finalising first tranche of bilateral trade agreement",
-    "Trump confirms Modi meeting at G20 as trade talks advance",
-    "Donald Trump announces India-US trade deal framework at Miami G20 summit"
    ]
   },
   {
@@ -84,12 +44,14 @@
     "Zelenskyy warns US troop pullout would weaken Russian deterrence",
     "Putin holds annual year-end news conference amid ongoing Ukraine conflict",
     "Rubio calls Zelenskyy ungrateful as US-Ukraine tensions rise",
+    "US confirms FBI Director Kash Patel made unannounced trip to Moscow",
     "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
     "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
     "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
     "Trump presses Zelenskyy on peace deal as prisoner swap agreed",
     "European leaders challenge Vladimir Putin over Ukraine during remote G20 address",
-    "Russia and Ukraine begin largest prisoner-of-war exchange of the war"
+    "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
+    "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus"
    ]
   },
   {
@@ -97,36 +59,22 @@
    "headlines": [
     "Brent jumps 5% as tankers hit mines in Strait of Hormuz",
     "Indian tanker MT Desh Viraat hit by projectile off Fujairah",
-    "Houthi drone hits Riyadh's Faisaliah Tower a day after warning",
     "Iran says five tankers exploded in Strait of Hormuz",
     "US disables Iran-linked tanker and strikes Caribbean vessel",
     "US envoy links Iran to attacks on Indian seafarers in Hormuz",
     "US military confirms F-16 downed near Strait of Hormuz by friendly aircraft",
-    "Houthi drone strikes hit Riyadh tower and Saudi Red Sea island power plant",
     "Tankers hit mines in Hormuz as projectile strikes ship off UAE",
-    "Houthi projectile strikes Riyadh's Kingdom Tower, injuring 13 people",
-    "Yemen's Houthis threaten Jeddah port and Riyadh towers after cross-border strikes",
-    "Saudi-led airstrike on Yemen prison kills 55 as fighting escalates",
     "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
-    "Houthis target Saudi sites as airstrikes kill nine in Yemen",
     "Iran says five tankers caught fire from mines in Strait of Hormuz",
-    "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base"
+    "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base",
+    "Crude prices surge following tanker strikes in Persian Gulf and Basra"
    ]
   },
   {
    "title": "Israel-Gaza war",
    "headlines": [
-    "Eisenkot nears coalition deal that could end Netanyahu era",
-    "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
     "Israeli strike kills Hamas military chief Nafez Sabih in Gaza",
-    "Gadi Eisenkot forms emergency coalition in bid to unseat Benjamin Netanyahu",
-    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza",
-    "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
-    "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal",
-    "Gadi Eisenkot sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure",
-    "Israeli Prime Minister Gadi Eisenkot names Ron Prosor as US ambassador",
-    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
-    "Israel and EU pledge to repair relations during Jerusalem meeting"
+    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza"
    ]
   },
   {
@@ -137,23 +85,42 @@
    ]
   },
   {
-   "title": "Tata Sons listing dispute",
+   "title": "Saudi-Houthi conflict escalation",
    "headlines": [
-    "Tata Sons board backs listing; Noel Tata opposes",
-    "Tata Sons sets up IPO team, eyes June-August 2027 listing",
-    "Tata Sons to inform RBI it will list within six months of nod",
-    "Sitharaman affirms RBI autonomy amid political row over Tata Sons listing"
+    "Houthi drone hits Riyadh's Faisaliah Tower a day after warning",
+    "Houthi drone strikes hit Riyadh tower and Saudi Red Sea island power plant",
+    "Houthi projectile strikes Riyadh's Kingdom Tower, injuring 13 people",
+    "Yemen's Houthis threaten Jeddah port and Riyadh towers after cross-border strikes",
+    "Saudi-led airstrike on Yemen prison kills 55 as fighting escalates",
+    "Houthis target Saudi sites as airstrikes kill nine in Yemen",
+    "Saudi Arabia intercepts Houthi missile amid strike on Jazan power plant"
    ]
   },
   {
-   "title": "SpiceJet financial crisis and suspension",
+   "title": "Gadi Eisenkot forms Israeli government",
    "headlines": [
-    "Cash-strapped SpiceJet suspends scheduled flights from December 5 to 10",
-    "SpiceJet auditor flags accounting irregularities, doubts survival",
-    "SpiceJet reports Rs 1,843 crore FY26 loss as auditors flag survival doubts",
-    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
-    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
-    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares"
+    "Eisenkot nears coalition deal that could end Netanyahu era",
+    "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
+    "Gadi Eisenkot forms emergency coalition in bid to unseat Benjamin Netanyahu",
+    "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
+    "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal",
+    "Gadi Eisenkot sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure",
+    "Israeli Prime Minister Gadi Eisenkot names Ron Prosor as US ambassador",
+    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
+    "Israel and EU pledge to repair relations during Jerusalem meeting",
+    "Israeli Prime Minister Gadi Eisenkot vows crackdown after Jerusalem protests turn violent"
+   ]
+  },
+  {
+   "title": "132nd Constitutional Amendment bill passage",
+   "headlines": [
+    "Lok Sabha passes delimitation and women's reservation package 363-166",
+    "Parliament clears delimitation and women's quota package; states must ratify",
+    "Rajya Sabha clears 132nd Amendment: bigger Lok Sabha, women's quota",
+    "At least 13 states line up sessions to ratify 132nd Amendment",
+    "Assam, Bihar, MP, and Andhra Pradesh ratify 132nd Constitutional Amendment Bill",
+    "Constitution 132nd Amendment Bill reaches ratification threshold with fourteen state assemblies",
+    "President gives assent to 107th Constitutional Amendment and Delimitation Act"
    ]
   },
   {
@@ -168,7 +135,55 @@
    ]
   },
   {
-   "title": "India-Canada CEPA and ties",
+   "title": "SpiceJet financial crisis and suspension",
+   "headlines": [
+    "Cash-strapped SpiceJet suspends scheduled flights from December 5 to 10",
+    "SpiceJet auditor flags accounting irregularities, doubts survival",
+    "SpiceJet reports Rs 1,843 crore FY26 loss as auditors flag survival doubts",
+    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
+    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
+    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares"
+   ]
+  },
+  {
+   "title": "Tata Sons listing debate",
+   "headlines": [
+    "Tata Sons board backs listing; Noel Tata opposes",
+    "Tata Sons sets up IPO team, eyes June-August 2027 listing",
+    "Tata Sons to inform RBI it will list within six months of nod",
+    "Sitharaman affirms RBI autonomy amid political row over Tata Sons listing"
+   ]
+  },
+  {
+   "title": "RBI repo rate hike",
+   "headlines": [
+    "RBI hikes repo by 50 bps to 6% as inflation tops target band",
+    "RBI raises repo rate by 50 bps to 6% as inflation crosses 6%",
+    "Sensex snaps three-day slide, gains 430 points after RBI hike",
+    "Economists raise peak rate forecasts as RBI conducts liquidity auction"
+   ]
+  },
+  {
+   "title": "India-US bilateral trade agreement",
+   "headlines": [
+    "Goyal says first tranche of India-US trade pact will be finalised soon",
+    "India and US close to finalising first tranche of bilateral trade agreement",
+    "Trump confirms Modi meeting at G20 as trade talks advance",
+    "Donald Trump announces India-US trade deal framework at Miami G20 summit"
+   ]
+  },
+  {
+   "title": "India-EU free trade agreement",
+   "headlines": [
+    "India challenges EU rules at WTO days before signing trade deal",
+    "EU Council clears India-EU FTA; signing set for Dec 16 in Brussels",
+    "India and European Union to sign free trade agreement in Brussels",
+    "India and European Union prepare to sign free trade agreement in Brussels",
+    "India and European Union sign free trade agreement in Brussels"
+   ]
+  },
+  {
+   "title": "India-Canada bilateral relations reset",
    "headlines": [
     "Modi visits Canada on Dec 11-12; Carney likely at Toronto rally",
     "India and Canada negotiate CEPA targeting $50 billion bilateral trade by 2030",
@@ -180,36 +195,7 @@
    ]
   },
   {
-   "title": "India-EU free trade agreement",
-   "headlines": [
-    "EU Council clears India-EU FTA; signing set for Dec 16 in Brussels",
-    "India and European Union to sign free trade agreement in Brussels",
-    "India and European Union prepare to sign free trade agreement in Brussels"
-   ]
-  },
-  {
-   "title": "India Human Development Index milestone",
-   "headlines": [
-    "India enters 'high human development' group for the first time",
-    "India enters 'high human development' group, ranks 127 on HDI"
-   ]
-  },
-  {
-   "title": "India GDP Q2 growth 2026",
-   "headlines": [
-    "GDP grows 7.9% in July-September quarter, beats forecasts",
-    "GDP grows 7.9% in July-September, first-half growth at 7.9%"
-   ]
-  },
-  {
-   "title": "November GST revenue collections",
-   "headlines": [
-    "Gross GST collections rise 27.2% to Rs 2.16 lakh crore in November",
-    "November GST collections jump 27% to ₹2.16 lakh crore"
-   ]
-  },
-  {
-   "title": "Nvidia and Alice Huang investigation",
+   "title": "US investigation into Nvidia China connections",
    "headlines": [
     "US Attorney General finds no criminal evidence against Nvidia CEO Jensen Huang",
     "FBI probes Alice Huang under foreign agent act in Nvidia inquiry",
@@ -219,22 +205,22 @@
    ]
   },
   {
-   "title": "Reko Diq mine attack",
+   "title": "Asansol Chinakuri coal mine disaster",
+   "headlines": [
+    "Underground explosion at Asansol coal mine traps dozens of workers",
+    "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
+    "West Bengal coal mine explosion toll reaches 18 with 40 missing"
+   ]
+  },
+  {
+   "title": "Baloch militant attack on Reko Diq",
    "headlines": [
     "Baloch militants attack Reko Diq mine; eight hostages killed",
     "India rejects Pakistan's charge over Reko Diq mine attack; Barrick halts work"
    ]
   },
   {
-   "title": "SIM binding rules for messaging apps",
-   "headlines": [
-    "Government mandates daily SIM binding for messaging apps by 2027",
-    "Telecom ministry relaxes mandatory SIM-binding timeline for messaging apps",
-    "Government mandates SIM binding for messaging apps from January 2027"
-   ]
-  },
-  {
-   "title": "Nipah virus outbreak in South India",
+   "title": "Nipah virus outbreak in southern India",
    "headlines": [
     "Telangana issues Nipah virus alert over contaminated palm toddy",
     "Two confirmed dead from Nipah virus in southern India",
@@ -242,24 +228,18 @@
    ]
   },
   {
-   "title": "Escaped tiger at Vandalur Zoo",
+   "title": "Mandatory SIM binding for messaging apps",
    "headlines": [
-    "Escaped tiger at Vandalur zoo evades capture despite tranquiliser dart",
-    "Escaped Bengal tiger GFD22 recaptured alive near Chennai rescue centre"
+    "Government mandates daily SIM binding for messaging apps by 2027",
+    "Telecom ministry relaxes mandatory SIM-binding timeline for messaging apps",
+    "Government mandates SIM binding for messaging apps from January 2027"
    ]
   },
   {
-   "title": "Asansol Chinakuri coal mine explosion",
+   "title": "Supreme Court challenge to CEC appointments",
    "headlines": [
-    "Underground explosion at Asansol coal mine traps dozens of workers",
-    "Bengal mine explosion traps over 50 workers at Chinakuri coal mine"
-   ]
-  },
-  {
-   "title": "Tropical cyclones Kaani and Bertrand",
-   "headlines": [
-    "Cyclone Kaani strikes Maldives as rare twin storms swirl across equator",
-    "Twin tropical cyclones Kaani and Bertrand form near equator in Indian Ocean"
+    "Five-judge Supreme Court bench to hear challenge to CEC appointment law",
+    "Supreme Court issues notice on plea challenging CEC and EC appointments"
    ]
   },
   {
@@ -270,41 +250,38 @@
    ]
   },
   {
-   "title": "CEC appointment law Supreme Court challenge",
+   "title": "Vandalur zoo escaped tiger recapture",
    "headlines": [
-    "Five-judge Supreme Court bench to hear challenge to CEC appointment law",
-    "Supreme Court issues notice on plea challenging CEC and EC appointments"
+    "Escaped tiger at Vandalur zoo evades capture despite tranquiliser dart",
+    "Escaped Bengal tiger GFD22 recaptured alive near Chennai rescue centre"
    ]
   },
   {
-   "title": "21st G20 Summit in Miami",
+   "title": "Twin tropical cyclones Kaani and Bertrand",
    "headlines": [
-    "Modi arrives in Miami for 21st G20 summit and Trump talks",
-    "India, Australia, and Canada hold first ACITI Leaders' Summit in Miami",
-    "Modi announces 100 GW nuclear target and AI compute initiative at G20",
-    "PM Modi proposes DEEP, FAIR, and FAST initiatives at G20 summit"
+    "Cyclone Kaani strikes Maldives as rare twin storms swirl across equator",
+    "Twin tropical cyclones Kaani and Bertrand form near equator in Indian Ocean"
    ]
   },
   {
-   "title": "AfD government in Saxony-Anhalt",
+   "title": "US legislative ban on Chinese automobiles",
    "headlines": [
-    "AfD takes power in Saxony-Anhalt, first German far-right state premier since WWII",
-    "Saxony-Anhalt premier sets up coordination office for remigration"
+    "US House approves bipartisan legislation to ban imports of Chinese automobiles",
+    "US Senate votes unanimously to ban Chinese vehicles until 2042"
    ]
   },
   {
-   "title": "Colombia internal security escalation",
+   "title": "UN Secretary-General selection deadlock",
    "headlines": [
-    "Colombian president says helicopter targeted in fatal drone attack",
-    "Colombian airstrike kills 20 FARC dissidents in Gulf Clan camp",
-    "At least 13 killed in southwestern Colombia shooting amid rebel escalation"
+    "Security Council still split on next UN chief as Guterres exits",
+    "UN Security Council deadlocked in 11th straw poll for next secretary-general"
    ]
   },
   {
-   "title": "ADB growth forecasts for India",
+   "title": "China Tianwen-2 asteroid sample mission",
    "headlines": [
-    "ADB raises India GDP growth forecast to 7.1% for FY 2026",
-    "ADB raises India's FY27 growth forecast to 7.1 percent"
+    "China becomes third nation to collect samples from an asteroid",
+    "China's Tianwen-2 mission collects samples from asteroid Kamoʻoalewa"
    ]
   }
  ]
