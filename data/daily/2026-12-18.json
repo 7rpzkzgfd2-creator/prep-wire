@@ -1,0 +1,1571 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-17",
+   "headline": "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
+   "category": "international",
+   "exams": [
+    "xat",
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth, removing her from office and barring her from public life. The verdict blocks her frontrunner bid for the 2028 presidential election and escalates political tensions with President Ferdinand Marcos Jr.",
+   "pointers": [
+    "Fifteen of the 20 senators present voted to convict Duterte after a 23-week trial.",
+    "Prosecutors accused her of failing to report over 817 million pesos in wealth.",
+    "She is the daughter of former President Rodrigo Duterte, who faces an International Criminal Court trial.",
+    "President Ferdinand Marcos Jr stated he will nominate a replacement vice president in the coming days."
+   ],
+   "examAngle": "Aspirants should note major democratic political developments and constitutional impeachment procedures in Southeast Asian neighbours like the Philippines, relevant for international relations sections in UPSC GS-2.",
+   "interviewQ": "How does the high-stakes political rivalry between President Ferdinand Marcos Jr and Vice President Sara Duterte impact democratic stability and dynastic politics in the Philippines?",
+   "upsc": "GS2: International Relations - Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Impeachment",
+     "meaning": "A constitutional process where a legislative body charges a high-ranking government official with misconduct."
+    },
+    {
+     "term": "Dynastic Politics",
+     "meaning": "A political system where multiple members of the same family hold influential government positions over generations."
+    }
+   ],
+   "quiz": {
+    "q": "Sara Duterte, who was convicted by the Senate in an impeachment trial, held which office in the Philippines?",
+    "options": [
+     "Prime Minister",
+     "Vice President",
+     "Chief Justice",
+     "Foreign Minister"
+    ],
+    "answer": 1,
+    "explain": "Sara Duterte was convicted of accumulating unexplained wealth, resulting in her ouster as the Vice President of the Philippines."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261218-001"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "US Congress overrides Trump's veto to enact Epstein files bill",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "The US Congress overwhelmingly overrode President Donald Trump's veto of the Epstein Files Transparency Act, marking the first veto override of his second term. The new law forces the Department of Justice to release more records concerning Jeffrey Epstein and permits victims, lawmakers, and state officials to sue over withheld documents.",
+   "pointers": [
+    "The House of Representatives voted 415-5 to override the veto, while the Senate voted 98-1 in favour. (The Hindu notes the earlier House vote was 419-4).",
+    "The legislation allows state attorneys general, Epstein victims, and members of Congress to challenge Justice Department decisions to withhold records.",
+    "Attorney General Todd Blanche signaled the administration may challenge aspects of the statute in court on constitutional grounds.",
+    "Trump vetoed the bill minutes before a midnight deadline, arguing it threatened victim privacy and executive branch authority."
+   ],
+   "examAngle": "A classic case study for UPSC General Studies Paper 2 on the checks and balances between the executive and legislative branches in presidential systems.",
+   "interviewQ": "How does the US constitutional system handle a standoff when a president's veto is overridden by the legislature?",
+   "upsc": "GS2: Structure, Organization and Functioning of the Executive and the Judiciary - US Constitutional system and checks and balances.",
+   "keyTerms": [
+    {
+     "term": "Veto Override",
+     "meaning": "The process by which a legislature can enact a bill into law over a president's objections, typically requiring a two-thirds majority in both chambers."
+    },
+    {
+     "term": "Declaratory Judgment",
+     "meaning": "A court ruling determining the legal rights of parties in a dispute without necessarily awarding damages or ordering action."
+    }
+   ],
+   "quiz": {
+    "q": "By what margin did the US Senate vote to override President Trump's veto of the Epstein transparency bill?",
+    "options": [
+     "98-1",
+     "415-5",
+     "419-4",
+     "60-40"
+    ],
+    "answer": 0,
+    "explain": "The US Senate voted 98-1 to override the presidential veto, matching near-unanimous bipartisan support alongside a 415-5 vote in the House."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/congress-overrode-trumps-veto-of-epstein-transparency-bill-now-what/articleshow/136837384.cms"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece"
+    }
+   ],
+   "id": "d20261218-002"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "European Central Bank raises deposit rate by 25 basis points to 2.75%",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The European Central Bank raised its benchmark deposit rate to 2.75% to counter inflation driven by energy costs and conflict involving Iran. ECB President Christine Lagarde noted that policy decisions remain under uncertainty, with inflation projected to reach 3.1% next year.",
+   "pointers": [
+    "The ECB raised the deposit rate by 25 basis points to 2.75%.",
+    "Inflation reached 4% this autumn, well above the bank's 2% target (Economic Times notes annual November inflation at 3.7%).",
+    "The inflation projection for next year was lifted to 3.1% from 2.5%.",
+    "Christine Lagarde is set to step down to head the World Economic Forum, with Pablo Hernandez de Cos slated to succeed her."
+   ],
+   "examAngle": "Can be asked as a direct question on global central bank responses to geopolitical energy shocks and inflation targets.",
+   "interviewQ": "How do geopolitical conflicts in the Middle East impact European monetary policy and global inflation?",
+   "upsc": "GS3: Indian economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+   "keyTerms": [
+    {
+     "term": "Deposit rate",
+     "meaning": "The interest rate banks receive for depositing overnight funds with the central bank."
+    },
+    {
+     "term": "Wage-price spiral",
+     "meaning": "An economic cycle where higher prices lead workers to demand higher wages, which in turn pushes prices up further."
+    }
+   ],
+   "quiz": {
+    "q": "By how much did the European Central Bank raise its benchmark deposit rate in December 2026?",
+    "options": [
+     "10 basis points",
+     "25 basis points",
+     "50 basis points",
+     "75 basis points"
+    ],
+    "answer": 1,
+    "explain": "The ECB raised its benchmark deposit rate by 25 basis points to 2.75% to combat energy-induced inflation."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMV9NV29YTjBBcXJZVHNpeVYtLUtsSVBfOEc0alp6TkYyWGZNNGk3QmJVZUg2Wk1DMmZwbFBkUktDZzhsdGtXbTdydmh6dEtHdHRoZWhoVGlNdnYxTXktZWF6YlRkcnZLeWJSdHVCLTR6aF9iTmhKWkw5Y1c5UGFUUTl2WS1mcmMzMlhRUGFJQTRGYmx3ZVljSjdBZ9IBmwFBVV95cUxQbEdJREhYa1FxTzZRYzFwZnFZZlRhSE9aMHlIQ0VkRUVJRTQxeWo0cWpHblgyTDdKdno1VVpzVEttUTB4V19VYXFnTExvOVVlTE1ITXJxTnNjY0dET21RMV9RdkQwcm1IeDc3OVBYTW5KN3ljdDM2dUtlTDgyRGVwd0loNUFzQmxrYU5tNUdKbnEzY1YtblE2UkFTbw?oc=5"
+    }
+   ],
+   "id": "d20261218-003"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Bank of England holds interest rates at 4% in split vote",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Bank of England voted 5-4 to keep its benchmark interest rate at 4%, defying analyst expectations of an increase. Policymakers warned that a rate hike could still happen as early as February due to persistent inflation pressures and energy costs.",
+   "pointers": [
+    "Five members of the Monetary Policy Committee voted to hold rates at 4%, while four members favored a hike.",
+    "UK inflation stood at 3.6% in the year to November, remaining above the central bank's 2% target.",
+    "The Bank lowered its peak inflation forecast for next year to about 4% from 4.9%.",
+    "The pound fell against the dollar following the decision, dropping to around $1.2715 in some trading."
+   ],
+   "examAngle": "Useful for questions on global central bank monetary policy responses to energy shocks and inflation trends.",
+   "interviewQ": "How do central banks balance the risk of entrenched inflation against the risk of choking economic growth through higher interest rates?",
+   "upsc": "GS3: Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+   "keyTerms": [
+    {
+     "term": "Monetary Policy Committee",
+     "meaning": "A committee of a central bank responsible for formulating interest rate and monetary policy objectives."
+    },
+    {
+     "term": "Inflation target",
+     "meaning": "The specific rate of inflation that a central bank aims to maintain over the medium term, typically 2% in major advanced economies."
+    }
+   ],
+   "quiz": {
+    "q": "In a vote in December 2026, the Bank of England held its benchmark interest rate at which level?",
+    "options": [
+     "3.5%",
+     "4.0%",
+     "4.5%",
+     "5.0%"
+    ],
+    "answer": 1,
+    "explain": "The Bank of England kept its benchmark interest rate at 4% in a 5-4 split vote, citing easing near-term inflation indicators despite persistent energy risks."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5"
+    }
+   ],
+   "id": "d20261218-004"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "UK Prime Minister Andy Burnham unveils plan to scrap House of Lords",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "UK Prime Minister Andy Burnham announced a 10-year plan to abolish the unelected House of Lords and replace it with an indirectly elected senate. Buckingham Palace sought assurances regarding the safeguarding of legislative scrutiny and experience, while opposition leaders criticized the proposals.",
+   "pointers": [
+    "UK Prime Minister Andy Burnham unveiled a 200-page 10-year plan titled Hope for Britain.",
+    "The plan proposes replacing the 792-member House of Lords with an indirectly elected senate via a list system.",
+    "Buckingham Palace sought assurances about safeguarding the legislative strengths and experience of the Upper Chamber.",
+    "Conservative leader Kemi Badenoch dismissed the document as a Christmas wish list that would lead to higher taxes."
+   ],
+   "examAngle": "Useful for UPSC Mains GS Paper 2 under comparative constitutions and governance models of different countries.",
+   "interviewQ": "How does the British constitutional system manage tensions between elected bodies and hereditary or appointed chambers like the House of Lords?",
+   "upsc": "GS2: Comparative constitutions, features and core structure of various democratic systems",
+   "keyTerms": [
+    {
+     "term": "House of Lords",
+     "meaning": "The unelected upper house of the UK Parliament comprising members appointed for life or holding hereditary peerages."
+    },
+    {
+     "term": "Senate",
+     "meaning": "An upper legislative chamber proposed by the UK government to replace the House of Lords through indirect elections."
+    }
+   ],
+   "quiz": {
+    "q": "UK Prime Minister Andy Burnham proposed replacing which historical institution with an elected senate?",
+    "options": [
+     "House of Commons",
+     "House of Lords",
+     "Buckingham Palace",
+     "Privy Council"
+    ],
+    "answer": 1,
+    "explain": "Prime Minister Andy Burnham unveiled a 10-year plan to abolish the unelected House of Lords and replace it with an elected senate."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
+    }
+   ],
+   "id": "d20261218-005"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Egypt and Board of Peace sign deal to train Gaza police",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Egypt has signed an agreement with Donald Trump's Board of Peace and the National Committee for the Administration of Gaza to train a new civilian police force. The initiative aims to help establish public safety and replace Hamas rule in the territory. Al Jazeera reports an initial group of nearly 400 recruits will start in January, while Guardian reports Egypt is expected to train about 3,000 Palestinians.",
+   "pointers": [
+    "The agreement was announced on Thursday, December 18, 2026, in Cairo.",
+    "Training will be conducted by Egypt for new civilian recruits vetted by the NCAG.",
+    "Recruitment opened in February, drawing about 2,000 applications within hours.",
+    "The Board of Peace was launched by US President Donald Trump in January 2026.",
+    "The transition follows a war sparked by the October 7, 2023, attacks and subsequent Israeli military campaigns."
+   ],
+   "examAngle": "Can be asked in UPSC Mains GS Paper II regarding international relations, West Asian geopolitics, and post-conflict governance frameworks.",
+   "interviewQ": "How do you evaluate the effectiveness of external administrative bodies like the Board of Peace in resolving long-standing regional conflicts?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Board of Peace",
+     "meaning": "An international body launched by US President Donald Trump to oversee Gaza's administration, security, and rebuilding."
+    },
+    {
+     "term": "NCAG",
+     "meaning": "National Committee for the Administration of Gaza, a US-backed Palestinian body designed to take over governance from Hamas."
+    }
+   ],
+   "quiz": {
+    "q": "Under the recent agreement signed in Cairo, which country will train the new civilian police force for Gaza?",
+    "options": [
+     "Jordan",
+     "Egypt",
+     "Qatar",
+     "Saudi Arabia"
+    ],
+    "answer": 1,
+    "explain": "Egypt signed an agreement with the Board of Peace and the NCAG to train a new civilian police force for Gaza."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+    }
+   ],
+   "id": "d20261218-006"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Supreme Court bars construction in entire Ganga floodplain",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "The Supreme Court has directed that no construction of any nature shall be permitted in any floodplain zone of the River Ganga and its tributaries, covering active floodplains and regulatory zones. It also ordered the removal of unauthorized structures and mandated real-time satellite surveillance with ISRO assistance.",
+   "pointers": [
+    "The bench comprised Justices J.B. Pardiwala and K.V. Viswanathan.",
+    "The order responds to a challenge against an August 2026 Ministry of Jal Shakti amendment that omitted the construction-free zone stipulation.",
+    "All 11 Ganga basin States and Delhi must undertake scientific delineation and ground demarcation using CWC guidelines.",
+    "Chief Secretaries of the 11 States must file compliance and action-taken reports by February 24, 2027.",
+    "Real-time satellite mapping will be assisted by ISRO's Space Applications Centre, NRSC, and Lucknow's Remote Sensing Application Centre."
+   ],
+   "examAngle": "Important for UPSC Prelims (environmental legislation and court rulings) and Mains GS Paper III (conservation and environmental pollution).",
+   "interviewQ": "How do you balance infrastructure development and urban expansion with ecological preservation in major river basins like the Ganga?",
+   "upsc": "GS3: Conservation, environmental pollution and degradation, environmental impact assessment",
+   "keyTerms": [
+    {
+     "term": "Floodplain Zoning",
+     "meaning": "Delineating and restricting land use along river banks to minimize damage and loss of life from floods."
+    },
+    {
+     "term": "100-year Floodplain",
+     "meaning": "An area that has a 1 percent chance of being flooded in any given year."
+    }
+   ],
+   "quiz": {
+    "q": "How many Ganga basin States and Union Territories were directed by the Supreme Court to carry out scientific demarcation of floodplains?",
+    "options": [
+     "5 States",
+     "8 States",
+     "11 States",
+     "15 States"
+    ],
+    "answer": 2,
+    "explain": "The Supreme Court directed all 11 Ganga basin States and Delhi to undertake scientific delineation and ground demarcation of floodplain zones."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-directs-construction-entire-ganga-floodplain-unauthorised-structures-removed-563072"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece"
+    }
+   ],
+   "id": "d20261218-007"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "DEA releases framework of India's Climate Finance Taxonomy",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Pursuant to a Union Budget 2024-25 announcement, the Department of Economic Affairs has released the Framework of India's Climate Finance Taxonomy to mobilize capital for climate adaptation and mitigation. A key feature of the framework is its Adaptation First approach, which balances emission intensity reduction with economic growth and energy security.",
+   "pointers": [
+    "Released by the Department of Economic Affairs, Ministry of Finance, on December 17, 2026.",
+    "Provides a common reference for identifying economic activities and projects aligned with India's climate goals.",
+    "Incorporates the Do No Significant Harm principle and aligns with Nationally Determined Contributions.",
+    "Designed as a voluntary and evolving guide to be reviewed periodically with sectoral technical annexes.",
+    "Developed through extensive stakeholder consultation involving financial regulators and government ministries."
+   ],
+   "examAngle": "Useful for UPSC Prelims and Mains GS Paper III on climate finance, green transition, and sustainable development.",
+   "interviewQ": "What are the core challenges in defining a national climate finance taxonomy for a developing country like India while balancing energy security?",
+   "upsc": "GS3: Indian Economy - growth, development and employment, environmental degradation",
+   "keyTerms": [
+    {
+     "term": "Climate Finance Taxonomy",
+     "meaning": "A classification system that identifies green or climate-friendly economic activities to guide sustainable investments."
+    },
+    {
+     "term": "Adaptation First Approach",
+     "meaning": "A strategy prioritizing resilience-building against climate impacts while simultaneously pursuing emission reduction."
+    }
+   ],
+   "quiz": {
+    "q": "Which ministry released the Framework of India's Climate Finance Taxonomy in December 2026?",
+    "options": [
+     "Ministry of Environment, Forest and Climate Change",
+     "Ministry of New and Renewable Energy",
+     "Ministry of Finance (Department of Economic Affairs)",
+     "Ministry of Science and Technology"
+    ],
+    "answer": 2,
+    "explain": "The Department of Economic Affairs under the Ministry of Finance released the framework following a Union Budget announcement."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351143"
+    }
+   ],
+   "id": "d20261218-008"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Bharatiya Tatrakshak inducts second indigenous pollution control vessel",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Bharatiya Tatrakshak has inducted its second indigenous Pollution Control Vessel, 'Samudra Prachet', built by Goa Shipyard Limited. Equipped with advanced containment systems and over 70 percent indigenous content, the vessel will be based in Chennai to bolster marine environmental protection along the eastern seaboard.",
+   "pointers": [
+    "Inducted on December 17, 2026, at Goa Shipyard Limited.",
+    "Named 'Samudra Prachet' (Yard 1268), it is the second vessel under the 02 Pollution Control Vessel Project.",
+    "Features a Retractable Stern Thruster, Dynamic Positioning System, and an onboard Pollution Control Laboratory.",
+    "Contains over 70 percent indigenous content, supporting Aatmanirbhar Bharat and Make in India initiatives.",
+    "Will be based at Chennai to enhance response capabilities across the eastern seaboard and Indian Ocean Region."
+   ],
+   "examAngle": "Important for UPSC Prelims and Mains GS Paper III regarding indigenous defense production, maritime security, and environmental protection.",
+   "interviewQ": "How do specialized defense vessels like Pollution Control Vessels contribute to India's strategic footprint and environmental security in the Indian Ocean?",
+   "upsc": "GS3: Security challenges and their management in border areas - maritime security",
+   "keyTerms": [
+    {
+     "term": "Pollution Control Vessel",
+     "meaning": "A specialized coast guard ship equipped to contain, recover, and analyze marine oil spills and pollutants."
+    },
+    {
+     "term": "Bharatiya Tatrakshak",
+     "meaning": "The official designation for the Indian Coast Guard."
+    }
+   ],
+   "quiz": {
+    "q": "Where will the newly inducted indigenous Pollution Control Vessel 'Samudra Prachet' be based?",
+    "options": [
+     "Mumbai",
+     "Kochi",
+     "Visakhapatnam",
+     "Chennai"
+    ],
+    "answer": 3,
+    "explain": "'Samudra Prachet' will be based at Chennai to enhance marine pollution response capabilities along India's eastern seaboard."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351198"
+    }
+   ],
+   "id": "d20261218-009"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "UN loss and damage climate fund approves first $84m tranche",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The UN's Fund for Responding to Loss and Damage has approved its first funding tranche of nearly $84 million for Armenia, Somalia, Jamaica, Ivory Coast, and Vanuatu. Climate campaigners point out that the approved disbursements meet less than 3 percent of the total $2.9 billion requested by developing nations.",
+   "pointers": [
+    "The board approved the funds on Thursday, December 17, 2026, during a meeting in Manila, Philippines.",
+    "Allocations include $20 million each for Jamaica and Somalia, $19 million for Ivory Coast, $18.2 million for Vanuatu, and $6.4 million for Armenia.",
+    "The fund was established at the COP27 summit in Egypt in 2022.",
+    "Developing nations have submitted requests totaling roughly $3 billion against limited capital availability.",
+    "The fund had earlier set aside funds for Nepal following glacial floods, pending formal proposal approvals."
+   ],
+   "examAngle": "Useful for UPSC Prelims and Mains GS Paper III questions on international climate negotiations, climate finance, and equity in global environmental governance.",
+   "interviewQ": "Do you think global climate funds like the FRLD are adequately addressing the climate justice demands of the Global South?",
+   "upsc": "GS3: Conservation, environmental pollution and degradation, international climate agreements",
+   "keyTerms": [
+    {
+     "term": "Loss and Damage Fund",
+     "meaning": "A financial mechanism agreed upon under the UNFCCC to assist vulnerable developing countries facing severe climate impacts."
+    },
+    {
+     "term": "FRLD",
+     "meaning": "Fund for Responding to Loss and Damage, the dedicated UN body managing climate disaster relief funds."
+    }
+   ],
+   "quiz": {
+    "q": "At which UN climate summit was the agreement to create the Loss and Damage fund originally reached?",
+    "options": [
+     "COP26 in Glasgow",
+     "COP27 in Egypt",
+     "COP28 in UAE",
+     "COP31 in Turkiye"
+    ],
+    "answer": 1,
+    "explain": "Governments agreed to create the Fund for Responding to Loss and Damage at the COP27 summit in Egypt in 2022."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261218-010"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "EU fines TikTok record €1.91 billion over addictive design features",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The European Commission has fined TikTok €1.91 billion under the Digital Services Act for employing addictive features like infinite scroll and autoplay. The EU ordered the platform to disable these mechanisms and implement night-time curfews, marking a major regulatory step against platform design harms.",
+   "pointers": [
+    "The European Commission levied a fine of €1.91 billion (£1.6 billion) against TikTok.",
+    "The penalty was issued under the EU's Digital Services Act for failing to curb addictive product designs.",
+    "TikTok has 189 million users across the European Union.",
+    "TikTok must submit an action plan by May 2027 to remove infinite scroll and add night-time curfews.",
+    "TikTok strongly disagreed with the decision and announced plans to appeal the penalty."
+   ],
+   "examAngle": "Can be asked as a current affairs question regarding major global regulatory penalties under the EU Digital Services Act and platform liability for addictive design.",
+   "interviewQ": "Should social media companies be held legally liable for user addiction caused by algorithmic feed designs like infinite scroll?",
+   "upsc": "GS3: Effects of liberalization on the economy, industrial policy and internal security challenges through communication networks.",
+   "keyTerms": [
+    {
+     "term": "Digital Services Act (DSA)",
+     "meaning": "An EU regulation designed to hold large online platforms accountable for illegal content, systemic risks, and addictive product designs."
+    }
+   ],
+   "quiz": {
+    "q": "Under which European Union framework was TikTok fined €1.91 billion for addictive design features?",
+    "options": [
+     "General Data Protection Regulation (GDPR)",
+     "Digital Markets Act (DMA)",
+     "Digital Services Act (DSA)",
+     "Artificial Intelligence Act"
+    ],
+    "answer": 2,
+    "explain": "The European Commission fined TikTok under the Digital Services Act for failing to manage risks related to addictive platform design."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261218-011"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "US Commerce Secretary Lutnick grilled in Senate over Nvidia chip smuggling",
+   "category": "polity",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate Banking Committee over how advanced Nvidia AI chips reached China through Singaporean firm Megaspeed. Lutnick defended his agency's export controls while deflecting blame to other trade officials.",
+   "pointers": [
+    "The Senate Banking Committee held a three-hour hearing examining the smuggling of advanced Nvidia AI chips into China.",
+    "Lawmakers questioned why the Commerce Department waited until November to add Singaporean firm Megaspeed to the US entity list.",
+    "Senator Tina Smith questioned a controversial 25% profit-sharing arrangement involving 127,000 Nvidia H200 chips licensed for China.",
+    "Lutnick deflected responsibility toward Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer.",
+    "Several senators from both parties criticized Lutnick's handling of export controls during the hearing."
+   ],
+   "examAngle": "Useful for understanding contemporary US-China technology export controls, semiconductor geopolitics, and executive accountability in trade policy.",
+   "interviewQ": "How do export controls on advanced semiconductors impact the broader geopolitical race for artificial intelligence dominance?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [
+    {
+     "term": "Entity List",
+     "meaning": "A US trade restriction list that identifies foreign entities barred from receiving certain exports and technology transfers without a license."
+    }
+   ],
+   "quiz": {
+    "q": "Which company based in Singapore was scrutinized in the US Senate hearing for allegedly funnelling restricted Nvidia AI chips to China?",
+    "options": [
+     "Cantor Fitzgerald",
+     "Megaspeed",
+     "OpenAI",
+     "TSMC"
+    ],
+    "answer": 1,
+    "explain": "Megaspeed was scrutinized for allegedly funnelling restricted Nvidia AI chips to China."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/you-let-chinese-military-write-the-export-license-gallego-traps-lutnick-over-nvidia-megaspeed-row/videoshow/136832756.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/what-happened-to-that-money-sen-smith-vs-lutnick-clash-explodes-over-nvidias-25-profit-share/videoshow/136832735.cms"
+    }
+   ],
+   "id": "d20261218-012"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Bengal mine explosion death toll rises to 36; safety audit ordered",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Rescue teams recovered 36 bodies following a methane explosion at the Chinakuri 3 coal mine near Asansol in West Bengal, with dozens more workers feared trapped. Union Coal Minister announced a nationwide safety audit of all coal mines in response to the disaster.",
+   "pointers": [
+    "The disaster occurred at the Chinakuri Colliery No. 3 near Asansol, West Bengal, following a suspected methane build-up and blast.",
+    "Union Coal Minister Reddy announced that the Centre will conduct a comprehensive safety audit of all coal mines.",
+    "The mine is owned by Eastern Coalfields Limited (ECL), a subsidiary of Coal India, and was operated via a private Mine Developer and Operator (MDO) agreement with Innovative Mining Projects.",
+    "Rescue teams battled toxic carbon monoxide levels, high temperatures, and the risk of secondary explosions as they pushed ventilation systems forward.",
+    "ECL and the state government announced compensation worth Rs 97 lakh for families of the deceased workers."
+   ],
+   "examAngle": "Important for questions on industrial safety standards, public sector privatization models in mining, and disaster management protocols in India.",
+   "interviewQ": "What are the regulatory challenges and safety risks associated with outsourcing public sector coal mines to private MDOs?",
+   "upsc": "GS3: Disaster management, infrastructure, and energy security issues.",
+   "keyTerms": [
+    {
+     "term": "Mine Developer and Operator (MDO)",
+     "meaning": "A business model where a private contractor is hired to finance, develop, and operate a mine on behalf of the owner."
+    }
+   ],
+   "quiz": {
+    "q": "The Chinakuri 3 coal mine, where a major explosion occurred, is a subsidiary undertaking of which central public sector enterprise?",
+    "options": [
+     "NTPC Limited",
+     "Coal India Limited",
+     "NMDC Limited",
+     "Steel Authority of India Limited"
+    ],
+    "answer": 1,
+    "explain": "Chinakuri 3 is owned by Eastern Coalfields Limited, which is a subsidiary of Coal India Limited."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/bengal-mine-rescue-teams-battle-threat-of-second-blast-one-wrong-step-and-it-would-be-another-disaster-101797556570663.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5"
+    },
+    {
+     "name": "Mongabay India",
+     "url": "https://india.mongabay.com/short-article/2026/12/dozens-of-workers-die-in-west-bengal-coal-mine-explosion/"
+    }
+   ],
+   "id": "d20261218-013"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Spanish police raid Vox headquarters in EU fraud investigation",
+   "category": "polity",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Spanish police raided the Madrid headquarters of the far-right Vox party as part of an independent European Public Prosecutor's Office investigation into suspected EU budget fraud. The raid coincided with coalition government formation talks involving Vox and the conservative People's Party.",
+   "pointers": [
+    "Spanish police searched the Madrid headquarters of the far-right party Vox on Thursday.",
+    "The European Public Prosecutor's Office (EPPO) is investigating potential EU budget fraud, misappropriation of public funds, and forgery.",
+    "The Chief EU Prosecutor requested the suspension of parliamentary immunity for Vox MEP Jorge Buxadé.",
+    "The investigation centers on whether EU funds were improperly used to pay domestic party workers rather than parliamentary assistants.",
+    "The raid occurred while Vox was participating in talks to form a potential coalition government as a junior partner with the conservative People's Party (PP)."
+   ],
+   "examAngle": "Useful for international relations and European politics questions concerning anti-corruption enforcement by EU prosecutorial bodies against nationalist political groups.",
+   "interviewQ": "How do transnational judicial bodies like the EPPO impact domestic political accountability within European Union member states?",
+   "upsc": "GS2: Important international institutions, agencies and fora - their structure and mandate.",
+   "keyTerms": [
+    {
+     "term": "European Public Prosecutor's Office (EPPO)",
+     "meaning": "An independent EU body responsible for investigating, prosecuting, and bringing to judgment crimes against the financial interests of the Union."
+    }
+   ],
+   "quiz": {
+    "q": "Which European body launched the financial fraud investigation that led to the search of Spain's Vox party headquarters?",
+    "options": [
+     "European Court of Justice",
+     "European Public Prosecutor's Office",
+     "Interpol",
+     "European Central Bank"
+    ],
+    "answer": 1,
+    "explain": "The European Public Prosecutor's Office (EPPO) conducted the investigative measures regarding suspected misuse of EU funds."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261218-014"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "ICC unseals arrest warrants for two top Venezuelan security officials",
+   "category": "polity",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The International Criminal Court unsealed arrest warrants issued in October 2025 for two senior Venezuelan security officials accused of crimes against humanity, including torture and sexual violence. The warrants target key figures from the military counterintelligence apparatus under former ruler Nicolás Maduro.",
+   "pointers": [
+    "The International Criminal Court (ICC) unsealed arrest warrants for Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga.",
+    "The two officials are accused of crimes against humanity including imprisonment, torture, and sexual violence between March 2017 and May 2020.",
+    "The alleged abuses took place at the Boleíta detention center and clandestine sites in Caracas while both served in the DGCIM military counterintelligence directorate.",
+    "The warrants were originally issued on October 20, 2025, while Nicolás Maduro was still in power before being deposed in a US military operation.",
+    "Venezuela formally notified the ICC of its withdrawal from the court in July under interim president Delcy Rodríguez."
+   ],
+   "examAngle": "Relevant for questions on international criminal law, universal jurisdiction, and the enforcement mechanisms of the International Criminal Court.",
+   "interviewQ": "What are the primary institutional limitations faced by the International Criminal Court in enforcing warrants against high-ranking state officials?",
+   "upsc": "GS2: Important international institutions, agencies and fora - their structure, mandate, and limitations.",
+   "keyTerms": [
+    {
+     "term": "Rome Statute",
+     "meaning": "The international treaty that established the International Criminal Court (ICC) to prosecute individuals for international crimes of genocide, crimes against humanity, and war crimes."
+    }
+   ],
+   "quiz": {
+    "q": "When were the arrest warrants for the two Venezuelan security officials originally issued by the International Criminal Court before being unsealed?",
+    "options": [
+     "January 2026",
+     "October 2025",
+     "July 2026",
+     "December 2021"
+    ],
+    "answer": 1,
+    "explain": "The ICC revealed that it had issued the arrest warrants on October 20, 2025."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+    }
+   ],
+   "id": "d20261218-015"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "India and Bangladesh discuss Prime Minister Tarique Rahman's visit",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "Bangladesh Acting Foreign Minister Humayun Kobir announced that Dhaka and New Delhi are in talks regarding a visit by Prime Minister Tarique Rahman in the new year. The diplomatic engagement comes as both nations address bilateral matters, including the renewal of the 1996 Ganga Water Treaty which lapsed on December 12.",
+   "pointers": [
+    "Acting Foreign Minister Humayun Kobir stated that discussions are underway for Prime Minister Tarique Rahman's visit to India.",
+    "The 30-year-old Ganga Water Treaty lapsed on December 12 after completing its tenure.",
+    "Bangladesh Health and Family Welfare Minister Sardar Md. Sakhawat Husain visited New Delhi to chair a WHO Candidates' Forum.",
+    "Rajasthan Royals picked Bangladesh fast bowler Nahid Rana for Rs 15 crore in the IPL auction.",
+    "India maintains that unrest in Bangladesh is internal, while Dhaka urged New Delhi not to allow anti-Bangladesh activities from its soil."
+   ],
+   "examAngle": "Important for UPSC Mains GS Paper 2 under India's bilateral relations with its neighbors and neighborhood first policy.",
+   "interviewQ": "How should India recalibrate its diplomatic approach toward Bangladesh following political transitions in Dhaka?",
+   "upsc": "GS2: India and its neighborhood- relations",
+   "keyTerms": [
+    {
+     "term": "Ganga Water Treaty",
+     "meaning": "A 1996 bilateral agreement between India and Bangladesh on sharing the dry-season waters of the Ganga at Farakka."
+    }
+   ],
+   "quiz": {
+    "q": "The 1996 Ganga Water Treaty between India and Bangladesh is based on sharing waters at which location?",
+    "options": [
+     "Teesta Barrage",
+     "Farakka Barrage",
+     "Nathu La",
+     "Akhaura border"
+    ],
+    "answer": 1,
+    "explain": "The 1996 Ganga Water Treaty governs the sharing of dry-season water flows measured at the Farakka Barrage."
+   },
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3A5YS1aVHNOTXZjaGJaTjBUX2VGWGM4TkFUZjdZekdkVHY0MmFXNXdvSE1vSVJuUWxDQmY5NUFULW80cHo0WDVDRmVPcEdnblJBak5LczZRSHNSTzV4dHh2bkswVXI4aWlvX3ZQUTJiQUQxeUFJSDdMZ3U0QlpUNlNCMXdHdVFFLUgyenNQNEhqZmdhbV9OaDJ6VXNiZExzdEtIWDE3QnTSAa8BQVVfeXFMUHpya2FKU3RjV1htZHcySHpQVGs5aE9EcExSMkltRlJzRFpDS1hTRFpNWXI4czJsQzZvbG1GdWx2RXBmR2QxVW9DRC13RXJ6S2xNNnJGLWtJaTdQOVNZMl8xNzdCaDF1ejVFUU1kN28zLWQ3R1YxUFlndEVqOGloaHVvek45RUNGQXhndGJOQWtIUnNOWE9wVDVPYVg2ZDk5b3BCX25waUlidVZDNGh6WQ?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece"
+    }
+   ],
+   "id": "d20261218-016"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "State human rights bodies can probe private wrongs if state fails",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview",
+    "snap",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The Supreme Court held that State Human Rights Commissions cannot adjudicate private disputes but can examine human rights violations by private individuals if they involve state inaction. The bench clarified that commissions can only issue recommendations, which are not binding, and may approach constitutional courts for enforcement.",
+   "pointers": [
+    "The bench comprising Justices JB Pardiwala and Manmohan delivered the verdict on December 17, 2026.",
+    "The case arose from a petition filed by the Punjab State Human Rights Commission.",
+    "SHRCs cannot hear title, contractual, matrimonial or service disputes.",
+    "State inaction covers bonded labour, trafficking, caste atrocities and mob violence.",
+    "Commissions can approach high courts or the Supreme Court under Articles 226 or 32 to enforce recommendations."
+   ],
+   "examAngle": "Useful for Polity questions on statutory bodies, human rights architecture, and judicial interpretation of the Protection of Human Rights Act, 1993.",
+   "interviewQ": "What are the limitations of State Human Rights Commissions in dealing with private disputes and state inaction?",
+   "upsc": "GS2: Statutory, regulatory and various quasi-judicial bodies",
+   "keyTerms": [
+    {
+     "term": "State Inaction",
+     "meaning": "Failure of the state or public servants to act or prevent human rights violations despite being duty-bound to do so."
+    },
+    {
+     "term": "Recommendatory Power",
+     "meaning": "The nature of decisions made by human rights bodies that suggest action rather than issuing legally binding orders."
+    }
+   ],
+   "quiz": {
+    "q": "Under which act are the National and State Human Rights Commissions constituted in India?",
+    "options": [
+     "Human Rights Protection Act, 1988",
+     "Protection of Human Rights Act, 1993",
+     "National Human Rights Commission Act, 2000",
+     "Constitutional Human Rights Act, 1950"
+    ],
+    "answer": 1,
+    "explain": "The National Human Rights Commission and State Human Rights Commissions derive their powers from the Protection of Human Rights Act, 1993."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/if-state-fails-to-act-rights-bodies-can-examine-cases-against-a-person-sc-101797535870796.html"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-clarifies-powers-of-state-human-rights-commissions-cant-entertain-private-disputes-recommendations-not-binding-563011"
+    }
+   ],
+   "id": "d20261218-017"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Adani explores airline entry in exploratory talks with Rakesh Gangwal",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Adani Group is in exploratory talks with IndiGo co-founder Rakesh Gangwal to launch a new airline. The venture would combine Adani's airport infrastructure and financial strength with Gangwal's aviation expertise, challenging the current duopoly of IndiGo and Air India.",
+   "pointers": [
+    "Adani Group is in exploratory talks with Rakesh Gangwal for a potential airline venture.",
+    "Adani plans to retain a majority stake while Gangwal may take an equity stake.",
+    "Adani's CFO stated last month that the firm sought government approval to invest in the airline sector, despite an earlier denial.",
+    "Adani currently operates Mumbai airport, creating regulatory restrictions that require government clearance for airline entry.",
+    "IndiGo and Air India together control about 90% of domestic air traffic."
+   ],
+   "examAngle": "Aspirants can be tested on the regulatory challenges of cross-holding in aviation infrastructure and operations, such as airport operators owning airlines.",
+   "interviewQ": "How does vertical integration by airport operators like the Adani Group into airline operations impact competition and regulatory oversight in India's civil aviation sector?",
+   "upsc": "GS3: Infrastructure: Airports, Ports, Roads, Railways, Etc.",
+   "keyTerms": [
+    {
+     "term": "Vertical Integration",
+     "meaning": "A business strategy where a company expands its operations within the same supply chain, such as an airport operator entering the airline business."
+    }
+   ],
+   "quiz": {
+    "q": "Which co-founder of IndiGo is reportedly in talks with the Adani Group for a new airline venture?",
+    "options": [
+     "Rahul Bhatia",
+     "Rakesh Gangwal",
+     "Cactus Ryan",
+     "Kiran Rao"
+    ],
+    "answer": 1,
+    "explain": "The Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for a planned entry into the airline industry."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828554.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-for-airline-entry-report/articleshow/136824154.cms"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6?oc=5"
+    }
+   ],
+   "id": "d20261218-018"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Consortium completes acquisition of Royal Challengers Bengaluru",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "A consortium led by the Aditya Birla Group, The Times of India Group, Bolt Ventures, and Blackstone has completed the acquisition of Royal Challengers Bengaluru from United Spirits. The transaction covers both the men's IPL and women's WPL teams, with Aryaman Vikram Birla taking over as chairman.",
+   "pointers": [
+    "The buying consortium includes Aditya Birla Group, The Times of India Group, Bolt Ventures, and Blackstone's BXPE.",
+    "The Hindu reports the transaction value as Rs 16,660 crore; Mint puts it at approximately Rs 16,600 crore.",
+    "United Spirits, a subsidiary of Diageo plc, sold 100% of Royal Challengers Sports Private Limited.",
+    "Aryaman Vikram Birla will serve as chairman of the franchise, and Satyan Gajwani will be vice-chairman.",
+    "The acquisition includes both the men's IPL team and the women's WPL team."
+   ],
+   "examAngle": "Questions can be asked about corporate stake sales in sports franchises, such as the acquisition of IPL and WPL teams by major business groups.",
+   "interviewQ": "How do corporate acquisitions of sports franchises like IPL teams impact the commercialization and governance of cricket in India?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "WPL",
+     "meaning": "Women's Premier League, the premier T20 cricket league for women in India."
+    }
+   ],
+   "quiz": {
+    "q": "Who has been appointed as the chairman of the Royal Challengers Bengaluru franchise following the consortium acquisition?",
+    "options": [
+     "Satyan Gajwani",
+     "Kumar Mangalam Birla",
+     "Aryaman Vikram Birla",
+     "Adar Poonawalla"
+    ],
+    "answer": 2,
+    "explain": "Aryaman Vikram Birla, director of Aditya Birla Group, has been named chairman of the RCB franchise."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/cricket/consortium-completes-acquisition-of-rcb/article71828576.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/aditya-birla-group-times-of-india-consortium-completes-rcb-acquisition-11797527928769.html"
+    }
+   ],
+   "id": "d20261218-019"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Music labels and news bodies join ANI appeal against OpenAI",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "upsc",
+    "interview",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "Major music labels, film production houses, and digital news publishers have moved the Delhi High Court to intervene in news agency ANI's appeal against OpenAI. They argue that the single judge's ruling permitting AI training under fair dealing threatens their statutory copyright protections.",
+   "pointers": [
+    "Applicants include Sony, Warner, Universal, T-Series, and the Digital News Publishers Association.",
+    "The division bench of Justices Vivek Chaudhary and Nisha Sahay Saxena scheduled intervention applications for March 15.",
+    "A single judge on July 24 dismissed ANI's petition to restrain OpenAI from using its content to train ChatGPT.",
+    "The single judge held that OpenAI's use falls under the statutory exception of fair dealing under the Copyright Act, 1957.",
+    "Intervenors argue the ruling enables commercial exploitation of copyrighted music, films, and news without owner consent."
+   ],
+   "examAngle": "Can be asked as an application-based question on intellectual property rights, copyright exceptions, and generative AI regulation in India.",
+   "interviewQ": "How should Indian copyright law balance the training needs of artificial intelligence models with the economic rights of content creators and publishers?",
+   "upsc": "GS3: Science and Technology - awareness in the fields of IT and Intellectual Property Rights",
+   "keyTerms": [
+    {
+     "term": "Fair Dealing",
+     "meaning": "A provision in copyright law that permits limited use of copyrighted material without acquiring permission from the rights holders, such as for private use, research, or criticism."
+    },
+    {
+     "term": "Large Language Model (LLM)",
+     "meaning": "An advanced AI model trained on vast amounts of text data to understand, summarize, and generate human-like content."
+    }
+   ],
+   "quiz": {
+    "q": "Which legal exception under Indian copyright law did the single judge cite when dismissing ANI's petition against OpenAI?",
+    "options": [
+     "Compulsory licensing",
+     "Fair dealing",
+     "First sale doctrine",
+     "Statutory broadcasting"
+    ],
+    "answer": 1,
+    "explain": "The single judge ruled that OpenAI's use of copyrighted material to train its AI model falls within the statutory exception of fair dealing."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/sony-warner-universal-and-t-series-seek-to-join-ani-s-appeal-against-openai-in-the-delhi-high-court-101797535269518.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5"
+    }
+   ],
+   "id": "d20261218-020"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Morocco names Zineb Bentahila as first ambassador to Israel",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Morocco has appointed longtime diplomat Zineb Bentahila as its first ambassador to Israel, marking a step in bilateral relations that has drawn mixed public reactions of praise and outrage.",
+   "pointers": [
+    "Zineb Bentahila appointed as Morocco's first ambassador to Israel.",
+    "She is a longtime diplomat who previously worked on advancing bilateral ties.",
+    "She will lead Morocco's first embassy in Israel.",
+    "The diplomatic appointment has triggered both praise and outrage."
+   ],
+   "examAngle": "Important for UPSC Prelims questions on international diplomacy and West Asian normalization agreements.",
+   "interviewQ": "How do you view Morocco's diplomatic engagement with Israel in the current geopolitical context?",
+   "upsc": "GS2: International relations - Bilateral relations involving India and/or affecting global policy",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Who was appointed as Morocco's first ambassador to Israel in December 2026?",
+    "options": [
+     "Nasser Bourita",
+     "Zineb Bentahila",
+     "Abdelrahim Beyoud",
+     "Amine Benkirane"
+    ],
+    "answer": 1,
+    "explain": "Zineb Bentahila was named Morocco's first ambassador to Israel to lead the country's first embassy."
+   },
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html"
+    }
+   ],
+   "id": "d20261218-021"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "GST changes and anti-doping bill listed for winter session",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "The Union government has listed six new bills for the Parliament winter session from December 21 to 30, 2026. Key proposals include raising the GST prosecution threshold to Rs 5 crore and amending anti-doping laws.",
+   "pointers": [
+    "Parliament winter session scheduled from December 21 to 30, 2026.",
+    "Proposed GST amendments raise the prosecution threshold from Rs 1 crore to Rs 5 crore and reduce general penalties to Rs 10,000.",
+    "National Anti-Doping (Amendment) Bill seeks to criminalise supply-chain doping with up to five years in jail or a fine of up to Rs 2 lakh.",
+    "Banking Corporate Governance Reforms Bill aims to align public sector bank governance with global standards.",
+    "Delhi Laws Special Provisions Act extension protects unauthorised buildings until December 31, 2030."
+   ],
+   "examAngle": "UPSC aspirants must note key legislative proposals, particularly amendments concerning GST thresholds and anti-doping criminalisation.",
+   "interviewQ": "What are the key highlights and objectives of the upcoming Parliament winter session legislative agenda?",
+   "upsc": "GS2: Polity - Parliament and State Legislatures structure, functioning and conduct of business",
+   "keyTerms": [
+    {
+     "term": "Prosecution Threshold",
+     "meaning": "The minimum financial value of an alleged offence required for authorities to initiate criminal prosecution."
+    }
+   ],
+   "quiz": {
+    "q": "What is the proposed new prosecution threshold under the amended GST provisions announced in December 2026?",
+    "options": [
+     "Rs 50 lakh",
+     "Rs 1 crore",
+     "Rs 2 crore",
+     "Rs 5 crore"
+    ],
+    "answer": 3,
+    "explain": "The proposed GST changes include raising the prosecution threshold from Rs 1 crore to Rs 5 crore."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/gst-tweaks-anti-doping-act-and-more-among-6-bills-listed-for-parliament-winter-session-101797556357525.html"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/anti-doping-bill-among-6-listed-for-winter-session/articleshow/136833044.cms"
+    }
+   ],
+   "id": "d20261218-022"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Govt raises DMA secretary financial powers to Rs 1,000 crore",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Union government increased the financial powers of the Department of Military Affairs secretary from Rs 750 crore to Rs 1,000 crore to accelerate defence procurement. The revised delegation becomes effective on December 21, 2026.",
+   "pointers": [
+    "Department of Military Affairs secretary financial powers increased to Rs 1,000 crore from Rs 750 crore.",
+    "Covers procurement of ammunition, fuel, naval hardware, and aviation stores.",
+    "Chief of Defence Staff General NS Raja Subramani serves as the DMA secretary.",
+    "Revised delegation of financial powers (DFPM-2026) takes effect on December 21, 2026.",
+    "DGQA and DGNCC brought under the purview of DFPM-2026."
+   ],
+   "examAngle": "Useful for UPSC questions on administrative reforms and defence procurement mechanisms.",
+   "interviewQ": "How do administrative decentralization and enhanced financial delegations improve India's defense preparedness?",
+   "upsc": "GS3: Security - Security challenges and their management in border areas, defense procurement",
+   "keyTerms": [
+    {
+     "term": "Department of Military Affairs (DMA)",
+     "meaning": "A department under the Ministry of Defence headed by the Chief of Defence Staff."
+    }
+   ],
+   "quiz": {
+    "q": "What is the new financial power limit for the secretary of the Department of Military Affairs following the December 2026 revision?",
+    "options": [
+     "Rs 500 crore",
+     "Rs 750 crore",
+     "Rs 1,000 crore",
+     "Rs 1,500 crore"
+    ],
+    "answer": 2,
+    "explain": "The government raised the financial powers of the DMA secretary to Rs 1,000 crore from Rs 750 crore."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/govt-defence-ministry-enhances-dma-secretary-cds-financial-powers-to-rs-1-000-crore-from-rs-750-crore-rajnath-singh-101797560037151.html"
+    }
+   ],
+   "id": "d20261218-023"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "India slashes windfall tax on diesel and jet fuel exports",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Union government reduced the windfall tax on diesel exports to Rs 0.5 a litre and cut the levy on aviation turbine fuel exports to zero, effective December 17, 2026. Export duties are reviewed fortnightly based on global crude price movements.",
+   "pointers": [
+    "Windfall tax on diesel exports cut to Rs 0.5 per litre from Rs 8.",
+    "Windfall tax on aviation turbine fuel (ATF) exports reduced to zero from Rs 7.5 per litre.",
+    "Changes became effective on December 17, 2026.",
+    "Export duties are reviewed every fortnight in line with international crude prices."
+   ],
+   "examAngle": "Useful for understanding fiscal policy tools like Special Additional Excise Duty (SAED) and energy sector taxation in UPSC Prelims and Economics sections.",
+   "interviewQ": "What is a windfall tax, and why does the government adjust it fortnightly?",
+   "upsc": "GS3: Indian Economy - Growth, development and taxation",
+   "keyTerms": [
+    {
+     "term": "Windfall Tax",
+     "meaning": "A tax levied by governments on sudden, unexpected profits earned by specific industries, such as energy companies during high oil price periods."
+    }
+   ],
+   "quiz": {
+    "q": "To what level was the windfall tax on aviation turbine fuel (ATF) exports reduced in December 2026?",
+    "options": [
+     "Zero",
+     "Rs 0.5 a litre",
+     "Rs 3.5 a litre",
+     "Rs 7.5 a litre"
+    ],
+    "answer": 0,
+    "explain": "The windfall tax on aviation turbine fuel exports was reduced to zero from Rs 7.5 a litre effective December 17, 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/india-slashes-windfall-tax-on-diesel-jet-fuel-exports/article71828562.ece"
+    }
+   ],
+   "id": "d20261218-024"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Indian banks face liquidity deficit of Rs 2.5 lakh crore",
+   "category": "banking",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "India's banking system faced a liquidity deficit of Rs 2.5 lakh crore as of December 16, 2026, the largest shortfall in 21 months. The cash crunch was triggered by quarterly advance tax payments moving corporate funds to the RBI.",
+   "pointers": [
+    "Banking system liquidity deficit reached Rs 2.5 lakh crore on December 16, 2026.",
+    "This is the largest cash shortfall since March 2025.",
+    "Immediate trigger is quarterly advance tax payments draining corporate funds into the RBI.",
+    "Weighted average interbank call rate rose about 20 basis points above the RBI policy rate of 6%.",
+    "12-month certificate of deposit rates climbed to 8.54%, the highest since October 2018."
+   ],
+   "examAngle": "Crucial for banking exams and UPSC GS3 regarding monetary policy transmission, liquidity management, and RBI operations.",
+   "interviewQ": "How do advance tax payments impact banking system liquidity and short-term interest rates?",
+   "upsc": "GS3: Indian Economy - Banking sector liquidity, monetary policy, and RBI interventions",
+   "keyTerms": [
+    {
+     "term": "Liquidity Deficit",
+     "meaning": "A condition where banks borrow funds from the central bank due to a shortage of cash in the financial system."
+    }
+   ],
+   "quiz": {
+    "q": "What was the banking-system liquidity deficit in India as of December 16, 2026?",
+    "options": [
+     "Rs 1 lakh crore",
+     "Rs 1.5 lakh crore",
+     "Rs 2 lakh crore",
+     "Rs 2.5 lakh crore"
+    ],
+    "answer": 3,
+    "explain": "The banking-system liquidity deficit was at Rs 2.5 lakh crore as of December 16, the largest shortfall since March 2025."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/banks-face-worst-cash-crunch-in-21-months/articleshow/136833459.cms"
+    },
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208"
+    },
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207"
+    }
+   ],
+   "id": "d20261218-025"
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "State must create regular posts if temporary work is perennial, Supreme Court rules",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "The Supreme Court issued strict guidelines for state governments regarding temporary and ad-hoc appointments, ruling that perennial work cannot be met with perpetual contract labour. The bench mandated formal administrative sanction, public advertising, and half-yearly reviews to prevent the misuse of ad-hoc engagements.",
+   "pointers": [
+    "Delivered by a bench of Justice Aravind Kumar and Justice Vipul M. Pancholi on December 16, 2026.",
+    "Case involved a temporary employee of the Gwalior Municipal Corporation.",
+    "Mandates half-yearly review of all temporary engagements by state authorities.",
+    "States must create regular cadre posts if duties are neither seasonal nor project-specific.",
+    "Requires open public advertising and fixed service conditions even for temporary posts."
+   ],
+   "examAngle": "Important for UPSC GS2 under the structure, organization and functioning of the Executive and the Judiciary syllabus, as well as constitutional principles of equality under Article 14.",
+   "interviewQ": "How does the Supreme Court balance the state's administrative flexibility with the constitutional rights of temporary and daily-wage workers?",
+   "upsc": "GS2: Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure.",
+   "keyTerms": [
+    {
+     "term": "Perennial work",
+     "meaning": "Work of a continuous and permanent nature that is required year-round rather than being seasonal or tied to a specific project."
+    }
+   ],
+   "quiz": {
+    "q": "The Supreme Court guidelines on temporary appointments emphasized adherence to which constitutional article?",
+    "options": [
+     "Article 12",
+     "Article 14",
+     "Article 21",
+     "Article 32"
+    ],
+    "answer": 1,
+    "explain": "The Court laid down guidelines in view of the constitutional principles enshrined under Article 14 of the Constitution of India relating to equality before law."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/supreme-court/state-must-create-regular-posts-if-temporary-work-is-perennial-supreme-court-issues-guidelines-for-ad-hoc-appointments-563105"
+    }
+   ],
+   "id": "d20261218-026"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Air India to operate Delhi-London flight using domestic green fuel",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Air India is set to operate its daily non-stop flight from Delhi to London using domestically produced Sustainable Aviation Fuel from IOCL's Panipat refinery. The move aligns with India's target to achieve 1% SAF blending for international flights by 2027, reducing reliance on imported fossil fuels.",
+   "pointers": [
+    "Flight AI 2017 departs from Delhi Indira Gandhi International Airport to London Heathrow.",
+    "Operated using a Boeing 787-9 Dreamliner aircraft with a 0.75-1% SAF blend.",
+    "IOCL's Panipat refinery is India's first commercially approved SAF production facility.",
+    "India aims for 1% SAF blending by 2027, 2% by 2028, and 5% by 2030 for international flights.",
+    "Aviation Turbine Fuel accounts for roughly 40% of an airline's operating costs."
+   ],
+   "examAngle": "Useful for UPSC GS3 under environmental pollution and degradation and India's decarbonisation commitments in the aviation sector.",
+   "interviewQ": "What are the economic and technological hurdles in scaling up Sustainable Aviation Fuel production in India?",
+   "upsc": "GS3: Conservation, environmental pollution and degradation, environmental impact assessment.",
+   "keyTerms": [
+    {
+     "term": "Sustainable Aviation Fuel (SAF)",
+     "meaning": "Alternative aviation fuel made from sustainable feedstocks that reduces carbon emissions compared to conventional jet fuel."
+    }
+   ],
+   "quiz": {
+    "q": "Which refinery serves as India's first commercially approved Sustainable Aviation Fuel production facility?",
+    "options": [
+     "Mathura Refinery",
+     "Panipat Refinery",
+     "Jamnagar Refinery",
+     "Paradip Refinery"
+    ],
+    "answer": 1,
+    "explain": "IOCL's Panipat refinery is the country's first commercially approved SAF production facility supplying the fuel for domestic and international decarbonisation efforts."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/air-india-to-fly-delhi-london-route-using-domestically-produced-green-fuel-101797559486068.html"
+    }
+   ],
+   "id": "d20261218-027"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "At least 13 killed in Peruvian Andes mudslide amid heavy El Niño rains",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "A massive mudslide triggered by heavy rainfall and El Niño conditions buried houses in Peru's Huancavelica region, killing at least 13 people. The disaster prompted emergency rescue operations and highlighted vulnerabilities in mountainous areas facing extreme weather.",
+   "pointers": [
+    "At least 13 people killed and 10 injured in Ascension district, Huancavelica region.",
+    "Four people remain missing following the disaster on Wednesday night.",
+    "Peru is currently under a state of emergency due to severe rain and flooding linked to El Niño.",
+    "The mudslide destroyed 23 homes and damaged 54 others, leaving 68 people homeless.",
+    "Over 300 police officers deployed in search and rescue efforts."
+   ],
+   "examAngle": "Relevant for UPSC GS1 (Geographical phenomena like El Niño) and GS3 (Disaster management).",
+   "interviewQ": "How do cyclical climate phenomena like El Niño impact weather patterns and disaster preparedness in developing nations?",
+   "upsc": "GS1: Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc; GS3: Disaster and disaster management.",
+   "keyTerms": [
+    {
+     "term": "El Niño",
+     "meaning": "A climate pattern characterized by the warming of surface waters in the eastern Pacific Ocean, significantly altering global weather systems."
+    }
+   ],
+   "quiz": {
+    "q": "In which country's mountainous Andes region did the deadly mudslide occur due to heavy El Niño rainfall?",
+    "options": [
+     "Chile",
+     "Ecuador",
+     "Peru",
+     "Colombia"
+    ],
+    "answer": 2,
+    "explain": "The disaster struck Peru's Huancavelica region in the Andes, which was under a state of emergency due to severe El Niño-driven rains."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss"
+    }
+   ],
+   "id": "d20261218-028"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Netflix secures U.S. broadcasting rights for 2030 and 2034 World Cups",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Netflix won U.S. English and Spanish-language broadcasting rights for the 2030 and 2034 FIFA World Cups in a deal reportedly worth up to $4 billion. All 104 matches from each tournament will be broadcast live, marking a major expansion of streaming platforms into live sports.",
+   "pointers": [
+    "Deal is reportedly valued between $3.5 billion and $4 billion.",
+    "Covers English and Spanish-language U.S. broadcasting rights for 2030 and 2034 tournaments.",
+    "Involves all 104 matches per tournament broadcast live across subscription tiers.",
+    "Defeated incumbent broadcaster Fox in a competitive bidding war.",
+    "2030 World Cup will be co-hosted by Morocco, Portugal, and Spain, with anniversary matches in South America."
+   ],
+   "examAngle": "Useful for business and media current affairs questions in SNAP and XAT regarding the shift of live sports to streaming platforms.",
+   "interviewQ": "What strategic advantages do subscription streaming platforms gain by acquiring multi-billion-dollar live sports broadcasting rights?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Broadcasting Rights",
+     "meaning": "The legal permission granted by event organizers to transmit audio or video content of an event to an audience via television or streaming."
+    }
+   ],
+   "quiz": {
+    "q": "Which streaming platform secured the U.S. broadcasting rights for the 2030 and 2034 FIFA World Cups?",
+    "options": [
+     "Amazon Prime",
+     "Apple TV",
+     "Netflix",
+     "Paramount+"
+    ],
+    "answer": 2,
+    "explain": "Netflix confirmed its multi-billion-dollar deal for U.S. broadcasting rights spanning the 2030 and 2034 FIFA World Cup tournaments."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/netflix-confirms-deal-for-world-cup-us-broadcasting-rights/article71828808.ece"
+    }
+   ],
+   "id": "d20261218-029"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Apple launches Self Service Repair and Genuine Parts programs in India",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Apple launched its Self Service Repair and Genuine Parts Distributor programs in India, allowing individuals and independent repair businesses to purchase official components and tools. The initiative aims to enhance product longevity and reduce electronic waste through a dedicated portal managed via Servify.",
+   "pointers": [
+    "Programs are available online via Servify at trustedspareparts.com.",
+    "Provides access to genuine parts, tools, and manuals for iPhones, iPads, Macs, and Studio Displays.",
+    "Genuine Parts Distributor program allows independent repair shops without direct Apple ties to source components.",
+    "Self Service Repair was originally launched in the U.S. in November 2021.",
+    "More than 70% of users in India are now within a 45-minute drive of an official or authorized repair provider."
+   ],
+   "examAngle": "Can be asked in business GK sections of SNAP and XAT regarding big-tech supply chain and right-to-repair initiatives in India.",
+   "interviewQ": "How do right-to-repair policies and manufacturer-backed parts distribution programs influence the circular economy and local service ecosystems?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Circular Economy",
+     "meaning": "An economic system aimed at eliminating waste and the continual use of resources by reusing, repairing, and recycling products."
+    }
+   ],
+   "quiz": {
+    "q": "Which platform is facilitating Apple's Self Service Repair and Genuine Parts Distributor programs in India?",
+    "options": [
+     "Flipkart",
+     "Servify",
+     "Redington",
+     "Amazon India"
+    ],
+    "answer": 1,
+    "explain": "Apple partnered with Servify to host its dedicated portal (trustedspareparts.com) for customers and independent repair providers in India."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/apple-launches-new-repair-programs-in-india/article71828111.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/tech-news/apple-launches-self-service-repair-programme-in-india-users-can-now-buy-genuine-iphone-ipad-and-mac-parts-11797499301404.html"
+    }
+   ],
+   "id": "d20261218-030"
+  }
+ ]
+}
