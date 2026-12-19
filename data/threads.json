@@ -40,25 +40,6 @@
    ]
   },
   {
-   "title": "SpiceJet financial crisis and suspension",
-   "headlines": [
-    "Cash-strapped SpiceJet suspends scheduled flights from December 5 to 10",
-    "SpiceJet auditor flags accounting irregularities, doubts survival",
-    "SpiceJet reports Rs 1,843 crore FY26 loss as auditors flag survival doubts",
-    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
-    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
-    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares"
-   ]
-  },
-  {
-   "title": "Constitution 132nd Amendment Bill ratification",
-   "headlines": [
-    "At least 13 states line up sessions to ratify 132nd Amendment",
-    "Assam, Bihar, MP, and Andhra Pradesh ratify 132nd Constitutional Amendment Bill",
-    "Constitution 132nd Amendment Bill reaches ratification threshold with fourteen state assemblies"
-   ]
-  },
-  {
    "title": "India-US trade agreement talks",
    "headlines": [
     "Goyal says first tranche of India-US trade pact will be finalised soon",
@@ -68,22 +49,33 @@
    ]
   },
   {
-   "title": "Strait of Hormuz tanker attacks",
+   "title": "Constitutional Amendment Bill ratification",
    "headlines": [
-    "Indian tanker MT Desh Viraat hit by projectile off Fujairah",
-    "Iran says five tankers exploded in Strait of Hormuz",
-    "US disables Iran-linked tanker and strikes Caribbean vessel",
-    "US envoy links Iran to attacks on Indian seafarers in Hormuz",
-    "US military confirms F-16 downed near Strait of Hormuz by friendly aircraft",
-    "Tankers hit mines in Hormuz as projectile strikes ship off UAE",
-    "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
-    "Crude prices surge following tanker strikes in Persian Gulf and Basra"
+    "Assam, Bihar, MP, and Andhra Pradesh ratify 132nd Constitutional Amendment Bill",
+    "Constitution 132nd Amendment Bill reaches ratification threshold with fourteen state assemblies"
    ]
   },
   {
-   "title": "World Chess Championship Gukesh vs Sindarov",
+   "title": "SpiceJet financial crisis",
    "headlines": [
-    "Sindarov leads Gukesh by two points after nine World Championship games",
+    "SpiceJet auditor flags accounting irregularities, doubts survival",
+    "SpiceJet reports Rs 1,843 crore FY26 loss as auditors flag survival doubts",
+    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
+    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
+    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares"
+   ]
+  },
+  {
+   "title": "US inquiry into Nvidia",
+   "headlines": [
+    "US Attorney General finds no criminal evidence against Nvidia CEO Jensen Huang",
+    "FBI probes Alice Huang under foreign agent act in Nvidia inquiry",
+    "US charges executive with routing Nvidia AI servers to China"
+   ]
+  },
+  {
+   "title": "World Chess Championship match",
+   "headlines": [
     "Gukesh misses winning chance in Game 10, trails Sindarov 4-6",
     "Gukesh defeats Sindarov in Game 11 of World Chess Championship",
     "Sindarov takes 7-5 lead against Gukesh in World Chess Championship Game 12",
@@ -92,71 +84,54 @@
    ]
   },
   {
-   "title": "Israel-Gaza war",
-   "headlines": [
-    "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
-    "External power restored to Zaporizhzhia nuclear plant after truce",
-    "Israeli strike kills Hamas military chief Nafez Sabih in Gaza",
-    "Gadi Eisenkot forms emergency coalition in bid to unseat Benjamin Netanyahu",
-    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza",
-    "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
-    "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal",
-    "Gadi Eisenkot sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure",
-    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
-    "Israeli Prime Minister Gadi Eisenkot vows crackdown after Jerusalem protests turn violent",
-    "Egypt and Board of Peace sign deal to train Gaza police"
-   ]
-  },
-  {
-   "title": "Russia-Ukraine war",
-   "headlines": [
-    "Rubio doubts Putin wants peace as Ukraine pushes Black Sea truce",
-    "Zelenskyy warns UK of Russian hybrid threats to financial markets",
-    "Zelensky urges US pressure on Russia as US shutdown threatens aid",
-    "Putin holds annual year-end news conference amid ongoing Ukraine conflict",
-    "Rubio calls Zelenskyy ungrateful as US-Ukraine tensions rise",
-    "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
-    "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
-    "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
-    "Trump presses Zelenskyy on peace deal as prisoner swap agreed",
-    "European leaders challenge Vladimir Putin over Ukraine during remote G20 address",
-    "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
-    "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus"
-   ]
-  },
-  {
-   "title": "Nvidia chip smuggling and export probes",
-   "headlines": [
-    "US Attorney General finds no criminal evidence against Nvidia CEO Jensen Huang",
-    "FBI probes Alice Huang under foreign agent act in Nvidia inquiry",
-    "Nvidia agreed to non-public terms with China for Mellanox deal",
-    "US charges executive with routing Nvidia AI servers to China",
-    "Alice Huang ran Megaspeed affiliate after exit amid Nvidia chip probe",
-    "Two Indians arrested in California with $200 million stolen Nvidia chips",
-    "US Commerce Secretary Lutnick grilled in Senate over Nvidia chip smuggling"
-   ]
-  },
-  {
-   "title": "India-Canada diplomatic and trade rapprochement",
+   "title": "India and Canada trade and diplomacy",
    "headlines": [
     "Modi visits Canada on Dec 11-12; Carney likely at Toronto rally",
+    "PM Modi to visit four nations for G20 and trade talks",
     "India and Canada negotiate CEPA targeting $50 billion bilateral trade by 2030",
     "Cabinet approves classified intelligence pact with Canada ahead of Modi visit",
     "PM Narendra Modi visits Canada to revive trade talks and repair bilateral ties",
     "India and Canada sign mobility agreement and target $70 billion trade",
     "India and Canada conclude CEPA negotiations targeting C$70 billion trade",
-    "India and Canada form joint security task force and annual summits"
+    "India and Canada form joint security task force and annual summits",
+    "Canada commits $250 billion FDI to India over 15 years under CEPA"
    ]
   },
   {
-   "title": "Philippine Vice President impeachment trial",
+   "title": "Nipah virus outbreak in India",
+   "headlines": [
+    "Telangana issues Nipah virus alert over contaminated palm toddy",
+    "Two confirmed dead from Nipah virus in southern India",
+    "Nipah virus death toll hits five in southern India"
+   ]
+  },
+  {
+   "title": "Constitutional Amendment and Delimitation Act",
+   "headlines": [
+    "Cyclone Kaani strikes Maldives as rare twin storms swirl across equator",
+    "Twin tropical cyclones Kaani and Bertrand form near equator in Indian Ocean",
+    "President gives assent to 107th Constitutional Amendment and Delimitation Act"
+   ]
+  },
+  {
+   "title": "Philippine Senate impeachment trial",
    "headlines": [
     "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
     "Philippine Senate prepares for impeachment verdict on Sara Duterte"
    ]
   },
   {
-   "title": "India-EU Free Trade Agreement",
+   "title": "West Bengal coal mine explosion",
+   "headlines": [
+    "Underground explosion at Asansol coal mine traps dozens of workers",
+    "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
+    "West Bengal coal mine explosion toll reaches 18 with 40 missing",
+    "Bengal mine explosion death toll rises to 36; safety audit ordered",
+    "Asansol coal mine blast death toll hits 42 as rescue operations resume"
+   ]
+  },
+  {
+   "title": "India-EU free trade agreement",
    "headlines": [
     "EU Council clears India-EU FTA; signing set for Dec 16 in Brussels",
     "India and European Union to sign free trade agreement in Brussels",
@@ -165,12 +140,13 @@
    ]
   },
   {
-   "title": "Asansol-Chinakuri coal mine disaster",
+   "title": "Israel government transition",
    "headlines": [
-    "Underground explosion at Asansol coal mine traps dozens of workers",
-    "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
-    "West Bengal coal mine explosion toll reaches 18 with 40 missing",
-    "Bengal mine explosion death toll rises to 36; safety audit ordered"
+    "Eisenkot tells Herzog he has formed a government to replace Netanyahu",
+    "Gadi Eisenkot forms emergency coalition in bid to unseat Benjamin Netanyahu",
+    "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
+    "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal",
+    "Gadi Eisenkot sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure"
    ]
   }
  ]

@@ -1,0 +1,1478 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-18",
+   "headline": "Canada commits $250 billion FDI to India over 15 years under CEPA",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Canada has committed to investing $250 billion in foreign direct investment into India over the next 15 years under a proposed Comprehensive Economic Partnership Agreement. The pact includes clawback provisions allowing India to withdraw tariff concessions if investment targets are missed. Both nations also agreed to link India's UPI system with Canada's payment infrastructure and aim to expand bilateral trade to $50 billion by 2030.",
+   "pointers": [
+    "The $250 billion FDI pledge is embedded within the proposed CEPA, significantly exceeding commitments from the EFTA bloc ($100 billion) and New Zealand ($20 billion).",
+    "The pact includes remedial measures allowing India to withdraw tariff concessions if Canada fails to meet the investment target within 15 years plus a three-year grace period.",
+    "Talks between Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney finalised linking India's Unified Payments Interface with Canada's payment system.",
+    "The two countries target bilateral trade of $50 billion by 2030, prioritising potash supplies, critical minerals, clean energy, and manufacturing supply chains.",
+    "Canada ranks as India's 16th-largest investor, recording cumulative FDI inflows of $4.9 billion between April 2000 and September 2026, though Canadian pension funds have invested roughly $100 billion in total."
+   ],
+   "examAngle": "Questions may test foreign investment commitments embedded in India's recent trade agreements or bilateral trade targets under the India-Canada CEPA.",
+   "interviewQ": "How do legally enforceable FDI commitments in free trade pacts shift the bargaining dynamics for developing economies like India?",
+   "upsc": "GS3: Indian economy - growth, development and foreign direct investment",
+   "keyTerms": [
+    {
+     "term": "Comprehensive Economic Partnership Agreement (CEPA)",
+     "meaning": "A broad free trade agreement covering reciprocal terms for trade in goods, services, investment rules, and economic cooperation."
+    }
+   ],
+   "quiz": {
+    "q": "Under the proposed trade agreement announced in December 2026, how much foreign direct investment did Canada commit to India over a 15-year period?",
+    "options": [
+     "$50 billion",
+     "$100 billion",
+     "$150 billion",
+     "$250 billion"
+    ],
+    "answer": 3,
+    "explain": "Canada committed $250 billion in FDI over 15 years under the proposed CEPA, as announced by Commerce and Industry Minister Piyush Goyal."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/canada-commits-250-billion-investment-in-india-over-15-years-under-cepa-goyal/article71832036.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/india-gets-250-billion-fdi-commitment-from-canada-piyush-goyal/articleshow/136862182.cms"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/canada-has-agreed-to-invest-250-billion-in-india-over-15-years-piyush-goyal/article71830907.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE?oc=5"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2JJOThaLUZQM05FWjV0d1Z0ZXd4Vkd3a3pLbFg3TVEwUVpYdDlMVUlCbzVoblpfaEZSQXRzeFBzdVF4c0Q2eVZPMk9fcElZQXhqVXp4ZHRSQ21NZWtqaFFWcVFLRm1sb0J3WkVsOHpEMDB4M3M3eUZIdXdQRlhhM1VYN3Q5a3NKcFV5SFhsc05CVnFwU2c2RkFDNDg1ZDEzaVZUX1lJbTFreTVMSmM3d0N6ekFoVWpBLUFfZUFLNGlpaklOakVGX0x6OFVQc2luTkNhUtIB2gFBVV95cUxOaElrUWRrUUlvbnRZcnc4VWtma05ISng5eXk5VHpfX1h1YllYUUhIOEoxWGxBZVZqa1NLN2JKSnZNX212eGJ1MHJXNkNwR2hNNlV5RGIzWXNzckVTR3AtLVRjXy1JcTQ4Z0JjQ05kRFNMbERrTWcwUjJNWTVJY2ZCYzhTM3VmS0tiVlhncGlLc2pOTFEyN0NGazdSanBFeHhleVJoYlJORU5PUWN5LVdfRE5SdVJqUkxYbFZoYWtxWjhELThVZjM5NXI3NHItVEN1dGxibTI3UjJCdw?oc=5"
+    }
+   ],
+   "id": "d20261219-001"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Bank of Japan raises policy rate to 1.5% in third hike of 2026",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Bank of Japan lifted its benchmark policy rate by 25 basis points to 1.5%, pushing borrowing costs to their highest level since 1995. The move marks the third rate hike of 2026, the first time in 37 years the central bank has raised rates three times in a single calendar year. Policymakers acted to contain persistent inflation and address currency depreciation as the yen traded past 160 per US dollar.",
+   "pointers": [
+    "The Bank of Japan raised its short-term policy interest rate from 1.25% to 1.5% in a 7-2 vote, with board members Toichiro Asada and Ayano Sato dissenting.",
+    "The decision marked the first time since 1989 that the BoJ raised interest rates three times in a single calendar year, following increases in June and September.",
+    "Japan's key inflation gauge quickened for a third consecutive month to 2.6% in November, staying well above the central bank's 2% target.",
+    "BOJ Governor Kazuo Ueda warned that inflation could exceed 3% towards March, pushed up by import costs and currency weakness.",
+    "The Japanese yen hovered around 160.92 per dollar following the rate decision, reflecting continued pressure from international interest rate differentials."
+   ],
+   "examAngle": "Questions may assess central bank rate cycles, the reversal of Japan's negative interest rate era, or the mechanics of imported inflation.",
+   "interviewQ": "Why is the Bank of Japan continuing to tighten monetary policy despite risks to domestic consumer spending and economic growth?",
+   "upsc": "GS3: Indian economy and issues relating to planning, mobilization of resources, growth, and global monetary trends",
+   "keyTerms": [
+    {
+     "term": "Policy rate",
+     "meaning": "The benchmark interest rate set by a central bank that determines the cost of borrowing for commercial banks across the financial system."
+    }
+   ],
+   "quiz": {
+    "q": "The Bank of Japan raised its benchmark interest rate to what level in December 2026, marking its highest rate since 1995?",
+    "options": [
+     "1.0%",
+     "1.25%",
+     "1.5%",
+     "2.0%"
+    ],
+    "answer": 2,
+    "explain": "The Bank of Japan increased its policy rate by 25 basis points to 1.5%, marking a 30-year high."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/boj-raises-rates-to-30-year-high-third-hike-this-year-why-japan-is-struggling-to-control-inflation-11797565505221.html"
+    }
+   ],
+   "id": "d20261219-002"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Japan raises military spending to record $410 billion amid China concerns",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Japan has overhauled its national security strategy and approved a 54 percent increase in military spending to a record $410 billion. Prime Minister Sanae Takaichi stated that the sharp rise was driven by a strong sense of crisis regarding regional stability. The expansion is aimed at countering China's growing military capabilities across East Asia.",
+   "pointers": [
+    "Prime Minister Sanae Takaichi announced a 54 percent hike in Japan's defence budget, taking total military outlays to a record $410 billion.",
+    "The Japanese government overhauled its national security strategy, citing a 'strong sense of crisis' regarding evolving regional security dynamics.",
+    "The move is directed at balancing China's expanding naval and regional military presence.",
+    "Takaichi, known for taking a firm stance toward Beijing, has prioritised national defence and security strategy during her tenure."
+   ],
+   "examAngle": "Exams frequently test landmark defence policy shifts and security strategy updates among key Asian powers.",
+   "interviewQ": "How does Japan's substantial increase in defence spending affect regional stability and security architecture across the Indo-Pacific?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving foreign countries and affecting regional balance of power",
+   "keyTerms": [
+    {
+     "term": "National Security Strategy",
+     "meaning": "A formal framework outlining a nation's core defence objectives, strategic threats, and resource allocation for armed forces."
+    }
+   ],
+   "quiz": {
+    "q": "By what percentage did Prime Minister Sanae Takaichi's administration increase Japan's military spending to reach a record $410 billion?",
+    "options": [
+     "35 percent",
+     "45 percent",
+     "54 percent",
+     "62 percent"
+    ],
+    "answer": 2,
+    "explain": "The Japanese government approved a 54 percent increase in military spending to a record $410 billion."
+   },
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+    }
+   ],
+   "id": "d20261219-003"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Trump warns South Korea of US troop pullout over trade deficit",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "US President Donald Trump warned South Korean President Lee Jae Myung that American troops could be withdrawn unless Seoul cuts the bilateral trade deficit and contributes more toward defence costs. The remarks came during a bilateral meeting at Mar-a-Lago, where Trump also revealed plans to meet North Korean leader Kim Jong Un next year. South Korea indicated it is moving toward raising its defence budget to 3.5% of gross domestic product.",
+   "pointers": [
+    "Donald Trump met South Korean President Lee Jae Myung at Mar-a-Lago and warned that the US would leave if an agreement on deficits and military costs is not reached.",
+    "The United States has approximately 28,500 troops stationed in South Korea, maintaining an active presence since the 1950–53 Korean War.",
+    "US Census Bureau data showed the US trade deficit in goods with South Korea reached $81 billion through October 2026, after recording $56 billion in 2025.",
+    "President Lee responded by noting South Korea is working to expand its defence spending target to 3.5% of gross domestic product.",
+    "Trump also announced that a meeting between himself and North Korean leader Kim Jong Un would be scheduled sometime next year, their first since 2019."
+   ],
+   "examAngle": "Questions may assess bilateral security treaties, US military stationing figures in East Asia, or geopolitical developments on the Korean Peninsula.",
+   "interviewQ": "What are the strategic risks of linking traditional military alliance commitments directly to bilateral trade balances?",
+   "upsc": "GS2: Effect of policies and politics of developed countries on regional security and international relations",
+   "keyTerms": [
+    {
+     "term": "Trade deficit",
+     "meaning": "An economic imbalance occurring when a country's total imports of goods and services exceed the value of its exports to a trading partner."
+    }
+   ],
+   "quiz": {
+    "q": "Approximately how many American troops are currently stationed in South Korea?",
+    "options": [
+     "15,000",
+     "28,500",
+     "38,000",
+     "50,000"
+    ],
+    "answer": 1,
+    "explain": "The United States maintains approximately 28,500 military personnel stationed in South Korea."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/pay-for-your-own-military-trump-threatens-south-korea-troop-pullout-says-to-meet-kim-in-2027/articleshow/136866779.cms"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece"
+    }
+   ],
+   "id": "d20261219-004"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Luigi Mangione sentenced to 35 years in prison for CEO killing",
+   "category": "international",
+   "exams": [
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "A US federal court sentenced 28-year-old Luigi Mangione to more than 35 years in prison for the 2024 stalking and targeted killing of UnitedHealthcare executive Brian Thompson in New York. Mangione had pleaded guilty to federal stalking counts after an emotional legal proceeding that highlighted public anger over health insurance costs. He still faces a separate state murder trial scheduled for February.",
+   "pointers": [
+    "US District Judge Margaret Garnett sentenced Luigi Mangione to 425 months (more than 35 years) in federal prison followed by five years of supervised release.",
+    "Mangione pleaded guilty in August 2026 to two federal stalking charges stemming from the fatal shooting of Brian Thompson in Manhattan on December 4, 2024.",
+    "Judge Garnett dismissed capital punishment charges earlier in the case, while prosecutors had requested a life sentence.",
+    "Police arrested Mangione five days after the shooting at a McDonald's in Pennsylvania, recovering a 3D-printed firearm in his possession.",
+    "Mangione separately faces state murder charges in New York, with that trial scheduled to begin in February."
+   ],
+   "examAngle": "Useful primarily for interview discussions regarding corporate accountability, executive security, and public grievances surrounding private healthcare.",
+   "interviewQ": "How does public sympathy toward violent acts against corporate leaders reflect broader systemic failures in essential services like healthcare?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Supervised release",
+     "meaning": "A period of monitoring and conditions overseen by a court that an offender must complete after serving their term in federal prison."
+    }
+   ],
+   "quiz": {
+    "q": "Luigi Mangione was sentenced to over 35 years in federal prison in connection with the fatal shooting of the CEO of which healthcare corporation?",
+    "options": [
+     "Cigna",
+     "UnitedHealthcare",
+     "Humana",
+     "Elevance Health"
+    ],
+    "answer": 1,
+    "explain": "Luigi Mangione was sentenced for the federal stalking and killing of Brian Thompson, CEO of UnitedHealthcare."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece"
+    }
+   ],
+   "id": "d20261219-005"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "German states approve commission to examine possible ban on far-right AfD",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Germany's upper house of parliament, the Bundesrat, voted to form a joint federal-state working group to examine legal grounds for banning the far-right Alternative for Germany (AfD). The step follows the party's election win in Saxony-Anhalt, where it formed a state government under Ulrich Siegmund. Any eventual prohibition requires approval from the Federal Constitutional Court, a threshold crossed only twice since World War Two.",
+   "pointers": [
+    "Twelve of Germany's 16 federal states supported the Bundesrat motion to establish the review commission.",
+    "The working group comprises federal and state representatives and must submit its findings by 1 November 2027.",
+    "Under Germany's Basic Law, party ban applications can be filed by the Bundestag, the Bundesrat, or the federal government to the Federal Constitutional Court in Karlsruhe.",
+    "The AfD formed a minority government in Saxony-Anhalt after securing 43.8% of the vote in September state elections.",
+    "Bavaria and Saxony-Anhalt opposed the commission, while Chancellor Friedrich Merz previously voiced scepticism about whether a legal ban would solve voter discontent."
+   ],
+   "examAngle": "Questions may assess legal mechanisms for defending constitutional democracy against extremist political parties under comparative constitutional law.",
+   "interviewQ": "Can banning a popular political party protect constitutional democracy, or does it risk alienating large voter segments?",
+   "upsc": "GS2: Comparison of the Indian constitutional scheme with that of other countries",
+   "keyTerms": [
+    {
+     "term": "Bundesrat",
+     "meaning": "The legislative body representing the sixteen federal states of Germany at the national level."
+    },
+    {
+     "term": "Brandmauer",
+     "meaning": "A political convention or firewall observed by German mainstream parties refusing coalition or cooperation with far-right parties."
+    }
+   ],
+   "quiz": {
+    "q": "Which judicial body in Germany holds the sole authority to outlaw a political party deemed unconstitutional?",
+    "options": [
+     "Federal Court of Justice in Leipzig",
+     "Federal Constitutional Court in Karlsruhe",
+     "Council of State in Berlin",
+     "European Court of Human Rights in Strasbourg"
+    ],
+    "answer": 1,
+    "explain": "Under Germany's Basic Law, only the Federal Constitutional Court in Karlsruhe can order the dissolution of an unconstitutional political party."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTRVcWxHU3NyekI3MWxzU01mSEp6NHpTZWlhaVluUGo5SnJWWFhFQzlJTzZHYTE2cm01cHBvOElDLWo4Zy16MDV0bk4yd0FEQ2hqaG4xMFlpN1FGd0Vtdzd0Ni1HUkQwTWxILXFYbmhodTh1NlhhbThCalZCdHBkSVUzQUJXTmNSZVJobzZNN21qZm5VczBEelNPOFpyTzjSAZ8BQVVfeXFMUEdxaWUtakJ3QmVYSFV4T0VHUzJQSjRiaGhzb3pCVTJOTlA2cWVUMHpENy11Y1duaWNmSzlCQlNwUmZQWERBZVczSkg4VVhrdW1jRmVDUmRiOVMwSC1RdlRKUzdTTGJ4WUpSZDU2RFQ3UkszdnUtdTJTZnVhVGNIa1JhZjZGWFhmY0twUmkwNmZYN2dvZXl0TVVuaFd5VHZj?oc=5"
+    }
+   ],
+   "id": "d20261219-006"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "RBI minutes reveal MPC pushed sharper rate hike to curb widening inflation",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Minutes from the RBI Monetary Policy Committee's 64th meeting showed Governor Sanjay Malhotra spearheaded a 50-basis-point repo rate increase to 6.00% to combat broadening inflation. Five of the six members supported the hike and chose to retain the calibrated tightening stance as retail inflation crossed the 6% upper tolerance limit in October. The panel also raised India's FY27 real GDP growth projection to 7.5% from 7.1%.",
+   "pointers": [
+    "The MPC voted 5-1 to increase the policy repo rate by 50 basis points to 6.00%, with Nagesh Kumar dissenting in favour of a 25-basis-point hike.",
+    "On policy stance, five members backed calibrated tightening, while Ram Singh preferred a neutral stance.",
+    "Consumer price index inflation rose to 6.1% (reported as 6.09% in Mint) in October, breaching the upper band of 6% for the first time in two years.",
+    "The standing deposit facility (SDF) rate was revised to 5.75%, while the marginal standing facility (MSF) rate and Bank Rate rose to 6.25%.",
+    "India's real GDP grew 7.9% in the July-September quarter (Q2), prompting the RBI to revise its FY27 growth estimate upwards by 40 basis points."
+   ],
+   "examAngle": "Monetary policy committee voting dynamics, inflation targeting tolerance bands, and policy stances are frequent topics in banking and civil services economics papers.",
+   "interviewQ": "Why did the RBI MPC choose a sharper rate increase of 50 basis points instead of gradual 25-basis-point increments despite strong economic growth?",
+   "upsc": "GS3: Indian economy - monetary policy and inflation management",
+   "keyTerms": [
+    {
+     "term": "Calibrated Tightening",
+     "meaning": "A monetary policy stance signalling that interest rate cuts are off the table, allowing the central bank to either hike rates or hold steady depending on incoming data."
+    },
+    {
+     "term": "Flexible Inflation Targeting",
+     "meaning": "The legal framework requiring the RBI to maintain consumer price inflation at 4% within a statutory tolerance band of 2% to 6%."
+    }
+   ],
+   "quiz": {
+    "q": "What is the policy repo rate set by the RBI Monetary Policy Committee at its December 2026 meeting?",
+    "options": [
+     "5.50%",
+     "5.75%",
+     "6.00%",
+     "6.25%"
+    ],
+    "answer": 2,
+    "explain": "The MPC voted 5-1 to lift the repo rate by 50 basis points from 5.50% to 6.00%."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/rbi-minutes-show-governor-malhotra-made-strongest-case-for-sharper-rate-hike-monetary-policy-committee-mpc-11797598155451.html"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/malhotra-calls-for-firm-and-forceful-response-as-inflation-broadens/article71832064.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-governor-sanjay-malhotra-rules-out-rate-cuts-for-now-says-inflation-to-remain-above-4-target/articleshow/136852394.cms"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/future-rate-action-to-be-data-driven-mpc/articleshow/136862184.cms"
+    },
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+    }
+   ],
+   "id": "d20261219-007"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Government draft bill proposes raising foreign investment limit in PSBs to 49%",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Union government plans to introduce the Banking Corporate Governance Reforms Bill, 2026, raising the foreign investment ceiling in public sector banks to 49% from 20%. The proposed legislation also mandates appointing at least one woman independent director and updates board qualifications across 12 state-owned lenders while preserving government control. The draft will be tabled during the parliamentary Winter Session commencing December 21.",
+   "pointers": [
+    "The bill proposes raising foreign holding in State Bank of India and 11 other public sector banks from 20% to 49%.",
+    "The legislation amends the SBI Act, 1955 alongside the Banking Companies (Acquisition and Transfer of Undertakings) Acts of 1970 and 1980.",
+    "The measure mandates that each state-run bank board include at least one woman independent director.",
+    "Board qualification criteria will expand to cover fintech, risk management, ESG, green finance, and human resource management.",
+    "Under the revised framework for SBI, the chairman and managing directors may hold an initial term of up to five years, extendable to a maximum of 10 years."
+   ],
+   "examAngle": "Questions often probe statutory foreign investment caps across public and private lenders and corporate governance mandates on public enterprise boards.",
+   "interviewQ": "How does raising foreign investment limits in public sector banks balance the need for growth capital with preserving state control?",
+   "upsc": "GS3: Indian economy - issues relating to mobilisation of resources and banking sector reforms",
+   "keyTerms": [
+    {
+     "term": "Foreign Direct Investment (FDI)",
+     "meaning": "Investment from foreign individuals or institutions into domestic enterprises, subject to sectoral regulatory ceilings."
+    },
+    {
+     "term": "Independent Director",
+     "meaning": "A non-executive board member without material or pecuniary ties to the institution, appointed to protect minority shareholders and oversee governance."
+    }
+   ],
+   "quiz": {
+    "q": "What is the proposed foreign investment ceiling for public sector banks under the Banking Corporate Governance Reforms Bill, 2026?",
+    "options": [
+     "26%",
+     "49%",
+     "51%",
+     "74%"
+    ],
+    "answer": 1,
+    "explain": "The draft bill proposes raising the foreign investment cap in SBI and 11 other state-run banks from 20% to 49%."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/govt-plans-to-raise-foreign-investment-cap-in-sbi-11-psbs-to-49-mandate-woman-directors/article71831170.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/psb-foreign-investment-ceiling-may-rise-to-49/articleshow/136862185.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/psu-bank-stocks-rally-up-to-35-on-reports-of-proposed-fdi-limit-hike-to-49/article71830486.ece"
+    }
+   ],
+   "id": "d20261219-008"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Indian Air Force agrees to accept Tejas Mk1A jets with concessions",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Indian Air Force informed Hindustan Aeronautics Limited and certification agency CEMILAC of its decision to accept indigenous Tejas Mk1A fighter jets with limited technical concessions. The waiver, primarily concerning Israeli radar integration, aims to prevent further fleet induction bottlenecks following supply delays of GE engines. HAL has assembled roughly 25 airframes, with the first operational squadron targeted for induction by March 2027.",
+   "pointers": [
+    "The concessions relate to resolving integration issues with the Israeli ELTA EL/M-2052 AESA radar after initial jets are delivered.",
+    "HAL has manufactured about 25 Tejas Mk1A airframes awaiting engine fitment and final certifications.",
+    "The IAF contracted 83 Mk1A fighters for Rs 36,400 crore in 2021, followed by a 97-jet second tranche for over Rs 62,370 crore in September 2025.",
+    "Delivery timelines slipped from the February 2024 target due to delayed shipments of F404-IN20 engines by American supplier GE Aerospace.",
+    "Air Chief Marshal Ashutosh Dixit confirmed the IAF aims to stand up its first Tejas Mk1A squadron by late March 2027."
+   ],
+   "examAngle": "Defence procurement, indigenisation programmes, and aerospace manufacturing milestones are tested in general awareness and civil services mains papers.",
+   "interviewQ": "Should military forces accept combat hardware with technical concessions to overcome delivery backlogs, or hold out for complete compliance?",
+   "upsc": "GS3: Achievements of Indians in science and technology; indigenisation of technology and developing new technology",
+   "keyTerms": [
+    {
+     "term": "AESA Radar",
+     "meaning": "Active Electronically Scanned Array radar, which steers radio beams electronically using numerous transmitter-receiver modules for faster tracking and jamming resistance."
+    },
+    {
+     "term": "CEMILAC",
+     "meaning": "Centre for Military Airworthiness and Certification, a DRDO laboratory responsible for clearing flight safety and airworthiness standards for Indian military aircraft."
+    }
+   ],
+   "quiz": {
+    "q": "Which radar is being integrated into the initial batch of 83 LCA Tejas Mk1A fighters following certification delays for the indigenous Uttam radar?",
+    "options": [
+     "ELTA EL/M-2052",
+     "AN/APG-83 SABR",
+     "Thales RBE2",
+     "Zhuk-AE"
+    ],
+    "answer": 0,
+    "explain": "HAL opted to fit all 83 first-tranche Tejas Mk1A jets with the Israeli ELTA EL/M-2052 AESA radar while testing continues on the indigenous Uttam radar."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/indian-air-force-set-to-accept-lca-tejas-mk1a-jets-with-concessions-hal-has-25-airframes-ready/article71832590.ece"
+    },
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/defence/iaf-green-lights-tejas-mk1a-induction-paving-way-for-hal-to-start-handing-over-jets/3130382/"
+    }
+   ],
+   "id": "d20261219-009"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "United States imposes sanctions on two Indian firms over Iranian petrochemical trade",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The United States Department of State imposed sanctions on two Indian logistics firms and three company executives for facilitating transactions in Iranian petroleum and petrochemical products. The measures were executed under Operation Economic Outcast, an American campaign targeting financial flows to the Iranian government. Property and assets connected to the designated entities within US jurisdiction have been blocked.",
+   "pointers": [
+    "The targeted firms are Tuticorin-based Aacen Shipping Agencies and Mumbai-based customs broker U.M. Khona and Co.",
+    "Sanctioned executives include G. R. Krishnamurthi of Aacen Shipping, along with Harsh Jayant Lapsia and Jayant Laxmichand Lapsia of U.M. Khona and Co.",
+    "The measures fall under Operation Economic Outcast, directed at severing commercial lifelines funding the Iranian regime.",
+    "The US Treasury's Office of Foreign Assets Control (OFAC) issued a general license permitting the wind-down of operations involving U.M. Khona and Co.",
+    "The enforcement action also targeted affiliated entities and individuals across China, Turkey, Oman, Pakistan, and the United Arab Emirates."
+   ],
+   "examAngle": "Examinations frequently test international sanctions regimes, secondary sanctions by the US, and their implications for Indian maritime trade.",
+   "interviewQ": "How do unilateral secondary sanctions imposed by Western nations affect Indian businesses operating in compliance with domestic laws?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "OFAC",
+     "meaning": "Office of Foreign Assets Control, the financial intelligence and enforcement agency of the United States Department of the Treasury."
+    },
+    {
+     "term": "Secondary Sanctions",
+     "meaning": "Penalties imposed by a country on third-party non-citizens and foreign companies for engaging in commercial transactions with sanctioned states or entities."
+    }
+   ],
+   "quiz": {
+    "q": "Under which enforcement campaign did the United States Department of State sanction Indian shipping and customs brokerage firms for dealing in Iranian petrochemicals?",
+    "options": [
+     "Operation Sentinel Shield",
+     "Operation Persian Tide",
+     "Operation Desert Choke",
+     "Operation Economic Outcast"
+    ],
+    "answer": 3,
+    "explain": "The US State Department took the action as part of Operation Economic Outcast, aiming to cut off commercial revenues supporting the Iranian regime."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
+    }
+   ],
+   "id": "d20261219-010"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Mumbai court declares Mehul Choksi fugitive economic offender in PNB fraud",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A special PMLA court in Mumbai declared businessman Mehul Choksi a Fugitive Economic Offender in connection with the Rs 13,000-crore Punjab National Bank fraud case. The order comes over eight years after the Enforcement Directorate filed its application under the Fugitive Economic Offenders Act, 2018. The declaration allows Indian authorities to initiate proceedings to confiscate Choksi's properties in India and abroad.",
+   "pointers": [
+    "Special PMLA court in Mumbai pronounced the oral order on December 18, 2026.",
+    "Mehul Choksi is the former promoter of Gitanjali Group and co-accused in the Rs 13,000-crore PNB fraud.",
+    "Enforcement Directorate filed the FEO application in July 2018 after Choksi fled India in January 2018.",
+    "Choksi has been held in custody in Belgium since April 2025 following an extradition request by India.",
+    "Co-accused nephew Nirav Modi was declared a fugitive economic offender in December 2019."
+   ],
+   "examAngle": "Questions may test provisions of the Fugitive Economic Offenders Act, 2018, or landmark banking fraud cases.",
+   "interviewQ": "What statutory powers does the Fugitive Economic Offenders Act grant to agencies, and why has asset recovery from overseas fugitives proven difficult?",
+   "upsc": "GS3: Indian economy - banking sector vulnerabilities and money laundering",
+   "keyTerms": [
+    {
+     "term": "Fugitive Economic Offender",
+     "meaning": "An individual facing an arrest warrant for scheduled offences involving at least Rs 100 crore who leaves India to avoid prosecution."
+    }
+   ],
+   "quiz": {
+    "q": "What is the minimum monetary threshold of a scheduled offence required under the Fugitive Economic Offenders Act, 2018?",
+    "options": [
+     "Rs 50 crore",
+     "Rs 100 crore",
+     "Rs 250 crore",
+     "Rs 500 crore"
+    ],
+    "answer": 1,
+    "explain": "The Fugitive Economic Offenders Act, 2018 applies to individuals involved in scheduled economic offences involving at least Rs 100 crore."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/cities/mumbai/mumbai-court-declares-mehul-choksi-fugitive-economic-offender/article71830144.ece"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/news-updates/mumbai-court-declares-mehul-choksi-fugitive-economic-offender-pnb-loan-fraud-case-563173"
+    }
+   ],
+   "id": "d20261219-011"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Indian Navy and Mauritius Coast Guard execute major drug bust at sea",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Indian Navy and the Mauritius National Coast Guard conducted a joint operation in the Indian Ocean, seizing 360 kg of suspected crystal meth from a vessel. The intercepted boat carried five Iranian and four Pakistani nationals and was tracked using aerial and naval surveillance. The mission highlights growing bilateral maritime security collaboration in the Western Indian Ocean.",
+   "pointers": [
+    "Operation conducted on December 16, 2026, following intelligence shared on December 11.",
+    "India deployed survey warship INS Ikshak, a naval helicopter, and a long-range maritime patrol aircraft.",
+    "Seized 360 kg of crystalline methamphetamine about 833 km (450 nautical miles) from Mauritius.",
+    "Intercepted vessel had five Iranian and four Pakistani crew members on board.",
+    "Hindustan Times puts the street value of the drugs at Rs 1,050 crore; The Hindu reports Rs 540 crore."
+   ],
+   "examAngle": "Questions could ask about joint naval operations in the Indian Ocean Region or ships involved like INS Ikshak.",
+   "interviewQ": "How does India's SAGAR policy help counter non-traditional security threats like narcotics trafficking in the Indian Ocean?",
+   "upsc": "GS3: Internal security - security challenges and maritime domain awareness",
+   "keyTerms": [
+    {
+     "term": "INS Ikshak",
+     "meaning": "An Indian Navy survey vessel deployed for maritime security and surveillance missions."
+    }
+   ],
+   "quiz": {
+    "q": "Which Indian Navy vessel was deployed to support the joint anti-narcotics operation with the Mauritius Coast Guard?",
+    "options": [
+     "INS Ikshak",
+     "INS Vikrant",
+     "INS Tarkash",
+     "INS Sunayna"
+    ],
+    "answer": 0,
+    "explain": "INS Ikshak sailed with Mauritian Coast Guard personnel and provided support during the 36-hour operation."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/36hour-india-mauritius-joint-operation-on-the-indian-ocean-ends-with-1-050-crore-drug-bust-101797621601871.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/indian-navy-mauritius-coast-guard-seize-drugs-worth-540-crore-in-joint-operation/article71831855.ece"
+    }
+   ],
+   "id": "d20261219-012"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Ukrainian drones targeted the Kerch rail bridge connecting Russia to the occupied Crimean peninsula, forcing a temporary halt in train traffic. Structural struts along the supporting arch suffered charring and deformation, though the arch did not collapse. The strike comes a month after another attack severed the parallel road bridge and precedes a series of US-brokered holiday ceasefires.",
+   "pointers": [
+    "Ukrainian drones attacked the Kerch rail bridge overnight on December 18, 2026.",
+    "Train traffic was temporarily suspended by Russia's transport ministry before resuming a few hours later.",
+    "Targeted the main supporting arch of the 19 km (12-mile) Crimean Bridge.",
+    "The parallel road bridge was partially collapsed by Ukrainian strikes in November 2026.",
+    "Attack occurred a week before US-brokered holiday ceasefires for Christmas and New Year."
+   ],
+   "examAngle": "Can be asked in global current affairs sections focusing on the Russia-Ukraine conflict and Crimean geography.",
+   "interviewQ": "What is the strategic significance of targeting logistics infrastructure like the Kerch Bridge during wartime negotiations?",
+   "upsc": "GS2: Important international events and geopolitical conflicts",
+   "keyTerms": [
+    {
+     "term": "Kerch Strait",
+     "meaning": "The narrow waterway connecting the Black Sea and the Sea of Azov, separating Crimea from mainland Russia."
+    }
+   ],
+   "quiz": {
+    "q": "The strategic 19 km Kerch Bridge connects mainland Russia to which annexed territory?",
+    "options": [
+     "Donbas",
+     "Kherson",
+     "Zaporizhzhia",
+     "Crimea"
+    ],
+    "answer": 3,
+    "explain": "The Kerch Bridge links mainland Russia to Crimea, which Moscow annexed from Ukraine in 2014."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KX0o4QTJkZXFDTWNhWnE0UnJSWGVTcnhHMmw3ZG5GMmw3NVdjSjc4T21waWRKN19nalI1ZE8zb2FVZE5HODI1ejR2TlZuTXRVTVhEUUdHc2pCcVV2OS1ReFEzN29jUTRZYUFaRFBzQl8tOV9saks0TldMUTdxbUnSAX9BVV95cUxQcXliampLVFI2UExpVEc3ZnFqd20zUVdfZVc1WmhhWFB6cmFSd2owanl6bm1UZkhWTGNWLV9fbzI0OGxrQlI4c28yS1h1MDBlR0g5TU9Jd2tubC1HclZkVUFZMG8tLU1HaEhwdDMtakxVQWU4NV8xVGVEbmlKZXNZ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw?oc=5"
+    }
+   ],
+   "id": "d20261219-013"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Supreme Court rules full highway toll illegal on incomplete or unmaintained roads",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Supreme Court held that full toll charges cannot be collected on national highway stretches that are incomplete, damaged, or under expansion. A bench of Justices Ujjal Bhuyan and Atul S. Chandurkar affirmed that highway toll under Section 7 of the National Highways Act is a fee tied to service quality. The court also held that NHAI cannot routinely establish multiple toll plazas within 60 km of each other on the same section.",
+   "pointers": [
+    "Judgment delivered on December 18, 2026, by a Supreme Court bench of Justices Ujjal Bhuyan and Atul S. Chandurkar.",
+    "Upheld J&K and Ladakh High Court order reducing tolls to 20% at Lakhanpur and Bann plazas on NH-44.",
+    "Ruled that highway toll under Section 7 of National Highways Act is a fee, requiring a road fit for travel.",
+    "Invoked Article 38 of the Constitution, emphasizing public welfare over commercial profitability for public authorities.",
+    "Clarified that the 60 km restriction under Rule 8(2) of National Highways Fee Rules cannot be bypassed routinely."
+   ],
+   "examAngle": "Direct questions may appear on constitutional provisions regarding public welfare (Article 38) or statutory toll rules.",
+   "interviewQ": "Should public infrastructure authorities prioritize revenue recovery or public service standards when levying user fees?",
+   "upsc": "GS2: Structure and functioning of the Judiciary; Directive Principles of State Policy",
+   "keyTerms": [
+    {
+     "term": "Fee vs Tax",
+     "meaning": "A tax is a compulsory levy without direct quid pro quo, whereas a fee is a payment for specific services rendered."
+    }
+   ],
+   "quiz": {
+    "q": "Under Rule 8(2) of the National Highways Fee Rules, 2008, what is the general minimum distance required between two toll plazas in the same direction?",
+    "options": [
+     "30 km",
+     "45 km",
+     "60 km",
+     "90 km"
+    ],
+    "answer": 2,
+    "explain": "Rule 8(2) mandates that no fee plaza shall be established within a distance of 60 km on the same section and direction of a national highway."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/supreme-court/toll-cannot-be-levied-if-highway-is-incomplete-or-poorly-maintained-supreme-court-563214"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/supreme-court/nhai-cant-approve-multiple-toll-plazas-within-60-km-on-same-section-direction-of-national-highway-supreme-court-563242"
+    }
+   ],
+   "id": "d20261219-014"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "US administration bypasses Congress to approve $7 billion arms sale to Israel",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The US State Department bypassed congressional review procedures to advance an offensive weapons deal worth nearly $7 billion to Israel. The decision comes over objections from Democratic lawmakers, using emergency executive authority shortly before the new congressional session begins. The move highlights persistent executive control over foreign military assistance.",
+   "pointers": [
+    "US State Department advanced nearly $7 billion in offensive weapons sales to Israel on December 19, 2026.",
+    "The administration bypassed standard congressional review and notification timelines.",
+    "Move leaves Congress minimal time to attempt legislative intervention before the new session.",
+    "Objections to bypassing oversight were raised by Democratic members of Congress."
+   ],
+   "examAngle": "Questions may test general awareness of international defense policy, US foreign relations, or Middle East affairs.",
+   "interviewQ": "What are the implications for global governance when executive arms transfers bypass legislative oversight?",
+   "upsc": "GS2: Effect of policies and politics of developed countries on India's interests and global security",
+   "keyTerms": [
+    {
+     "term": "Congressional Review",
+     "meaning": "A statutory process allowing the US Congress to review and potentially block proposed foreign arms sales."
+    }
+   ],
+   "quiz": {
+    "q": "What was the approximate value of the weapons sale to Israel pushed through by the US State Department bypassing Congress in December 2026?",
+    "options": [
+     "$2.5 billion",
+     "$7 billion",
+     "$4 billion",
+     "$10 billion"
+    ],
+    "answer": 1,
+    "explain": "The US State Department bypassed Congress to advance offensive arms sales to Israel valued at nearly $7 billion."
+   },
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
+    }
+   ],
+   "id": "d20261219-015"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "UN Security Council votes to end 50-year Lebanon peacekeeping mission",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The UN Security Council voted to begin a phased drawdown of the UN Interim Force in Lebanon starting December 31, 2026. Drafted by France, the resolution permits the 7,500-strong force to perform limited duties such as demining and escorting convoys for up to a year. The move follows pressure from the United States and Israel, despite warnings from Lebanon about a security vacuum.",
+   "pointers": [
+    "The UN Security Council approved the resolution by a 13-0 vote, with Russia and China abstaining.",
+    "UNIFIL was established in 1978 following Israel's invasion of southern Lebanon.",
+    "The mission currently comprises about 7,500 peacekeepers from 45 countries.",
+    "The drawdown begins on December 31, 2026, with a decision on future international support due by March 31.",
+    "Israel conditioned its military pullout from southern Lebanon on the disarmament of Hezbollah."
+   ],
+   "examAngle": "Questions may test the mandate year and geographical scope of UNIFIL or UN Security Council voting procedures.",
+   "interviewQ": "What are the strategic implications of ending long-standing UN peacekeeping missions in volatile border regions?",
+   "upsc": "GS2: Important International institutions, agencies and fora - their structure, mandate",
+   "keyTerms": [
+    {
+     "term": "UNIFIL",
+     "meaning": "United Nations Interim Force in Lebanon, established in 1978 to oversee troop withdrawals and maintain peace along the border."
+    }
+   ],
+   "quiz": {
+    "q": "Which country drafted the UN Security Council resolution initiating the drawdown of UNIFIL?",
+    "options": [
+     "United States",
+     "France",
+     "Lebanon",
+     "United Kingdom"
+    ],
+    "answer": 1,
+    "explain": "The resolution ordering the phased withdrawal of UN peacekeepers from Lebanon was drafted by France."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45TkpGcGJYV0ZCMjJGWEUzRi1ic0FkVDFIaloxaURiOUV1NnhROUVlOW93eFo2SHhCdnBGMEdZNmhvUFJLcWNYSmJVNlY0TDU3NC1QUldYdw?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece"
+    }
+   ],
+   "id": "d20261219-016"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "India launches Design Pillar under Semicon 2.0 with Rs 1.27-lakh-crore outlay",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Union Minister Ashwini Vaishnaw launched the Pillar 1 Design guidelines under the second phase of the India Semiconductor Mission. The scheme targets building 200 semiconductor design startups by 2032 and housing 40% of the global chip design workforce in India. It introduces venture capital co-investment options alongside seed grants and deployment-linked incentives.",
+   "pointers": [
+    "The Hindu puts the Semicon 2.0 outlay at Rs 1.28 lakh crore; PIB reports Rs 1,27,500 crore.",
+    "Semicon 1.0 backed 12 projects across six states with a total investment of Rs 1.64 lakh crore.",
+    "The design scheme offers seed funding up to Rs 15 crore or 50% of the project cost.",
+    "Deployment-linked incentives offer 9% of net sales capped at Rs 30 crore per application.",
+    "The government aims to place at least one Indian fabless firm among the global top five within 10 years."
+   ],
+   "examAngle": "Exams may ask about fiscal allocations, workforce targets, or incentives under the India Semiconductor Mission.",
+   "interviewQ": "Can India leverage its strength in chip design to overcome its lack of advanced semiconductor fabrication facilities?",
+   "upsc": "GS3: Science and Technology - developments and their applications and effects in everyday life",
+   "keyTerms": [
+    {
+     "term": "Fabless Company",
+     "meaning": "A semiconductor company that designs hardware and microchips while outsourcing physical manufacturing to third-party foundries."
+    }
+   ],
+   "quiz": {
+    "q": "What target has India set for its share of the global semiconductor design workforce by 2032?",
+    "options": [
+     "20%",
+     "25%",
+     "40%",
+     "50%"
+    ],
+    "answer": 2,
+    "explain": "Union Minister Ashwini Vaishnaw stated that India aims to host 40% of the world's semiconductor design workforce by 2032."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351746"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/india-targets-200-semiconductor-design-firms-by-2032-says-ashwini-vaishnaw/article71831001.ece"
+    }
+   ],
+   "id": "d20261219-017"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Civil Aviation Ministry proposes 5% airport slot quota for new airlines",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Ministry of Civil Aviation proposed allocating up to 5% of daily take-off and landing slots to new airlines at congested airports. The proposal replaces the existing restriction of fewer than five slots per day with capacity-linked access across peak, shoulder, and off-peak hours. The initiative comes amid reports that the Adani Group is exploring a foray into commercial aviation.",
+   "pointers": [
+    "The proposed policy introduces a Proportional New Entrant Band at capacity-constrained airports.",
+    "At an airport with 900 declared daily slots, the 5% cap translates to up to 45 slots or 22 daily round trips.",
+    "Preferential slot allocations will last for up to eight years or until the cap is reached.",
+    "Existing airlines' peak-hour slots could be adjusted to accommodate new entrants.",
+    "Stakeholders have 30 days to submit feedback on the December 14 consultation letter."
+   ],
+   "examAngle": "Questions could cover civil aviation market rules, competition policy, or slot allocation mechanisms.",
+   "interviewQ": "Should airport operators be permitted to launch their own airlines, and does this create a conflict of interest in slot allocation?",
+   "upsc": "GS3: Infrastructure - Airports and regulatory frameworks",
+   "keyTerms": [
+    {
+     "term": "Airport Slot",
+     "meaning": "A specific permission granted to an airline to land or take off at a coordinated airport during a designated time window."
+    }
+   ],
+   "quiz": {
+    "q": "Under the proposed civil aviation rules, what maximum percentage of total airport slots can be allocated to a new entrant?",
+    "options": [
+     "2%",
+     "5%",
+     "10%",
+     "15%"
+    ],
+    "answer": 1,
+    "explain": "The Civil Aviation Ministry proposal sets a cap of up to 5% of an airport's declared daily slots for new entrant airlines."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/centre-proposes-increase-in-slots-for-new-airlines-at-busy-airports-101797642940238.html"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/airport-slot-rules-may-be-relaxed-for-new-airlines/article71830929.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX00yTWZiaGl5b053dWlPT0ZRODEyb1NBMkNwdUc2SjM1N2dydDNJWktZOWhVMEZUNnhISzlwcTdrT05lUEQ5NFVpWGZmZDdoVGFxdEZWR2NOM1gzbkFmMFpjY24zbDh5R0dqTWxWc1Q1MG5kcWx6WkxsOWtNNjl2eWZUVUMtckFWSkR5MGlxbnRMTzM3RHZUQUN2UnhPM0Jf?oc=5"
+    }
+   ],
+   "id": "d20261219-018"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "US State Department takes systems offline following security incident",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The US Department of State deactivated select computer networks to investigate a security intrusion managed by its Cyber Incident Response Team. The move follows a critical flaw in Microsoft Internet Information Services software disclosed on December 9 that breached multiple US government agencies. Systems will remain offline while technicians perform patching and remediation.",
+   "pointers": [
+    "The State Department's Cyber Incident Response Team is investigating the network intrusion.",
+    "A critical vulnerability in Microsoft's Internet Information Services software was disclosed on December 9.",
+    "Breached US bodies include NASA, the Energy Department, the Patent Office, and the Justice Department.",
+    "This incident marks the second reported security breach at the State Department in two weeks.",
+    "Earlier in December, an embassy payment tool operated by the State Department was breached."
+   ],
+   "examAngle": "Exams may test concepts related to cybersecurity vulnerabilities, web server software, or state-level cyber threats.",
+   "interviewQ": "How should governments manage operational dependence on private software vendors to protect national security?",
+   "upsc": "GS3: Cyber security issues and basics of cyber security",
+   "keyTerms": [
+    {
+     "term": "IIS",
+     "meaning": "Internet Information Services, an extensible web server software package created by Microsoft for hosting web applications."
+    }
+   ],
+   "quiz": {
+    "q": "Which software's vulnerability triggered widespread cyber security incidents across US government agencies in December 2026?",
+    "options": [
+     "Apache HTTP Server",
+     "Microsoft Internet Information Services",
+     "Nginx",
+     "Oracle WebLogic"
+    ],
+    "answer": 1,
+    "explain": "A critical vulnerability disclosed in Microsoft Internet Information Services led to security breaches across multiple US government networks."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/article71829696.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/us-state-dept-takes-systems-offline-after-security-scare/articleshow/136862451.cms"
+    }
+   ],
+   "id": "d20261219-019"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "French government survives no-confidence votes to pass 2027 budget",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions in parliament on December 19, 2026. Defeating the motions clears the legal path for the formal adoption of France's 2027 national budget. The result provides temporary stability to the administration after weeks of political disputes over spending plans.",
+   "pointers": [
+    "Prime Minister Sébastien Lecornu led the French government during the parliamentary votes.",
+    "The administration defeated four separate no-confidence motions on December 19, 2026.",
+    "Surviving the motions allows the immediate adoption of the 2027 national budget.",
+    "No-confidence votes are constitutional tools used by parliamentary opposition to try to force a cabinet resignation."
+   ],
+   "examAngle": "Questions may compare parliamentary procedures such as no-confidence motions across democratic constitutions.",
+   "interviewQ": null,
+   "upsc": "GS2: Comparison of the Indian constitutional scheme with that of other countries",
+   "keyTerms": [
+    {
+     "term": "No-Confidence Motion",
+     "meaning": "A formal parliamentary motion introduced to test whether an executive government still commands majority legislative support."
+    }
+   ],
+   "quiz": {
+    "q": "Who is the Prime Minister of France whose government survived four no-confidence votes to pass the 2027 budget?",
+    "options": [
+     "Gabriel Attal",
+     "Michel Barnier",
+     "Sébastien Lecornu",
+     "Élisabeth Borne"
+    ],
+    "answer": 2,
+    "explain": "French Prime Minister Sébastien Lecornu's government survived four no-confidence motions on December 19, 2026, enabling the adoption of the 2027 budget."
+   },
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
+    }
+   ],
+   "id": "d20261219-020"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Japan commits Rs 6,624 crore ODA loan for Delhi metro phase 5A",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Government of Japan has committed an Official Development Assistance loan of JPY 111,949 million, or about Rs 6,624.22 crore, to India for the Delhi Mass Rapid Transport System Project Phase 5A. The project spans three corridors over 16.076 km with 13 stations at an estimated total cost of Rs 12,014.91 crore.",
+   "pointers": [
+    "Japan committed an ODA loan of JPY 111,949 million, roughly Rs 6,624.22 crore.",
+    "The loan agreement was signed between India and the Japan International Cooperation Agency.",
+    "Phase 5A covers three corridors spanning 16.076 km with 13 stations, comprising 10 underground and 3 elevated.",
+    "Total estimated cost of the project is Rs 12,014.91 crore.",
+    "Stretches include R.K Ashram Marg to Indraprastha, Aerocity to IGD Airport T-1, and Tughlakabad to Kalindi Kunj."
+   ],
+   "examAngle": "Questions can be framed on bilateral ODA projects, Japanese funding agencies like JICA, and major urban infrastructure expansions in India.",
+   "interviewQ": "How do Japanese ODA loans contribute to India's urban infrastructure development, and what are the strategic implications of such bilateral funding?",
+   "upsc": "GS3: Infrastructure - Transport / Bilateral relations",
+   "keyTerms": [
+    {
+     "term": "Official Development Assistance (ODA)",
+     "meaning": "Government aid designed to promote the economic development and welfare of developing countries."
+    },
+    {
+     "term": "JICA",
+     "meaning": "Japan International Cooperation Agency, a governmental agency that delivers ODA to developing nations."
+    }
+   ],
+   "quiz": {
+    "q": "What is the approximate value of the ODA loan committed by Japan for the Delhi Mass Rapid Transport System Project Phase 5A?",
+    "options": [
+     "Rs 4,500.50 crore",
+     "Rs 6,624.22 crore",
+     "Rs 9,100.15 crore",
+     "Rs 12,014.91 crore"
+    ],
+    "answer": 1,
+    "explain": "Japan committed an ODA loan of JPY 111,949 million, which is approximately Rs 6,624.22 crore, for Delhi Metro Phase 5A."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351689"
+    }
+   ],
+   "id": "d20261219-021"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "PM Surya Ghar pauses fresh applications after reaching one-crore target",
+   "category": "schemes",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Ministry of New and Renewable Energy has temporarily suspended fresh applications under the PM Surya Ghar Muft Bijli Yojana after active submissions reached the target of one crore households. Cumulatively, more than 62.9 lakh rooftop solar installations have been facilitated under the scheme.",
+   "pointers": [
+    "Fresh non-ULA applications under the PM Surya Ghar Muft Bijli Yojana were paused after reaching the 1 crore active applications target.",
+    "Over 62.9 lakh rooftop solar installations had been facilitated as of December 17.",
+    "Fresh applications continue to be accepted under the utility-led aggregation component from states and union territories.",
+    "The scheme aims to achieve 500 GW of installed non-fossil fuel capacity by 2030."
+   ],
+   "examAngle": "Aspirants must note the target capacity, ministry involved, and operational rules of major renewable energy welfare schemes.",
+   "interviewQ": "What are the major bottlenecks in scaling rooftop solar adoption in India, and how do schemes like PM Surya Ghar address them?",
+   "upsc": "GS3: Infrastructure - Energy / Government Policies & Interventions",
+   "keyTerms": [
+    {
+     "term": "PM Surya Ghar Muft Bijli Yojana",
+     "meaning": "A central scheme providing subsidies for rooftop solar installations in one crore households."
+    },
+    {
+     "term": "Utility-Led Aggregation (ULA)",
+     "meaning": "An approach to extend rooftop solar benefits to lower-income households through aggregated utility programs."
+    }
+   ],
+   "quiz": {
+    "q": "What milestone triggered the temporary suspension of fresh applications under the PM Surya Ghar Muft Bijli Yojana?",
+    "options": [
+     "Reaching 50 lakh installations",
+     "Reaching active applications of 1 crore households",
+     "Completing the financial year budget allocation",
+     "Achieving 500 GW total solar capacity"
+    ],
+    "answer": 1,
+    "explain": "The ministry paused fresh applications after active applications reached the scheme's target of one crore households."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUpybndRMElFMjJoQjBFV0FXb1hFeHJZWkYwbkFmRDJ2NlVhU3hQd1UyWUVSY1F4S2lKakkwRFNvWFpoTDJqYkp2TS1xR2Y1cWF4YmMzX29IQXFkTDJ0NWUwWWRnNE5DXzlFSlk5MVdibHhtWVM2Y1RtcjFXLV9lc0JZbGVJTHc3V3dBeVRKZ2ktblpfdXUtOHYzTzJzaHMwaFdRTGpqSDZoNWxDbGZKeHB3RUVSYnIzWEp4RVlNZWg?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-halts-fresh-applications-on-its-portal/article71830127.ece"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnR5elhDUk1YbmJQODNBZDExRVdmVFUtMFcwRkJLYmNiQXNwbVpXbTJ2TWFVM1RsRFoyZEpFYmh0SkZHbXB3MlppMGNONHVfcDA2aHduZy16eGpIZnFZaVRxR2RqaDVtMEJfX2drTXU0Z1BCVUdyQmdYeXVfZllkNkFtaUhSQ3lTNlNPWWhQLW1mVlNvOUdJOVhOR1NqZW1EajdqTEkzcGdfOEM1UGdWWFhtV1I2YVhwdzYwMjhkc3EwYXFSZWJsUjRUVU1pRk1XdHp5ZUl4UnXSAd8BQVVfeXFMUC1MYlVsV1NPSzdJSTNHcXpZcnBaQ085eDRYQXU5QTZVN3BMUk8wMTdyQURlWFgyTGFzU0ZYa1lyVm9UcWNUUlFRQ2Y3UU8tMUlNYUVrQWl6di1JMmR6Q0pqMWZjZE5Ed1R6ejJFUW9TVmQwWElWZTA2c1d6cWl2U1M0Njg4R1FNSGhuUVhMdEoxMUg3UEstUW5Ta2lIV21pMVl2R05DTXh4VXFDYzgtV2pfZGhrM2RjYW9FTDFFcnFLenQyZVJWcE5FMHR1M3pZS0xBVmxnakNENmNGMGlWaw?oc=5"
+    }
+   ],
+   "id": "d20261219-022"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Net direct tax collections rise 12.2% to Rs 19.07 lakh crore",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India's net direct tax collections grew by 12.2% to reach Rs 19.07 lakh crore between April and December 17, driven by a 16.8% increase in corporate advance tax payments. Gross collections rose to Rs 22.80 lakh crore, while collections from the Securities Transaction Tax surged significantly.",
+   "pointers": [
+    "Net direct tax collections rose 12.2% to Rs 19.07 lakh crore up to December 17.",
+    "Corporate advance tax grew 16.8% to Rs 7.09 lakh crore, reflecting resilient corporate earnings.",
+    "Gross direct tax collections increased 13.9% to Rs 22.80 lakh crore.",
+    "Tax refunds grew 23.8% to Rs 3.73 lakh crore during the period.",
+    "Securities Transaction Tax collections reached Rs 62,195 crore."
+   ],
+   "examAngle": "Expect direct questions on direct tax growth rates, advance tax installment trends, and indirect tax components in economic quizzes.",
+   "interviewQ": "What do robust corporate advance tax collections indicate about the broader macroeconomic health of the Indian economy?",
+   "upsc": "GS3: Indian Economy - Taxation and Public Finance",
+   "keyTerms": [
+    {
+     "term": "Advance Tax",
+     "meaning": "Income tax paid in installments throughout the financial year rather than lump sum at year-end."
+    },
+    {
+     "term": "Securities Transaction Tax (STT)",
+     "meaning": "A tax levied on the purchase and sale of securities listed on recognized stock exchanges in India."
+    }
+   ],
+   "quiz": {
+    "q": "What was India's net direct tax collection between April and December 17?",
+    "options": [
+     "Rs 15.01 lakh crore",
+     "Rs 17.01 lakh crore",
+     "Rs 19.07 lakh crore",
+     "Rs 22.80 lakh crore"
+    ],
+    "answer": 2,
+    "explain": "Net direct tax collections rose 12.2% year-on-year to Rs 19.07 lakh crore as of December 17."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/direct-tax-mopup-rises-to-19-lakh-crore-till-december-17/articleshow/136862269.cms"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/net-direct-tax-collection-rises-121-during-april-1-to-december-17/article71830634.ece"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/net-direct-tax-collections-rise-12-16-to-rs-19-07-lakh-crore-in-fy27-so-far/articleshow/136851945.cms"
+    }
+   ],
+   "id": "d20261219-023"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "SEBI introduces common advertising code extending market risk disclaimers",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "SEBI has introduced a Common Advertisement Code that extends mandatory market-risk disclaimers from mutual funds to all securities, stocks, bonds, and listed commodities starting April 8, 2027. The framework mandates prior approval from supervisory bodies for celebrity-endorsed financial promotions and establishes strict font size and audio-visual guidelines for risk warnings.",
+   "pointers": [
+    "The Common Advertisement Code comes into effect from April 8, 2027.",
+    "Standard risk warnings are extended from mutual funds to all securities, stocks, and bonds.",
+    "Celebrity-led financial promotions require prior approval from respective supervisory bodies within four working days.",
+    "Advertisements must carry a standard warning displayed for at least six seconds in audio-visual formats.",
+    "Stock exchanges and depositories will monitor post-issuance compliance via digital portals."
+   ],
+   "examAngle": "Questions can focus on SEBI regulatory updates, investor protection frameworks, and compliance norms for financial marketing.",
+   "interviewQ": "Why is SEBI tightening regulations around celebrity endorsements and advertisements in the financial sector?",
+   "upsc": "GS3: Indian Economy - Resource Mobilization and SEBI Regulations",
+   "keyTerms": [
+    {
+     "term": "Common Advertisement Code (CAC)",
+     "meaning": "SEBI's unified regulatory framework governing promotional standards and risk disclosures across all market intermediaries."
+    },
+    {
+     "term": "Supervisory Body",
+     "meaning": "An institution designated by SEBI, such as stock exchanges or depositories, to oversee compliance for specific intermediaries."
+    }
+   ],
+   "quiz": {
+    "q": "From which date will SEBI's Common Advertisement Code for regulated market entities take effect?",
+    "options": [
+     "January 1, 2027",
+     "April 8, 2027",
+     "July 1, 2027",
+     "December 31, 2027"
+    ],
+    "answer": 1,
+    "explain": "SEBI notified that the Common Advertisement Code will come into effect from April 8, 2027."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/not-just-mutual-funds-regulator-widens-risk-disclaimer/articleshow/136862187.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms"
+    }
+   ],
+   "id": "d20261219-024"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Kotak Mahindra Bank receives RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Reserve Bank of India has granted approval to Kotak Mahindra Bank to acquire up to a 9.99% stake in IndusInd Bank's paid-up share capital or voting rights. Kotak must complete the acquisition within a one-year deadline and secure prior central bank clearance if its holding falls below 5% and needs to be scaled back up.",
+   "pointers": [
+    "Kotak Mahindra Bank received RBI approval to acquire up to 9.99% in IndusInd Bank.",
+    "The acquisition must be completed within a one-year deadline from the RBI letter date.",
+    "Prior RBI approval is required if Kotak's stake falls below 5% and is subsequently raised back to 5% or more.",
+    "IndusInd Bank management reiterated its guidance of achieving a return on assets of around 1% by the end of FY27."
+   ],
+   "examAngle": "Banking aspirants should note RBI shareholding caps in private banks, regulatory approvals, and M&A guidelines in the financial sector.",
+   "interviewQ": "What are the regulatory guidelines governing significant minority stake acquisitions by one private bank in another in India?",
+   "upsc": "GS3: Indian Economy - Banking Sector Reforms and Regulations",
+   "keyTerms": [
+    {
+     "term": "Significant Minority Stake",
+     "meaning": "An ownership position below 50% that is large enough to grant certain rights or strategic influence over a company."
+    },
+    {
+     "term": "Return on Assets (RoA)",
+     "meaning": "A financial metric that indicates how profitably a bank is employing its assets to generate earnings."
+    }
+   ],
+   "quiz": {
+    "q": "What is the maximum stake Kotak Mahindra Bank is permitted to acquire in IndusInd Bank following RBI approval?",
+    "options": [
+     "4.99%",
+     "9.99%",
+     "15.00%",
+     "26.00%"
+    ],
+    "answer": 1,
+    "explain": "The RBI approved Kotak Mahindra Bank to acquire an aggregate holding of up to 9.99% of IndusInd Bank's paid-up share capital or voting rights."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
+    }
+   ],
+   "id": "d20261219-025"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Chile court sentences seven to long prison terms for fatal 2024 wildfires",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "A Chilean court has sentenced seven former firefighters and forestry officials to prison terms ranging from 20 to 38 years for starting the February 2024 wildfires that killed 138 people. Investigators found that some defendants conspired to trigger blazes for overtime pay, while others acted out of fire obsession.",
+   "pointers": [
+    "Seven defendants were jailed for between 20 and 38 years by a court in Valparaíso.",
+    "The February 2024 fires killed 138 people in central Chile, leaving over 20,000 homeless.",
+    "Franco Pinto received the longest sentence of 38 years, while Francisco Mondaca was given 34 years.",
+    "The court ordered the convicts to pay nearly $200,000 to the state for property damage.",
+    "Prosecutors had sought life sentences, but the court rejected the demand and acquitted two other defendants."
+   ],
+   "examAngle": "Can be referenced in questions concerning disaster management, public servant accountability, and deviant institutional behavior leading to mass casualties.",
+   "interviewQ": "What systemic vulnerabilities might cause emergency responders to commit arson, and how can such institutional risks be addressed?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Arson",
+     "meaning": "The criminal act of deliberately setting fire to property."
+    }
+   ],
+   "quiz": {
+    "q": "Which cities in Chile were severely impacted by the devastating February 2024 wildfires?",
+    "options": [
+     "Santiago and Concepción",
+     "Viña del Mar and Valparaíso",
+     "Antofagasta and Iquique",
+     "Temuco and Puerto Montt"
+    ],
+    "answer": 1,
+    "explain": "The devastating February 2024 wildfires in Chile hit the central coastal cities of Viña del Mar and Valparaíso, resulting in 138 deaths."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss"
+    }
+   ],
+   "id": "d20261219-026"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Asansol coal mine blast death toll hits 42 as rescue operations resume",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Rescue operations at the Chinakuri No. 3 colliery in West Bengal's Asansol resumed after a 12-hour halt caused by a ventilation fan glitch, as the death toll climbed to 42 following the recovery of six more bodies. The disaster was triggered by a suspected methane gas explosion on December 13.",
+   "pointers": [
+    "The death toll reached 42, with 23 bodies recovered and brought to the surface so far.",
+    "Operations were stalled for 12 hours due to a malfunctioning ventilation fan before engineers completed repairs.",
+    "The mine is owned by Eastern Coalfields Limited and operated by the private firm Innovative Mining Projects Private Limited.",
+    "The Union Coal Ministry established an inquiry committee chaired by former secretary Shailesh Kumar Singh.",
+    "At least 19 miners remain feared trapped underground."
+   ],
+   "examAngle": "Important for questions on industrial safety standards, mining hazards, and regulatory accountability in the energy sector.",
+   "interviewQ": "How do private operator models in public sector coal mines impact safety compliance and disaster accountability?",
+   "upsc": "GS3: Infrastructure - Energy, Ports, Roads, Airports, Railways etc.",
+   "keyTerms": [
+    {
+     "term": "Eastern Coalfields Limited",
+     "meaning": "A subsidiary of Coal India Limited operating coal mines primarily in West Bengal and Jharkhand."
+    }
+   ],
+   "quiz": {
+    "q": "Where did the coal mine explosion involving Chinakuri No. 3 colliery take place in December 2026?",
+    "options": [
+     "Dhanbad, Jharkhand",
+     "Korba, Chhattisgarh",
+     "Asansol, West Bengal",
+     "Angul, Odisha"
+    ],
+    "answer": 2,
+    "explain": "The fatal methane gas explosion occurred at the Chinakuri No. 3 colliery located in Asansol, West Bengal."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/west-bengal-asansol-coal-mine-blast-live-updates-death-tolls-rescue-operation-cm-suvendu-adhikari-families-victim-modi-101797642247278.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/19-still-trapped-as-bengal-coal-mine-chinakuri-rescue-ops-resume-after-hours-long-halt-101797610026329.html"
+    }
+   ],
+   "id": "d20261219-027"
+  }
+ ]
+}
