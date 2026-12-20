@@ -1,0 +1,1408 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-20",
+   "headline": "Thousands protest in Tel Aviv against Gadi Eisenkot's new government",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Thousands of anti-government demonstrators gathered in Tel Aviv for the largest protest since Prime Minister Gadi Eisenkot took office. Former prime minister Benjamin Netanyahu urged the public to mobilize and bring down the administration, which relies on outside support from Arab parties. The rally turned violent as demonstrators blocked highways and lit bonfires, leaving 29 police officers injured.",
+   "pointers": [
+    "AFP estimated the crowd size between 7,000 and 8,000 people as the Tel Aviv protest began on Saturday night.",
+    "Police reported 29 officers injured and more than 20 demonstrators arrested after clashes on the city's main highway.",
+    "Benjamin Netanyahu addressed the demonstration via livestream, calling for weekly protests to bring down the coalition.",
+    "Gadi Eisenkot took office earlier in December following the October 27 election and secured a December 10 parliamentary confidence vote with Arab party support.",
+    "National Security Minister Yair Golan condemned mob violence after reports of protesters attacking Arab motorists and chanting racist slogans."
+   ],
+   "examAngle": "Questions may test political transitions in West Asia, Israeli government coalitions, or current leaders.",
+   "interviewQ": "How do domestic political fractures and coalition reliance on minority parties affect governance in Israel?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Knesset",
+     "meaning": "The 120-seat unicameral national legislature of Israel."
+    }
+   ],
+   "quiz": {
+    "q": "Who became the Prime Minister of Israel following the October 27 election that removed Benjamin Netanyahu?",
+    "options": [
+     "Yair Golan",
+     "Gadi Eisenkot",
+     "Mansour Abbas",
+     "Bassem Naim"
+    ],
+    "answer": 1,
+    "explain": "Former military chief Gadi Eisenkot took office as Prime Minister of Israel after winning a vote of confidence on December 10."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+    }
+   ],
+   "id": "d20261220-001"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Over 70,000 protest across France over soaring living costs",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Around 73,000 demonstrators took to the streets across France to protest rising living costs and pressure the government on wages and pensions. French authorities deployed 70,000 police officers and gendarmes, leading to tear gas deployment and hundreds of arrests amid the Christmas shopping rush. Prime Minister Sebastien Lecornu defended public services and pledged to introduce legislation making rioters pay for property damage.",
+   "pointers": [
+    "An estimated 73,000 people joined demonstrations nationwide despite municipal restrictions and protest bans in Paris.",
+    "French authorities deployed 70,000 police officers and gendarmes across the country to maintain public order before Christmas.",
+    "Prime Minister Sebastien Lecornu announced that a 'rioters pay' bill will be debated in Parliament in February.",
+    "Lecornu survived several parliamentary no-confidence votes on December 18 to secure the passage of the election-year budget.",
+    "Demonstrators demanded higher wages, improved pensions, stronger student aid, and better-funded public services."
+   ],
+   "examAngle": "Questions may assess inflation pressures in Europe, the French political system, or parliamentary no-confidence motions.",
+   "interviewQ": "How should democratic governments balance fiscal austerity measures with public demands for economic relief during high inflation?",
+   "upsc": "GS2: Comparison of the Indian constitutional scheme with that of other countries",
+   "keyTerms": [
+    {
+     "term": "Motion of no confidence",
+     "meaning": "A parliamentary vote demonstrating whether the sitting head of government still retains the legislature's support."
+    }
+   ],
+   "quiz": {
+    "q": "Which French Prime Minister survived no-confidence votes to pass a budget and faced mass cost-of-living protests in December 2026?",
+    "options": [
+     "Gabriel Attal",
+     "Michel Barnier",
+     "Sebastien Lecornu",
+     "Jean Castex"
+    ],
+    "answer": 2,
+    "explain": "Sebastien Lecornu survived multiple no-confidence votes to pass the budget before deploying 70,000 police officers against cost-of-living protests."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/france-protests-73000-demonstrate-over-rising-costs-as-police-fire-tear-gas-and-arrest-hundreds/articleshow/136888043.cms"
+    }
+   ],
+   "id": "d20261220-002"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Rescue operations slow at Asansol coal mine as blast toll mounts",
+   "category": "business",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Rescue operations at the Chinakuri 3 coal mine in West Bengal faced severe delays from tunnel flooding and toxic gases following a deadly explosion. Discrepancies exist over the toll: Reuters reported 50 dead and eight missing, while Hindustan Times reported 42 dead with 19 workers unaccounted for. Police arrested six executives connected to the private operator as questions mounted over the contract award.",
+   "pointers": [
+    "Reuters reports the blast death toll has risen to 50 with eight workers missing; Hindustan Times reports 42 dead and 19 missing.",
+    "The explosion occurred on December 13 at Chinakuri 3 underground mine near Asansol, an asset owned by Coal India subsidiary Eastern Coalfields Limited.",
+    "Flooding up to tunnel roofs, lack of underground electricity, and a 12-hour ventilation failure repeatedly halted rescue teams and Army divers.",
+    "West Bengal Police booked seven company officials for culpable homicide not amounting to murder, arresting six people following surrenders.",
+    "Operating firm Innovative Mining Projects Private Limited signed the mine developer and operator contract just 53 days after incorporation in 2023."
+   ],
+   "examAngle": "Could appear in questions on industrial safety laws, coal mine outsourcing models, or public sector subsidiary structures.",
+   "interviewQ": "What regulatory safeguards are necessary when public sector enterprises outsource dangerous underground mining operations to private contractors?",
+   "upsc": "GS3: Disaster and disaster management; Infrastructure: energy and mining",
+   "keyTerms": [
+    {
+     "term": "Mine Developer and Operator (MDO)",
+     "meaning": "A contractual model where a private entity manages mine development, extraction, and operations on a revenue-sharing basis with the leaseholder."
+    }
+   ],
+   "quiz": {
+    "q": "The Chinakuri 3 underground coal mine, which suffered a major explosion in December 2026, is owned by which Coal India subsidiary?",
+    "options": [
+     "Eastern Coalfields Limited",
+     "Central Coalfields Limited",
+     "Bharat Coking Coal Limited",
+     "South Eastern Coalfields Limited"
+    ],
+    "answer": 0,
+    "explain": "Chinakuri 3 mine near Asansol, West Bengal, is owned by Eastern Coalfields Limited (ECL), a subsidiary of Coal India."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEJ2c2lldlVzYTNDamREbjJfUnBYel9pNnQzS3IwdEVpRHptNjhrbjBtTEF6ZVJ4Y21uWXRNTmRFTW96cUdERDh5VzZ3RkdwMkpGQTNEWTdZb3NKT2tlaXY2LVpfQ1NUYXBBUHp4a2FFbUo4Ym5vUF9EWlRwTjlnN0RZVVpBTEN0bHBZdG0xMDB4QU9HT0w4bXF0YW9mVjREQzBFWWlNT2xWeThxOGZxSlp2NkxVbXF2OWx5UVZVc0RWMUE?oc=5"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/rescuers-make-last-push-in-bengal-coal-mine-as-water-accumulation-slows-efforts-101797727526818.html"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/firm-tasked-with-coal-extraction-at-asansol-mine-west-bengal-got-contract-just-53-days-after-formation-101797727510047.html"
+    }
+   ],
+   "id": "d20261220-003"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Child rights body releases draft norms to regulate social media",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The National Commission for Protection of Child Rights issued draft guidelines to regulate social media and online gaming platforms for users under 18. The rules propose turning off recommendation engines and autoplay by default, while barring infinite scrolling, livestreaming, and AI chatbots for children under 16. The draft is open for public comments until January 20, 2027, and mandates annual compliance audits.",
+   "pointers": [
+    "NCPCR framed the draft guidelines under Section 13 of the Commissions for Protection of Child Rights Act, 2005.",
+    "Stakeholders and the public have been invited to submit comments and suggestions on the draft rules until January 20, 2027.",
+    "The norms divide minors into Category A (ages 13 to 15) and Category B (ages 16 to 17), with accounts under 13 requiring verifiable parental consent.",
+    "Core protections mandate switching off autoplay, algorithmic feeds, and recommendation engines by default for all users below 18.",
+    "Category A users are barred from livestreaming, AI companion bots, and in-app purchases, alongside mandatory quiet hours from 10 PM to 7 AM.",
+    "Platforms must submit annual compliance reports and will be given three to six months for phased implementation once rules are finalised."
+   ],
+   "examAngle": "Expect questions on NCPCR statutory powers, digital child protection policies, or age-verification guidelines.",
+   "interviewQ": "Do platform-level algorithmic restrictions for minors strike the right balance between child safety and digital access rights?",
+   "upsc": "GS2: Statutory, regulatory and various quasi-judicial bodies; mechanisms, laws, institutions and bodies constituted for the protection and betterment of vulnerable sections",
+   "keyTerms": [
+    {
+     "term": "Algorithmic feed",
+     "meaning": "A computational content delivery system that orders and recommends posts based on user engagement signals rather than chronological order."
+    }
+   ],
+   "quiz": {
+    "q": "Under the draft NCPCR guidelines for child safety on digital platforms, which feature is disabled by default for all users under 18?",
+    "options": [
+     "Text messaging",
+     "Internet browser access",
+     "Direct messaging between classmates",
+     "Autoplay and algorithmic recommendation feeds"
+    ],
+    "answer": 3,
+    "explain": "The NCPCR draft guidelines propose turning off autoplay, algorithmic feeds, and recommendation engines by default for all users under 18."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351929"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOC1OdjNqN3J0WnRydWdaR0ExOENacU04TjRFc2RMNGFVSzNVT2VybHRKSGIwVVFCWFZlZGNtZ0V3ZnpiMm5uNF9nRUhGX3RQcFZ6SW1fQ2xfMkRfYUdTSndDWEU4VzhMSXFjTzlNQUt3UEoxVWFSbTlLYmRNWHhOdkN2ZE1fX3F3YkVLa1pFeGVybFdjNWRoNzNYVnlOWFVkTWR2SUZ3cDZLMElVWTJQb2ZGajY3WGZ5YkJGZEgwNG4zcFVLR1pDWlUteGJHZ9IB1AFBVV95cUxPMGQ4X0lhamt6TjFjYTBHX3ZGUFBnTUhIaVVvSk5FYjJreUVIb1NDWlJuRTdMSFktMWo1X2VCZzIwQUpSUGhFakxqaTVqV1Q5bjVOSUc5ZTdpeTZ2Nlp5OGhWeXpteXRrdkxFQnE3Q2VpWHh4WGNsTTBDZl82bVVVWGNyUFdqX1U4d0ctMHF5WUEyNlhMOGVIMk41bENsWWM5eXlFcXBac3Z6eGowSTB4Sm9Sclk5eWw3aGlSblNuR3BXdHVJWmVNZzYxYnJlbWpMZTVZMQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5"
+    }
+   ],
+   "id": "d20261220-004"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Romania blames Russia after drone attacks hit Black Sea ships",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Romanian President Nicusor Dan accused Russia of carrying out drone strikes that damaged three commercial cargo vessels in the western Black Sea near the Sulina canal. The strikes caused an onboard fire on a Panamanian-flagged tanker, leaving its Turkish captain missing at sea. NATO and European Union leaders condemned the aggression as Romanian fighter jets intercepted an additional intruding drone in national airspace.",
+   "pointers": [
+    "Three merchant vessels were struck near Romania's Sulina port: the Panama-flagged Oris Sofi, the Togo-flagged GMA Sultan, and the Cyprus-flagged Queen B2.",
+    "President Nicusor Dan stated that flight trajectories and debris proved the attack drones were launched from the Russian-occupied Crimean peninsula.",
+    "The Turkish captain of the chemical tanker Oris Sofi went missing after jumping overboard to escape a fire triggered by the drone impact.",
+    "A Romanian F-16 fighter jet intercepted and shot down an aerial drone violating national airspace over the Black Sea on Saturday.",
+    "EU leaders Antonio Costa and Ursula von der Leyen issued condemnations, affirming that attacks on civilian merchant shipping violate freedom of navigation."
+   ],
+   "examAngle": "Questions may cover Black Sea maritime geography, Danube shipping corridors, or NATO border security issues.",
+   "interviewQ": "How do military strikes on commercial shipping corridors in international waters impact global supply chains and maritime legal norms?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Freedom of navigation",
+     "meaning": "The established principle under international maritime law allowing commercial vessels to navigate international waters without unlawful interference."
+    }
+   ],
+   "quiz": {
+    "q": "Near which Romanian canal and port were three merchant ships struck by drones in the Black Sea in December 2026?",
+    "options": [
+     "Constanta",
+     "Mangalia",
+     "Sulina",
+     "Galati"
+    ],
+    "answer": 2,
+    "explain": "The three cargo ships were attacked near the entrance to the Sulina canal off the Romanian coast in the western Black Sea."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
+    }
+   ],
+   "id": "d20261220-005"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Seven killed in Bangladesh clashes over Sheikh Hasina's planned return",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "At least seven people died and dozens were injured in Bangladesh during clashes between security forces and activists from the banned Awami League. The unrest erupted after party supporters blocked major transport routes to back former Prime Minister Sheikh Hasina's planned return from exile in India.",
+   "pointers": [
+    "Clashes broke out across Gopalganj and Madaripur districts as Awami League activists enforced a highway blockade.",
+    "Local hospital and media reports confirmed seven deaths: three in Gopalganj and four in Madaripur.",
+    "The Hindu reported over 80 people injured; Al Jazeera put the number at more than 60.",
+    "Sheikh Hasina, who fled to India in August 2024, postponed her return from December 16 to a date before December 31.",
+    "Dhaka continues to seek Hasina's extradition from New Delhi under their bilateral extradition treaty."
+   ],
+   "examAngle": "Questions may assess India-Bangladesh bilateral extradition mechanisms and regional stability in South Asia.",
+   "interviewQ": "How should India balance legal treaty commitments with diplomatic fallout when facing extradition requests for ousted foreign leaders?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India",
+   "keyTerms": [
+    {
+     "term": "Extradition treaty",
+     "meaning": "A formal bilateral agreement regulating the surrender of a suspected or convicted criminal by one state to another."
+    }
+   ],
+   "quiz": {
+    "q": "Sheikh Hasina fled to India following political unrest in Bangladesh in which month and year?",
+    "options": [
+     "December 2026",
+     "August 2024",
+     "January 2025",
+     "November 2023"
+    ],
+    "answer": 1,
+    "explain": "Sheikh Hasina fled to India in August 2024 following a student-led uprising that ended her 15-year rule."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+    }
+   ],
+   "id": "d20261220-006"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Delhi court orders FIR against Sonia Gandhi over 1980 voter registration",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "A Delhi court directed police to register an FIR against Congress leader Sonia Gandhi over allegations of illegal voter roll inclusion before she obtained Indian citizenship. The court held that entering electoral rolls with alleged false declarations makes out a prima facie cognizable offence.",
+   "pointers": [
+    "Additional Chief Judicial Magistrate Vinod Joshi of Rouse Avenue Courts directed the Tughlaq Road police station to register the FIR.",
+    "A compliance report on the FIR registration must be submitted to the court by December 22.",
+    "The complainant, Vikas Tripathi, alleged Gandhi appeared on the New Delhi electoral rolls in 1980 and 1983 despite obtaining citizenship on April 30, 1983.",
+    "The court held that the bar of limitation does not apply to offences punishable with imprisonment exceeding three years.",
+    "The order cited provisions under the Indian Penal Code and Section 31 of the Representation of the People Act, 1950."
+   ],
+   "examAngle": "Questions can test statutory conditions for electoral registration under the Representation of the People Act, 1950, and constitutional provisions on citizenship.",
+   "interviewQ": null,
+   "upsc": "GS2: Salient features of the Representation of the People's Act",
+   "keyTerms": [
+    {
+     "term": "Cognizable offence",
+     "meaning": "An offence where a police officer may arrest an accused without a warrant and start an investigation without court permission."
+    },
+    {
+     "term": "Section 31 RPA 1950",
+     "meaning": "A statutory provision penalising false declarations made in connection with preparation or revision of electoral rolls."
+    }
+   ],
+   "quiz": {
+    "q": "Under which statute does making a false declaration to secure entry into electoral rolls attract criminal penalties?",
+    "options": [
+     "Citizenship Act, 1955",
+     "Representation of the People Act, 1951",
+     "Representation of the People Act, 1950",
+     "Delimitation Act, 2002"
+    ],
+    "answer": 2,
+    "explain": "Making a false declaration for inclusion in electoral rolls is penalised under Section 31 of the Representation of the People Act, 1950."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3p1a1BQSW9tSWR3T0drMXpHenEzN0tOQWNENEhZb21NZWtsS09Kb2x4ZE1HT2JBVzVZV0loc3V5NkcxdExoaWVPQzBrTjFVYmhQRDNFaFl4M05FMloxUG5xTnRnSURZT2RwYmZEOWpVSGZ1dEd2Y1dRbmxxR2pwYm41ejFMUjR4QkhIUTYwc1RjeVZuMGtmNlY2QXo4NEdXc1EzeFlFNWxJNTNmdkJHV3BiVWZETElhUkRPcEFLQnM?oc=5"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/news-updates/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-voter-roll-entry-before-citizenship-563371"
+    }
+   ],
+   "id": "d20261220-007"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Supreme Court rules brief live-in gives no right to maintenance as wife",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Supreme Court ruled that a woman in a short-lived relationship where both parties have living spouses cannot claim maintenance as a 'wife' under Section 125 CrPC. The bench stated that sympathy cannot create a legal marital obligation where a marriage would be void in law.",
+   "pointers": [
+    "A bench of Justice BV Nagarathna and Justice R Mahadevan set aside a Patna High Court order granting Rs 10,000 monthly interim maintenance.",
+    "The bench held that Section 125 of the Code of Criminal Procedure, 1973 cannot be applied mechanically to brief cohabitations.",
+    "The court held that a presumption of marriage requires partners to be legally competent to marry and live together for a reasonably long period.",
+    "In a separate maintenance matter, Justices Vikram Nath and Aparesh Kumar Singh ruled that a husband's non-disclosure of income invites an adverse inference.",
+    "In that case, the bench used revised Dearness Allowance figures to increase maintenance for a government teacher's family to Rs 25,000 per month."
+   ],
+   "examAngle": "Questions may assess judicial interpretations of personal laws, live-in relationships, and maintenance under Section 125 CrPC / Section 144 BNSS.",
+   "interviewQ": "How should Indian family jurisprudence balance social security protections for deserted women against the legal definition of valid marriage?",
+   "upsc": "GS2: Structure, organization and functioning of the Judiciary; mechanisms, laws, institutions for the protection of vulnerable sections",
+   "keyTerms": [
+    {
+     "term": "Section 125 CrPC",
+     "meaning": "A statutory remedy providing summary maintenance support to wives, children, and parents unable to maintain themselves."
+    },
+    {
+     "term": "Adverse inference",
+     "meaning": "A legal conclusion drawn against a party who deliberately withholds relevant evidence within their exclusive control."
+    }
+   ],
+   "quiz": {
+    "q": "Which bench of the Supreme Court held that a brief live-in relationship between individuals with existing spouses does not confer maintenance rights under Section 125 CrPC?",
+    "options": [
+     "Justice Vikram Nath and Justice Aparesh Kumar Singh",
+     "Justice BV Nagarathna and Justice R Mahadevan",
+     "Justice DY Chandrachud and Justice Sanjiv Khanna",
+     "Justice Surya Kant and Justice Dipankar Datta"
+    ],
+    "answer": 1,
+    "explain": "The bench comprising Justice BV Nagarathna and Justice R Mahadevan held that a brief live-in without legal competence to marry cannot raise a presumption of marriage."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/supreme-court/s-125-crpc-married-woman-in-relationship-with-married-man-not-entitled-to-maintenance-as-wife-supreme-court-563337"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/supreme-court/non-disclosure-of-income-by-husband-invites-adverse-inference-in-maintenance-proceedings-supreme-court-563389"
+    }
+   ],
+   "id": "d20261220-008"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "UN Security Council deadlocked on next secretary-general, plans caretaker appointment",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "The United Nations Security Council failed to reach an agreement on a successor to Secretary-General Antonio Guterres ahead of his term ending on December 31. Council members plan to formalise the appointment of a caretaker leader for an initial two-month period.",
+   "pointers": [
+    "Antonio Guterres completes his final term as United Nations Secretary-General on December 31, 2026.",
+    "The Security Council conducted 11 informal straw polls without any candidate securing unanimous support from the five permanent members.",
+    "Contenders included UN trade chief Rebeca Grynspan of Costa Rica, UAE diplomat Lana Nusseibeh, and IAEA chief Rafael Grossi of Argentina.",
+    "Panama's UN Ambassador Eloy Alfaro de Alba stated the caretaker would serve for two months subject to possible extension.",
+    "Guyanese UN official Catherine Pollard, currently serving as Under-Secretary-General for Management Strategy, Policy and Compliance, emerged as the leading caretaker candidate."
+   ],
+   "examAngle": "Questions may focus on the appointment procedure of the UN Secretary-General and the veto powers of the UNSC permanent five members.",
+   "interviewQ": "Does the veto power in selecting the UN Secretary-General undermine the democratic legitimacy of the General Assembly?",
+   "upsc": "GS2: Important International institutions, agencies and fora - their structure, mandate",
+   "keyTerms": [
+    {
+     "term": "UNSC straw poll",
+     "meaning": "An informal secret ballot by Security Council members used to gauge support and reveal vetoes against candidates for Secretary-General."
+    }
+   ],
+   "quiz": {
+    "q": "Who serves as the United Nations Under-Secretary-General for Management Strategy, Policy and Compliance proposed as the caretaker UN chief?",
+    "options": [
+     "Lana Nusseibeh",
+     "Rebeca Grynspan",
+     "Catherine Pollard",
+     "Rafael Grossi"
+    ],
+    "answer": 2,
+    "explain": "Catherine Pollard, a senior Guyanese UN administrator who joined the UN in 1989, was proposed as the interim caretaker head."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2NThVOVJBM2lad2s5Ql9sX051dk1KdjNxbk1NZFV5VVVRa2NRc1BQUHlvTU85UVdjdWE1TTFzRkZzdW5OSVRGdkdQdE5tTXl6bWM5cEJYOA?oc=5"
+    }
+   ],
+   "id": "d20261220-009"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "United States orders deportation measures against Somali refugees without green cards",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The United States announced removal operations targeting thousands of Somali refugees who lack lawful permanent resident status. US authorities cited national security concerns, travel restrictions, and benefit fraud investigations primarily based in Minnesota.",
+   "pointers": [
+    "US Secretary of State Marco Rubio issued the order clearing the deportation of Somali refugees lacking permanent green cards.",
+    "The administration terminated Temporary Protected Status (TPS) for Somalia and cancelled TPS-linked work permits.",
+    "Federal agencies cited welfare fraud schemes in Minnesota, including the Feeding Our Future child nutrition programme.",
+    "Minnesota hosts the largest Somali community in the United States, numbering approximately 80,000 residents.",
+    "DW reported that the move targets roughly 4,400 Somali refugees; BBC noted roughly 8,600 resettled since October 2022 remain protected."
+   ],
+   "examAngle": "Current affairs questions may cover US immigration statutes, Temporary Protected Status (TPS), and refugee resettlement treaties.",
+   "interviewQ": null,
+   "upsc": "GS2: Effect of policies and politics of developed countries on India's interests, Indian diaspora",
+   "keyTerms": [
+    {
+     "term": "Temporary Protected Status",
+     "meaning": "A US immigration designation granting temporary refuge and work permits to nationals of countries facing armed conflict or disasters."
+    },
+    {
+     "term": "Lawful Permanent Resident",
+     "meaning": "An immigration status conferring the legal right to live and work permanently in the US, evidenced by a green card."
+    }
+   ],
+   "quiz": {
+    "q": "Which US state hosts the country's largest Somali diaspora community, numbering approximately 80,000?",
+    "options": [
+     "Texas",
+     "California",
+     "Michigan",
+     "Minnesota"
+    ],
+    "answer": 3,
+    "explain": "Minnesota is home to approximately 80,000 Somalis, making it the largest Somali community in the United States."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-administration-escalates-immigration-crackdown-and-fraud-probes-targeting-somali-community-in-minnesota/articleshow/136888174.cms"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LelJ3Uks1YXRQekV6MVZuUmxFVmtqOVJ5MzFMRmdQRTdQQWV0emJPeGZLNFZFbWxSV3c2Y0dHVUl1bkpZc0ZfM1NnNElvOTFZbjRNWjREZWd0OF9kMDVIdWxwNkRYMVhPOGFvWkgwa0Q1WXZmYVJ5aDB6eUZSSkHSAX9BVV95cUxNWENiMDBrRE1tUmZUWjl6dUdHY3FMcDBvODVfZFRRUy1NNjJleHF5U2pMWjFnU2txREljZHJHVlJnYUZjMnlTM3ZYY29ESW9BWi1QdW1QQkpyWnJWUkp5RG5BQUVnLU9BbkxSdVduaXZvUmRqRC03aWsyeG93eW13?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261220-010"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Sydney chosen to host 2027 Earthshot Prize ceremony",
+   "category": "awards",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Britain's Prince William announced that Sydney will host the 2027 edition of the Earthshot Prize, marking the first time the event visits the Pacific region. Founded in 2020, the prize awards £1 million ($1.28 million) to five winners every year to scale solutions addressing climate change and environmental restoration.",
+   "pointers": [
+    "Sydney, Australia will host the 2027 Earthshot Prize awards ceremony, marking its first location in the Pacific region.",
+    "Launched by Prince William in 2020, the prize grants £1 million ($1.28 million) to five winners annually across five categories.",
+    "The 2026 awards ceremony was held in Mumbai, India, following earlier host cities London, Boston, Singapore, Cape Town, and Rio de Janeiro.",
+    "The 2026 winners included India's Mahindra Last Mile Mobility, Niue Ocean Wide Trust, the government of Bhutan, PFAS-Free France, and Ørsted."
+   ],
+   "examAngle": "Questions may ask about the host city of the 2027 Earthshot Prize, its founding year, or recent winners like Mahindra Last Mile Mobility.",
+   "interviewQ": "How effective are international monetary awards and private philanthropy in scaling practical solutions to combat climate change?",
+   "upsc": "GS3: Conservation, environmental pollution and degradation",
+   "keyTerms": [
+    {
+     "term": "Earthshot Prize",
+     "meaning": "A global environmental award launched in 2020 to discover and scale solutions aimed at repairing the planet over a decade."
+    }
+   ],
+   "quiz": {
+    "q": "Which city will host the 2027 Earthshot Prize awards ceremony?",
+    "options": [
+     "Cape Town",
+     "Rio de Janeiro",
+     "Sydney",
+     "Mumbai"
+    ],
+    "answer": 2,
+    "explain": "Sydney was announced as the host city for the 2027 Earthshot Prize, following the 2026 ceremony held in Mumbai."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/prince-william-to-bring-earthshot-prize-awards-to-sydney-australia-in-2027/articleshow/136888070.cms"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261220-011"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Valerii Zaluzhnyi resigns as Ukraine ambassador to United Kingdom",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Valerii Zaluzhnyi, Ukraine's former armed forces chief, has resigned from his post as ambassador to the United Kingdom. The decision comes after opinion polls identified him as the main political rival to President Volodymyr Zelenskyy. Zaluzhnyi was posted to London in 2024 after being replaced as commander-in-chief following strategic differences over the war.",
+   "pointers": [
+    "Zaluzhnyi resigned on 19 December 2026, though President Volodymyr Zelenskyy must formally accept the resignation.",
+    "A poll by Rating Group showed Zaluzhnyi trusted by 65% of Ukrainians, compared to 59% for Zelenskyy.",
+    "In a hypothetical presidential election, the poll showed 19% supporting Zaluzhnyi in the first round against 31% for Zelenskyy.",
+    "The Guardian reported that Zelenskyy's office learned of the resignation from media reports.",
+    "Economic Times noted Zaluzhnyi has maintained regular contact with US mediator Steve Witkoff."
+   ],
+   "examAngle": "Current affairs questions often cover key leadership changes in major global conflicts, including the Russia-Ukraine war.",
+   "interviewQ": "How do domestic political rivalries within a nation at war affect its foreign relations and strategy during peace negotiations?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on global stability and international relations",
+   "keyTerms": [
+    {
+     "term": "Commander-in-Chief",
+     "meaning": "The supreme military commander holding ultimate operational authority over a nation's armed forces."
+    }
+   ],
+   "quiz": {
+    "q": "Valerii Zaluzhnyi, who resigned as Ukraine's ambassador to the UK in December 2026, previously held which military post?",
+    "options": [
+     "Minister of Defence",
+     "Commander-in-Chief of the Armed Forces",
+     "Head of the Security Service (SBU)",
+     "Chief of Naval Operations"
+    ],
+    "answer": 1,
+    "explain": "Valerii Zaluzhnyi served as Ukraine's Commander-in-Chief of the Armed Forces until President Zelenskyy replaced him in 2024."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/zelenskyy-rival-quits-with-eye-on-ukrainian-presidential-run/articleshow/136882570.cms"
+    }
+   ],
+   "id": "d20261220-012"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Indian Navy commissions INS Amini and diving support craft DSC A22",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Indian Navy commissioned anti-submarine warfare shallow water craft INS Amini and diving support craft DSC A22 at Visakhapatnam. The vessels enhance underwater threat detection, coastal surveillance, and salvage operations along the eastern seaboard. Both platforms were indigenously constructed by Indian shipyards under private and public sector contracts.",
+   "pointers": [
+    "INS Amini and DSC A22 were commissioned on 18 December 2026 at Naval Dockyard, Visakhapatnam, by Vice Admiral Sanjay Bhalla.",
+    "Garden Reach Shipbuilders and Engineers (GRSE), Kolkata, constructed INS Amini with over 80% indigenous content.",
+    "INS Amini is propelled by waterjets and revives the name of a Petya III-class corvette decommissioned in 2002, named after Lakshadweep's Amini island.",
+    "Titagarh Rail Systems Ltd (TRSL), Kolkata, constructed DSC A22 with over 70% indigenous content using a catamaran hull.",
+    "Both vessels were designed and built according to the rules of the Indian Register of Shipping (IRS)."
+   ],
+   "examAngle": "Competitive exams test vessel categories, shipbuilders (GRSE, TRSL), and indigenous defense capabilities.",
+   "interviewQ": "How does expanding indigenous naval shipbuilding contribute to India's maritime security posture in the Bay of Bengal?",
+   "upsc": "GS3: Security challenges and their management in border areas; indigenisation of technology",
+   "keyTerms": [
+    {
+     "term": "ASW SWC",
+     "meaning": "Anti-Submarine Warfare Shallow Water Craft designed for coastal subsurface operations, mine laying, and submarine detection."
+    },
+    {
+     "term": "Catamaran Hull",
+     "meaning": "A vessel design featuring twin parallel hulls, offering increased stability, wider deck space, and a shallow draft."
+    }
+   ],
+   "quiz": {
+    "q": "Which shipyard built INS Amini, the Anti-Submarine Warfare Shallow Water Craft commissioned in December 2026?",
+    "options": [
+     "Mazagon Dock Shipbuilders Limited",
+     "Cochin Shipyard Limited",
+     "Garden Reach Shipbuilders and Engineers",
+     "Goa Shipyard Limited"
+    ],
+    "answer": 2,
+    "explain": "INS Amini was indigenously constructed by Garden Reach Shipbuilders and Engineers (GRSE) in Kolkata."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351841"
+    }
+   ],
+   "id": "d20261220-013"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Essar Ports wins Rs 8,000 crore bid for Dadri logistics hub",
+   "category": "business",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Essar Ports received a Letter of Award to develop and operate an Rs 8,000 crore greenfield multi-modal logistics hub spanning 769 acres in Dadri, Greater Noida. Located at the intersection of the Eastern and Western Dedicated Freight Corridors, the facility connects northern industrial regions to major ports on the western coast. The development expands Essar's operations from sea ports into inland freight infrastructure.",
+   "pointers": [
+    "The project was awarded by DMIC Integrated Industrial Township Greater Noida Limited (IITGNL), a joint venture of the Central and Uttar Pradesh governments.",
+    "Covering 769 acres, the hub has a planned annual capacity of 1.44 million TEUs and 7.8 million tonnes of bulk cargo.",
+    "The complex will include 5.5 million sq. ft. of warehousing space and 0.5 million sq. ft. of cold storage.",
+    "Situated at the junction of the Eastern and Western DFCs, it provides direct rail access to ports like JNPA, Mundra, Kandla, and Pipavav.",
+    "The Hindu BusinessLine reports the hub is expected to generate employment for around 20,000 people."
+   ],
+   "examAngle": "Questions may assess the location of major logistics hubs, freight corridor convergence points, or PPP models in infrastructure.",
+   "interviewQ": "How can multi-modal logistics hubs help bring down India's national logistics cost as a percentage of GDP?",
+   "upsc": "GS3: Infrastructure - Railways, Ports, and Logistics",
+   "keyTerms": [
+    {
+     "term": "TEU",
+     "meaning": "Twenty-foot Equivalent Unit, a standard measure of cargo capacity based on the volume of a 20-foot shipping container."
+    },
+    {
+     "term": "Multi-modal Logistics Hub",
+     "meaning": "A facility connecting rail, road, and port operations with warehousing and customs clearance to streamline cargo movement."
+    }
+   ],
+   "quiz": {
+    "q": "Where is the Rs 8,000 crore multi-modal logistics hub project awarded to Essar Ports located?",
+    "options": [
+     "Varanasi, Uttar Pradesh",
+     "Dadri, Greater Noida",
+     "Sanand, Gujarat",
+     "Nagpur, Maharashtra"
+    ],
+    "answer": 1,
+    "explain": "The 769-acre multi-modal logistics hub is located at Dadri in Greater Noida, Uttar Pradesh."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM2o1eDRsUEdZYWt0TzVLUVA5aHZtanN2aWZnTVdKUEpfaDZ6VFNyaExtUkFYWm9zd0Z4RWVGNzRXSTdMMk9hUzM0Rm92TzhUMmxWdjhfVmNlNnpHZDJxSnYwWUtUTUMxZThzSk9ldVZXMmZvTWgwcXBWS1RxSVZwUk5SN2NEUzBPRlVYVTFsck9BOHEtMFdyNnB2SG1JNGhCaEM0NEtZb1N6ODRVVkVFanRnZExTbkhXYkU3NU0yWnBSZ1A5RXozM1FrXy1QMXVqYWtacmhVdU1IRFZm0gHiAUFVX3lxTE1qZUVsYzNyV0hGSUtkUVdOaE1nc2NiYlZtbHAteUNwazFKU1ZHV3BpODFYUTdmdlVTYmI2Y0g3ZVNqcVJkY0xzRW9XV3YzZ0ZmQThmZEtaUDhBZlhNckRsZmNhbkJkQUF2dEVfeEEyQjZGUzJUbUl6d1doMkRmZHpaZ1BQZGZsdVV4WHh5QWlkV1c1d2R4ajRlMEF2YUlhYXdiQzZUWDFRZzNTNlJPRGNvamJZYXVDUGV1SmtqSGtSOTdveWRKNnVKZVJwVzVhTzB3c0Q3b21tSjREaDVROGlNcXc?oc=5"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/essar-ports-wins-8000-cr-bid-for-769-acre-logistics-hub-in-greater-noida/article71834857.ece"
+    }
+   ],
+   "id": "d20261220-014"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Hackers siphon Rs 92.5 crore from Bank of Maharashtra corporate accounts",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Cybercriminals breached Bank of Maharashtra's MahaPay corporate payment server, transferring Rs 92.5 crore across nearly 1,100 beneficiary accounts between December 14 and 17. The impacted client accounts included the Board of Control for Cricket in India (BCCI) and the Mukhyamantri Gram Sadak Yojana. Pune Police have opened an investigation, while the public sector lender stated that individual customer accounts were not affected.",
+   "pointers": [
+    "Unauthorised transfers totalled Rs 92.5 crore, comprising Rs 3.5 crore from BCCI, Rs 88 crore from Mukhyamantri Gram Sadak Yojana, and funds from Sumit Facilities.",
+    "Fraudsters breached the server of MahaPay, the integrated payment portal for corporate clients, routing funds into nearly 1,100 accounts.",
+    "Mint notes Bank of Maharashtra filed a regulatory disclosure under SEBI LODR Regulation 30 without specifying the stolen amount or affected systems.",
+    "Hindustan Times reported details of the Rs 92.5 crore breach based on statements from Pune Police.",
+    "Under Reserve Bank of India and CERT-In guidelines, banks must report cyber incidents within six hours of detection."
+   ],
+   "examAngle": "Exams often test cybersecurity regulatory frameworks, CERT-In reporting timelines, and SEBI LODR disclosure norms.",
+   "interviewQ": "What steps must public sector banks take to strengthen digital payment infrastructure against sophisticated cyber frauds?",
+   "upsc": "GS3: Cyber security - Security challenges and management in financial systems",
+   "keyTerms": [
+    {
+     "term": "CERT-In",
+     "meaning": "Indian Computer Emergency Response Team, the national nodal agency for managing cybersecurity threats and incident response."
+    },
+    {
+     "term": "SEBI LODR Regulation 30",
+     "meaning": "A regulatory requirement mandating listed companies to promptly report material events to stock exchanges."
+    }
+   ],
+   "quiz": {
+    "q": "Within how many hours are Indian banks required to report cyber security incidents to CERT-In and the Reserve Bank of India?",
+    "options": [
+     "2 hours",
+     "6 hours",
+     "12 hours",
+     "24 hours"
+    ],
+    "answer": 1,
+    "explain": "RBI and CERT-In advisories mandate that banks report detected cybersecurity incidents within six hours."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/925-crore-siphoned-from-key-bank-of-maharashtra-accounts-in-cyberattack-routed-through-1-100-accounts-bcci-mrrda-mukhyamantri-gram-sadak-yojana-101797727605068.html"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/bank-of-maharashtra-reports-cybersecurity-incident-says-preliminary-findings-show-no-major-impact-on-operations-11797681334381.html"
+    }
+   ],
+   "id": "d20261220-015"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Aurobindo Pharma acquires 70% stake in U.S. firm Lightning Intermediate",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Aurobindo Pharma has acquired a 70% stake in U.S.-based vitamins, minerals, and supplements company Lightning Intermediate for $115.5 million through its subsidiary Vespyr Brands. The transaction includes an enterprise valuation of $165 million and a potential $7 million milestone payment.",
+   "pointers": [
+    "Aurobindo Pharma acquired a 70% stake in Lightning Intermediate for $115.5 million through subsidiary Vespyr Brands.",
+    "The transaction involves an enterprise valuation of $165 million and a potential $7 million milestone payment.",
+    "The acquisition was funded through internal accruals and completed on December 18, 2026.",
+    "Lightning Intermediate is expected to close FY2026 with $85.5 million in revenue.",
+    "The deal is projected to deliver earnings per share accretion of approximately Rs 2.8 per share from year one."
+   ],
+   "examAngle": "Aspirants can be asked about outbound cross-border acquisitions by Indian pharmaceutical firms expanding into consumer health.",
+   "interviewQ": "Why are Indian pharmaceutical companies investing in overseas direct-to-consumer supplement brands?",
+   "upsc": "GS3: Indian Economy - Growth, Development and Industrialization",
+   "keyTerms": [
+    {
+     "term": "Internal accruals",
+     "meaning": "Funds generated internally by a company through its own business operations rather than external borrowing."
+    },
+    {
+     "term": "EPS accretion",
+     "meaning": "An increase in a company's earnings per share resulting from an acquisition or corporate action."
+    }
+   ],
+   "quiz": {
+    "q": "Through which subsidiary did Aurobindo Pharma acquire its 70% stake in Lightning Intermediate?",
+    "options": [
+     "Aurobindo Consumer Health",
+     "Vespyr Brands",
+     "Florida VMS Corp",
+     "Gauge Capital Pharma"
+    ],
+    "answer": 1,
+    "explain": "Aurobindo Pharma completed the acquisition of the U.S. supplements firm through its subsidiary Vespyr Brands."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZG9venhNOElxNlN1RVJEZ3NmUE1nemFBcmJ5R1lkSFI1UDNzdmcxcGNheXFta2JtNzIyc2V4Sm5lTEY5b3ZXNm9TZDluQ2hlekJURTViVEZsS1JNLUVyQVZnbllpS2docEkzdF9JNzU0UHpmcDlGLTRjbzlfNDVfNHczNkw1Y2ZPcEE1WndEOW1uVWRyaVRJLVo4LWFleVY4d0VWSElEdWt0U0pVX2dTbWMyVVVibklPZ3JyZWVuYmg1OFBIUmkteHFxa1FRMzc3VHdfeWJMb9IB3AFBVV95cUxQZGc3clJGR2R3cjRqVzRZX0tOX1VjUUFSWlZNN2ZZd3dQNnZBYVlnU0dVM3FEWU5tUV9vTkZyc1JqSXd6RVF2bGEzQlh2Uy0wcUxoU190Mkx0OXc0VlRiZmx3UEdNd19ScjNFUUozQUdoenEzaGhsclR6elBjQ2tzdWxwYWJqREQyWkljRl9aZUpTZkRESWhOTTNPbjhXLThiTVR4amtEc3pIU2ZZZnZiY3R6dUUwWGVodUprSEw5WFdxcGZ2T01abDI0T294eWdGMmwtRldlUF9obTN0?oc=5"
+    }
+   ],
+   "id": "d20261220-016"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "France clarifies that sex is not a legal marital duty",
+   "category": "polity",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "France has clarified its civil code interpretation to establish that sexual relations are not a mandatory legal duty in marriage. The legal evolution addresses traditional judicial interpretations that had previously treated marital obligations as enforcing regular sexual intimacy.",
+   "pointers": [
+    "France updated its legal approach regarding marital obligations within its civil code.",
+    "The civil code did not explicitly mandate sex, but French courts had often interpreted it as a 'conjugal duty'.",
+    "The reform clarifies that spousal legal obligations do not mandate sexual intimacy.",
+    "The change addresses modern interpretations of personal autonomy and bodily integrity."
+   ],
+   "examAngle": "This legal evolution in European family law can be cited in essays on personal liberty and marital rights.",
+   "interviewQ": "How do modern legal systems balance traditional interpretations of marriage contracts with individual bodily autonomy?",
+   "upsc": "GS2: Governance - Important aspects of governance, transparency and accountability",
+   "keyTerms": [
+    {
+     "term": "Conjugal duty",
+     "meaning": "A legal or moral obligation of spouses to engage in marital relations."
+    }
+   ],
+   "quiz": {
+    "q": "Which European country recently clarified its civil code interpretation to establish that sex is not a legal marital duty?",
+    "options": [
+     "Germany",
+     "France",
+     "Italy",
+     "Spain"
+    ],
+    "answer": 1,
+    "explain": "France clarified its civil code interpretation to establish that sex is not a mandatory legal marital duty."
+   },
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelktRmIxOG9hVk5SNXV2Z1N3U2hQbEpVM2dTTjF2cEVGZmEtVkZoZWQ3aHBBN1U2VHc1aS0yc3dtT0pCOEdNSDU1YUlOY1BwVVdKNmMwc0FDMnJtMWhwRkpZYWxtNjFsVkVxX1Y4V25xTExhdGJhSDZhM2llOVZ5LdIBgAFBVV95cUxQc2pWeV93UmdydVFBa0s1WjVqcnFCX29GQmlxa1BDX1pOWHBZN1dkUGlGUzBGOS1BS05hckZVc0ZPTF9vTFVIdkE0cW1rQlNpVXdYWjVfTmFzZGQzc3lZamRUbTN4dElxeXNad1JGbmhkeXJxQW1wTlhCQkVvV3h1bg?oc=5"
+    }
+   ],
+   "id": "d20261220-017"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Nepal and Syria demand UN probe of peacekeeper deaths",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Nepal and Syria have jointly called for an independent, United Nations-led investigation into an Israeli airstrike in the Golan Heights that killed four Nepali UN peacekeepers. The demand comes amid heightened regional security tensions.",
+   "pointers": [
+    "Four Nepali UN peacekeepers were killed in an Israeli airstrike in the Golan Heights.",
+    "Nepal's foreign minister and his Syrian counterpart demanded an independent UN-led probe.",
+    "The incident occurred amid ongoing security volatility following political shifts in Syria.",
+    "Iran separately warned the United States of greater risks if fighting resumes in the region."
+   ],
+   "examAngle": "UPSC aspirants can use this to discuss the safety, accountability, and mandate of United Nations peacekeeping missions in conflict zones.",
+   "interviewQ": "What are the primary operational challenges faced by UN peacekeepers in volatile geopolitical zones like the Golan Heights?",
+   "upsc": "GS2: International Relations - Bilateral, regional and global groupings and agreements involving India",
+   "keyTerms": [
+    {
+     "term": "UN Peacekeeping",
+     "meaning": "A role deployed to help countries navigate conflict to peace."
+    }
+   ],
+   "quiz": {
+    "q": "In which region were the four Nepali UN peacekeepers killed by an Israeli airstrike?",
+    "options": [
+     "Sinai Peninsula",
+     "Golan Heights",
+     "Southern Lebanon",
+     "West Bank"
+    ],
+    "answer": 1,
+    "explain": "The Nepali peacekeepers were killed in an Israeli strike in the occupied Golan Heights."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+    }
+   ],
+   "id": "d20261220-018"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "BSF rejects Pakistan claim on border intruder killed in Punjab",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview",
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The Border Security Force dismissed Pakistan's allegation that an unarmed civilian was killed in Punjab, stating that the intruder was armed and fired at a patrol. The BSF recovered a Pakistani national identity card, weapons, ammunition, and drugs from the deceased.",
+   "pointers": [
+    "The incident took place in the early hours of December 17, 2026, in Punjab's Ferozepur district near the International Boundary.",
+    "Pakistan's Ministry of Foreign Affairs claimed the deceased was an innocent farmer named Aslam from Nagar Amanpura village.",
+    "The BSF stated that the intruder crossed into Indian territory and opened fire on a patrol at around 4 AM under cover of darkness and dense fog.",
+    "Pakistan Rangers refused to identify the body during two flag meetings despite the BSF sharing his Pakistani ID card.",
+    "Hindustan Times reports that Rs 16,650 in Pakistani currency along with weapons and drugs were found on the intruder."
+   ],
+   "examAngle": "Aspirants should know the institutional mechanisms and protocols, such as flag meetings and the role of border guarding forces, along the India-Pakistan International Border.",
+   "interviewQ": "How does India manage border security along the international border versus the Line of Control?",
+   "upsc": "GS3: Security challenges and their management in border areas - linkages of organized crime with terrorism",
+   "keyTerms": [
+    {
+     "term": "International Border",
+     "meaning": "The demarcated political boundary between two sovereign countries that is internationally recognized."
+    },
+    {
+     "term": "Border Security Force (BSF)",
+     "meaning": "India's primary border guarding force charged with guarding the land border with Pakistan and Bangladesh."
+    }
+   ],
+   "quiz": {
+    "q": "In which district of Punjab did the BSF neutralize an armed intruder along the International Border on December 17, 2026?",
+    "options": [
+     "Gurdaspur",
+     "Amritsar",
+     "Ferozepur",
+     "Pathankot"
+    ],
+    "answer": 2,
+    "explain": "The BSF neutralised the armed intruder in Punjab's Ferozepur district after he crossed the International Boundary and opened fire on a patrol."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/factually-incorrect-devoid-of-truth-bsf-rejects-pakistan-s-civilian-claim-over-intruder-killed-in-punjab-101797701619622.html"
+    }
+   ],
+   "id": "d20261220-019"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Cuban President warns of 'hell on Earth' following U.S. threats",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Cuban President Miguel Diaz-Canel warned that any invader would face 'hell on Earth' in response to threats and statements from U.S. President Donald Trump regarding regime change in Cuba. The escalating rhetoric coincides with a crippling U.S. fuel embargo and severe economic contraction.",
+   "pointers": [
+    "Cuban President Miguel Diaz-Canel delivered his warning during the final day of Cuba's legislative session.",
+    "U.S. President Donald Trump previously predicted that dramatic leadership changes would occur in Cuba.",
+    "Washington cut off Venezuelan fuel shipments to Cuba in January, contributing to a severe energy crisis.",
+    "Cuba's Gross Domestic Product is projected to plunge by approximately 12% in 2026 due to tightening U.S. sanctions and a de facto oil blockade.",
+    "Cuba has called on the United States to prevent unauthorized incursions into its airspace."
+   ],
+   "examAngle": "Can be asked in international relations regarding U.S. foreign policy in Latin America, economic sanctions, and sovereignty issues.",
+   "interviewQ": "How do long-standing unilateral economic sanctions impact the domestic stability and foreign relations of island nations like Cuba?",
+   "upsc": "GS2: International Relations - Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Embargo",
+     "meaning": "An official ban on trade or commercial activity with a particular country."
+    }
+   ],
+   "quiz": {
+    "q": "By what percentage is Cuba's GDP expected to plunge in 2026 amid tightening U.S. economic pressure?",
+    "options": [
+     "About 5%",
+     "About 8%",
+     "About 12%",
+     "About 20%"
+    ],
+    "answer": 2,
+    "explain": "Cuba's economy minister announced that the country's GDP is expected to plunge by around 12% in 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
+    }
+   ],
+   "id": "d20261220-020"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Yemen's Houthis claim strikes on Saudi energy facilities",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Yemen's Houthi movement announced it targeted power stations and energy facilities in Saudi Arabia's Jazan region. The attacks highlight the ongoing regional security threats affecting critical energy infrastructure.",
+   "pointers": [
+    "Targeted region: Jazan, Saudi Arabia",
+    "Attacking group: Yemen's Houthis",
+    "Assets hit: Power stations and energy facilities",
+    "Report date: December 19, 2026"
+   ],
+   "examAngle": "Can be asked in UPSC Prelims regarding West Asian geopolitical flashpoints and regional security.",
+   "interviewQ": "How do Houthi attacks on Saudi energy infrastructure impact global oil supply stability and Middle Eastern diplomacy?",
+   "upsc": "GS2: International relations - Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which region in Saudi Arabia was reported to be targeted by Houthi power station strikes in December 2026?",
+    "options": [
+     "Jazan",
+     "Riyadh",
+     "Dammam",
+     "Jeddah"
+    ],
+    "answer": 0,
+    "explain": "Reuters reported that Yemen's Houthis claimed strikes on power stations in Saudi Arabia's Jazan region."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5"
+    }
+   ],
+   "id": "d20261220-021"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "US Senate to probe war in Iran as service members exit",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The US Senate plans to investigate how the United States entered the war with Iran, coinciding with conscientious objector exits among US military personnel over the conflict.",
+   "pointers": [
+    "Body announcing probe: US Senate",
+    "Subject: How the US entered the war on Iran",
+    "Contributing factor: Protests and resignations by service members like pilot Alejandro Muniz",
+    "Report period: December 2026"
+   ],
+   "examAngle": "Useful for understanding checks and balances in the US presidential and congressional war powers framework.",
+   "interviewQ": "What are the implications of military personnel moral objections on the sustainability of prolonged overseas conflicts?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which legislative body announced an investigation into how the US entered the war on Iran?",
+    "options": [
+     "US House of Representatives",
+     "US Senate",
+     "Pentagon Ethics Board",
+     "Supreme Court"
+    ],
+    "answer": 1,
+    "explain": "A senior US lawmaker confirmed that the US Senate will probe how the administration took the country to war in Iran."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
+    }
+   ],
+   "id": "d20261220-022"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Nigeria suffers nationwide blackouts after grid collapses twice",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Nigeria plunged into widespread darkness following a second national power grid collapse within 48 hours. The repeated failures disrupt economic activity in Africa's most populous nation and largest oil producer.",
+   "pointers": [
+    "Country: Nigeria",
+    "Incident: Two national grid collapses in 48 hours",
+    "Impact: Widespread electricity outages across Africa's most populous nation",
+    "Political context: Occurs ahead of presidential elections featuring incumbent Bola Tinubu"
+   ],
+   "examAngle": "Useful for case studies on infrastructure bottlenecks in emerging developing economies.",
+   "interviewQ": "Why do persistent power grid failures plague major developing economies like Nigeria despite substantial energy resources?",
+   "upsc": "GS3: Infrastructure - Energy",
+   "keyTerms": [],
+   "quiz": {
+    "q": "How many national grid collapses did Nigeria experience within a 48-hour window in December 2026?",
+    "options": [
+     "One",
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "answer": 1,
+    "explain": "France 24 and Al Jazeera reported that Nigeria suffered a second national grid collapse in just 48 hours."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss"
+    }
+   ],
+   "id": "d20261220-023"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Supreme Court splits dead employee's benefits equally",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "snap",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Invoking Article 142, the Supreme Court ordered Sri Venkateshwara University to equally divide the retirement benefits of an employee who died in 2001 between two women claiming to be his wife. The ruling ends 25 years of litigation, granting pension, provident fund, and gratuity with 6% annual interest.",
+   "pointers": [
+    "Bench: Justice Dipankar Datta and Justice Sheel Nagu",
+    "Constitutional provision invoked: Article 142",
+    "Litigation duration: 25 years since employee Y. Nagaraju's death in 2001",
+    "Claimants: Y. Kannemma and Y. Lakshmi Devi",
+    "Financial terms: Equal split of pension, PF, and gratuity with 6% annual interest"
+   ],
+   "examAngle": "Important for UPSC questions on the Supreme Court's plenary powers under Article 142 to do complete justice.",
+   "interviewQ": "How does the invocation of Article 142 by the Supreme Court balance statutory rigidity with equitable relief in long-pending family disputes?",
+   "upsc": "GS2: Judiciary - Structure, organization and functioning",
+   "keyTerms": [
+    {
+     "term": "Article 142",
+     "meaning": "Empowers the Supreme Court to pass any decree or order necessary for doing complete justice in any pending case."
+    }
+   ],
+   "quiz": {
+    "q": "Which constitutional article did the Supreme Court invoke to settle the 25-year-old retrial benefits dispute between two claimants?",
+    "options": [
+     "Article 32",
+     "Article 142",
+     "Article 136",
+     "Article 226"
+    ],
+    "answer": 1,
+    "explain": "The Supreme Court bench invoked Article 142 of the Constitution to divide the deceased employee's retirement benefits equally."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/supreme-court/supreme-court-equally-divides-deceased-employees-retirement-benefits-between-two-women-claiming-to-be-his-wife-563361"
+    }
+   ],
+   "id": "d20261220-024"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Air India files FIR over Rs 2.5-crore aircraft parts theft",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Air India filed a police complaint at IGI Airport leading to an FIR against 15 individuals, including employees facing termination and external vendors, for the theft and unauthorised sale of engineering components worth approximately Rs 2.50 crore. The pilferage from Delhi airport stores involved safety-critical spare parts and fraudulent pick slips.",
+   "pointers": [
+    "Airline: Air India",
+    "Police station: IGI Airport, Delhi",
+    "Accused: 15 individuals and 2 companies",
+    "Estimated loss: Rs 2.50 crore",
+    "Key elements: 66 parts regularised through fraudulent pick slips from Mega Warehouse and Frontline Stores"
+   ],
+   "examAngle": "Can be featured in business management and corporate governance case studies regarding asset tracking and internal audits.",
+   "interviewQ": "What governance challenges do newly privatized airlines face when overhauling legacy procurement and internal store systems?",
+   "upsc": "GS3: Indian Economy - Industrial policy and growth",
+   "keyTerms": [],
+   "quiz": {
+    "q": "What is the approximate estimated value of the stolen aircraft engineering components cited in Air India's police complaint?",
+    "options": [
+     "Rs 1.50 crore",
+     "Rs 2.50 crore",
+     "Rs 5.00 crore",
+     "Rs 10.00 crore"
+    ],
+    "answer": 1,
+    "explain": "The FIR and internal departmental inquiry estimated the aggregate value of the pilfered aircraft components at around Rs 2.50 crore."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-files-police-complaint-over-alleged-25-crore-theft-of-aircraft-parts/article71835511.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/air-india-aircraft-parts-worth-rs-2-crore-stolen-delhi-police-registers-fir-101797695689153.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/air-india-files-complaint-against-individuals-vendors-for-engineering-component-theft/article71835575.ece"
+    }
+   ],
+   "id": "d20261220-025"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Severe El Niño weather triggers state of emergency across South America",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Powerful El Niño weather conditions have unleashed torrential rains, floods, and landslides across Ecuador, Peru, and Paraguay, displacing thousands and prompting widespread states of emergency. The Guardian puts the Ecuador death toll at 12, while official agency figures cite 74 deaths since August.",
+   "pointers": [
+    "A landslide in Peru's Huancavelica region killed 21 people after an Aparinacu hill water pipe burst.",
+    "Ecuador's nationwide state of emergency was declared on 13 December after severe weather affected all 24 provinces.",
+    "In Paraguay, nearly 6,000 residents of Nanawa were evacuated after the Pilcomayo River overflowed.",
+    "Paraguay President Pedro Alliana declared a 30-day state of emergency as the Paraguay River rose 5 metres above normal December levels.",
+    "The Guardian puts the immediate death toll in Ecuador at 12, while the national risk management agency records 74 deaths since 29 August."
+   ],
+   "examAngle": "Important for UPSC GS Paper 1 under climatology and geographical phenomena like El Niño, as well as current affairs in management entrance tests.",
+   "interviewQ": "How do extreme climate phenomena like El Niño impact South American economies and global weather patterns?",
+   "upsc": "GS1: Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+   "keyTerms": [
+    {
+     "term": "El Niño",
+     "meaning": "A climate pattern involving the warming of surface waters in the eastern tropical Pacific Ocean, severely disrupting global weather."
+    }
+   ],
+   "quiz": {
+    "q": "Which South American river was reported to be rising 20cm a day and threatening to surpass its 1983 record?",
+    "options": [
+     "Amazon River",
+     "Paraguay River",
+     "Pilcomayo River",
+     "Orinoco River"
+    ],
+    "answer": 1,
+    "explain": "The Paraguay River rose significantly above its typical December level, prompting emergency declarations across Asunción and five departments."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+    }
+   ],
+   "id": "d20261220-026"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Ukraine identifies 66-year-old suspect in fatal Kyiv car bombing",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Ukraine's SBU has charged a 66-year-old Russian-born suspect in absentia for organizing a car bomb attack in Kyiv that killed three senior military personnel and a driver. The attack used a remote GSM detonator and lured victims through a fictitious defence forum invitation.",
+   "pointers": [
+    "The 11 December car bomb in Kyiv killed Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk, Maj Viktor Romaniuk, and a driver.",
+    "The SBU identified the suspect as a 66-year-old resident of Myrnohrad who fled to Poland and then Belarus.",
+    "The vehicle was fitted with an audio monitoring device and a GSM module for remote detonation by Russian intelligence.",
+    "Separate Russian airstrikes in Cherkasy and Zaporizhzhia killed two people and injured several others.",
+    "Ukraine claimed a retaliatory drone strike on the Ilsky oil refinery in Russia's Krasnodar region."
+   ],
+   "examAngle": "Useful for UPSC GS Paper 2 (International Relations and security issues) and international current affairs in management entrance exams.",
+   "interviewQ": "How has the ongoing Russia-Ukraine conflict evolved in terms of asymmetric warfare and targeted operations?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [
+    {
+     "term": "SBU",
+     "meaning": "Security Service of Ukraine, the principal law enforcement agency and intelligence security body of Ukraine."
+    }
+   ],
+   "quiz": {
+    "q": "Which Ukrainian security agency led the investigation into the Kyiv car bomb attack?",
+    "options": [
+     "GUR",
+     "SBU",
+     "NABU",
+     "State Border Guard Service"
+    ],
+    "answer": 1,
+    "explain": "The Security Service of Ukraine (SBU) identified the suspect and announced the terrorism charges."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+    }
+   ],
+   "id": "d20261220-027"
+  }
+ ]
+}
