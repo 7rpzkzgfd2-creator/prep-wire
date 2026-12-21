@@ -1,0 +1,1455 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-21",
+   "headline": "US Senate approves export control package to curb AI chips to China",
+   "category": "scitech",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The US Senate passed a package of three bills tightening export controls on advanced artificial intelligence semiconductors and manufacturing tools to China and other countries of concern. The bipartisan legislation was passed by unanimous consent following hearings into chip smuggling and scrutiny over Nvidia. The package now heads to the US House of Representatives for approval.",
+   "pointers": [
+    "The package combines three bills: the AI Overwatch Act, the Chip Security Act, and the MATCH Act.",
+    "The Chip Security Act mandates location verification technology or tracking mechanisms on exported chips to prevent improper diversion.",
+    "The MATCH Act directs federal agencies to coordinate with US allies to restrict the export and servicing of advanced chipmaking tools, including Dutch firm ASML's deep ultraviolet (DUV) immersion lithography systems.",
+    "The Senate vote followed hearings where lawmakers questioned Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick on chip smuggling into China.",
+    "The House of Representatives is scheduled to consider the legislation under a fast-track process requiring a two-thirds majority."
+   ],
+   "examAngle": "Questions can test multilateral export control frameworks, technology supply chain geopolitics, and regulatory mechanisms governing advanced semiconductors.",
+   "interviewQ": "How effective are unilateral export controls on advanced technology when hardware manufacturing supply chains are global?",
+   "upsc": "GS3: Science and technology - developments and their applications and effects in everyday life.",
+   "keyTerms": [
+    {
+     "term": "Lithography equipment",
+     "meaning": "High-precision machinery used to print microscopic circuit patterns onto silicon wafers during semiconductor fabrication."
+    },
+    {
+     "term": "Export controls",
+     "meaning": "Government regulations that restrict the export of specific goods, software, and technologies to safeguard national security."
+    }
+   ],
+   "quiz": {
+    "q": "Which piece of legislation passed by the US Senate mandates location verification technology on exported AI chips?",
+    "options": [
+     "MATCH Act",
+     "CHIPS and Science Act",
+     "Chip Security Act",
+     "AI Overwatch Act"
+    ],
+    "answer": 2,
+    "explain": "The Chip Security Act requires location verification technologies or tracking mechanisms on exported chips to halt improper diversion."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/chips-export-controls-get-senate-nod/articleshow/136903998.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece"
+    }
+   ],
+   "id": "d20261221-001"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Death toll in West Bengal coal mine blast reaches 50",
+   "category": "business",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The death toll from a suspected methane explosion at the Chinakuri No. 3 underground coal mine in West Bengal reached 50, with recovery operations entering their final phase. State-owned Eastern Coalfields Limited moved to suspend its contract with private operator Innovative Mining Projects after it failed to assist with recovery efforts. ECL also ordered fresh safety audits across all its underground mines.",
+   "pointers": [
+    "The explosion occurred on 13 December 2026 at the Chinakuri No. 3 mine near Asansol, West Bengal, initially trapping about 60 workers.",
+    "Al Jazeera reports 175 miners died in the 1958 Chinakuri disaster; Hindustan Times reports 176.",
+    "Eastern Coalfields Limited, a Coal India subsidiary, operates the site under a mine developer and operator (MDO) revenue-sharing agreement with Innovative Mining Projects Private Limited.",
+    "Authorities announced Rs 1 crore (Rs 10 million) in compensation for the families of the deceased miners.",
+    "Nearly 100 coal mine workers have died in accidents across India in 2026, roughly triple the 2022 figure."
+   ],
+   "examAngle": "Questions can examine industrial safety regulations, the Mine Developer and Operator model in public sector undertakings, and mining oversight frameworks.",
+   "interviewQ": "Should state-owned mining enterprises reconsider the mine developer and operator model following repeated industrial safety failures?",
+   "upsc": "GS3: Infrastructure - energy and industrial safety regulations.",
+   "keyTerms": [
+    {
+     "term": "Mine Developer and Operator",
+     "meaning": "A contractual model where a private firm handles mine development and extraction for a mine owner under a fee or revenue-sharing structure."
+    }
+   ],
+   "quiz": {
+    "q": "Which public sector enterprise oversees the Chinakuri No. 3 mine in West Bengal?",
+    "options": [
+     "Eastern Coalfields Limited",
+     "Western Coalfields Limited",
+     "Central Coalfields Limited",
+     "Singareni Collieries Company"
+    ],
+    "answer": 0,
+    "explain": "Eastern Coalfields Limited, a subsidiary of Coal India, oversees the Chinakuri No. 3 mine."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/india-coal-mine-disaster-prompts-review-of-private-mining-contract-safety-audits-101797816692619.html"
+    }
+   ],
+   "id": "d20261221-002"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Violent protests erupt in Tel Aviv against Eisenkot government",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Violent clashes broke out in Tel Aviv as thousands of right-wing demonstrators protested against Israeli Prime Minister Gadi Eisenkot's coalition government. Opposition leader Benjamin Netanyahu called for mass demonstrations to bring down the administration, questioning its legitimacy because it relies on Arab-led party support. Eisenkot stated his government would not surrender to violence and condemned racist attacks against Arab citizens.",
+   "pointers": [
+    "Police reported 43 officers injured, with 13 admitted to hospitals, and 45 protesters arrested after clashes on the Ayalon highway in Tel Aviv.",
+    "The protests followed the swearing-in of Eisenkot's coalition, which took power with the support of the Palestinian-led party Ra'am, headed by Mansour Abbas.",
+    "Benjamin Netanyahu addressed the demonstration via video, calling on supporters to fight in the Knesset and the streets to bring down the government.",
+    "Internal Security Minister Yair Golan accused Netanyahu of trying to incite chaos and civil conflict after losing power.",
+    "Protesters trapped Knesset Speaker Matan Kahana inside a building for roughly four hours before police extracted him."
+   ],
+   "examAngle": "Questions may cover coalition politics in parliamentary systems, political polarisation, and West Asian regional stability.",
+   "interviewQ": "How does reliance on minority or ethnic parties in fragile coalition governments affect internal political stability in parliamentary democracies?",
+   "upsc": "GS2: Comparison of the Indian constitutional scheme with that of other countries.",
+   "keyTerms": [
+    {
+     "term": "Knesset",
+     "meaning": "The unicameral national legislature of Israel, comprising 120 members elected by party-list proportional representation."
+    }
+   ],
+   "quiz": {
+    "q": "Which party provided crucial legislative backing to help Gadi Eisenkot form Israel's coalition government?",
+    "options": [
+     "Yesh Atid",
+     "Likud",
+     "Otzma Yehudit",
+     "Ra'am"
+    ],
+    "answer": 3,
+    "explain": "Gadi Eisenkot formed his government with decisive backing from the Palestinian-led party Ra'am, led by Mansour Abbas."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTVUM2E4TGFHQ0xaSzVNZ1VJUEg1X1Fvc0x4THVlcVJSTzJjd2dPbmhUcEJmSVFYemdNdXo0M2hRYU9HQzc3ZlR4cnJHREg3TWtQRHJTbGhneTl5TjNBdU40QkhXTmVDam52NnlZSkhwR3owT0JReWlnc1BJOWlzRF9Kd0VNbG91bXlYeDlibkg5NC1jVjJub2xJUWrSAZwBQVVfeXFMTjRBMFhZRUhFMnNwRkx0SVJ1bW82VUg3cmxwZV9La0ZQU2F5NnJMQ0g5dl94V0ptOW54RnEtYWoyN1JNRkUzSTJqaFhYMy1xc2xhbDFaa1R3OFlXbUtfbnR3QkxrXzZ3NndoM2FjYXlZWHJJZGdtWEJiekpibUQ2eG1sdWh2N0paNmdaYTkxZU5Qd2NuVmRfeWVuR1ZH?oc=5"
+    }
+   ],
+   "id": "d20261221-003"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "One dead after Hezbollah stages mass anti-government rally in Beirut",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Hezbollah mobilised tens of thousands of supporters in central Beirut to protest against Lebanese government efforts to disarm the group. Gunfire broke out near a Sunni-majority neighbourhood as crowds departed, killing one person and wounding several others. Hezbollah chief Naim Qassem declared the protest movement has no limits and demanded the expulsion of the US ambassador.",
+   "pointers": [
+    "BBC reports over 150,000 demonstrators citing AFP; The Guardian and The Hindu report around 200,000.",
+    "Hezbollah chief Naim Qassem called for the expulsion of US Ambassador Michel Issa, accusing him of meddling in domestic Lebanese affairs.",
+    "Lebanese President Joseph Aoun and Prime Minister Nawaf Salam dismissed claims of foreign tutelage, maintaining that national defence belongs strictly to the state.",
+    "The stand-off escalated after the cabinet referred the seizure of 500 kg of explosives to Lebanon's exceptional criminal court for state security offences.",
+    "More than 150 security personnel and soldiers have been injured since road blockades began on 1 December 2026."
+   ],
+   "examAngle": "Current affairs questions may focus on non-state armed groups, state sovereignty, and political stability in West Asia.",
+   "interviewQ": "What are the main obstacles facing sovereign states when attempting to disarm well-entrenched non-state armed groups?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [
+    {
+     "term": "Non-state armed group",
+     "meaning": "An autonomous armed organisation operating outside official state military structures to pursue political or military goals."
+    }
+   ],
+   "quiz": {
+    "q": "Who is the secretary general of Hezbollah who addressed the December 2026 rally in Beirut?",
+    "options": [
+     "Nawaf Salam",
+     "Naim Qassem",
+     "Joseph Aoun",
+     "Hassan Nasrallah"
+    ],
+    "answer": 1,
+    "explain": "Naim Qassem is the secretary general of Hezbollah who addressed the mass anti-government demonstration in Beirut."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece"
+    }
+   ],
+   "id": "d20261221-004"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Ukrainian forces launched an overnight drone and missile barrage against the Kerch Bridge connecting Russia to occupied Crimea, forcing a full suspension of rail traffic. The multi-stage operation struck the bridge's arch, supporting pillars, and railway tracks using FP-5 Flamingo missiles. The attack forms part of Ukraine's broader strategy to disrupt Russian military logistics routes to the peninsula.",
+   "pointers": [
+    "The Ukrainian General Staff reported more than 20 hits on the railway section of the 19 km Kerch Bridge.",
+    "Sergey Aksyonov, the Russian-installed head of Crimea, stated that Ukraine launched over 200 drones and missiles during the raid.",
+    "Ukraine reported using domestic FP-5 Flamingo missiles to strike structural joints where the arch column meets the bridge deck.",
+    "The attack follows a November 2026 strike that collapsed a road section and damaged one of the bridge's twin arches.",
+    "In related regional escalation, Romanian officials confirmed Russian drones struck three commercial vessels in and near Romanian Black Sea waters."
+   ],
+   "examAngle": "Questions can assess modern precision strike capabilities, targeting of strategic logistics choke points, and Black Sea security dynamics.",
+   "interviewQ": "How does the destruction of strategic transport infrastructure alter operational momentum in protracted conflicts?",
+   "upsc": "GS3: Security challenges and their management in border areas; role of external state actors.",
+   "keyTerms": [
+    {
+     "term": "Kerch Strait Bridge",
+     "meaning": "A 19-kilometre road and rail crossing built by Russia after its 2014 annexation of Crimea, linking the Taman Peninsula with Crimea."
+    },
+    {
+     "term": "Ground Lines of Communication",
+     "meaning": "Logistical supply routes, including roads, railways, and waterways, connecting military forces with their supply depots."
+    }
+   ],
+   "quiz": {
+    "q": "Which missile system did Ukrainian forces report using against the structural joints of the Kerch Bridge in December 2026?",
+    "options": [
+     "ATACMS",
+     "FP-5 Flamingo",
+     "Storm Shadow",
+     "Neptune"
+    ],
+    "answer": 1,
+    "explain": "Ukraine's General Staff reported that several FP-5 Flamingo missiles directly hit the arch column and structural joints of the Kerch Bridge."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+    }
+   ],
+   "id": "d20261221-005"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Tanker attacks in Strait of Hormuz push Brent crude to $90.50",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Two commercial vessels, including a Singapore-flagged tanker carrying 15 Indian crew members, were struck by projectiles in the Strait of Hormuz. Fires on board both ships were extinguished without casualties or environmental damage, but rising maritime security risks pushed Brent crude futures up to $90.50 per barrel.",
+   "pointers": [
+    "The UK Maritime Trade Operations reported projectile strikes on a bulk carrier and a tanker in the Strait of Hormuz.",
+    "All 15 Indian crew members aboard the targeted Singapore-flagged tanker were reported safe.",
+    "ET reports Brent crude rose 0.53% to $90.50 and WTI 0.62% to $81.19; TOI reports Brent gained 0.54% and WTI 0.58%.",
+    "Shipping disruptions in the Strait of Hormuz escalated after US-Israeli strikes on Iran began on February 28.",
+    "Houthi attacks targeted Saudi Arabia's Jazan refinery, which processes 400,000 barrels of crude oil per day."
+   ],
+   "examAngle": "Questions may test strategic global maritime choke points such as the Strait of Hormuz and the Bab el-Mandeb Strait.",
+   "interviewQ": "How do recurring maritime security disruptions in the Strait of Hormuz affect India's energy security and strategic crude reserves?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow waterway connecting the Persian Gulf and the Gulf of Oman through which about one-fifth of global oil flows."
+    }
+   ],
+   "quiz": {
+    "q": "What is the daily crude oil processing capacity of Saudi Arabia's Jazan refinery, which faced Houthi drone and missile attacks?",
+    "options": [
+     "200,000 barrels",
+     "400,000 barrels",
+     "600,000 barrels",
+     "800,000 barrels"
+    ],
+    "answer": 1,
+    "explain": "The Jazan refinery located in southern Saudi Arabia has a processing capacity of 400,000 barrels of crude oil per day."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms"
+    }
+   ],
+   "id": "d20261221-006"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "India summons Pakistan diplomat over armed border intrusion in Punjab",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India summoned a senior Pakistani diplomat on December 20 after Border Security Force personnel killed an intruder along the International Border in Punjab's Ferozepur district. The Ministry of External Affairs criticized Pakistan Rangers for refusing to accept the intruder's body despite evidence including 4 kg of heroin and a Pakistani identity card. Pakistan issued a counter-protest, claiming the deceased was an unarmed civilian farmer.",
+   "pointers": [
+    "The intruder crossed 180 metres into Indian territory near the Muthiawala border outpost in Ferozepur on December 17.",
+    "BSF personnel recovered 4 kg of suspected heroin, a pistol, one fired cartridge, PKR 16,650, and a Pakistani identity card.",
+    "The identity card named the deceased as 36-year-old Mohd Aslam from Kasur district in Pakistan.",
+    "India stated the intruder was armed and opened fire on BSF troops; Pakistan claimed he was an unarmed farmer killed in unprovoked firing.",
+    "Pakistan Rangers refused to accept the body after two bilateral border flag meetings."
+   ],
+   "examAngle": "Exams often feature questions regarding border management agencies and international border protocols.",
+   "interviewQ": "How should India balance diplomatic protocols with tactical defense measures when handling cross-border drug smuggling and armed incursions?",
+   "upsc": "GS3: Security challenges and their management in border areas",
+   "keyTerms": [
+    {
+     "term": "Demarche",
+     "meaning": "A formal diplomatic representation or protest delivered by one government to officials of another nation."
+    }
+   ],
+   "quiz": {
+    "q": "Near which border outpost in Punjab's Ferozepur district did the December 17 border intrusion occur?",
+    "options": [
+     "Attari",
+     "Hussainiwala",
+     "Dera Baba Nanak",
+     "Muthiawala"
+    ],
+    "answer": 3,
+    "explain": "The armed intruder was killed after infiltrating 180 metres into Indian territory near the Muthiawala border outpost in Ferozepur."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/india-summons-pakistan-diplomat-amid-tussle-over-border-firing-101797814761127.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5"
+    }
+   ],
+   "id": "d20261221-007"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Shortest winter session of Parliament in two decades begins today",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Parliament's Winter Session began on December 21, with only seven functional sitting days scheduled before its conclusion on December 30. The government listed six key bills, including amendments to GST laws and an increase in foreign capital limits in state-owned banks. Opposition parties demanded priority debates on tribal rights in Chhattisgarh, electoral roll revisions, and a recent mine explosion in West Bengal.",
+   "pointers": [
+    "The session spans from December 21 to December 30, containing only seven functional sitting days.",
+    "An all-party meeting held on December 20 drew 51 leaders from 31 political parties.",
+    "The government listed a bill to raise foreign capital limits to 49% in State Bank of India and 11 other public sector banks.",
+    "Finance Minister Nirmala Sitharaman will introduce three Goods and Services Tax amendment bills.",
+    "Opposition leaders demanded discussions on an Asansol mine explosion that killed 42 people and the Special Intensive Revision of electoral rolls."
+   ],
+   "examAngle": "Questions may test parliamentary procedures, foreign direct investment limits in public sector banks, and constitutional rules governing legislative sessions.",
+   "interviewQ": "Does shortening parliamentary sessions hinder democratic debate and legislative scrutiny on vital national economic issues?",
+   "upsc": "GS2: Parliament and State Legislatures - structure, functioning, conduct of business",
+   "keyTerms": [
+    {
+     "term": "Calling Attention Motion",
+     "meaning": "A procedure enabling a member to call the attention of a minister to an urgent matter of public importance with the Speaker's permission."
+    }
+   ],
+   "quiz": {
+    "q": "What foreign capital cap is proposed for SBI and 11 public sector banks in the bill listed for the Winter Session?",
+    "options": [
+     "26 per cent",
+     "33 per cent",
+     "49 per cent",
+     "74 per cent"
+    ],
+    "answer": 2,
+    "explain": "The government listed a legislative amendment to allow foreign capital share of up to 49 percent in SBI and 11 state-owned banks."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/frayed-opposition-seeks-to-dig-in-as-parliament-resumes-101797813855301.html"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPN2s1T0d2dGJ2MXZiNzF1b3BwNGRpdkdRaDJJa1pXM2tKUkdfZXRveWtza0FtZ2dYei1kekY5TGN1My0ybGVOS0FTQzU0WWRZbk5kVDh5ZGpEMFhXMU1XYi1KaGNaLVdjNGd4UTY2WlRHbTVvOElPRmQzWEYxeEVuQk14UlBhTjZjVnhTSHc2TDFYV2dxNzdyV01mVmlxREVWU2FkWjJHc2hHdUtnNjFIU2RTVzdVT3Zsd2l0aFpVZU9SNjJHdjYyLU1ROFJmNzEzNGpYWF9VYzczU0lqMzJhU1A0TlppYkZTbGtXRHJiSFhUZEZPazlxUFVR0gGAAkFVX3lxTFBjX2xuS3JGcDVaeG1DbzhOU084M0o1a2FYLTJuY24tU1JJSVZFeGlvT0ZSdjdfUkNSQ28tcnpkeXdrY3pBNmhVQXhsZ1lQa21raVNkU2UtYTlqX0JoVXY3MWVkOGpYeUpUSm1yYWM1d1llYTd6QzRJZWRqZ1pEYTluZzUxTkFOaUdvdDFzOTVDdkNxcUN2eWlCeUZPSkRJTkdNVm9uYzVScXB3RnJMdjh0ODh4S1ZjU0dOZGRyeWxSTzZCTEtaSkNwSzRRZEZtck40aVNYMkpvZmktV0NPUFZzVjQwamhISTdUNWt4T1dtbWJsTl9xalhlVG84bXZyVVk?oc=5"
+    }
+   ],
+   "id": "d20261221-008"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Trade pacts with developed nations could add $162 billion to exports: CII",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "An analysis by the Confederation of Indian Industry showed that Free Trade Agreements with major developed economies could increase India's merchandise exports to those markets by $162 billion to reach $350 billion. The expansion could support nearly 90 million domestic jobs, up from 61 million in 2020. Six core sectors, including textiles, electronics, and pharmaceuticals, are projected to drive two-thirds of this export expansion.",
+   "pointers": [
+    "CII projects merchandise exports to developed FTA partners could grow by $162 billion to $350 billion.",
+    "Foreign demand could support 90 million Indian jobs, matching China's benchmark share of 14.7% of total employment.",
+    "Achieving a $30 trillion economy by 2047 requires a 10% annual growth rate, taking total exports to $7.5 trillion.",
+    "Six sectors, including textiles, pharma, electronics, and engineering, will account for nearly 67% of exports to these partners.",
+    "PIB reports trade deals open global markets importing over Rs 1,000 lakh crore annually; TOI reports PM Modi stated Rs 1,500 lakh crore."
+   ],
+   "examAngle": "Questions can focus on India's export targets under Viksit Bharat 2047 and key trade partners like EFTA.",
+   "interviewQ": "How can India ensure that small and medium enterprises successfully comply with foreign Rules of Origin and technical barriers under new trade deals?",
+   "upsc": "GS3: Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment",
+   "keyTerms": [
+    {
+     "term": "Rules of Origin",
+     "meaning": "Specific criteria used to determine the national source of a product for applying tariffs and trade preferences."
+    }
+   ],
+   "quiz": {
+    "q": "According to the CII report, what percentage of total exports to developed FTA partners will six primary manufacturing sectors account for?",
+    "options": [
+     "50 per cent",
+     "67 per cent",
+     "75 per cent",
+     "80 per cent"
+    ],
+    "answer": 1,
+    "explain": "Textiles, chemicals, pharma, electronics, engineering, and leather sectors are projected to account for 67 per cent of merchandise exports to these markets."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/indias-ftas-with-developed-economies-could-add-162-billion-to-exports-cii/article71837703.ece"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352188"
+    }
+   ],
+   "id": "d20261221-009"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "South Korea denies holding talks with US on troop withdrawal",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "South Korea's Defence Ministry clarified on December 21 that it has held no discussions with the United States regarding the withdrawal or reduction of American military forces. The statement came after US President Donald Trump suggested potential troop cuts during a meeting in Florida. South Korea noted that the issue was not raised during recent bilateral talks between their defence ministers.",
+   "pointers": [
+    "South Korea's Defence Ministry issued the clarification during a regular news briefing on December 21, 2026.",
+    "US President Donald Trump raised the prospect of troop reductions during a meeting with President Lee Jae Myung in Florida on December 18.",
+    "Trump cited his relationship with North Korean leader Kim Jong Un and South Korea's refusal to join US military actions against Iran.",
+    "Trump also linked the troop presence to the US trade deficit with Seoul and military support costs.",
+    "South Korea confirmed defence ministers did not discuss troop reductions during their meeting last week."
+   ],
+   "examAngle": "Questions may test knowledge of major international security alliances and key US military deployments in Asia.",
+   "interviewQ": "How would a potential reduction of American military forces in South Korea alter strategic stability on the Korean Peninsula?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Extended Deterrence",
+     "meaning": "A defense commitment by a nation to use its military capabilities to protect allied states from third-party aggression."
+    }
+   ],
+   "quiz": {
+    "q": "Where did US President Donald Trump meet South Korean President Lee Jae Myung on December 18 when suggesting US troop reductions?",
+    "options": [
+     "Seoul",
+     "Washington D.C.",
+     "Florida",
+     "Tokyo"
+    ],
+    "answer": 2,
+    "explain": "Donald Trump raised the prospect of withdrawing American troops during a bilateral meeting held in Florida."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece"
+    }
+   ],
+   "id": "d20261221-010"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "US Senate approves over 100 Trump nominees before losing majority",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The US Senate confirmed a package of 103 executive branch nominees submitted by President Donald Trump using a simple-majority rule established in September 2025. The Republican-led chamber passed the package before Democrats take control with a 56-44 majority on January 3. However, nominations for the Federal Trade Commission and Government Accountability Office failed to secure approval.",
+   "pointers": [
+    "The Senate voted 50-47 to pass a package of 103 nominees, including the new heads of the Consumer Financial Protection Bureau and National Counterterrorism Center.",
+    "The confirmed package included two Securities and Exchange Commission members, five US attorneys, and about two dozen ambassadors.",
+    "The Senate defeated FTC nominee Chris Mufarrige by 51-47 after four outgoing Republicans joined Democrats.",
+    "The nomination of Eric Ueland for a 15-year term as Comptroller General of the Government Accountability Office stalled without a vote.",
+    "Senate Majority Leader John Thune stated that the chamber has confirmed over 700 civilian nominees since 2025.",
+    "Democrats will take control of the US Senate on January 3, holding a 56-44 majority."
+   ],
+   "examAngle": "Relevant for questions on legislative procedures such as simple-majority confirmation rules and executive appointment mechanics in international polity.",
+   "interviewQ": "How do political transition windows in legislative bodies impact regulatory continuity and global economic policy?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Government Accountability Office",
+     "meaning": "The nonpartisan investigative arm and auditor of the US Congress that inspects federal spending."
+    },
+    {
+     "term": "Consumer Financial Protection Bureau",
+     "meaning": "The US agency responsible for consumer protection in the financial sector."
+    }
+   ],
+   "quiz": {
+    "q": "What rule change enabled the US Senate to confirm 103 executive nominees in a single vote?",
+    "options": [
+     "A rule established in September 2025 allowing simple-majority package votes",
+     "A constitutional amendment reducing the confirmation threshold",
+     "An executive decree bypassing Senate committee hearings",
+     "A unanimous consent procedure agreed upon by both parties"
+    ],
+    "answer": 0,
+    "explain": "A Senate rule passed in September 2025 allows multiple non-judicial civilian nominees to be confirmed simultaneously via a simple majority."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-nominee-for-watchdog-agency-fails-to-get-senate-ok/articleshow/136903722.cms"
+    }
+   ],
+   "id": "d20261221-011"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "IndiGo board approves order for over 1,000 CFM LEAP engines",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The board of IndiGo approved an agreement to acquire more than 1,000 LEAP-1A engines from US-based CFM International. The engines will power 510 Airbus A320neo family aircraft scheduled for delivery between 2030 and 2035. CFM will also assist IndiGo in establishing a dedicated Maintenance, Repair, and Overhaul facility in Bengaluru.",
+   "pointers": [
+    "IndiGo's board approved the acquisition of over 1,000 LEAP-1A engines from CFM International.",
+    "The engines will power 510 Airbus A320neo family aircraft ordered in 2023 for delivery between 2030 and 2035.",
+    "IndiGo and CFM concluded a long-term material services agreement covering spare parts and engine maintenance.",
+    "IndiGo is establishing a dedicated MRO facility in Bengaluru for airframe checks and component repairs.",
+    "India represents CFM's third-largest market, with over 400 LEAP-powered aircraft operated by five domestic airlines."
+   ],
+   "examAngle": "Directly relevant for business awareness questions on corporate deals, aviation MRO investments, and fleet expansions.",
+   "interviewQ": "What are the strategic advantages of establishing domestic MRO facilities for major Indian commercial airlines?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "MRO",
+     "meaning": "Maintenance, Repair, and Overhaul services for aircraft, engines, and aerospace components."
+    },
+    {
+     "term": "Narrow-body aircraft",
+     "meaning": "Single-aisle commercial airplanes commonly used for short- to medium-haul routes."
+    }
+   ],
+   "quiz": {
+    "q": "Where is IndiGo establishing a dedicated Maintenance, Repair, and Overhaul (MRO) facility as part of its engine agreement?",
+    "options": [
+     "Hyderabad",
+     "Bengaluru",
+     "Delhi",
+     "Mumbai"
+    ],
+    "answer": 1,
+    "explain": "IndiGo is setting up an MRO facility in Bengaluru to perform airframe checks and component repairs."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/indigos-board-clears-deal-for-1000-engines/article71838124.ece"
+    }
+   ],
+   "id": "d20261221-012"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Public sector banks on track to hit Rs 2 lakh crore profit in FY27",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's 12 public sector banks are on track to cross Rs 2 lakh crore in total net profit in FY27 following strong financial performance. State-run lenders recorded a combined net profit of Rs 1.1 lakh crore in the first half of FY27, representing a 17% year-on-year increase. The earnings momentum follows a record net profit of Rs 1.98 lakh crore achieved in FY26.",
+   "pointers": [
+    "The 12 public sector banks recorded Rs 1.1 lakh crore in net profit during H1 FY27, up 17% year-on-year.",
+    "Total net profit for state-run banks reached Rs 1.98 lakh crore in FY26.",
+    "Full-year net profits for state-run banks in FY27 are projected to exceed Rs 2 lakh crore.",
+    "Earnings growth across public sector banks is supported by falling non-performing assets and steady credit demand."
+   ],
+   "examAngle": "High probability for banking awareness questions regarding public sector bank profits, NPA trends, and financial indicators.",
+   "interviewQ": "What structural reforms and asset quality trends have enabled public sector banks to report record net profits?",
+   "upsc": "GS3: Indian economy - banking system and monetary policy",
+   "keyTerms": [
+    {
+     "term": "Non-Performing Asset",
+     "meaning": "A bank loan or advance that is in default or in arrears with no interest or principal payments received for 90 days."
+    },
+    {
+     "term": "Public Sector Bank",
+     "meaning": "A commercial bank in which the government holds a majority equity stake."
+    }
+   ],
+   "quiz": {
+    "q": "What was the total net profit earned by India's 12 public sector banks in FY26?",
+    "options": [
+     "Rs 1.1 lakh crore",
+     "Rs 1.5 lakh crore",
+     "Rs 1.98 lakh crore",
+     "Rs 2.10 lakh crore"
+    ],
+    "answer": 2,
+    "explain": "Public sector banks achieved a combined net profit of Rs 1.98 lakh crore in FY26 before aiming to clear Rs 2 lakh crore in FY27."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0hqcGJpdjEtQXJWRzg0dktRV29rdi10dFJFWE9YSDJxa0RtUUdNWG8yWWc0aUdpaUYzWEdxSnI3MFhiMG13c1EtZjYxUUx4M1FaeDZna1hKTThEZDNNZjZtT3ZLTVpIV0RrYzFFcDdlbUtxX1JfMnpYSkJ3a0FfQmlQRGFYOHNSN1RXSXFoelB1Q1M1Z0x3dzhncDJmemFLTVNXZjFTQUpuUE9CS293OTlHejVUN3U2ajRXZTQyOTMxSkNiMG90X1J0SjVBY0XSAdQBQVVfeXFMTVNsQ2JmdC1SN1hmekE3clNLZkNJb21Rc1VuMm9EN05ldnNVMzRYb0hjcmh1NEZOTlBRU1dibDZLcU9XMWJEaFUtN2xYV3NGUzJPcDR6QUw0NDNLdEltX1Q2eW9fQV9zSUFOWDk2YVR4clJrbUhIb3pTdE9uWlRFSUFhbm5kYVRZYUN3R1hJZWM5MWJZQ1R1d2d2R1dvSjFLb1BWY1BNQ0JVejFUeXM4NlU0Ym5jalpwakVwci1sNU1DaUZVclBEUTlNNmIyZDdzVVdwTDM?oc=5"
+    }
+   ],
+   "id": "d20261221-013"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Lockheed Martin and Embraer compete for IAF transport aircraft deal",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Lockheed Martin and Embraer are competing for a Rs 1 lakh crore Indian Air Force tender to supply 60 medium transport aircraft. Lockheed Martin has partnered with Tata Advanced Systems Ltd to offer the C-130J Super Hercules, offering to set up its first production line outside the US. Embraer has teamed up with Mahindra Group to offer its C-390 Millennium.",
+   "pointers": [
+    "The IAF tender is valued at Rs 1 lakh crore for 60 Medium Transport Aircraft, with proposals due by January 13.",
+    "Lockheed Martin partnered with Tata Advanced Systems Ltd to pitch the C-130J Super Hercules.",
+    "Embraer partnered with Mahindra Group to offer the C-390 Millennium.",
+    "The winning manufacturer must deliver 12 ready-to-fly aircraft before commencing domestic production.",
+    "The new aircraft will replace the IAF's An-32 fleet and enter service by the early 2030s."
+   ],
+   "examAngle": "Relevant for defence procurement questions, domestic aerospace manufacturing initiatives, and corporate joint ventures.",
+   "interviewQ": "How does local manufacturing under major defence procurement tenders advance India's strategic defense autonomy?",
+   "upsc": "GS3: Indigenization of technology and developing new technology",
+   "keyTerms": [
+    {
+     "term": "Medium Transport Aircraft",
+     "meaning": "Tactical military airlifters designed to carry troops, equipment, and cargo across operational theatres."
+    }
+   ],
+   "quiz": {
+    "q": "Which aircraft is Embraer offering in partnership with Mahindra Group for the IAF medium transport aircraft tender?",
+    "options": [
+     "C-130J Super Hercules",
+     "An-32",
+     "Il-76",
+     "C-390 Millennium"
+    ],
+    "answer": 3,
+    "explain": "Embraer and Mahindra Group are jointly pitching the C-390 Millennium for the IAF's 60-aircraft tender."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html"
+    }
+   ],
+   "id": "d20261221-014"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "IAF to induct HAL HTT-40 basic trainer aircraft Ankur on 22 December",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Indian Air Force will formally induct the indigenously built HTT-40 basic trainer aircraft, named 'Ankur', at Air Force Station Tambaram on December 22, 2026. Built by Hindustan Aeronautics Limited, the aircraft is designed for primary pilot training. Chief of the Air Staff Air Chief Marshal Ashutosh Dixit and Training Command Chief Air Marshal S Shrinivas will both fly the aircraft during the ceremony.",
+   "pointers": [
+    "The HTT-40 basic trainer aircraft, officially named 'Ankur', was developed by Hindustan Aeronautics Limited.",
+    "The induction ceremony is scheduled for December 22, 2026, at Air Force Station Tambaram.",
+    "Air Chief Marshal Ashutosh Dixit and Air Marshal S Shrinivas will pilot the HTT-40 during aerial displays.",
+    "The Chief of the Air Staff will hand over the traditional key and aircraft documents to the AOC of AFS Tambaram.",
+    "The HTT-40 features a modern glass cockpit and advanced avionics for ab-initio flight training."
+   ],
+   "examAngle": "Important for defence and indigenisation MCQs concerning HAL platforms, IAF trainer fleets, and military inductions.",
+   "interviewQ": "Why is indigenous development of basic trainer aircraft critical for building self-reliance in military flight training?",
+   "upsc": "GS3: Indigenization of technology and developing new technology",
+   "keyTerms": [
+    {
+     "term": "Ab-initio training",
+     "meaning": "Primary flight training provided to student pilots at the initial stage."
+    },
+    {
+     "term": "Glass cockpit",
+     "meaning": "An aircraft cockpit equipped with electronic digital instrument displays rather than analog gauges."
+    }
+   ],
+   "quiz": {
+    "q": "Which company built the HTT-40 basic trainer aircraft named 'Ankur' for the Indian Air Force?",
+    "options": [
+     "Defence Research and Development Organisation",
+     "Hindustan Aeronautics Limited",
+     "Tata Advanced Systems",
+     "Bharat Electronics Limited"
+    ],
+    "answer": 1,
+    "explain": "The HTT-40 basic trainer aircraft, named 'Ankur', was designed and manufactured by Hindustan Aeronautics Limited (HAL)."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/iaf-to-induct-indigenous-basic-trainer-aircraft-htt-40-on-december-22/article71838707.ece"
+    }
+   ],
+   "id": "d20261221-015"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Serbia seeks international probe into deadly Barič explosives factory blast",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Serbia requested international expert assistance to investigate a massive explosion at the Prva Iskra TNT factory in Barič that killed 16 people and injured over 1,700 on December 12. US intelligence reports allegedly point to Russian military intelligence sabotage due to Serbian arms reaching Ukraine via intermediaries. Moscow rejected the allegations, calling them groundless insinuations.",
+   "pointers": [
+    "The explosion occurred on December 12, 2026, at the Prva Iskra factory in Barič, 30 km southwest of Belgrade.",
+    "At least 16 people were killed, over 1,700 injured, and around 6,000 residents displaced.",
+    "Interim President Aleksandar Čupić announced that the National Security Council decided to seek international expert help.",
+    "US media cited intelligence blaming Russia's GRU over alleged Serbian weapon transfers to Ukraine.",
+    "Russian Foreign Ministry spokeswoman Maria Zakharova rejected the sabotage claims as groundless speculation."
+   ],
+   "examAngle": "Questions may focus on European geopolitical dynamics, covert intelligence operations, or Balkan political transitions.",
+   "interviewQ": "How should neutral or balancing nations manage security risks when their defence exports indirectly enter active conflict zones?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "GRU",
+     "meaning": "The main military intelligence directorate of the General Staff of the Armed Forces of the Russian Federation."
+    }
+   ],
+   "quiz": {
+    "q": "The Prva Iskra TNT factory explosion, which killed at least 16 people in December 2026, took place in which country?",
+    "options": [
+     "Bulgaria",
+     "Serbia",
+     "Slovakia",
+     "Hungary"
+    ],
+    "answer": 1,
+    "explain": "The blast occurred at the Prva Iskra factory in Barič, near Belgrade, Serbia."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUFERW5tbGZHaDBGMjlIR0NnVlczREg2MUplTVhRYTd1cU5VOWRwdDBPWWt4bXdoN0pZR01aa0RyY2J6cjFaRWlpOGt6c2pRT1prUU1VY0IzVjdqVWpMaXlOWUZwMGE2a1FDLV9oUGsyTmxqZW9ueEhpUFg2Z25GUzZtaE5KZFNjX0hvRXpiQXRZX1lo0gGUAUFVX3lxTE9NWktpdnNHLWRITVhDU2RzV2otZG1SNGlIaDdtZ2FoZ3B2NzBfYmRqdXA3NVBoUU83WHgxa3ZKbDh6MGp4WlRSSzdQUDFqeGxqREpOZXBJaDlMR3lwQnN4SXBiUldqNlNJTGpoWUdmWWk1anNMOE05b1VRaENaamZFV0ZsaWhHZ0MtTU0tZDV2cm5GWE4?oc=5"
+    }
+   ],
+   "id": "d20261221-016"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "France charges two teenagers over alleged terror plot against political targets",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "French authorities formally charged two teenagers with terror offences over a suspected plot targeting political figures, media outlets, and political party offices. French Interior Minister Laurent Nuñez confirmed the foiled attack after the suspects were arrested in mid-November. Intended targets included the headquarters of the hard-left France Unbowed party.",
+   "pointers": [
+    "Two teenagers were arrested on November 18, 2026, and placed under formal terrorism investigation in December.",
+    "French Interior Minister Laurent Nuñez confirmed the foiled plot during an interview with France Inter.",
+    "Planned targets included political figures, media outlets, and political party offices.",
+    "Specific targets mentioned by judicial sources included the headquarters of the hard-left France Unbowed (LFI) party."
+   ],
+   "examAngle": "Questions could address internal security threats and political extremism challenges in Western Europe.",
+   "interviewQ": null,
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries",
+   "keyTerms": [
+    {
+     "term": "France Unbowed (LFI)",
+     "meaning": "A major hard-left political party in France led by Jean-Luc Mélenchon."
+    }
+   ],
+   "quiz": {
+    "q": "Two teenagers in France were recently charged over a terror plot targeting which political party's headquarters?",
+    "options": [
+     "National Rally",
+     "Renaissance",
+     "France Unbowed",
+     "The Republicans"
+    ],
+    "answer": 2,
+    "explain": "French judicial sources confirmed the terror plot targeted several sites, including the headquarters of France Unbowed (LFI)."
+   },
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
+    }
+   ],
+   "id": "d20261221-017"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Pernod Ricard India confidentially files draft papers for proposed initial public offering",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Indian subsidiary of French spirits major Pernod Ricard has confidentially submitted draft IPO documents to market regulator SEBI. The confidential filing route allows companies to seek regulatory review without immediately releasing sensitive financial disclosures to the public. Reports suggest the listing could raise up to $1 billion amid strong ongoing primary market activity.",
+   "pointers": [
+    "Pernod Ricard India confidentially filed draft IPO papers with SEBI in December 2026.",
+    "Bloomberg reported the proposed initial public offering (IPO) could raise up to $1 billion.",
+    "The company operates 20 production sites in India and manages 32 brands, including Royal Stag and Blenders Pride.",
+    "India's primary market saw around 273 companies raise $18.77 billion in 2026, near 2025's record $20.1 billion.",
+    "Pernod Ricard faces regulatory hurdles in India, including a $314 million tax dispute over Scotch whisky import valuations."
+   ],
+   "examAngle": "Questions may test knowledge of capital markets, confidential IPO filing mechanisms, or SEBI regulations.",
+   "interviewQ": "What are the strategic benefits and potential drawbacks of the confidential IPO filing route introduced by SEBI for large corporations?",
+   "upsc": "GS3: Indian economy - Mobilization of resources, capital market regulations",
+   "keyTerms": [
+    {
+     "term": "Confidential IPO Filing",
+     "meaning": "A regulatory route allowing companies to submit draft IPO documents to SEBI for review without immediate public disclosure."
+    }
+   ],
+   "quiz": {
+    "q": "What is the main advantage of SEBI's confidential IPO filing route used by companies like Pernod Ricard India?",
+    "options": [
+     "It waives all SEBI registration fees",
+     "It guarantees listing within 30 days of submission",
+     "It permits companies to seek regulatory feedback while keeping financial data private initially",
+     "It exempts foreign parent firms from Indian tax laws"
+    ],
+    "answer": 2,
+    "explain": "The confidential filing route lets firms receive regulator feedback without immediately releasing sensitive business and financial data publicly."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORkR4V0JVYlZRRUtFVmxzYjZkejhtWnU3Rk03OVR6NjMweEZGYkpnNVZ2c0xEMGV6akZ3TjBRRkJVY1dXMTdKNjhlby0xZHJVUzMzaFBqajhMWEQwcVZ4NGhuVDJRLWhFdjFPRDBUUVBacXI3SkI5TG5qbzdTRXRfWlF5VnlwLWRaNFh3Z2F6TFh3bElUV0h6R25hN19DaV9XbFFoR05ZajR4ZEltUXBuWVVJNlJxS2ZVdlJDV3RKdEpMVGFWRmdIYVZvejdaaFFTNkxGZTd5eHDSAd4BQVVfeXFMUGV4TXRoaXBFb2tyd1VvdC02dHVieUEzZFNJUU1sMkVuOV8zWTNNcXFpRl9faUhVdUt2UkVSNTd3cURHelFMSnJaLXNjdjZLZmV3TkduNHRGbWNVcDJTMG13b0MxaE5nQzlybXlDZjlvSVFRT0RNYjVqUXBaUGhpam1IcGh3REpOTTkzR2tPd0dOeHA5UGpBblAzMEN3VXBvZU95SlgtNFNZVFdFcXJla2FQa3B3Uk85c0V5cXhreEd6Y1hpX1pTRGstWG5MRm5LTlJOa1RTLWtZMGxmNEh3?oc=5"
+    }
+   ],
+   "id": "d20261221-018"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Violence broke out across several districts in Bangladesh as supporters of the banned Awami League clashed with security forces over deposed Prime Minister Sheikh Hasina's planned return from India. Hasina accused the government of a deliberate massacre, while authorities reported eight deaths and over 100 injuries during highway blockades. The escalating political tension comes as Dhaka seeks Hasina's extradition under a bilateral treaty.",
+   "pointers": [
+    "Sheikh Hasina claimed 12 people died in the clashes; Bangladesh Home Minister Salahuddin Ahmed reported 8 dead.",
+    "Clashes occurred on December 19-20, 2026, primarily in Gopalganj and Madaripur districts.",
+    "Border Guard Bangladesh deployed 132 platoons across 11 districts to maintain order.",
+    "Hasina has been residing in India since August 2024 following a student-led uprising that ended her 15-year rule.",
+    "Hasina deferred her planned return date from December 16 to an unspecified date between December 16 and 31."
+   ],
+   "examAngle": "Questions could cover India-Bangladesh bilateral relations, political instability in South Asia, or extradition legalities.",
+   "interviewQ": "How should India navigate diplomatic relations with Bangladesh amidst internal political instability and demands for Sheikh Hasina's extradition?",
+   "upsc": "GS2: India and its neighborhood- relations, regional geopolitical dynamics",
+   "keyTerms": [
+    {
+     "term": "Extradition Treaty",
+     "meaning": "A formal bilateral legal agreement between nations to surrender individuals accused or convicted of crimes."
+    }
+   ],
+   "quiz": {
+    "q": "Which two districts in Bangladesh saw major clashes between Awami League supporters and security forces in December 2026?",
+    "options": [
+     "Gopalganj and Madaripur",
+     "Dhaka and Chittagong",
+     "Sylhet and Khulna",
+     "Barisal and Rangpur"
+    ],
+    "answer": 0,
+    "explain": "Clashes broke out primarily in Gopalganj and Madaripur as Awami League supporters enforced highway blockades."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3Atb2hrWkRrZFN4M0t6ajc1ZzIzLXhUYXJUcjRlOS1EbzI0cEphRk5majBERHUtM0xUQUpLUUNNZjQyTEx2MXA4V1VreWdTRmJSLW1VS1pZNlJLNHg0RGswNVR6NWZyV0ZxcHZIZlcxZzRCTGpQaDRtVU9UaGZ0YnlkYnFZUDBoeEI0M2p3UDNDRERIdWJmdVZpMEd1NVVi0gGgAUFVX3lxTE03UmtURHZIc1QxRkZqYV8xQmF3Q0lfVm5CeEpPNUZrQVc0bnJOdHE2dlBjbExEOFota2t0TVRUaUJmZzZ3ZzBGdFpCVTltNnpxdE1LY0JWU0pvV1FPSkJxcW1SZEpOMkhsM0E3V0tDMHpRemFXQUF3b1pNNmdwZ0lLRFA5RmRQTEdURDEtYk5VaU5oZTd0M3hLZVlIRHh4Q0I?oc=5"
+    }
+   ],
+   "id": "d20261221-019"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "SpaceX postpones 16th Starship test flight after ground fuel leak",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "SpaceX aborted the launch countdown for Starship's 16th flight test from Starbase, Texas, following a ground equipment fuel leak. The mission aims to achieve the first full recovery of an orbital launch system by catching both the 124-meter rocket's upper stage spacecraft and lower-stage booster using launch tower mechanical arms. CEO Elon Musk cited propellant leaks, weather, and ships near the flight path for the delay.",
+   "pointers": [
+    "The launch attempt for Starship Flight 16 on December 20, 2026, was aborted due to a ground-side propellant leak.",
+    "The mission aims to catch both the spacecraft and first-stage booster back at the launch tower using giant mechanical arms.",
+    "Standing 124 meters tall, Starship is the world's largest and most powerful rocket system.",
+    "Flight 16 is scheduled to deploy 24 Starlink satellites, three of which carry cameras to monitor the heat shield.",
+    "SpaceX stated that if the launch cannot occur by Tuesday, December 22, it will stand down until early January 2027."
+   ],
+   "examAngle": "Questions may cover key commercial space exploration milestones, reusable rocket technology, or NASA's Artemis program.",
+   "interviewQ": "How does the development of fully reusable launch vehicles like SpaceX's Starship reshape the economics of global space exploration?",
+   "upsc": "GS3: Awareness in the fields of Space, science and technology developments",
+   "keyTerms": [
+    {
+     "term": "Reusable Launch System",
+     "meaning": "A rocket system designed to recover and reuse launch components, lowering spaceflight costs."
+    }
+   ],
+   "quiz": {
+    "q": "What is the primary operational milestone SpaceX is attempting to achieve with Starship Flight 16?",
+    "options": [
+     "First crewed landing on the Moon",
+     "First uncrewed orbital flight around Mars",
+     "First deployment of 1,000 Starlink satellites in a single flight",
+     "First full dual catch of both the booster and spacecraft at the launch tower"
+    ],
+    "answer": 3,
+    "explain": "SpaceX is aiming for the first full dual recovery of an orbital launch system by catching both stages at the pad using mechanical arms."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/spacex-aborts-starship-s-first-ever-tower-catch-attempt-launch-elon-musk-blames-several-issues-11797815120380.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece"
+    }
+   ],
+   "id": "d20261221-020"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "UN says drone strikes kill dozens in Sudan camp; South Sudan faces famine risk",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "Drone strikes on a displacement camp near Nyala, the capital of Sudan's South Darfur state, killed dozens of people including children, according to the United Nations. Meanwhile, humanitarian sources warned that parts of neighbouring South Sudan face famine risks as early as December 2026.",
+   "pointers": [
+    "Drone strikes hit a displacement camp near Nyala in Sudan's South Darfur state.",
+    "The United Nations reported dozens killed, including several children.",
+    "Nyala is the capital city of Sudan's South Darfur state.",
+    "Humanitarian sources warned that parts of South Sudan could face famine as early as December 2026."
+   ],
+   "examAngle": "Questions may cover conflict zones in East Africa and UN humanitarian famine indicators.",
+   "interviewQ": "How can international organizations better protect civilian populations in active conflict zones?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Famine",
+     "meaning": "An extreme scarcity of food leading to widespread starvation, malnutrition, and elevated mortality."
+    }
+   ],
+   "quiz": {
+    "q": "Nyala, where a recent drone strike hit a displacement camp, is the capital of which Sudanese state?",
+    "options": [
+     "South Darfur",
+     "North Kordofan",
+     "Blue Nile",
+     "Kassala"
+    ],
+    "answer": 0,
+    "explain": "Nyala is the capital city of South Darfur state in Sudan."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5"
+    }
+   ],
+   "id": "d20261221-021"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Brazil President Lula names Audo Faleiro as next foreign minister",
+   "category": "appointments",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Brazilian President Luiz Inacio Lula da Silva has named his foreign policy adviser Audo Faleiro as foreign minister for his upcoming term starting January 5. Faleiro will replace Mauro Vieira, who served as foreign minister since January 2023.",
+   "pointers": [
+    "Audo Faleiro, 61, replaces Mauro Vieira as Brazil's foreign minister.",
+    "Faleiro currently serves as deputy adviser at the Special Advisory Office to the President.",
+    "Lula retained cabinet ministers Esther Dweck, Luiz Marinho, and Margareth Menezes.",
+    "Reaffirmed appointments include Luiz Carlos Trabuco for Finance, Geraldo Alckmin for Public Security, and Marcio Elias Rosa for Defence.",
+    "Lula secured a fourth presidential term in October and takes office on January 5."
+   ],
+   "examAngle": "Direct questions on key global cabinet appointments and foreign ministers of BRICS nations.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Cabinet Appointment",
+     "meaning": "The official selection of ministers to head executive departments in a government."
+    }
+   ],
+   "quiz": {
+    "q": "Who has been appointed as Brazil's next foreign minister by President Lula da Silva?",
+    "options": [
+     "Mauro Vieira",
+     "Audo Faleiro",
+     "Geraldo Alckmin",
+     "Luiz Carlos Trabuco"
+    ],
+    "answer": 1,
+    "explain": "Audo Faleiro, a 61-year-old presidential foreign policy adviser, was named Brazil's next foreign minister."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss"
+    }
+   ],
+   "id": "d20261221-022"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "India to host global Egmont Group FIU conference in February 2027",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India will host a four-day conference of over 180 Financial Intelligence Units (FIUs) in New Delhi from February 8 to 11, 2027. Hosted by Financial Intelligence Unit - India under the Ministry of Finance, the Egmont Group meeting will focus on combating money laundering and terrorist financing.",
+   "pointers": [
+    "Over 180 Financial Intelligence Units will participate in the global meeting.",
+    "The event is scheduled for February 8–11, 2027, at Yashobhoomi in Dwarka, New Delhi.",
+    "Hosted by Financial Intelligence Unit - India (FIU-IND) under the Ministry of Finance.",
+    "The Egmont Group working and regional group meetings will focus on anti-money laundering and counter-terror financing."
+   ],
+   "examAngle": "Questions may test knowledge of international anti-money laundering bodies and domestic intelligence units.",
+   "interviewQ": "How critical is international financial intelligence sharing in curbing cross-border money laundering and terror financing?",
+   "upsc": "GS3: Money-laundering and its prevention",
+   "keyTerms": [
+    {
+     "term": "Egmont Group",
+     "meaning": "A global organization of national Financial Intelligence Units that facilitates secure information sharing to fight financial crimes."
+    },
+    {
+     "term": "FIU-IND",
+     "meaning": "The central national agency responsible for receiving, analyzing, and disseminating information relating to suspect financial transactions in India."
+    }
+   ],
+   "quiz": {
+    "q": "Where in New Delhi will India host the global Egmont Group Financial Intelligence Units conference in February 2027?",
+    "options": [
+     "Bharat Mandapam",
+     "Yashobhoomi, Dwarka",
+     "Vigyan Bhawan",
+     "Manekshaw Centre"
+    ],
+    "answer": 1,
+    "explain": "The Egmont Group meetings will take place at Yashobhoomi in Dwarka, New Delhi."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/finance/india-to-host-global-fiu-meet-in-february/articleshow/136904449.cms"
+    }
+   ],
+   "id": "d20261221-023"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "US Farm Act targets Basmati GI as India offers US agricultural quotas",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The US Senate passed the Farm, Food and National Security (FFNS) Act 2026, replacing 'common name' with 'priority term' under Section 3202 to restrict exclusive Basmati Geographical Indication tags. Meanwhile, India offered limited Tariff Rate Quota concessions on US apples, soybean oil, and animal feed under an interim trade deal while protecting sensitive sectors like dairy and grains.",
+   "pointers": [
+    "US FFNS Act Section 3202 replaces 'common name' with 'priority term' to challenge exclusive Basmati GI tags.",
+    "Experts estimate the global trade impact on Indian basmati at about $6 billion.",
+    "India set a US apple import quota starting at 1 lakh metric tonnes in year one, rising to 1.5 lakh metric tonnes in year three.",
+    "India established a benchmark landed price of Rs 75 per kg for concessional US apple imports.",
+    "Distillers Dried Grains with Solubles (DDGS) received a 5 lakh tonne quota against India's 700 lakh tonne annual feed requirement.",
+    "Dairy, cereals, meat, pulses, and genetically modified foods were excluded from India's concessions."
+   ],
+   "examAngle": "Questions may cover Geographical Indication (GI) disputes, Tariff Rate Quotas (TRQ), and India-US trade terms.",
+   "interviewQ": "How should India balance granting agricultural trade concessions with protecting domestic farmers and traditional GI products?",
+   "upsc": "GS3: Issues related to direct and indirect farm subsidies and minimum support prices; Intellectual Property Rights",
+   "keyTerms": [
+    {
+     "term": "Geographical Indication",
+     "meaning": "A status given to products originating from a specific location, certifying unique qualities or reputation linked to that origin."
+    },
+    {
+     "term": "Tariff Rate Quota",
+     "meaning": "A trade policy mechanism allowing a specified quantity of goods to enter at a lower tariff, while excess imports face standard higher duties."
+    }
+   ],
+   "quiz": {
+    "q": "What is the initial annual import quota for US apples under India's proposed Tariff Rate Quota mechanism?",
+    "options": [
+     "50,000 metric tonnes",
+     "1 lakh metric tonnes",
+     "2.5 lakh metric tonnes",
+     "5 lakh metric tonnes"
+    ],
+    "answer": 1,
+    "explain": "Under the proposed trade agreement, the concessional apple quota starts at 1 lakh metric tonnes in the first year."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/new-us-farm-act-revives-texmati-ghost-threatens-indias-basmati-exports/article71838140.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/apples-soya-oil-and-animal-feed-india-offers-tariff-cuts-on-us-farm-products-it-already-imports-what-does-it-mean-11797693505828.html"
+    }
+   ],
+   "id": "d20261221-024"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "C-DAC seeks industry partners to build indigenous operating system",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Centre for Development of Advanced Computing (C-DAC) is seeking private industry partners to develop an indigenous Indian operating system for personal computers and smartphones. The project aims to reduce domestic reliance on foreign software like Windows, Android, and iOS while giving India control over security and updates.",
+   "pointers": [
+    "C-DAC is inviting industry partners to co-develop an indigenous Indian operating system.",
+    "The proposed platform will target both personal computers and smartphones.",
+    "The project aims to reduce reliance on foreign operating systems such as Windows, Android, and iOS.",
+    "The initiative seeks to give India greater direct control over software updates and cybersecurity protocols."
+   ],
+   "examAngle": "Questions could cover Indian indigenous technology projects, C-DAC, and national cybersecurity initiatives.",
+   "interviewQ": "Can a domestic Indian operating system realistically compete with established global ecosystems like Android and Windows?",
+   "upsc": "GS3: Indigenization of technology and developing new technology",
+   "keyTerms": [
+    {
+     "term": "C-DAC",
+     "meaning": "Centre for Development of Advanced Computing, the premier R&D organization under India's Ministry of Electronics and Information Technology."
+    }
+   ],
+   "quiz": {
+    "q": "Which R&D institution under MeitY is seeking industry partners to build an indigenous Indian operating system?",
+    "options": [
+     "DRDO",
+     "ISRO",
+     "C-DAC",
+     "NIC"
+    ],
+    "answer": 2,
+    "explain": "C-DAC (Centre for Development of Advanced Computing) is seeking industry partners to build an indigenous Indian operating system."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/govt-explores-desi-operating-system-for-smartphones-pcs/articleshow/136903928.cms"
+    }
+   ],
+   "id": "d20261221-025"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Sarah Peluse receives 2026 SASTRA-Ramanujan Award at Kumbakonam",
+   "category": "awards",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Sarah Peluse, Associate Professor of Mathematics at Stanford University, was presented with the 2026 SASTRA-Ramanujan Award at SASTRA University in Kumbakonam. Department of Science and Technology Secretary Umesh V. Waghmare handed over the $10,000 prize in recognition of her work in arithmetic combinatorics and analytic number theory. Mathematician Ken Ono was also presented with the SASTRA Ramanujan Medal during the event.",
+   "pointers": [
+    "Sarah Peluse is an Associate Professor of Mathematics at Stanford University.",
+    "The SASTRA-Ramanujan Award carries a cash prize of $10,000.",
+    "DST Secretary Umesh V. Waghmare presented the award and inaugurated the International Conference on Srinivasa Ramanujan.",
+    "Ken Ono of the University of Virginia received the SASTRA Ramanujan Medal.",
+    "Peluse will deliver the Srinivasa Ramanujan birthday commemorative lecture on December 22."
+   ],
+   "examAngle": "Questions on international mathematics prizes linked to Indian mathematician Srinivasa Ramanujan regularly feature in competitive exam current affairs.",
+   "interviewQ": "What steps should India take to build world-class research institutes in pure mathematics and basic sciences?",
+   "upsc": "GS3: Science and technology - achievements of Indians in science & technology",
+   "keyTerms": [
+    {
+     "term": "SASTRA-Ramanujan Award",
+     "meaning": "An annual international award established in 2005 for mathematicians under 32 working on areas influenced by Srinivasa Ramanujan."
+    }
+   ],
+   "quiz": {
+    "q": "Who received the 2026 SASTRA-Ramanujan Award at Kumbakonam?",
+    "options": [
+     "Ken Ono",
+     "Sarah Peluse",
+     "Umesh V. Waghmare",
+     "S. Swaminathan"
+    ],
+    "answer": 1,
+    "explain": "Stanford University Associate Professor Sarah Peluse received the 2026 SASTRA-Ramanujan Award in Kumbakonam."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/sarah-peluse-presented-sastra-ramanujan-award/article71837990.ece"
+    }
+   ],
+   "id": "d20261221-026"
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "US records first net migration loss in 72 years",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The US Census Bureau reported that the United States recorded a net migration loss for the first time in 72 years, with 28,344 more people leaving the country than arriving between mid-2025 and mid-2026. Strict immigration enforcement under the Donald Trump administration, alongside low birthrates and an aging population, drove the trend. Economists warn that a shrinking workforce could slow economic growth and strain social safety net programs like Social Security and Medicare.",
+   "pointers": [
+    "Between mid-2025 and mid-2026, 28,344 more people left the US than entered, marking the first net migration loss since 1954.",
+    "US population growth slowed to 0.15%, down from 0.52% in the previous year.",
+    "In the prior year, net immigration into the US stood at 1.3 million people.",
+    "Current projections suggest annual deaths in the US could exceed annual births around 2030.",
+    "Immigration enforcement by ICE driven by Donald Trump's administration increased deportations and deterred new arrivals."
+   ],
+   "examAngle": "Exam questions may test concepts related to net migration, demographic transition, and economic impacts on social security systems.",
+   "interviewQ": "How will stricter immigration controls in developed nations affect skilled Indian workers and overseas remittances?",
+   "upsc": "GS1: Population and associated issues, demography",
+   "keyTerms": [
+    {
+     "term": "Net Migration",
+     "meaning": "The difference between the number of immigrants entering a country and emigrants leaving it over a period."
+    }
+   ],
+   "quiz": {
+    "q": "According to the US Census Bureau, what was the net migration figure for the US between mid-2025 and mid-2026?",
+    "options": [
+     "Net gain of 1.3 million",
+     "Net gain of 72,000",
+     "Net loss of 28,344",
+     "Net loss of 0.52%"
+    ],
+    "answer": 2,
+    "explain": "The US recorded a net loss of 28,344 people between mid-2025 and mid-2026, marking its first net migration loss in 72 years."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html"
+    }
+   ],
+   "id": "d20261221-027"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Naga tribe repatriates ancestral remains from Britain to India",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Skeletal remains of Naga ancestors were repatriated from Britain to India for the first time following years of community efforts. The long-divided Naga people brought the remains home for burial, marking a significant moment of unity and cultural preservation.",
+   "pointers": [
+    "This marks the first time skeletal remains of Naga ancestors were repatriated from Britain to India.",
+    "The Naga community spent years advocating for the return of ancestral remains held in British institutions.",
+    "The burial of the returned remains brought together the long-divided Naga people in a public display of unity.",
+    "The repatriation highlights growing efforts by indigenous groups to reclaim human remains taken during colonial rule."
+   ],
+   "examAngle": "Useful for questions on cultural heritage preservation, indigenous rights, and issues surrounding colonial-era artifacts.",
+   "interviewQ": "Should Western institutions be mandated to return all colonial-era human remains and cultural heritage artifacts to indigenous communities?",
+   "upsc": "GS1: Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+   "keyTerms": [
+    {
+     "term": "Repatriation",
+     "meaning": "The return of cultural objects, heritage artifacts, or human remains to their country or community of origin."
+    }
+   ],
+   "quiz": {
+    "q": "The skeletal remains of which indigenous community were repatriated from Britain to India for the first time in December 2026?",
+    "options": [
+     "Santhal",
+     "Gond",
+     "Bhil",
+     "Naga"
+    ],
+    "answer": 3,
+    "explain": "The ancestral skeletal remains of the Naga tribe were repatriated from Britain to India for the first time."
+   },
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html"
+    }
+   ],
+   "id": "d20261221-028"
+  }
+ ]
+}
