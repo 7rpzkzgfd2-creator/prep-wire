@@ -40,29 +40,57 @@
    ]
   },
   {
+   "title": "World Chess Championship 2026",
+   "headlines": [
+    "Gukesh defeats Sindarov in Game 11 of World Chess Championship",
+    "Sindarov takes 7-5 lead against Gukesh in World Chess Championship Game 12",
+    "Sindarov takes World Chess Championship lead against Gukesh in record-breaking match",
+    "Uzbek prodigy Javokhir Sindarov crowned world chess champion"
+   ]
+  },
+  {
+   "title": "Israel-Gaza war",
+   "headlines": [
+    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza",
+    "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
+    "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal",
+    "Gadi Eisenkot sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure",
+    "Israeli Prime Minister Gadi Eisenkot names Ron Prosor as US ambassador",
+    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
+    "Israel and EU pledge to repair relations during Jerusalem meeting",
+    "Israeli Prime Minister Gadi Eisenkot vows crackdown after Jerusalem protests turn violent",
+    "Egypt and Board of Peace sign deal to train Gaza police",
+    "US administration bypasses Congress to approve $7 billion arms sale to Israel",
+    "Thousands protest in Tel Aviv against Gadi Eisenkot's new government",
+    "Violent protests erupt in Tel Aviv against Eisenkot government",
+    "Israel increases security for minister amid violent right-wing protests"
+   ]
+  },
+  {
    "title": "US-Iran war and Hormuz",
    "headlines": [
-    "US disables Iran-linked tanker and strikes Caribbean vessel",
-    "US envoy links Iran to attacks on Indian seafarers in Hormuz",
-    "US military confirms F-16 downed near Strait of Hormuz by friendly aircraft",
+    "Houthi drone strikes hit Riyadh tower and Saudi Red Sea island power plant",
     "Tankers hit mines in Hormuz as projectile strikes ship off UAE",
+    "Iran declares nationwide holiday over energy shortages and flu outbreak",
+    "Yemen's Houthis threaten Jeddah port and Riyadh towers after cross-border strikes",
+    "Saudi-led airstrike on Yemen prison kills 55 as fighting escalates",
     "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
     "Iran says five tankers caught fire from mines in Strait of Hormuz",
+    "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base",
     "Crude prices surge following tanker strikes in Persian Gulf and Basra",
-    "United States imposes sanctions on two Indian firms over Iranian petrochemical trade",
+    "Saudi Arabia intercepts Houthi missile amid strike on Jazan power plant",
+    "Yemen's Houthis claim strikes on Saudi energy facilities",
     "US Senate to probe war in Iran as service members exit",
-    "Tanker attacks in Strait of Hormuz push Brent crude to $90.50"
+    "Tanker attacks in Strait of Hormuz push Brent crude to $90.50",
+    "Iran targets US Patriot missile system at Kuwait airbase"
    ]
   },
   {
    "title": "Russia-Ukraine war",
    "headlines": [
-    "Zelenskyy questions Trump after exclusion from Miami G20 summit",
-    "Zelenskyy warns UK of Russian hybrid threats to financial markets",
     "Zelensky urges US pressure on Russia as US shutdown threatens aid",
     "Zelenskyy warns US troop pullout would weaken Russian deterrence",
     "Putin holds annual year-end news conference amid ongoing Ukraine conflict",
-    "Rubio calls Zelenskyy ungrateful as US-Ukraine tensions rise",
     "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
     "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
     "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
@@ -72,42 +100,14 @@
     "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus",
     "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
     "Valerii Zaluzhnyi resigns as Ukraine ambassador to United Kingdom",
+    "Romania blames Russia after drone attacks hit Black Sea ships",
     "Ukraine identifies 66-year-old suspect in fatal Kyiv car bombing",
     "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge"
    ]
   },
   {
-   "title": "Gadi Eisenkot forms Israeli government",
+   "title": "India-Canada diplomatic and trade talks",
    "headlines": [
-    "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
-    "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal",
-    "Gadi Eisenkot sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure",
-    "Israeli Prime Minister Gadi Eisenkot names Ron Prosor as US ambassador",
-    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
-    "Israeli Prime Minister Gadi Eisenkot vows crackdown after Jerusalem protests turn violent",
-    "Thousands protest in Tel Aviv against Gadi Eisenkot's new government",
-    "Violent protests erupt in Tel Aviv against Eisenkot government"
-   ]
-  },
-  {
-   "title": "Israel-Gaza war",
-   "headlines": [
-    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza",
-    "Egypt and Board of Peace sign deal to train Gaza police",
-    "US administration bypasses Congress to approve $7 billion arms sale to Israel"
-   ]
-  },
-  {
-   "title": "Sudan civil war",
-   "headlines": [
-    "UN and report warn of severe hunger in Sudan and South Sudan",
-    "UN says drone strikes kill dozens in Sudan camp; South Sudan faces famine risk"
-   ]
-  },
-  {
-   "title": "India-Canada trade and security pacts",
-   "headlines": [
-    "Modi visits Canada on Dec 11-12; Carney likely at Toronto rally",
     "India and Canada negotiate CEPA targeting $50 billion bilateral trade by 2030",
     "Cabinet approves classified intelligence pact with Canada ahead of Modi visit",
     "PM Narendra Modi visits Canada to revive trade talks and repair bilateral ties",
@@ -118,7 +118,16 @@
    ]
   },
   {
-   "title": "India-EU free trade agreement",
+   "title": "SpiceJet financial and regulatory crisis",
+   "headlines": [
+    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
+    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
+    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares",
+    "SpiceJet chairman denies shutdown as staff protest over unpaid salaries"
+   ]
+  },
+  {
+   "title": "India-EU Free Trade Agreement",
    "headlines": [
     "EU Council clears India-EU FTA; signing set for Dec 16 in Brussels",
     "India and European Union to sign free trade agreement in Brussels",
@@ -127,53 +136,7 @@
    ]
   },
   {
-   "title": "SpiceJet financial crisis and trading suspension",
-   "headlines": [
-    "SpiceJet reports Rs 1,843 crore FY26 loss as auditors flag survival doubts",
-    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
-    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
-    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares"
-   ]
-  },
-  {
-   "title": "Nipah virus outbreak in southern India",
-   "headlines": [
-    "Telangana issues Nipah virus alert over contaminated palm toddy",
-    "Two confirmed dead from Nipah virus in southern India",
-    "Nipah virus death toll hits five in southern India"
-   ]
-  },
-  {
-   "title": "2026 World Chess Championship",
-   "headlines": [
-    "Gukesh defeats Sindarov in Game 11 of World Chess Championship",
-    "Sindarov takes 7-5 lead against Gukesh in World Chess Championship Game 12",
-    "Sindarov takes World Chess Championship lead against Gukesh in record-breaking match",
-    "Uzbek prodigy Javokhir Sindarov crowned world chess champion"
-   ]
-  },
-  {
-   "title": "India messaging apps SIM binding mandate",
-   "headlines": [
-    "Government mandates daily SIM binding for messaging apps by 2027",
-    "Telecom ministry relaxes mandatory SIM-binding timeline for messaging apps",
-    "Government mandates SIM binding for messaging apps from January 2027"
-   ]
-  },
-  {
-   "title": "Saudi-Houthi conflict escalation",
-   "headlines": [
-    "Houthi drone strikes hit Riyadh tower and Saudi Red Sea island power plant",
-    "Houthi projectile strikes Riyadh's Kingdom Tower, injuring 13 people",
-    "Yemen's Houthis threaten Jeddah port and Riyadh towers after cross-border strikes",
-    "Saudi-led airstrike on Yemen prison kills 55 as fighting escalates",
-    "Houthis target Saudi sites as airstrikes kill nine in Yemen",
-    "Saudi Arabia intercepts Houthi missile amid strike on Jazan power plant",
-    "Yemen's Houthis claim strikes on Saudi energy facilities"
-   ]
-  },
-  {
-   "title": "West Bengal Asansol coal mine explosion",
+   "title": "West Bengal Asansol coal mine disaster",
    "headlines": [
     "Underground explosion at Asansol coal mine traps dozens of workers",
     "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
@@ -185,125 +148,17 @@
    ]
   },
   {
-   "title": "Vandalur zoo tiger escape",
-   "headlines": [
-    "Escaped tiger at Vandalur zoo evades capture despite tranquiliser dart",
-    "Escaped Bengal tiger GFD22 recaptured alive near Chennai rescue centre"
-   ]
-  },
-  {
-   "title": "Malaysia repatriation of Myanmar nationals",
-   "headlines": [
-    "Malaysia begins second sea repatriation of Myanmar nationals",
-    "Malaysia repatriates 1,450 Myanmar nationals despite UN safety concerns"
-   ]
-  },
-  {
-   "title": "US ban on Chinese automobile imports",
-   "headlines": [
-    "US House approves bipartisan legislation to ban imports of Chinese automobiles",
-    "US Senate votes unanimously to ban Chinese vehicles until 2042"
-   ]
-  },
-  {
-   "title": "Nvidia AI chip smuggling to China",
-   "headlines": [
-    "US charges executive with routing Nvidia AI servers to China",
-    "Alice Huang ran Megaspeed affiliate after exit amid Nvidia chip probe",
-    "Two Indians arrested in California with $200 million stolen Nvidia chips",
-    "US Commerce Secretary Lutnick grilled in Senate over Nvidia chip smuggling",
-    "US Senate approves export control package to curb AI chips to China"
-   ]
-  },
-  {
-   "title": "UN peacekeepers killed in Syria",
-   "headlines": [
-    "Israeli artillery strike kills Nepalese UN peacekeepers in southern Syria",
-    "Nepal and Syria demand UN probe of peacekeeper deaths"
-   ]
-  },
-  {
-   "title": "Lebanon crisis and Hezbollah protests",
-   "headlines": [
-    "Hezbollah calls nationwide strike following Lebanese explosives probe",
-    "One dead after Hezbollah stages mass anti-government rally in Beirut"
-   ]
-  },
-  {
-   "title": "Bangladesh clashes over Sheikh Hasina return",
-   "headlines": [
-    "Seven killed in Bangladesh clashes over Sheikh Hasina's planned return",
-    "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead"
-   ]
-  },
-  {
-   "title": "US-South Korea troop withdrawal dispute",
-   "headlines": [
-    "Trump warns South Korea of US troop pullout over trade deficit",
-    "South Korea denies holding talks with US on troop withdrawal"
-   ]
-  },
-  {
-   "title": "UN Secretary-General election deadlock",
-   "headlines": [
-    "UN Security Council deadlocked in 11th straw poll for next secretary-general",
-    "UN Security Council deadlocked on next secretary-general, plans caretaker appointment"
-   ]
-  },
-  {
-   "title": "Sara Duterte impeachment trial",
+   "title": "Philippine Vice President impeachment trial",
    "headlines": [
     "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
     "Philippine Senate prepares for impeachment verdict on Sara Duterte"
    ]
   },
   {
-   "title": "2026 Miami G20 Summit",
+   "title": "Bangladesh political unrest over Sheikh Hasina",
    "headlines": [
-    "Modi arrives in Miami for 21st G20 summit and Trump talks",
-    "Trump confirms Modi meeting at G20 as trade talks advance",
-    "Donald Trump announces India-US trade deal framework at Miami G20 summit",
-    "India, Australia, and Canada hold first ACITI Leaders' Summit in Miami",
-    "Modi announces 100 GW nuclear target and AI compute initiative at G20",
-    "PM Modi proposes DEEP, FAIR, and FAST initiatives at G20 summit"
-   ]
-  },
-  {
-   "title": "Netflix acquires FIFA World Cup streaming rights",
-   "headlines": [
-    "Netflix wins US streaming rights for 2030 and 2034 Men's World Cups",
-    "Netflix secures U.S. broadcasting rights for 2030 and 2034 World Cups"
-   ]
-  },
-  {
-   "title": "AfD government in Saxony-Anhalt",
-   "headlines": [
-    "AfD takes power in Saxony-Anhalt, first German far-right state premier since WWII",
-    "Saxony-Anhalt premier sets up coordination office for remigration",
-    "German states approve commission to examine possible ban on far-right AfD"
-   ]
-  },
-  {
-   "title": "India-Pakistan border infiltration incidents",
-   "headlines": [
-    "BSF foils infiltration attempt along International Border in Samba",
-    "BSF rejects Pakistan claim on border intruder killed in Punjab",
-    "India summons Pakistan diplomat over armed border intrusion in Punjab"
-   ]
-  },
-  {
-   "title": "Colombia rebel violence escalation",
-   "headlines": [
-    "Colombian president says helicopter targeted in fatal drone attack",
-    "Colombian airstrike kills 20 FARC dissidents in Gulf Clan camp",
-    "At least 13 killed in southwestern Colombia shooting amid rebel escalation"
-   ]
-  },
-  {
-   "title": "Serbian Barič explosives factory blast",
-   "headlines": [
-    "Explosion at Serbian explosives plant kills 11 and injures over 1,700",
-    "Serbia seeks international probe into deadly Barič explosives factory blast"
+    "Seven killed in Bangladesh clashes over Sheikh Hasina's planned return",
+    "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead"
    ]
   }
  ]
