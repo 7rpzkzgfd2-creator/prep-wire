@@ -42,74 +42,32 @@
   {
    "title": "World Chess Championship 2026",
    "headlines": [
-    "Gukesh defeats Sindarov in Game 11 of World Chess Championship",
     "Sindarov takes 7-5 lead against Gukesh in World Chess Championship Game 12",
     "Sindarov takes World Chess Championship lead against Gukesh in record-breaking match",
     "Uzbek prodigy Javokhir Sindarov crowned world chess champion"
    ]
   },
   {
-   "title": "Israel-Gaza war",
+   "title": "Nipah virus outbreak in India",
    "headlines": [
-    "Severe winter weather damages over 100,000 displaced Palestinian tents in Gaza",
+    "Two confirmed dead from Nipah virus in southern India",
+    "Nipah virus death toll hits five in southern India"
+   ]
+  },
+  {
+   "title": "Israel government transition",
+   "headlines": [
     "Eisenkot nears Israeli government deal and pledges October 7 inquiry",
     "Gadi Eisenkot set to replace Netanyahu as Israeli PM after coalition deal",
-    "Gadi Eisenkot sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure",
-    "Israeli Prime Minister Gadi Eisenkot names Ron Prosor as US ambassador",
-    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
-    "Israel and EU pledge to repair relations during Jerusalem meeting",
-    "Israeli Prime Minister Gadi Eisenkot vows crackdown after Jerusalem protests turn violent",
-    "Egypt and Board of Peace sign deal to train Gaza police",
-    "US administration bypasses Congress to approve $7 billion arms sale to Israel",
-    "Thousands protest in Tel Aviv against Gadi Eisenkot's new government",
-    "Violent protests erupt in Tel Aviv against Eisenkot government",
-    "Israel increases security for minister amid violent right-wing protests"
+    "Gadi Eisenkot sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure"
    ]
   },
   {
-   "title": "US-Iran war and Hormuz",
-   "headlines": [
-    "Houthi drone strikes hit Riyadh tower and Saudi Red Sea island power plant",
-    "Tankers hit mines in Hormuz as projectile strikes ship off UAE",
-    "Iran declares nationwide holiday over energy shortages and flu outbreak",
-    "Yemen's Houthis threaten Jeddah port and Riyadh towers after cross-border strikes",
-    "Saudi-led airstrike on Yemen prison kills 55 as fighting escalates",
-    "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
-    "Iran says five tankers caught fire from mines in Strait of Hormuz",
-    "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base",
-    "Crude prices surge following tanker strikes in Persian Gulf and Basra",
-    "Saudi Arabia intercepts Houthi missile amid strike on Jazan power plant",
-    "Yemen's Houthis claim strikes on Saudi energy facilities",
-    "US Senate to probe war in Iran as service members exit",
-    "Tanker attacks in Strait of Hormuz push Brent crude to $90.50",
-    "Iran targets US Patriot missile system at Kuwait airbase"
-   ]
-  },
-  {
-   "title": "Russia-Ukraine war",
-   "headlines": [
-    "Zelensky urges US pressure on Russia as US shutdown threatens aid",
-    "Zelenskyy warns US troop pullout would weaken Russian deterrence",
-    "Putin holds annual year-end news conference amid ongoing Ukraine conflict",
-    "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
-    "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
-    "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
-    "Trump presses Zelenskyy on peace deal as prisoner swap agreed",
-    "European leaders challenge Vladimir Putin over Ukraine during remote G20 address",
-    "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
-    "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus",
-    "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
-    "Valerii Zaluzhnyi resigns as Ukraine ambassador to United Kingdom",
-    "Romania blames Russia after drone attacks hit Black Sea ships",
-    "Ukraine identifies 66-year-old suspect in fatal Kyiv car bombing",
-    "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge"
-   ]
-  },
-  {
-   "title": "India-Canada diplomatic and trade talks",
+   "title": "India-Canada trade and strategic talks",
    "headlines": [
     "India and Canada negotiate CEPA targeting $50 billion bilateral trade by 2030",
     "Cabinet approves classified intelligence pact with Canada ahead of Modi visit",
+    "Canada to create its first dedicated foreign intelligence agency",
     "PM Narendra Modi visits Canada to revive trade talks and repair bilateral ties",
     "India and Canada sign mobility agreement and target $70 billion trade",
     "India and Canada conclude CEPA negotiations targeting C$70 billion trade",
@@ -118,16 +76,23 @@
    ]
   },
   {
-   "title": "SpiceJet financial and regulatory crisis",
+   "title": "US-Saudi nuclear and trade relations",
    "headlines": [
-    "SpiceJet auditor quits and seeks Rs 250 crore lifeline",
-    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
-    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares",
-    "SpiceJet chairman denies shutdown as staff protest over unpaid salaries"
+    "US Senate rejects motion to block Trump's Saudi nuclear agreement",
+    "Donald Trump announces India-US trade deal framework at Miami G20 summit"
    ]
   },
   {
-   "title": "India-EU Free Trade Agreement",
+   "title": "Nvidia AI server smuggling probe",
+   "headlines": [
+    "US charges executive with routing Nvidia AI servers to China",
+    "Alice Huang ran Megaspeed affiliate after exit amid Nvidia chip probe",
+    "Two Indians arrested in California with $200 million stolen Nvidia chips",
+    "US Commerce Secretary Lutnick grilled in Senate over Nvidia chip smuggling"
+   ]
+  },
+  {
+   "title": "EU-India Free Trade Agreement",
    "headlines": [
     "EU Council clears India-EU FTA; signing set for Dec 16 in Brussels",
     "India and European Union to sign free trade agreement in Brussels",
@@ -136,7 +101,69 @@
    ]
   },
   {
-   "title": "West Bengal Asansol coal mine disaster",
+   "title": "Houthi attacks and Middle East tensions",
+   "headlines": [
+    "Houthi projectile strikes Riyadh's Kingdom Tower, injuring 13 people",
+    "Yemen's Houthis threaten Jeddah port and Riyadh towers after cross-border strikes",
+    "Houthis target Saudi sites as airstrikes kill nine in Yemen",
+    "Saudi Arabia intercepts Houthi missile amid strike on Jazan power plant",
+    "Yemen's Houthis claim strikes on Saudi energy facilities"
+   ]
+  },
+  {
+   "title": "SpiceJet financial and regulatory crisis",
+   "headlines": [
+    "BSE suspends trading in SpiceJet shares as cash-strapped airline moves SAT",
+    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares",
+    "SEBI investigates SpiceJet auditor resignation amid cash crunch",
+    "SpiceJet chairman denies shutdown as staff protest over unpaid salaries"
+   ]
+  },
+  {
+   "title": "Russia-Ukraine war",
+   "headlines": [
+    "Zelenskyy warns US troop pullout would weaken Russian deterrence",
+    "Putin holds annual year-end news conference amid ongoing Ukraine conflict",
+    "Rubio calls Zelenskyy ungrateful as US-Ukraine tensions rise",
+    "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
+    "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
+    "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
+    "Trump presses Zelenskyy on peace deal as prisoner swap agreed",
+    "European leaders challenge Vladimir Putin over Ukraine during remote G20 address",
+    "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
+    "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus",
+    "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
+    "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge",
+    "Russian strikes hit Kyiv and Zaporizhzhia before holiday ceasefire"
+   ]
+  },
+  {
+   "title": "Twin tropical cyclones Kaani and Bertrand",
+   "headlines": [
+    "Cyclone Kaani strikes Maldives as rare twin storms swirl across equator",
+    "Twin tropical cyclones Kaani and Bertrand form near equator in Indian Ocean"
+   ]
+  },
+  {
+   "title": "US-China trade and technology curbs",
+   "headlines": [
+    "US House approves bipartisan legislation to ban imports of Chinese automobiles",
+    "United States to extend trade truce with China ahead of G20 summit",
+    "US Senate votes unanimously to ban Chinese vehicles until 2042",
+    "US Senate approves export control package to curb AI chips to China",
+    "US Congress approves strict controls on AI chip exports to China",
+    "Global markets rally as Trump questions US chip export curbs"
+   ]
+  },
+  {
+   "title": "Philippine Senate impeachment of Sara Duterte",
+   "headlines": [
+    "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
+    "Philippine Senate prepares for impeachment verdict on Sara Duterte"
+   ]
+  },
+  {
+   "title": "Asansol coal mine explosion and rescue",
    "headlines": [
     "Underground explosion at Asansol coal mine traps dozens of workers",
     "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
@@ -148,17 +175,38 @@
    ]
   },
   {
-   "title": "Philippine Vice President impeachment trial",
+   "title": "CLAT-UG 2027 answer key controversy",
    "headlines": [
-    "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
-    "Philippine Senate prepares for impeachment verdict on Sara Duterte"
+    "NLU Consortium pauses CLAT-UG 2027 counselling amid answer key controversy",
+    "NLU Consortium to move Supreme Court over CLAT-UG 2027 final answer key"
    ]
   },
   {
    "title": "Bangladesh political unrest over Sheikh Hasina",
    "headlines": [
     "Seven killed in Bangladesh clashes over Sheikh Hasina's planned return",
-    "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead"
+    "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead",
+    "India calls for peace as Hasina signals return to Bangladesh"
+   ]
+  },
+  {
+   "title": "US-Iran conflict and Strait of Hormuz",
+   "headlines": [
+    "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
+    "Iran says five tankers caught fire from mines in Strait of Hormuz",
+    "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base",
+    "Crude prices surge following tanker strikes in Persian Gulf and Basra",
+    "Tanker attacks in Strait of Hormuz push Brent crude to $90.50",
+    "Iran blames US for drone strike in Iraq killing four people",
+    "Iran targets US Patriot missile system at Kuwait airbase",
+    "Three merchant vessels carrying Indian crew struck by projectiles in West Asia"
+   ]
+  },
+  {
+   "title": "Starship test flight operations",
+   "headlines": [
+    "SpaceX postpones 16th Starship test flight after ground fuel leak",
+    "SpaceX catches Super Heavy booster during Starship double catch attempt"
    ]
   }
  ]
