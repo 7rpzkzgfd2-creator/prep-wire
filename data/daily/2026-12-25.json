@@ -1,0 +1,1410 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-24",
+   "headline": "Lok Sabha passes three GST Bills removing officers' arrest powers",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Lok Sabha passed three Goods and Services Tax amendment bills to reduce compliance costs and curb discretionary enforcement powers. The legislation removes the power of GST officers to make arrests, raises the criminal prosecution threshold to Rs 5 crore, and waives tax notices for amounts below Rs 10,000. It also validates consolidated show-cause notices issued across multiple financial years to resolve conflicting court rulings.",
+   "pointers": [
+    "Passed Central GST, Integrated GST, and Union Territory GST (Amendment) Bills, 2026.",
+    "Raises the threshold for criminal prosecution to Rs 5 crore and eliminates officers' arrest powers under GST law.",
+    "Abolishes tax notices for disputed amounts below Rs 10,000 and settles live outstanding notices under the threshold.",
+    "Validates consolidated show-cause notices for multiple financial years issued since July 1, 2017.",
+    "ET reports target implementation of April 1, 2027; The Hindu notes IGST amendments target January 1, 2027.",
+    "GST taxpayer base expanded from 66.5 lakh in 2017 to 1.70 crore in 2026."
+   ],
+   "examAngle": "Questions may cover GST statutory amendments, prosecution thresholds, and dispute resolution mechanisms.",
+   "interviewQ": "How does removing tax officials' arrest powers impact compliance culture and business sentiment in India?",
+   "upsc": "GS3: Indian Economy - Goods and Services Tax reforms",
+   "keyTerms": [
+    {
+     "term": "Show-Cause Notice",
+     "meaning": "A formal order requiring a party to explain why statutory tax or legal proceedings should not be initiated against them."
+    }
+   ],
+   "quiz": {
+    "q": "What is the revised threshold for initiating criminal prosecution under the GST Amendment Bills passed in December 2026?",
+    "options": [
+     "Rs 1 crore",
+     "Rs 2 crore",
+     "Rs 5 crore",
+     "Rs 10 crore"
+    ],
+    "answer": 2,
+    "explain": "The amended GST legislation raises the threshold limit for criminal prosecution to Rs 5 crore."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/next-phase-of-gst-reforms-to-bring-certainty-cut-compliance-costs-fm-nirmala-sitharaman/articleshow/137025829.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece"
+    }
+   ],
+   "id": "d20261225-001"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Lok Sabha sends Banking Reforms Bill to Standing Committee",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Union Finance Minister Nirmala Sitharaman introduced the Banking Corporate Governance Reforms Bill, 2026 in the Lok Sabha before agreeing to send it to the Standing Committee on Finance. The bill proposes raising the foreign direct investment limit in public sector banks to 49% from 20% while keeping majority state ownership. It also mandates board diversity and tightens regulations on acquiring major shareholdings.",
+   "pointers": [
+    "Proposes raising the foreign direct investment cap in public sector banks from 20% to 49%.",
+    "Caps voting rights for non-government shareholders at 10% and mandates RBI approval for acquiring a 5% or larger stake.",
+    "Mandates at least one woman independent director on public sector bank boards.",
+    "Amends the SBI Act, 1955, alongside the Banking Companies Acts of 1970 and 1980.",
+    "Referred to the Parliamentary Standing Committee on Finance following objections from Opposition MPs."
+   ],
+   "examAngle": "Expect questions on foreign investment ceilings in state banks, voting rights caps, and banking governance laws.",
+   "interviewQ": "Does increasing foreign direct investment limits in public sector banks jeopardize their social banking mandates?",
+   "upsc": "GS3: Indian Economy - Banking sector reforms and governance",
+   "keyTerms": [
+    {
+     "term": "Foreign Direct Investment",
+     "meaning": "An investment made by an individual or enterprise from one country into business interests located in another country."
+    }
+   ],
+   "quiz": {
+    "q": "What foreign direct investment ceiling does the Banking Corporate Governance Reforms Bill, 2026 propose for public sector banks?",
+    "options": [
+     "20%",
+     "49%",
+     "51%",
+     "74%"
+    ],
+    "answer": 1,
+    "explain": "The bill proposes raising the foreign investment limit in public sector banks from 20% to 49%."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-nirmala-sitharaman-introduces-banking-reforms-bill-in-lok-sabha-proposes-raising-fdi-limit-in-psu-banks-to-49/articleshow/137025100.cms"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/banking-reforms-bill-sent-to-parl-standing-committee-101798140198434.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5"
+    }
+   ],
+   "id": "d20261225-002"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Union Cabinet approves revised Bilateral Investment Treaty model",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Union Cabinet approved a revamped Bilateral Investment Treaty model framework to boost foreign direct investment and rebuild investor confidence. The new model reduces the mandatory waiting period for foreign investors to pursue local legal remedies before initiating international arbitration. It also extends investment protections following treaty termination while keeping tax matters outside treaty scope.",
+   "pointers": [
+    "Cuts the compulsory domestic litigation requirement to 1 year from 5 years before going to international arbitration.",
+    "Extends post-termination investment protection for foreign assets to 10 years from 5 years.",
+    "Retains the exclusion of sovereign taxation disputes from international arbitration.",
+    "Approved by the Union Cabinet chaired by Prime Minister Narendra Modi on December 24, 2026.",
+    "Framework aims to stabilize capital after net foreign equity outflows exceeded $30 billion across 2025 and 2026."
+   ],
+   "examAngle": "Questions may test investor-state dispute settlement mechanisms, domestic remedy clauses, and India's BIT policies.",
+   "interviewQ": "How does shortening the domestic litigation requirement in investment treaties balance state sovereignty with investor rights?",
+   "upsc": "GS3: Indian Economy - Investment models and foreign trade policy",
+   "keyTerms": [
+    {
+     "term": "Bilateral Investment Treaty",
+     "meaning": "An agreement between two countries establishing terms for foreign private investments made by investors of one state in another."
+    }
+   ],
+   "quiz": {
+    "q": "How long must foreign investors pursue legal remedies in domestic courts before seeking international arbitration under the new BIT model?",
+    "options": [
+     "5 years",
+     "3 years",
+     "2 years",
+     "1 year"
+    ],
+    "answer": 3,
+    "explain": "The revised BIT model cuts the mandatory domestic court litigation period to one year from five years."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/policy/india-approves-new-bilateral-investment-treaty-model-cuts-arbitration-wait-to-one-year/article71853830.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkxUOFp6WFQ3VG11a3UzRHhnVjI4aFg5TXBwRlN1U25rOVMzQWhUWHVoaDlLUE1RdTRDQmZySWdZdllXZDRRVU01eUc2NFJ1c3VtQkxvcm5sQ1dOTVl5ZDM0OUpQV1BkbXBFTEY2SVFud2otTGxoYVc3MFhmNWMtazZaR2tEUUViS2FZWTREM1Zrd0p0eVpMNUwtcWlUQXN1QjIwWG50ellORmEwUExlTTdzU3B0alhndGJ6eE5jWXA3cnpISHFCR0cyT1RVYXJONF9oWjItNmlLQdIB3wFBVV95cUxNeFpNaUF4NDVHSlE4ckM4WG43WG9yNTRoOS1McDRPQW9ld0F1UW1INVFWYlJ4UG9kSnhMbW5NTkFjbHpNNjVrV19ROWdnZzh0VGpydUJ0aWg5NXcwOXVTRFVPazhLR0FMZkItLUhKUWNxaWVLdmUzZXo2RUFYVkUxXzZrWU9xQUQ3UG9ES1pQV1NyZnRjN1lyZzBuQUhvTnh4dk5qdFpMa2VwMkM0SDZ5clVNMmxjWDBIWmJzc3NmY1BMMjkzUExsblVXeEdVamRUbGtGakl6OE5PNEkwTmxB?oc=5"
+    }
+   ],
+   "id": "d20261225-003"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "RBI Bulletin flags rising food inflation and subsidy expenditure",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Reserve Bank of India noted in its December State of the Economy report that inflationary pressures are broadening, with headline CPI reaching 6.17% in November. Inflation breached the central bank's upper tolerance band of 6% for the second straight month, driven by elevated food costs. The bulletin also warned that rising global commodity prices and El Niño risks are straining government spending on food and fertiliser subsidies.",
+   "pointers": [
+    "Headline CPI inflation rose to 6.17% in November 2026 from 6.09% in October, remaining above the 6% limit.",
+    "Core CPI inflation held flat at 4.5%, while Wholesale Price Index (WPI) inflation eased to 11.9%.",
+    "Five states—Karnataka, Tamil Nadu, Odisha, Andhra Pradesh, and Madhya Pradesh—contributed 30% of total national inflation.",
+    "Centre spent 69.8% of its annual fertiliser subsidy budget in the first half (April-September) of FY27.",
+    "Rabi season nutrient-based subsidy requirement of Rs 62,370 crore exceeds the annual budget allocation of Rs 54,000 crore."
+   ],
+   "examAngle": "Expect MCQs on monetary target bands, WPI versus CPI movements, and fiscal subsidy trends.",
+   "interviewQ": "How should the central bank adjust monetary policy when growth is strong but inflation is driven by supply-side food shocks?",
+   "upsc": "GS3: Indian Economy - Inflation management and fiscal policy",
+   "keyTerms": [
+    {
+     "term": "Headline Inflation",
+     "meaning": "The total inflation measure derived from the Consumer Price Index, including volatile food and energy prices."
+    }
+   ],
+   "quiz": {
+    "q": "What was India's headline Consumer Price Index (CPI) inflation rate in November 2026 as per the RBI Bulletin?",
+    "options": [
+     "6.17%",
+     "6.09%",
+     "5.30%",
+     "4.50%"
+    ],
+    "answer": 0,
+    "explain": "Headline CPI inflation reached 6.17% in November 2026, rising from 6.09% in October."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQajY4YjBLZ1B5Mkd5d3kzc0xmV2hNUmhFWkd4U3QzQnhDQnJIQW5nOWlja1h2SUNwV2JxTmVhQkhOVlBiNGJRd3R6SXBNZVIyMVZCS2RCT2pHMDV5ZHZoVnc1SEd1clduRlM0Q001T3BLU054REhBOHFmTmR1TC1BUURXeDdlWHB1YjFHSGFiNWVfUWlHZ0NPVWVsbnNNQUhia0RTNFI4ajVUdjRNcHV4aTV6YkF6cnl0WEFnN1o3NEJpRm4wQXRic1poYUk4eFlqa0dxYtIB2gFBVV95cUxQSVl5cDduWUpTVXlDblY4bXhuZHNDdHFhbUFRTF9IRVZGVU0waTcwMEVmc3BxenRaQXlXcDg5UGQ4cXdVUUlXbkZEUlBZcjU3djlUU2hGdUdvREY3YVdYZjRDUWYzRnJPbjVHRUx2VGJQdmRlUkFuZkpIVzYzb0k4ZVZKQllyd3lSVGhuTTJFcWtSS1Zub3hoT083NU9NYjkzMGpNRkZYd0p3TW1hVnRJVkdDWEpFdE5hQld2TWVRRzFHc0N1ai1veUY2LWEwRmg3ZGtIZU5kZWJ5UQ?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-bulletin-warns-west-asia-conflict-and-el-nio-could-push-indias-fertiliser-subsidy-bill-beyond-budget-estimates/articleshow/137019788.cms"
+    }
+   ],
+   "id": "d20261225-004"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "US President orders review of job offshoring via capability centres",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "US President Donald Trump issued a executive memorandum ordering an evaluation of American job offshoring through foreign Global Capability Centres. The directive followed supermarket chain Kroger eliminating 3,000 corporate roles to establish operations in Bengaluru. The US administration also suspended green card certification processing for affected firms and proposed steep fees on H-1B visas.",
+   "pointers": [
+    "Gives the US Council of Economic Advisers 45 days to assess job offshoring across domestic industries.",
+    "Orders a separate 90-day review on restricting foreign outsourcing by federal contractors.",
+    "Triggered by supermarket chain Kroger cutting 3,000 US corporate positions to move roles to Bengaluru.",
+    "Suspended Permanent Labour Certification (PERM) green card processing for companies including Kroger and Microsoft.",
+    "PwC India reports over 2,100 GCCs in India employing 23 lakh people; a White House factsheet puts US-run GCCs globally at nearly 1,800."
+   ],
+   "examAngle": "Questions may assess foreign trade policies, service exports, and international labor mobility barriers.",
+   "interviewQ": "How should Indian technology firms and Global Capability Centres navigate growing protectionist moves against job offshoring in Western countries?",
+   "upsc": "GS2: Effect of policies and politics of developed countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Global Capability Centre",
+     "meaning": "An offshore captive facility established by a multinational firm to handle corporate operations, technology, and analytics internally."
+    }
+   ],
+   "quiz": {
+    "q": "How many days has the US Council of Economic Advisers been given to evaluate job offshoring under the presidential memorandum?",
+    "options": [
+     "30 days",
+     "45 days",
+     "60 days",
+     "90 days"
+    ],
+    "answer": 1,
+    "explain": "The presidential memorandum directs the Council of Economic Advisers to complete its job offshoring evaluation within 45 days."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5"
+    }
+   ],
+   "id": "d20261225-005"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Suicide bombing at funeral in northwest Pakistan kills at least 19",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "A suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province killed at least 19 people and wounded over 50. Local police blamed the attack on the Pakistani Taliban, which denied involvement.",
+   "pointers": [
+    "The blast occurred at a funeral held in the Bara area of Khyber Pakhtunkhwa province for two people shot the previous day.",
+    "Death figures varied across reports: DW and Times of India reported 27 dead, while the BBC and Reuters put the toll at at least 19.",
+    "More than 50 people were wounded in the explosion.",
+    "Local police blamed the attack on Fitna al Khawarij, a term authorities use for the Pakistani Taliban, which denied involvement.",
+    "President Asif Ali Zardari and Prime Minister Shehbaz Sharif condemned the attack and ordered a detailed probe."
+   ],
+   "examAngle": "Questions on Pakistan's internal security threats, the resurgence of the Tehreek-e-Taliban Pakistan (TTP) near the Afghan border, and regional stability in South Asia can feature in UPSC Mains GS2.",
+   "interviewQ": "How does the deteriorating security situation in Pakistan's border provinces impact India's strategic calculations?",
+   "upsc": "GS2: India and its neighbourhood- relations. / Security challenges and their management in border areas.",
+   "keyTerms": [],
+   "quiz": {
+    "q": "In which Pakistani province did the funeral suicide bombing take place?",
+    "options": [
+     "Balochistan",
+     "Punjab",
+     "Khyber Pakhtunkhwa",
+     "Sindh"
+    ],
+    "answer": 2,
+    "explain": "The suicide bombing occurred at a funeral in the Bara area of Khyber Pakhtunkhwa province."
+   },
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1pHLXJHQnBoeXVCT2d1TW9YcFpJb1BtZ0NaSnR6dXhiZ2RnOGttN1M1dkZQSW9Bb20zU1JjaXpuOFdKNDdWZU50dmZONW5HNFY5T041b2kyNHdGb09SenFfRmM3UjNsZzVYb0pDM3dUc0xkZmNXT044VEEwXzZEcnVROWtoQlp3RjZKaXcwQ2oxSEhXWmgxSdIBmAFBVV95cUxNbmdUQ1dRNC10YkpEOFVQQk1ZbmdTSE1BSmRlNHNkZ3ZlYklDaGZKSXNrNnRPR09Rb0E3ZG5hQi1WazlMNFV4eTJuSmRFTGMxeExIdzZRU1BncWJRcjAyY0haRXQ5X0FYeFJ4NXpidlhLeUxSdk9Qd3I3WGptb3VpaW5PRVpzbDNzN3ZjLWctTnMxMmw5TGRsOQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5"
+    }
+   ],
+   "id": "d20261225-006"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Zelensky and Putin say holiday truce holding as leaders urge extension",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "A US-brokered 48-hour Christmas ceasefire between Russia and Ukraine largely held, prompting Kyiv and European allies to propose an extension to two weeks. Both sides reported minor truce violations along the front lines.",
+   "pointers": [
+    "The 48-hour ceasefire began at 21:00 GMT on Wednesday, timed to coincide with Christmas.",
+    "It is the first of three short truces brokered by the US covering Christmas, New Year's, and Orthodox Christmas on January 7.",
+    "Ukraine and European leaders, including the UK, France, Germany, Italy, and Poland, called for a full two-week extension.",
+    "President Vladimir Putin stated Moscow received no official requests for prolongation beyond the agreed schedule.",
+    "Belgium announced the official transfer of 10 F-16 fighter jets to Ukraine to support its air defense."
+   ],
+   "examAngle": "UPSC aspirants should note the diplomatic interventions by the US and European nations in the Russia-Ukraine conflict, alongside challenges of sustaining temporary ceasefires.",
+   "interviewQ": "Do temporary holiday ceasefires offer a realistic pathway to a permanent peace settlement in protracted conflicts like the Russia-Ukraine war?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [],
+   "quiz": {
+    "q": "How many total holiday ceasefires were brokered by the US for the Christmas and New Year period between Russia and Ukraine?",
+    "options": [
+     "One",
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "answer": 2,
+    "explain": "The US brokered three short ceasefires timed for Christmas, New Year's Eve/Day, and Orthodox Christmas."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261225-007"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Bangladesh tightens security as exiled former leader Sheikh Hasina vows return",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Bangladeshi authorities stepped up nationwide security and restricted cross-border rail links with India as exiled former prime minister Sheikh Hasina planned a return home. Hasina faces a death sentence following her ouster in August 2024.",
+   "pointers": [
+    "Sheikh Hasina fled to India in August 2024 following a student-led mass uprising against her government.",
+    "She planned to return to Dhaka via the Benapole-Petrapole land crossing or fly in from Kolkata.",
+    "Authorities in Dhaka warned she would be arrested immediately upon arrival due to a tribunal death sentence for crimes against humanity.",
+    "Bangladesh restricted Indian freight trains at two cross-border rail links, stranding eight loaded trains until December 31.",
+    "Bangladesh is currently led by Prime Minister Tarique Rahman, whose BNP won elections in February."
+   ],
+   "examAngle": "Crucial for understanding bilateral ties between India and Bangladesh, geopolitical asylum, and domestic political transitions in India's neighborhood.",
+   "interviewQ": "How should India balance its historical diplomatic ties with Bangladesh against Dhaka's extradition demands for Sheikh Hasina?",
+   "upsc": "GS2: India and its neighbourhood- relations.",
+   "keyTerms": [
+    {
+     "term": "Awami League",
+     "meaning": "The political party formerly led by Bangladesh's ousted long-serving prime minister Sheikh Hasina."
+    }
+   ],
+   "quiz": {
+    "q": "Through which border crossing did Sheikh Hasina's aides indicate she might re-enter Bangladesh from India?",
+    "options": [
+     "Agartala-Akhaura",
+     "Benapole-Petrapole",
+     "Dawki-Tamabil",
+     "Changrabandha-Burimari"
+    ],
+    "answer": 1,
+    "explain": "Aides stated Hasina planned a homecoming via the Benapole-Petrapole land crossing from West Bengal."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-bangladesh-return-live-updates-kolkata-benapole-petrapole-border-awami-league-protests-dhaka-news-101798165424188.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261225-008"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "RBI mandates Rs 100 daily compensation for delayed digital payment reversals",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Reserve Bank of India issued consolidated customer protection directions mandating a Rs 100 per day penalty for payment entities failing to reverse failed digital transactions within prescribed timelines. The rules cover ATMs, UPI, IMPS, and prepaid instruments.",
+   "pointers": [
+    "Banks must reverse failed ATM cash-withdrawal transactions within five days or pay Rs 100 per day in compensation.",
+    "For UPI transfers where a sender's account is debited but the beneficiary is not credited, reversal must happen within one day.",
+    "Where a UPI payment is debited but merchant confirmation is pending, auto-reversal must occur within five days.",
+    "Payment system operators are mandated to store all payment data exclusively within India.",
+    "The central bank instructed operators not to introduce new proprietary QR codes, restricting them to UPI QR and Bharat QR frameworks."
+   ],
+   "examAngle": "Important for banking awareness sections in SNAP and XAT, and questions on digital public infrastructure regulation in UPSC GS3.",
+   "interviewQ": "What are the consumer protection implications of the RBI's strict turnaround time mandates for digital payment reversals?",
+   "upsc": "GS3: Indian Economy - Mobilisation of Resources, Banking and Monetary Policy.",
+   "keyTerms": [
+    {
+     "term": "Unified Payments Interface (UPI)",
+     "meaning": "An instant real-time payment system developed by the National Payments Corporation of India facilitating inter-bank transactions."
+    }
+   ],
+   "quiz": {
+    "q": "Under the RBI's Digital Payments Directions 2026, what is the daily penalty amount mandated for delayed reversals of failed transactions?",
+    "options": [
+     "Rs 50",
+     "Rs 100",
+     "Rs 200",
+     "Rs 500"
+    ],
+    "answer": 1,
+    "explain": "The RBI mandated a compensation of Rs 100 per day for delays beyond prescribed timelines."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-sets-rs-100-per-day-compensation-for-delayed-failed-upi-atm-transactions/articleshow/137020579.cms"
+    }
+   ],
+   "id": "d20261225-009"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "IT ministry consultation paper moots VPN registration and app interoperability",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Ministry of Electronics and Information Technology published a comprehensive online safety consultation paper proposing mandatory user registration for VPN providers and cross-platform message interoperability. Public inputs are invited until January 31.",
+   "pointers": [
+    "The consultation paper addresses online harms including deepfakes, cyberbullying, doxxing, cyber fraud, and child sexual exploitation material.",
+    "Union IT Minister Ashwini Vaishnaw stated that VPN service providers must register individual users to assist law enforcement agencies.",
+    "The ministry proposed that messaging apps like WhatsApp should support technological interoperability with other platforms, including domestic apps.",
+    "The paper emphasizes verification of users on messaging apps while acknowledging good-faith use of pseudonyms.",
+    "Comments on the 2,000-page consultation document are open until January 31, 2027."
+   ],
+   "examAngle": "Relevant for questions on cybersecurity, intermediary liability, digital privacy, and IT regulations in India (UPSC GS3).",
+   "interviewQ": "How can policymakers balance cybersecurity and law enforcement demands with individual privacy and anonymity rights provided by VPNs?",
+   "upsc": "GS3: IT and computers, cyber security, challenges to internal security.",
+   "keyTerms": [
+    {
+     "term": "Virtual Private Network (VPN)",
+     "meaning": "A service that encrypts internet traffic and disguises online identity, routing connection through a remote server."
+    }
+   ],
+   "quiz": {
+    "q": "Until what date are public comments invited on the Ministry of Electronics and Information Technology's online safety consultation paper?",
+    "options": [
+     "January 15, 2027",
+     "January 31, 2027",
+     "February 15, 2027",
+     "March 31, 2027"
+    ],
+    "answer": 1,
+    "explain": "The IT Ministry set the deadline for public comments on the consultation paper as January 31."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/it-ministry-publishes-online-safety-consultation-paper-mooting-vpn-registration-whatsapp-interoperability/article71853571.ece"
+    }
+   ],
+   "id": "d20261225-010"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Sebi proposes automated trading restrictions for all UPSI events",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Markets regulator Sebi has proposed expanding its automated Permanent Account Number freezing mechanism during trading window closures to cover all unpublished price-sensitive information events, rather than just financial results. The rollout will take place in phases, starting with Nifty 50 and Sensex companies on April 1, 2027, and concluding for all remaining listed firms on January 1, 2028.",
+   "pointers": [
+    "Regulator: Securities and Exchange Board of India (Sebi)",
+    "First phase implementation date: April 1, 2027, for Nifty 50 and Sensex companies",
+    "Interim coverage: Top 1,000 listed firms from July 1, 2027, and next 1,000 firms from October 1, 2027",
+    "Final phase coverage date: January 1, 2028, for remaining listed entities",
+    "Public comments deadline: January 14, 2027"
+   ],
+   "examAngle": "Can be asked as an objective question on Sebi regulations, compliance timelines, and insider trading frameworks in regulatory or UPSC exams.",
+   "interviewQ": "How does Sebi monitor and prevent insider trading during corporate disclosures beyond quarterly financial results?",
+   "upsc": "GS3: Indian Economy - Mobilisation of resources, growth and development, and regulation of financial markets.",
+   "keyTerms": [
+    {
+     "term": "UPSI",
+     "meaning": "Unpublished Price Sensitive Information refers to any information relating to a company or its securities that is not generally available and could materially affect its price."
+    }
+   ],
+   "quiz": {
+    "q": "From which date are Nifty 50 and Sensex companies proposed to come under Sebi's expanded automated PAN freezing framework for UPSI?",
+    "options": [
+     "January 1, 2027",
+     "April 1, 2027",
+     "July 1, 2027",
+     "January 1, 2028"
+    ],
+    "answer": 1,
+    "explain": "Sebi proposed that companies forming part of the Nifty 50 and Sensex will come under the framework from April 1, 2027."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
+    }
+   ],
+   "id": "d20261225-011"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Engineering services provider Quest Global Ltd. has filed draft papers to raise up to Rs 10,766 crore ($1.2 billion) through an initial public offering in India. The share sale includes a fresh issue of shares and an offer for sale by existing backers, including Carlyle Group.",
+   "pointers": [
+    "Total proposed issue size: Up to Rs 10,766 crore ($1.2 billion)",
+    "Fresh issue amount: Up to Rs 48 billion",
+    "Offer for sale amount: Up to Rs 59.66 billion by founders and investors",
+    "Key selling shareholders: Carlyle-controlled CA Plume Investments and True North Fund VI LLP",
+    "Global workforce: Over 23,000 employees and subcontractors across 15 countries"
+   ],
+   "examAngle": "Relevant for business awareness questions regarding large private equity exits and public market fundraisings in India.",
+   "interviewQ": "What are the primary objectives of an initial public offering for a mature private-equity-backed engineering services firm?",
+   "upsc": "GS3: Indian Economy - Growth, development and investment trends.",
+   "keyTerms": [
+    {
+     "term": "Offer for Sale (OFS)",
+     "meaning": "A mechanism allowing existing promoters and shareholders to sell their shares to the public in an IPO."
+    }
+   ],
+   "quiz": {
+    "q": "What is the total proposed fundraising size in rupees for Quest Global's initial public offering?",
+    "options": [
+     "Rs 5,966 crore",
+     "Rs 4,800 crore",
+     "Rs 10,766 crore",
+     "Rs 21,580 crore"
+    ],
+    "answer": 2,
+    "explain": "Quest Global filed draft papers to raise up to Rs 10,766 crore ($1.2 billion) through its IPO."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcU9vZUhQcE1OTHhpZ0xWZVZHX21lUHp5aGU0X3lSbmNMWS1nNzhOcE04Uk40X1o0Vmw4UGRLLXlYeEtBRmJOM2p5ZDlWMEYtTzg5ZEdrd0oyaEw5YnpZOEE2NHpqTWN6dUhVRmYtQWY0ZkhhVlVpeUxPWU9oZU00SE51TjNmekRiellPYWMxMVFFcGF5?oc=5"
+    }
+   ],
+   "id": "d20261225-012"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "US President Trump says weighing whether Cuba military action is necessary",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "US President Donald Trump stated he will decide within weeks whether military operations against Cuba are necessary, while maintaining economic pressure on the island nation. Cuban President Miguel Diaz-Canel responded by warning of combat readiness amid increased US naval exercises in the region.",
+   "pointers": [
+    "Timeline given by Trump: Decision expected in the next couple of weeks",
+    "Key US diplomat involved: Secretary of State Marco Rubio",
+    "Naval assets tracked: US military vessels including the USS Hershel 'Woody' Williams off Cuba's northern coast",
+    "Cuban leadership reaction: President Miguel Diaz-Canel inspected security briefings in military fatigues"
+   ],
+   "examAngle": "Important for international relations and US foreign policy shifts concerning Latin America and the Caribbean.",
+   "interviewQ": "How do US sanctions and regional blockades impact Caribbean political stability and sovereignty?",
+   "upsc": "GS2: International Relations - Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [
+    {
+     "term": "Embargo",
+     "meaning": "An official ban on trade or commercial activity with a particular country."
+    }
+   ],
+   "quiz": {
+    "q": "Who did US President Trump credit with speaking frequently to Cuba as part of Washington's diplomatic pressure campaign?",
+    "options": [
+     "Antonio Guterres",
+     "Marco Rubio",
+     "Miguel Diaz-Canel",
+     "Massad Boulos"
+    ],
+    "answer": 1,
+    "explain": "Trump stated that US Secretary of State Marco Rubio has been speaking to Cuba a lot."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
+    }
+   ],
+   "id": "d20261225-013"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Libya reopens Tripoli airport and eastern commander hands power to son",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Libya reopened Tripoli International Airport for commercial flights after a 12-year conflict-induced closure, coinciding with the nation's 75th Independence Day. Simultaneously, eastern military commander Khalifa Haftar formally transferred army command to his son Saddam Haftar, drawing immediate rejection from western political authorities.",
+   "pointers": [
+    "Airport closure duration: 12 years following 2014 conflict damage",
+    "Terminal 1 capacity: Six million passengers annually",
+    "New military appointment: Saddam Haftar named commander-in-chief of the eastern-based Libyan National Army",
+    "Political opposition: Tripoli-based High Council of State rejected the unilateral succession move"
+   ],
+   "examAngle": "Can be asked in current affairs questions concerning North African geopolitics, domestic divisions, and infrastructure recoveries.",
+   "interviewQ": "What are the fundamental challenges of achieving political and military unification in post-conflict states like Libya?",
+   "upsc": "GS2: International Relations - Important international institutions, agencies and fora- their structure, mandate.",
+   "keyTerms": [
+    {
+     "term": "Government of National Unity (GNU)",
+     "meaning": "The internationally recognized administration based in Tripoli, Libya."
+    }
+   ],
+   "quiz": {
+    "q": "For how many years was Tripoli International Airport closed prior to its reopening in December 2026?",
+    "options": [
+     "5 years",
+     "8 years",
+     "12 years",
+     "15 years"
+    ],
+    "answer": 2,
+    "explain": "Tripoli International Airport reopened after 12 years of closure following damage sustained in 2014 fighting."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
+    }
+   ],
+   "id": "d20261225-014"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Severe flooding kills at least 115 people in DR Congo capital Kinshasa",
+   "category": "environment",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "At least 115 people died following severe flooding and landslides triggered by heavy rainfall in Kinshasa, the capital of the Democratic Republic of Congo. The disaster affected thousands of households along riverbanks and prompted health warnings over potential cholera outbreaks.",
+   "pointers": [
+    "Death toll: At least 115 fatalities, with 81 deaths occurring between Wednesday and Thursday",
+    "Households affected: At least 5,600 households",
+    "City population: Nearly 19 million residents in Kinshasa",
+    "Primary causes: Heavy rainfall, overflowing of the Ndjili River, and poor urban drainage systems",
+    "Official response: National flag to be flown at half-staff"
+   ],
+   "examAngle": "Useful for questions on urban flooding, climate vulnerability in developing megacities, and disaster management protocols.",
+   "interviewQ": "How can rapidly growing megacities in developing nations mitigate recurring urban flash floods and infrastructure strain?",
+   "upsc": "GS3: Disaster Management - Causes, types and effects of natural disasters in urban and rural environments.",
+   "keyTerms": [
+    {
+     "term": "Flash Flood",
+     "meaning": "A rapid flooding of low-lying areas caused by heavy intense rainfall over a short period."
+    }
+   ],
+   "quiz": {
+    "q": "What is the estimated population of Kinshasa, the capital of the Democratic Republic of Congo, which was struck by severe floods?",
+    "options": [
+     "Nearly 5 million",
+     "Nearly 10 million",
+     "Nearly 14 million",
+     "Nearly 19 million"
+    ],
+    "answer": 3,
+    "explain": "Kinshasa is home to nearly 19 million people and sits along the Congo River."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece"
+    }
+   ],
+   "id": "d20261225-015"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Nasa astronauts hit snags during Christmas Eve spacewalk on ISS",
+   "category": "scitech",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Nasa astronauts Anil Menon and Joshua Kutryk undertook an emergency Christmas Eve spacewalk to replace a failed external cooling pump on the International Space Station. The mission was delayed after astronauts encountered a stuck spool positioning device and a finicky connector, pushing the completion of the repair to a follow-up spacewalk.",
+   "pointers": [
+    "The emergency spacewalk began on Thursday, December 24, 2026.",
+    "Astronaut Anil Menon traces his ancestry to Palakkad in Kerala.",
+    "The repair was necessitated by the unexpected shutdown of external cooling loop B on Monday.",
+    "A stuck spool positioning device and a stubborn ammonia line connector forced flight controllers to delay the pump replacement.",
+    "The next spacewalk is scheduled for Saturday, December 26, to install the 780lb spare pump module."
+   ],
+   "examAngle": "Questions can be framed on India-origin astronauts in international space missions or basic architecture of the International Space Station's thermal control systems.",
+   "interviewQ": "How do international cooperative science projects like the ISS function amid geopolitical friction on Earth?",
+   "upsc": "GS3: Science and Technology - space technology and missions",
+   "keyTerms": [
+    {
+     "term": "International Space Station (ISS)",
+     "meaning": "A habitable artificial satellite orbiting Earth, operational since 1998 and supported by multiple international space agencies."
+    }
+   ],
+   "quiz": {
+    "q": "Which astronaut pair undertook the emergency Christmas Eve spacewalk to repair the ISS cooling pump?",
+    "options": [
+     "Sunita Williams and Butch Wilmore",
+     "Anil Menon and Joshua Kutryk",
+     "Jared Isaacman and Rob Navias",
+     "Luke Delaney and Jessica Taveau"
+    ],
+    "answer": 1,
+    "explain": "Nasa astronaut Anil Menon and Canadian astronaut Joshua Kutryk performed the emergency spacewalk on December 24, 2026."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/science/watch-indian-origin-astronaut-anil-menon-canadian-colleague-begin-emergency-spacewalk-to-repair-iss-cooling-system/articleshow/137022544.cms"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261225-016"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Singapore to charge Megaspeed over Nvidia chip smuggling proceeds",
+   "category": "business",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Singaporean authorities are set to bring criminal charges against cloud-computing firm Megaspeed for handling criminal proceeds. The action escalates international investigations into allegations that the firm helped divert advanced Nvidia artificial intelligence chips to China in violation of export controls.",
+   "pointers": [
+    "Megaspeed faces two charges under Singaporean legislation governing the confiscation of proceeds from serious crimes.",
+    "Convicted companies face a maximum fine of S$1 million or twice the value of criminal proceeds, whichever is higher.",
+    "US prosecutors previously indicted businessman Shuwei Shao over a $2.5 billion chip-smuggling scheme linked to Megaspeed.",
+    "Washington blacklisted Megaspeed and an Alibaba subsidiary last month over export control concerns.",
+    "Singapore expanded its probe to include three other companies alongside Megaspeed."
+   ],
+   "examAngle": "Useful for understanding global semiconductor supply chains, US-China tech restrictions, and cross-border financial crime enforcement.",
+   "interviewQ": "How do geopolitical export controls on semiconductors impact global tech supply chains and cloud infrastructure providers?",
+   "upsc": "GS3: Indian Economy - industrial policy and international trade",
+   "keyTerms": [
+    {
+     "term": "Export Controls",
+     "meaning": "Government laws regulating the transfer of sensitive strategic technologies, hardware, and data to foreign nations."
+    }
+   ],
+   "quiz": {
+    "q": "Which cloud-computing firm is facing criminal charges in Singapore over proceeds linked to diverted Nvidia chips?",
+    "options": [
+     "Alibaba Cloud",
+     "Megaspeed",
+     "SK Hynix",
+     "Tencent Tech"
+    ],
+    "answer": 1,
+    "explain": "Singapore announced criminal charges against Megaspeed for handling proceeds related to the alleged diversion of advanced chips."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/nvidia-chip-smuggling-to-china-singapore-to-charge-megaspeed-over-criminal-proceeds-11798134307359.html"
+    }
+   ],
+   "id": "d20261225-017"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Dutch court orders immediate sales ban on Meta smart glasses",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "An Amsterdam court has banned the sale of Meta's camera-equipped smart glasses in the Netherlands, ruling that they pose structural risks to public privacy. Meta has also been prohibited from using Dutch user recordings to train AI models, facing daily fines for non-compliance.",
+   "pointers": [
+    "The Amsterdam District Court issued the interim ruling following a lawsuit brought by consumer and rights groups including Consumentenbond.",
+    "Meta faces potential fines of €100,000 per day starting January 18, up to a maximum cap of €10 million.",
+    "The ruling restricts Meta from processing or using recordings of Dutch residents for AI model training.",
+    "Meta stated it fundamentally disagrees with the decision and will appeal the ruling under EU GDPR frameworks.",
+    "More than 7 million AI-powered Meta Ray-Ban smart glasses were sold globally in the preceding year."
+   ],
+   "examAngle": "Important for questions regarding big tech regulation, data privacy laws in the European Union, and the General Data Protection Regulation (GDPR).",
+   "interviewQ": "Where do you draw the line between consumer utility in wearable AI devices and fundamental rights to privacy?",
+   "upsc": "GS3: Science and Technology - cybersecurity and data protection",
+   "keyTerms": [
+    {
+     "term": "General Data Protection Regulation (GDPR)",
+     "meaning": "A comprehensive data privacy regulation in European Union law that sets strict rules on data collection and processing."
+    }
+   ],
+   "quiz": {
+    "q": "Which European court ordered an immediate sales ban on Meta smart glasses over privacy concerns?",
+    "options": [
+     "Court of Justice of the European Union",
+     "Amsterdam District Court",
+     "Berlin Regional Court",
+     "Paris High Court"
+    ],
+    "answer": 1,
+    "explain": "The Amsterdam District Court ruled against Meta, banning smart glass sales in the Netherlands due to privacy violations."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns-11798117939265.html"
+    }
+   ],
+   "id": "d20261225-018"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "South Korea court confirms record $700m divorce settlement for SK Group chief",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "South Korea's Supreme Court has dismissed an appeal by SK Group chairman Chey Tae-won, finalizing a massive 944 billion Korean won ($707 million) divorce settlement with his ex-wife Roh Soh-yeong. The landmark ruling concludes a nine-year legal battle over marital assets and corporate holdings.",
+   "pointers": [
+    "The Supreme Court upheld a lower court ruling entitling Roh Soh-yeong to one-third of the couple's marital assets.",
+    "Chey Tae-won is the chairman of SK Group, which controls semiconductor giant SK Hynix.",
+    "Roh Soh-yeong is the daughter of former South Korean President Roh Tae-woo.",
+    "The legal battle began in 2017 and was widely dubbed by local media as 'the divorce of the century'.",
+    "Chey faces nearly $100,000 in daily interest penalties if payment obligations are delayed."
+   ],
+   "examAngle": "Useful for essays or general awareness regarding South Korea's chaebols, corporate governance, and landmark judicial settlements.",
+   "interviewQ": "How do family-controlled business conglomerates, such as South Korea's chaebols, influence national economic growth and corporate governance?",
+   "upsc": "GS3: Indian Economy - industrial growth and corporate structures",
+   "keyTerms": [
+    {
+     "term": "Chaebol",
+     "meaning": "A large, family-owned business conglomerate in South Korea characterized by strong dynastic control and cross-holdings."
+    }
+   ],
+   "quiz": {
+    "q": "Chey Tae-won, whose record divorce settlement was finalized by South Korea's Supreme Court, is the chairman of which major conglomerate?",
+    "options": [
+     "Samsung Group",
+     "Hyundai Motor",
+     "SK Group",
+     "LG Corporation"
+    ],
+    "answer": 2,
+    "explain": "Chey Tae-won is the chairman of SK Group, which includes chipmaker SK Hynix."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261225-019"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "Beirut airport access disrupted as Hezbollah protests intensify",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Protests by Hezbollah supporters in Beirut entered their third week, bringing the Lebanese capital to a near standstill and disrupting access to the international airport. The demonstrations erupted in response to government moves to disarm the militant group and refer explosives-related charges to national security courts.",
+   "pointers": [
+    "Demonstrators blocked roads across Beirut with burning tyres and rubble, forcing travellers to walk to the airport.",
+    "The protests were triggered by government decisions targeting Hezbollah's military activities and weapons caches.",
+    "Prime Minister Nawaf Salam ordered security forces to take firmer action against rioters following incidents of vandalism.",
+    "Hezbollah has been holding continuous protests for three weeks demanding a reversal of anti-militia measures.",
+    "The standoff has heightened domestic political tensions following a previous deal aimed at ending conflict on the southern border."
+   ],
+   "examAngle": "Important for current affairs questions concerning Middle Eastern geopolitics, non-state armed actors, and Lebanese state stability.",
+   "interviewQ": "What are the core challenges faced by central governments trying to integrate or disarm powerful non-state military factions?",
+   "upsc": "GS2: International Relations - West Asia and regional security dynamics",
+   "keyTerms": [
+    {
+     "term": "Hezbollah",
+     "meaning": "A Shia Islamist political party and militant group based in Lebanon with significant political and military influence."
+    }
+   ],
+   "quiz": {
+    "q": "What triggered the ongoing protests and road blockades around Beirut, Lebanon?",
+    "options": [
+     "Disputes over municipal election boundaries",
+     "Government moves to disarm Hezbollah and refer weapons caches to criminal courts",
+     "A nationwide general strike over fuel subsidies",
+     "Protests against international financial bailout conditions"
+    ],
+    "answer": 1,
+    "explain": "The protests were sparked by government actions seeking to curb Hezbollah's military activities and handle explosives cases through top criminal courts."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWGRCV3ZvMHpoQmVCNWo4bXB0REc0SzEzWHpsR1NRazZnckZNS1BMclp0MDRubTI1WW15VVFGSTRoYTNCcDZRMGhlQkRmcHJ2Mm01LVVadlNZN3pweFV2WHpPV3hMeXNVWEtraDVWa2UyUE1QOXc4cTEzNjVhclFiS2Z2bEN3S1VLcHVkUk9xWFMySEVDZjBMVUpQT2JPS3MtUXZ6WXZjU21OWUlHbF9oNkQwUEFIeDJ1NUdWeWUzZFJrTUVx0gHLAUFVX3lxTFB3RnRITjM3bzkxLTV0aVA1OUdXU1Ryd3FZemhrWjZiZEx6MzNXVmEtOFI4VU1wVXQzcTRia0xnR3lTSVJVM25nRy1pMnVuc2g5UzVLc2tlNFRCcXBPSlc1NlJnZ1BaSEN3VUhCU1JvYXd6Sk1rOWRKU21HUkIwRFJkR0tLcV9LaERwNFdPNzJqTXRmbGdRX01Qd3VKcG5FaHR4Q01TNGxWOTc4ODlVd2NURmdzMTFzS0VaTG05U0JQSGs0SGdfX3VPNnhZ?oc=5"
+    }
+   ],
+   "id": "d20261225-020"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Turkey to begin S-400 missile system transfer to Indonesia",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Turkey is set to begin transferring Russian-made S-400 missile defense systems to Indonesia. The move involves complex international alignments and potential scrutiny regarding the transfer of Russian military hardware.",
+   "pointers": [
+    "Turkey is initiating the transfer of S-400 systems.",
+    "The recipient country is Indonesia.",
+    "The transfer is scheduled to begin in the coming hours.",
+    "The S-400 is a prominent Russian air defense system."
+   ],
+   "examAngle": "Important for international relations and defense acquisitions involving third-party transfers of Russian military hardware.",
+   "interviewQ": "How does Turkey's transfer of S-400 systems to Indonesia impact regional security dynamics in Southeast Asia?",
+   "upsc": "GS2: International Relations - Bilateral, regional and global groupings and agreements involving India",
+   "keyTerms": [
+    {
+     "term": "S-400 Triumf",
+     "meaning": "A mobile surface-to-air missile system developed by Russia."
+    }
+   ],
+   "quiz": {
+    "q": "Which country is receiving the S-400 systems from Turkey according to reports?",
+    "options": [
+     "Vietnam",
+     "Indonesia",
+     "Philippines",
+     "Malaysia"
+    ],
+    "answer": 1,
+    "explain": "Turkey is set to transfer Russian S-400 systems to Indonesia."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5"
+    }
+   ],
+   "id": "d20261225-021"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "China considers rare earth export ban amid US chip curbs",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "China is considering rare earth export restrictions and a possible outright ban in response to US curbs on advanced AI chips. Meanwhile, China's Ministry of Commerce criticized the US in an annual report for violating WTO obligations.",
+   "pointers": [
+    "China accounted for 91% of global refined output of rare earths used in magnets in 2024.",
+    "China enacted a comprehensive export control law in 2020 and a unified Dual-Use Items Export Control List in December 2024.",
+    "The US announced an agreement with China to extend the trade truce by six months to July 10.",
+    "China released its annual Report on WTO Compliance of the United States."
+   ],
+   "examAngle": "Essential for questions on global supply chains, critical minerals, and US-China trade tensions in UPSC GS2 and GS3.",
+   "interviewQ": "How do weaponized supply chains of critical minerals impact global trade governance and organizations like the WTO?",
+   "upsc": "GS3: Indian Economy - Growth, Development and Employment; GS2: Bilateral Groupings",
+   "keyTerms": [
+    {
+     "term": "Rare Earth Elements",
+     "meaning": "A set of 17 metallic elements crucial for high-tech electronics, defense, and green energy."
+    }
+   ],
+   "quiz": {
+    "q": "What share of global refined output of rare earths used in magnets did China account for in 2024?",
+    "options": [
+     "75%",
+     "82%",
+     "91%",
+     "98%"
+    ],
+    "answer": 2,
+    "explain": "According to the International Energy Agency, China accounted for 91% of global refined output of rare earths used in magnets in 2024."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/washington-violated-wto-obligations-chinas-protest-in-annual-report/articleshow/137024282.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece"
+    }
+   ],
+   "id": "d20261225-022"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Bangladesh signs agreement with China for J-10CE fighter jets",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Bangladesh signed a defense agreement with China to procure J-10CE multirole combat aircraft. This major acquisition marks a step in Dhaka's fleet modernization and pursuit of strategic independence.",
+   "pointers": [
+    "The agreement was signed between the Bangladesh Air Force Headquarters and CATIC in Dhaka.",
+    "The J-10CE is a 4.5-generation fighter aircraft.",
+    "Local media reports previously estimated a potential purchase of 24 aircraft worth roughly $2.3 billion.",
+    "The pact was signed by Air Vice Marshal Javed Tanvir Khan and CATIC President Zhong Sijun."
+   ],
+   "examAngle": "Important for understanding shifting geopolitical alignments in India's immediate neighborhood and defense exports by China.",
+   "interviewQ": "How should India recalibrate its diplomatic and strategic engagement given Bangladesh's recent major defense acquisitions from China?",
+   "upsc": "GS2: India and its Neighborhood - Relations",
+   "keyTerms": [
+    {
+     "term": "CATIC",
+     "meaning": "China National Aero-Technology Import and Export Corporation."
+    }
+   ],
+   "quiz": {
+    "q": "Which fighter aircraft did Bangladesh agree to purchase from China in December 2026?",
+    "options": [
+     "JF-17 Thunder",
+     "J-10CE",
+     "Su-35",
+     "J-20"
+    ],
+    "answer": 1,
+    "explain": "Bangladesh signed a deal with China to purchase J-10CE multirole combat aircraft for its air force."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece"
+    }
+   ],
+   "id": "d20261225-023"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "India's first Telecom Manufacturing Zone launched in Gwalior",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "Union Home Minister Amit Shah performed the Bhoomi Poojan for Asia's first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh. Developed on a plug-and-play model with over Rs 5,000 crore in commitments, the zone aims to boost domestic electronics production.",
+   "pointers": [
+    "The project is located at the Shrimant Madhavrao Scindia Counter Magnet City in Gwalior.",
+    "The Central Government approved 100% financial assistance of Rs 493 crore for Phase 1 infrastructure.",
+    "The Madhya Pradesh government provided around 170 acres of land free of cost.",
+    "Over 29 companies have joined Phase-1, with a potential to generate about 19,000 jobs."
+   ],
+   "examAngle": "Crucial for questions on manufacturing initiatives, Make in India, and Centre-State cooperative federalism in UPSC GS3.",
+   "interviewQ": "What role do plug-and-play industrial parks play in overcoming structural bottlenecks for manufacturing in India?",
+   "upsc": "GS3: Indian Economy - Growth, Development, Industrial Policy",
+   "keyTerms": [
+    {
+     "term": "Plug-and-Play Model",
+     "meaning": "An industrial infrastructure approach offering ready-to-use facilities to reduce setup lead times."
+    }
+   ],
+   "quiz": {
+    "q": "Where is Asia's first Telecom Manufacturing Zone being established?",
+    "options": [
+     "Bengaluru, Karnataka",
+     "Gwalior, Madhya Pradesh",
+     "Sri City, Andhra Pradesh",
+     "Greater Noida, Uttar Pradesh"
+    ],
+    "answer": 1,
+    "explain": "Union Home Minister Amit Shah performed the Bhoomi Poojan for Asia's first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354942"
+    }
+   ],
+   "id": "d20261225-024"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Ministry commemorates 30 years of PESA Act with stamp and app",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Ministry of Panchayati Raj marked 30 years of the PESA Act, 1996, by releasing a commemorative postage stamp and launching the PESA App. Officials emphasized strengthening Gram Sabhas and enhancing Own Source Revenue in scheduled tribal areas.",
+   "pointers": [
+    "The event commemorated 30 years of the Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996.",
+    "A commemorative postage stamp themed '30 Years of PESA – Empowering Tribal Self-Governance' was released.",
+    "The PESA App was launched to monitor activities of PESA Mobilizers and Coordinators.",
+    "All 10 PESA states have incorporated PESA provisions into their respective Panchayati Raj laws."
+   ],
+   "examAngle": "Important for questions on decentralized governance, tribal rights, and the 5th Schedule of the Constitution in UPSC GS2.",
+   "interviewQ": "How effective has the PESA Act been in empowering tribal communities over their natural resources over the last three decades?",
+   "upsc": "GS2: Governance - Devolution of Powers and Finances up to Local Levels",
+   "keyTerms": [
+    {
+     "term": "PESA Act 1996",
+     "meaning": "Extends Part IX of the Constitution to Scheduled Areas to ensure self-governance for tribal populations."
+    }
+   ],
+   "quiz": {
+    "q": "How many PESA states have incorporated PESA provisions into their Panchayati Raj laws?",
+    "options": [
+     "5",
+     "8",
+     "10",
+     "15"
+    ],
+    "answer": 2,
+    "explain": "All 10 PESA states have incorporated PESA provisions into their respective Panchayati Raj laws."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354919"
+    }
+   ],
+   "id": "d20261225-025"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "BHEL completes testing of Vande Bharat sleeper propulsion system",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Bharat Heavy Electricals Limited has successfully tested the propulsion system for the Vande Bharat sleeper train project at its Bhopal facility. This development positions the public sector firm among a select group of Indian enterprises capable of building complete train propulsion systems.",
+   "pointers": [
+    "Testing conducted at BHEL's Centre for Electric Transportation in Bhopal",
+    "Covers the propulsion system for the upcoming Vande Bharat sleeper train project",
+    "BHEL joins a select group of Indian firms with indigenous propulsion integration capabilities",
+    "Reported on December 25, 2026"
+   ],
+   "examAngle": "Can be cited in answers regarding domestic manufacturing milestones and railway infrastructure upgrades.",
+   "interviewQ": "How do domestic manufacturing initiatives impact critical public sectors like Indian Railways?",
+   "upsc": "GS3: Indian Economy - growth, development and employment",
+   "keyTerms": [
+    {
+     "term": "Propulsion System",
+     "meaning": "The engine and electrical drive machinery that pushes a train forward."
+    }
+   ],
+   "quiz": {
+    "q": "Where did BHEL test the Vande Bharat sleeper propulsion system?",
+    "options": [
+     "Integral Coach Factory, Chennai",
+     "Research Designs and Standards Organisation, Lucknow",
+     "Centre for Electric Transportation, Bhopal",
+     "Diesel Locomotive Works, Varanasi"
+    ],
+    "answer": 2,
+    "explain": "BHEL carried out the testing at its Centre for Electric Transportation in Bhopal."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/bhel-completes-critical-propulsion-system-testing-for-vande-bharat-sleeper-trains-big-milestone-for-joint-venture-with-titagarh-wagons-which-aims-to-manufacture-80-new-indian-railways-semi-high-speed-train-sets/articleshow/137020270.cms"
+    }
+   ],
+   "id": "d20261225-026"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "Finland intercepts and shoots down unidentified aerial object",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Finnish Air Force intercepted and shot down an unmanned aerial object or missile that crossed its eastern border from Russia. Tracked by F/A-18 Hornet fighter jets, the target was destroyed in central Finland with no reported injuries.",
+   "pointers": [
+    "Incident occurred on December 23, 2026",
+    "Intercepted by Finnish Air Force F/A-18 Hornet fighter jets",
+    "Target destroyed in Havukkamäki, about 440 km north of Helsinki",
+    "Marked as the first time an unidentified object was shot down over Finnish airspace since World War Two",
+    "Finland shares a long land border with Russia and joined NATO following regional tensions"
+   ],
+   "examAngle": "Important for international relations and security updates concerning European defense and NATO expansion.",
+   "interviewQ": "How has the geopolitical security architecture in Northern Europe shifted following recent conflicts?",
+   "upsc": "GS2: International Relations - Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "NATO",
+     "meaning": "North Atlantic Treaty Organization, a military alliance of European and North American nations."
+    }
+   ],
+   "quiz": {
+    "q": "Which fighter jets were used by the Finnish Air Force to track and intercept the object?",
+    "options": [
+     "F-35 Lightning II",
+     "F/A-18 Hornet",
+     "Saab JAS 39 Gripen",
+     "Dassault Rafale"
+    ],
+    "answer": 1,
+    "explain": "The Finnish Air Force used F/A-18 Hornet fighter jets to track and shoot down the aerial object."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5"
+    }
+   ],
+   "id": "d20261225-027"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Kishan fifty seals T20I series win for India against Sri Lanka",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "India defeated Sri Lanka by 30 runs in the second T20I at Cuttack to take an unassailable 2-0 lead in the three-match series. Ishan Kishan top-scored with an 82-run knock to help India post 191 for eight before restricting Sri Lanka to 161 for seven.",
+   "pointers": [
+    "Match played at Barabati Stadium in Cuttack on December 24, 2026",
+    "India posted 191 for eight in their allotted overs",
+    "Ishan Kishan scored 82 runs off 54 balls",
+    "India restricted Sri Lanka to 161 for seven to secure a 30-run victory",
+    "India took an unassailable 2-0 lead in the three-match T20I series"
+   ],
+   "examAngle": "Useful for sports trivia questions in management entrance exams like SNAP and XAT.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "T20I",
+     "meaning": "Twenty20 International, the shortest official format of international cricket."
+    }
+   ],
+   "quiz": {
+    "q": "Where was the second T20I between India and Sri Lanka played?",
+    "options": [
+     "Niranjan Shah Stadium, Rajkot",
+     "Wankhede Stadium, Mumbai",
+     "M. Chinnaswamy Stadium, Bengaluru",
+     "Barabati Stadium, Cuttack"
+    ],
+    "answer": 3,
+    "explain": "The second T20I match was played at the Barabati Stadium in Cuttack."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/cricket/india-sri-lanka-second-mens-t20i-cuttack-december-24-2026/article71853807.ece"
+    }
+   ],
+   "id": "d20261225-028"
+  }
+ ]
+}

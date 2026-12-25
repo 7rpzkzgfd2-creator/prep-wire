@@ -40,36 +40,12 @@
    ]
   },
   {
-   "title": "Russia-Ukraine war",
-   "headlines": [
-    "Putin holds annual year-end news conference amid ongoing Ukraine conflict",
-    "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
-    "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
-    "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
-    "Trump presses Zelenskyy on peace deal as prisoner swap agreed",
-    "European leaders challenge Vladimir Putin over Ukraine during remote G20 address",
-    "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
-    "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus",
-    "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
-    "Valerii Zaluzhnyi resigns as Ukraine ambassador to United Kingdom",
-    "Ukraine identifies 66-year-old suspect in fatal Kyiv car bombing",
-    "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge",
-    "Russian strikes hit Kyiv and Zaporizhzhia before holiday ceasefire",
-    "Fragile Christmas ceasefire begins in Ukraine after intense Russian missile strikes",
-    "SpaceX confirms it throttled Starlink speed in Ukraine over unauthorized drone use"
-   ]
-  },
-  {
    "title": "US-Iran war and Hormuz",
    "headlines": [
-    "Houthi projectile strikes Riyadh's Kingdom Tower, injuring 13 people",
     "Yemen's Houthis threaten Jeddah port and Riyadh towers after cross-border strikes",
-    "Saudi-led airstrike on Yemen prison kills 55 as fighting escalates",
     "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
-    "Houthis target Saudi sites as airstrikes kill nine in Yemen",
     "Iran says five tankers caught fire from mines in Strait of Hormuz",
     "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base",
-    "Crude prices surge following tanker strikes in Persian Gulf and Basra",
     "Saudi Arabia intercepts Houthi missile amid strike on Jazan power plant",
     "Yemen's Houthis claim strikes on Saudi energy facilities",
     "US Senate to probe war in Iran as service members exit",
@@ -82,17 +58,24 @@
    ]
   },
   {
-   "title": "Bangladesh political crisis",
+   "title": "Russia-Ukraine war",
    "headlines": [
-    "India and Bangladesh discuss Prime Minister Tarique Rahman's visit",
-    "Seven killed in Bangladesh clashes over Sheikh Hasina's planned return",
-    "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead",
-    "India calls for peace as Hasina signals return to Bangladesh",
-    "India states deposed Bangladesh PM Sheikh Hasina must obtain travel documents from Dhaka"
+    "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
+    "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
+    "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
+    "European leaders challenge Vladimir Putin over Ukraine during remote G20 address",
+    "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
+    "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus",
+    "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
+    "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge",
+    "Russian strikes hit Kyiv and Zaporizhzhia before holiday ceasefire",
+    "Fragile Christmas ceasefire begins in Ukraine after intense Russian missile strikes",
+    "SpaceX confirms it throttled Starlink speed in Ukraine over unauthorized drone use",
+    "Zelensky and Putin say holiday truce holding as leaders urge extension"
    ]
   },
   {
-   "title": "India-Canada diplomatic and trade ties",
+   "title": "India-Canada trade and diplomatic talks",
    "headlines": [
     "PM Narendra Modi visits Canada to revive trade talks and repair bilateral ties",
     "India and Canada sign mobility agreement and target $70 billion trade",
@@ -103,7 +86,7 @@
    ]
   },
   {
-   "title": "West Bengal coal mine disaster",
+   "title": "West Bengal coal mine explosion disaster",
    "headlines": [
     "Underground explosion at Asansol coal mine traps dozens of workers",
     "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
@@ -115,49 +98,25 @@
    ]
   },
   {
-   "title": "India-EU Free Trade Agreement",
+   "title": "Bangladesh political unrest and Hasina return",
    "headlines": [
-    "EU Council clears India-EU FTA; signing set for Dec 16 in Brussels",
-    "India and European Union to sign free trade agreement in Brussels",
-    "India and European Union prepare to sign free trade agreement in Brussels",
-    "India and European Union sign free trade agreement in Brussels",
-    "India secures trade pacts with US, EU, and Canada, opening $1 trillion market"
+    "Seven killed in Bangladesh clashes over Sheikh Hasina's planned return",
+    "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead",
+    "India calls for peace as Hasina signals return to Bangladesh",
+    "India states deposed Bangladesh PM Sheikh Hasina must obtain travel documents from Dhaka",
+    "Bangladesh tightens security as exiled former leader Sheikh Hasina vows return"
    ]
   },
   {
-   "title": "CLAT-UG 2027 controversy",
+   "title": "GST reform bills in Parliament",
    "headlines": [
-    "NLU Consortium pauses CLAT-UG 2027 counselling amid answer key controversy",
-    "NLU Consortium to move Supreme Court over CLAT-UG 2027 final answer key"
+    "Finance minister introduces three bills in Lok Sabha to overhaul GST enforcement",
+    "Government tables GST reform bills in Lok Sabha to remove arrest powers and raise prosecution threshold",
+    "Lok Sabha passes three GST Bills removing officers' arrest powers"
    ]
   },
   {
-   "title": "SpiceJet financial and regulatory trouble",
-   "headlines": [
-    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares",
-    "SEBI investigates SpiceJet auditor resignation amid cash crunch",
-    "SpiceJet chairman denies shutdown as staff protest over unpaid salaries",
-    "Delhi HC allows Irish lessor to inspect grounded SpiceJet engines"
-   ]
-  },
-  {
-   "title": "Sara Duterte impeachment trial",
-   "headlines": [
-    "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
-    "Philippine Senate prepares for impeachment verdict on Sara Duterte"
-   ]
-  },
-  {
-   "title": "UN Secretary-General election deadlock",
-   "headlines": [
-    "UN Security Council deadlocked in 11th straw poll for next secretary-general",
-    "UN Security Council deadlocked on next secretary-general, plans caretaker appointment",
-    "UN Security Council recommends Catherine Pollard as caretaker Secretary-General",
-    "Guyanese diplomat Catherine Pollard sworn in as UN interim chief"
-   ]
-  },
-  {
-   "title": "US deportation policy for Somalis",
+   "title": "US deportation order against Somali refugees",
    "headlines": [
     "United States orders deportation measures against Somali refugees without green cards",
     "US orders Somali refugees to leave or face deportation",
@@ -165,10 +124,19 @@
    ]
   },
   {
-   "title": "World Chess Championship match",
+   "title": "Philippine Senate impeachment of Sara Duterte",
    "headlines": [
-    "Sindarov takes World Chess Championship lead against Gukesh in record-breaking match",
-    "Uzbek prodigy Javokhir Sindarov crowned world chess champion"
+    "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
+    "Philippine Senate prepares for impeachment verdict on Sara Duterte"
+   ]
+  },
+  {
+   "title": "UN Secretary-General succession deadlock",
+   "headlines": [
+    "UN Security Council deadlocked in 11th straw poll for next secretary-general",
+    "UN Security Council deadlocked on next secretary-general, plans caretaker appointment",
+    "UN Security Council recommends Catherine Pollard as caretaker Secretary-General",
+    "Guyanese diplomat Catherine Pollard sworn in as UN interim chief"
    ]
   }
  ]
