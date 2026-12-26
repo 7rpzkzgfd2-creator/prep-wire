@@ -40,12 +40,51 @@
    ]
   },
   {
+   "title": "Russia-Ukraine war",
+   "headlines": [
+    "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
+    "Trump presses Zelenskyy on peace deal as prisoner swap agreed",
+    "European leaders challenge Vladimir Putin over Ukraine during remote G20 address",
+    "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
+    "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus",
+    "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
+    "Valerii Zaluzhnyi resigns as Ukraine ambassador to United Kingdom",
+    "Ukraine identifies 66-year-old suspect in fatal Kyiv car bombing",
+    "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge",
+    "Russian strikes hit Kyiv and Zaporizhzhia before holiday ceasefire",
+    "Fragile Christmas ceasefire begins in Ukraine after intense Russian missile strikes",
+    "Zelensky and Putin say holiday truce holding as leaders urge extension",
+    "Russian missiles hit Kyiv after 48-hour Christmas truce ends"
+   ]
+  },
+  {
+   "title": "Israel-Gaza war",
+   "headlines": [
+    "United States terminates Temporary Protected Status for eleven thousand Lebanese nationals",
+    "Israeli Prime Minister Gadi Eisenkot names Ron Prosor as US ambassador",
+    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
+    "Israel and EU pledge to repair relations during Jerusalem meeting",
+    "Israeli Prime Minister Gadi Eisenkot vows crackdown after Jerusalem protests turn violent",
+    "Israeli artillery strike kills Nepalese UN peacekeepers in southern Syria",
+    "Egypt and Board of Peace sign deal to train Gaza police",
+    "Morocco names Zineb Bentahila as first ambassador to Israel",
+    "US administration bypasses Congress to approve $7 billion arms sale to Israel",
+    "Nepal and Syria demand UN probe of peacekeeper deaths",
+    "One dead after Hezbollah stages mass anti-government rally in Beirut",
+    "Trump and Israeli PM Eisenkot discuss Iran and Gaza at Mar-a-Lago"
+   ]
+  },
+  {
    "title": "US-Iran war and Hormuz",
    "headlines": [
     "Yemen's Houthis threaten Jeddah port and Riyadh towers after cross-border strikes",
+    "Saudi-led airstrike on Yemen prison kills 55 as fighting escalates",
     "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
+    "Houthis target Saudi sites as airstrikes kill nine in Yemen",
     "Iran says five tankers caught fire from mines in Strait of Hormuz",
+    "European Union sanctions Iranian cyber unit over supermarket cooling attacks",
     "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base",
+    "Crude prices surge following tanker strikes in Persian Gulf and Basra",
     "Saudi Arabia intercepts Houthi missile amid strike on Jazan power plant",
     "Yemen's Houthis claim strikes on Saudi energy facilities",
     "US Senate to probe war in Iran as service members exit",
@@ -54,24 +93,15 @@
     "Iran targets US Patriot missile system at Kuwait airbase",
     "Three merchant vessels carrying Indian crew struck by projectiles in West Asia",
     "US intelligence finds Nvidia chips in Iranian drones attacking US forces",
-    "Oil prices drop as Trump rules out immediate military action on Iran"
+    "Oil prices drop as Trump rules out immediate military action on Iran",
+    "Kataeb Hezbollah targets US base in Kuwait as Hormuz tensions mount"
    ]
   },
   {
-   "title": "Russia-Ukraine war",
+   "title": "Sudan civil war",
    "headlines": [
-    "Ukrainian drone strike on Russian city of Taganrog kills fourteen people",
-    "Deadly strikes hit Ukraine as Trump and Putin discuss holiday ceasefire proposal",
-    "Kyiv car bomb kills general as strikes kill 25 in Zaporizhzhia",
-    "European leaders challenge Vladimir Putin over Ukraine during remote G20 address",
-    "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
-    "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus",
-    "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
-    "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge",
-    "Russian strikes hit Kyiv and Zaporizhzhia before holiday ceasefire",
-    "Fragile Christmas ceasefire begins in Ukraine after intense Russian missile strikes",
-    "SpaceX confirms it throttled Starlink speed in Ukraine over unauthorized drone use",
-    "Zelensky and Putin say holiday truce holding as leaders urge extension"
+    "UN says drone strikes kill dozens in Sudan camp; South Sudan faces famine risk",
+    "Sudanese forces battle RSF near Ethiopian border following drone strikes"
    ]
   },
   {
@@ -86,24 +116,45 @@
    ]
   },
   {
-   "title": "West Bengal coal mine explosion disaster",
+   "title": "SpiceJet financial and legal troubles",
    "headlines": [
-    "Underground explosion at Asansol coal mine traps dozens of workers",
-    "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
-    "West Bengal coal mine explosion toll reaches 18 with 40 missing",
-    "Bengal mine explosion death toll rises to 36; safety audit ordered",
-    "Asansol coal mine blast death toll hits 42 as rescue operations resume",
-    "Rescue operations slow at Asansol coal mine as blast toll mounts",
-    "Death toll in West Bengal coal mine blast reaches 50"
+    "SEBI probes SpiceJet over accounts as BSE suspends trading in carrier's shares",
+    "SEBI investigates SpiceJet auditor resignation amid cash crunch",
+    "SpiceJet chairman denies shutdown as staff protest over unpaid salaries",
+    "Delhi HC allows Irish lessor to inspect grounded SpiceJet engines"
    ]
   },
   {
-   "title": "Bangladesh political unrest and Hasina return",
+   "title": "Vandalur zoo escaped tiger incident",
+   "headlines": [
+    "Escaped tiger at Vandalur zoo evades capture despite tranquiliser dart",
+    "Escaped Bengal tiger GFD22 recaptured alive near Chennai rescue centre"
+   ]
+  },
+  {
+   "title": "India-EU Free Trade Agreement",
+   "headlines": [
+    "India and European Union to sign free trade agreement in Brussels",
+    "India and European Union prepare to sign free trade agreement in Brussels",
+    "India and European Union sign free trade agreement in Brussels",
+    "India and Belgium elevate ties to strategic partnership with eight pacts"
+   ]
+  },
+  {
+   "title": "Sara Duterte impeachment trial",
+   "headlines": [
+    "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
+    "Philippine Senate prepares for impeachment verdict on Sara Duterte"
+   ]
+  },
+  {
+   "title": "Bangladesh political unrest",
    "headlines": [
     "Seven killed in Bangladesh clashes over Sheikh Hasina's planned return",
     "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead",
     "India calls for peace as Hasina signals return to Bangladesh",
     "India states deposed Bangladesh PM Sheikh Hasina must obtain travel documents from Dhaka",
+    "Bangladesh signs agreement with China for J-10CE fighter jets",
     "Bangladesh tightens security as exiled former leader Sheikh Hasina vows return"
    ]
   },
@@ -116,27 +167,23 @@
    ]
   },
   {
-   "title": "US deportation order against Somali refugees",
+   "title": "Asansol coal mine disaster",
+   "headlines": [
+    "Underground explosion at Asansol coal mine traps dozens of workers",
+    "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
+    "West Bengal coal mine explosion toll reaches 18 with 40 missing",
+    "Bengal mine explosion death toll rises to 36; safety audit ordered",
+    "Asansol coal mine blast death toll hits 42 as rescue operations resume",
+    "Rescue operations slow at Asansol coal mine as blast toll mounts",
+    "Death toll in West Bengal coal mine blast reaches 50"
+   ]
+  },
+  {
+   "title": "US deportation of Somali refugees",
    "headlines": [
     "United States orders deportation measures against Somali refugees without green cards",
     "US orders Somali refugees to leave or face deportation",
     "US federal judge halts Trump administration plan to deport Somali refugees"
-   ]
-  },
-  {
-   "title": "Philippine Senate impeachment of Sara Duterte",
-   "headlines": [
-    "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
-    "Philippine Senate prepares for impeachment verdict on Sara Duterte"
-   ]
-  },
-  {
-   "title": "UN Secretary-General succession deadlock",
-   "headlines": [
-    "UN Security Council deadlocked in 11th straw poll for next secretary-general",
-    "UN Security Council deadlocked on next secretary-general, plans caretaker appointment",
-    "UN Security Council recommends Catherine Pollard as caretaker Secretary-General",
-    "Guyanese diplomat Catherine Pollard sworn in as UN interim chief"
    ]
   }
  ]

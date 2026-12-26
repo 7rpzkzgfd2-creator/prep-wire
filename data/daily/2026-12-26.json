@@ -1,0 +1,1410 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-26",
+   "headline": "Russian missiles hit Kyiv after 48-hour Christmas truce ends",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Russia launched ballistic missile strikes on Kyiv shortly after a US-brokered 48-hour Christmas truce expired on December 25, 2026. The pause was the first of three scheduled holiday truces, with subsequent pauses planned for New Year's and Orthodox Christmas. Ukraine and European allies urged an extension to the truce, but Moscow rejected the proposal.",
+   "pointers": [
+    "The 48-hour truce ran from 11:01 pm Kyiv time on December 23 to 11:01 pm on December 25, 2026.",
+    "Russian missiles struck Kyiv's Desnyanskyi district and hit energy and water infrastructure about an hour after the truce ended.",
+    "Al Jazeera reports the New Year truce starts December 30; The Hindu reports it runs from December 31 to January 2.",
+    "Russia claimed Ukraine breached the truce 3,210 times, while Ukraine reported over 1,300 Russian violations during the 48-hour window.",
+    "Russia currently occupies around 20% of Ukrainian territory, including Crimea and parts of Donetsk, Luhansk, Zaporizhzhia, and Kherson."
+   ],
+   "examAngle": "Questions may focus on international diplomatic mediation, ceasefire dynamics, and geopolitical developments in eastern Europe.",
+   "interviewQ": "Should temporary holiday ceasefires be utilized during major armed conflicts, or do they primarily allow combatants to regroup?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Ceasefire",
+     "meaning": "A temporary stoppage of war in which opposing armed forces agree to suspend aggressive actions."
+    }
+   ],
+   "quiz": {
+    "q": "What was the scheduled duration of the US-brokered Christmas truce between Russia and Ukraine in December 2026?",
+    "options": [
+     "24 hours",
+     "48 hours",
+     "72 hours",
+     "7 days"
+    ],
+    "answer": 1,
+    "explain": "The US-brokered Christmas ceasefire was scheduled for 48 hours, running from 11:01 pm on December 23 to 11:01 pm on December 25, 2026."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+    }
+   ],
+   "id": "d20261226-001"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Finland downs suspected Russian cruise missile and reports fresh airspace breach",
+   "category": "defence",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Finnish F/A-18 Hornet fighter jets shot down an explosive-laden object, identified as a Russian Kh-101 cruise missile, over central Finland on December 23, 2026. Hours after confirming the incident, Helsinki reported a second airspace violation by a Russian military plane over the Gulf of Finland near Porvoo. NATO pledged to reinforce security along its eastern flank following the incidents.",
+   "pointers": [
+    "Finnish F/A-18 Hornet jets intercepted the missile over Pyhajarvi, about 40 km from an ammunition depot in Haapajarvi.",
+    "President Alexander Stubb stated the downed object was highly likely a Russian Kh-101 cruise missile carrying explosives.",
+    "The airspace incursion on December 23 lasted approximately 35 minutes before the missile was downed by Finnish fighters.",
+    "A second suspected violation occurred over the Gulf of Finland near the coastal city of Porvoo on December 25, 2026.",
+    "Finland shares a 1,340 km land border with Russia and officially joined NATO in 2023."
+   ],
+   "examAngle": "Questions can focus on NATO security commitments, Baltic regional defence, and sovereign airspace protection protocols.",
+   "interviewQ": "How does the entry of previously neutral nations like Finland into NATO alter European security dynamics?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Airspace Violation",
+     "meaning": "Unauthorised entry of an aircraft or missile into the sovereign airspace of another nation."
+    }
+   ],
+   "quiz": {
+    "q": "Which fighter aircraft was used by the Finnish Air Force to intercept the suspected Russian cruise missile?",
+    "options": [
+     "JAS 39 Gripen",
+     "Eurofighter Typhoon",
+     "F/A-18 Hornet",
+     "F-35 Lightning II"
+    ],
+    "answer": 2,
+    "explain": "Finnish F/A-18 Hornet fighter jets were scrambled to track and shoot down the suspected Russian Kh-101 cruise missile over Pyhajarvi."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+    }
+   ],
+   "id": "d20261226-002"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Kataeb Hezbollah targets US base in Kuwait as Hormuz tensions mount",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Iran-backed Iraqi group Kataeb Hezbollah claimed a drone attack against a US military base in Kuwait in retaliation for a strike that killed its commander in Iraq. Tensions also flared along critical maritime routes, with an airstrike hitting Yemen's Ras Isa port and oil tankers catching fire near the Strait of Hormuz. Iran confirmed it established transit arrangements to ensure safe passage for Chinese vessels.",
+   "pointers": [
+    "Kataeb Hezbollah launched a drone strike on a US base in Kuwait on December 24, 2026, in retaliation for a December 21 strike in southern Iraq.",
+    "Kuwait's Foreign Ministry confirmed the drones entered its airspace from Iraqi territory.",
+    "Iraqi Prime Minister Ali al-Zaidi ordered Kataeb Hezbollah to dismantle its brigades, vacate Jurf al-Sakhr, and integrate into state forces.",
+    "Al Jazeera reports two oil tankers caught fire near the Strait of Hormuz; Times of India reports four tankers hit mines.",
+    "Iranian negotiator Mohammad Bagher Ghalibaf stated special measures were taken to ensure safe passage for Chinese vessels through the Strait of Hormuz."
+   ],
+   "examAngle": "Questions may assess Middle Eastern political geography and the strategic importance of maritime choke points like the Strait of Hormuz.",
+   "interviewQ": "What are the economic and security implications for India when strategic maritime choke points face blockades?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A strategic maritime passage between the Persian Gulf and the Gulf of Oman carrying a major share of global petroleum exports."
+    }
+   ],
+   "quiz": {
+    "q": "Which armed group claimed responsibility for launching a drone attack targeting a US military base in Kuwait in December 2026?",
+    "options": [
+     "Kataeb Hezbollah",
+     "Houthi Movement",
+     "Badr Organization",
+     "Asaib Ahl al-Haq"
+    ],
+    "answer": 0,
+    "explain": "Iraqi armed group Kataeb Hezbollah claimed the drone attack on a US military base in Kuwait in retaliation for strikes on its personnel in Iraq."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-says-facilitated-chinese-ships-passage-through-hormuz/articleshow/137048513.cms"
+    }
+   ],
+   "id": "d20261226-003"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "DRDO completes deep-dive trials of indigenous autonomous underwater vehicle",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Defence Research and Development Organisation completed three-day deep-dive trials of the High Endurance Autonomous Underwater Vehicle in the Arabian Sea. Developed by the Naval Science and Technological Laboratory, the 6-tonne uncrewed vessel demonstrated autonomous navigation and seabed mapping using indigenous SONAR systems. The platform will support anti-submarine warfare, mine countermeasures, and intelligence missions for the Indian Navy.",
+   "pointers": [
+    "The HEAUV measures 10 metres in length, 1 metre in diameter, and weighs 6 tonnes.",
+    "Operating specifications include depths up to 300 metres, top speed of 8 knots, 15-day endurance, and a range of 2,000 km.",
+    "Developed by DRDO's NSTL, with SONAR systems designed by the Naval Physical and Oceanographic Laboratory (NPOL).",
+    "Trials were jointly conducted by NSTL, NPOL, CAIR, the Indian Navy, and Cochin Shipyard Limited.",
+    "The Ministry of Defence's Technology Perspective and Capability Roadmap 2025 expanded projected requirements from 8 to 20 units."
+   ],
+   "examAngle": "Questions could focus on DRDO laboratories, naval defence technologies, and operational specifications of indigenous autonomous platforms.",
+   "interviewQ": "How can autonomous unmanned platforms transform India's maritime security strategy in the Indian Ocean region?",
+   "upsc": "GS3: Science and Technology- developments and their applications and effects in everyday life; Indigenization of technology.",
+   "keyTerms": [
+    {
+     "term": "Autonomous Underwater Vehicle",
+     "meaning": "An uncrewed robotic submerged vessel that travels underwater without requiring continuous human intervention."
+    }
+   ],
+   "quiz": {
+    "q": "What is the maximum operational endurance of the High Endurance Autonomous Underwater Vehicle (HEAUV) developed by DRDO?",
+    "options": [
+     "5 days",
+     "7 days",
+     "10 days",
+     "15 days"
+    ],
+    "answer": 3,
+    "explain": "DRDO's HEAUV features an operational endurance of 15 days and a maximum range of 2,000 km."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicles/article71856011.ece"
+    }
+   ],
+   "id": "d20261226-004"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "DRDO selects Bharat Forge consortium for Rs 15,000 crore AMCA project",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Defence Research and Development Organisation selected a consortium led by Bharat Forge to manufacture five prototypes of the indigenous fifth-generation Advanced Medium Combat Aircraft. The Rs 15,000-crore contract marks the first time a private-sector-led consortium will head an Indian fighter aircraft production program. The consortium, which includes BEML and Data Patterns, must set up a Special Purpose Vehicle before signing the formal contract.",
+   "pointers": [
+    "The consortium comprising Bharat Forge, BEML, and Data Patterns won the Rs 15,000-crore contract for five AMCA prototypes.",
+    "Bharat Forge outbid Tata Advanced Systems Limited by 10%; an L&T-led consortium with BEL and Dynamatic was the third bidder.",
+    "The consortium must register a Special Purpose Vehicle (SPV) and inform ADA by March 2027.",
+    "BusinessLine's blurb states the first prototype will roll out within 24 months of contract signing; its main text reports a 30-month deadline targeting 2029.",
+    "All five fifth-generation stealth fighter prototypes are scheduled to be ready by 2031."
+   ],
+   "examAngle": "Questions may assess Indian defence indigenisation, public-private partnerships in military aerospace, and fifth-generation fighter jet developments.",
+   "interviewQ": "What are the strategic benefits and potential risks of involving private consortiums in primary military hardware production in India?",
+   "upsc": "GS3: Indigenization of technology and developing new technology.",
+   "keyTerms": [
+    {
+     "term": "Special Purpose Vehicle",
+     "meaning": "A distinct legal entity created to fulfill specific, narrow, and temporary business objectives or projects."
+    }
+   ],
+   "quiz": {
+    "q": "Which company leads the consortium awarded the contract to manufacture prototypes of the Advanced Medium Combat Aircraft (AMCA)?",
+    "options": [
+     "Tata Advanced Systems Limited",
+     "Bharat Forge Limited",
+     "Larsen & Toubro",
+     "Dynamatic Technologies"
+    ],
+    "answer": 1,
+    "explain": "Bharat Forge Limited leads the public-private consortium alongside BEML and Data Patterns to construct five AMCA prototypes."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece"
+    }
+   ],
+   "id": "d20261226-005"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Sudanese forces battle RSF near Ethiopian border following drone strikes",
+   "category": "international",
+   "exams": [
+    "xat",
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Sudan's military engaged paramilitary Rapid Support Forces along the Ethiopian border after drone attacks killed three people in Gedaref city. Khartoum accused Ethiopia of allowing RSF fighters to launch cross-border attacks and requested an African Union emergency meeting. Ethiopian Prime Minister Abiy Ahmed pledged neutrality and offered to host peace talks.",
+   "pointers": [
+    "Drone strikes killed three people in Gedaref city, eastern Sudan, on December 25, 2026.",
+    "Sudan's military reported RSF fighters crossed from Ethiopia to launch attacks near Gallabat.",
+    "A drone strike hit Wad Zayed airport, located about 100 kilometres east of Gedaref.",
+    "Sudan's Foreign Ministry requested an African Union emergency meeting and fact-finding mission.",
+    "Ethiopian Prime Minister Abiy Ahmed promised to prevent attacks on Sudan and offered to host peace talks.",
+    "Sudan and Ethiopia share a longstanding territorial dispute over the Al-Fashaga border region."
+   ],
+   "examAngle": "Questions may cover border conflicts in the Horn of Africa, regional geography, or African Union peacekeeping mechanisms.",
+   "interviewQ": "How do proxy conflicts and cross-border incursions in the Horn of Africa threaten wider regional stability?",
+   "upsc": "GS2: International relations - regional conflicts and international organizations",
+   "keyTerms": [
+    {
+     "term": "Al-Fashaga",
+     "meaning": "A fertile border region disputed between Sudan and Ethiopia."
+    }
+   ],
+   "quiz": {
+    "q": "Which fertile border region is a long-standing territorial dispute between Sudan and Ethiopia?",
+    "options": [
+     "Al-Fashaga",
+     "Tigray",
+     "Gedaref",
+     "Jonglei"
+    ],
+    "answer": 0,
+    "explain": "Sudan and Ethiopia share a longstanding territorial dispute over the fertile Al-Fashaga border region."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece"
+    }
+   ],
+   "id": "d20261226-006"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Pope Leo XIV issues Christmas warning over AI and global conflicts",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Pope Leo XIV delivered his annual Christmas Day address at St Peter's Basilica, calling for an awakening of human conscience amid conflict and technological advancement. The pontiff highlighted the suffering of children in Gaza, Ukraine, and Sudan. He urged humanity to reflect on the ethical risks posed by rapid technological growth, including artificial intelligence.",
+   "pointers": [
+    "Pope Leo XIV is the first American pontiff to lead the Catholic Church.",
+    "The Pope delivered his traditional Urbi et Orbi Christmas blessing at St Peter's Basilica.",
+    "He highlighted child suffering in active conflict zones in Gaza, Ukraine, and Sudan.",
+    "The address called for an awakening of conscience regarding rapid technological advances like AI.",
+    "An estimated 1.4 million people in Gaza currently live in tents or makeshift shelters.",
+    "More than 150,000 people have died and 12 million have been displaced in Sudan since 2023."
+   ],
+   "examAngle": "Current affairs MCQs may test major international figures, recent Vatican leadership, or global humanitarian crisis statistics.",
+   "interviewQ": "How should international bodies balance rapid AI development with ethical and humanitarian concerns?",
+   "upsc": "GS4: Ethics and Human Interface - Human Values and ethical governance",
+   "keyTerms": [
+    {
+     "term": "Urbi et Orbi",
+     "meaning": "A papal address and blessing given by the Pope to the city of Rome and the world."
+    }
+   ],
+   "quiz": {
+    "q": "Which pontiff delivered the Christmas Urbi et Orbi address calling for ethical awareness surrounding AI and global conflicts in 2026?",
+    "options": [
+     "Pope Francis",
+     "Pope Leo XIV",
+     "Pope Benedict XVI",
+     "Pope John Paul II"
+    ],
+    "answer": 1,
+    "explain": "Pope Leo XIV, the first American Pope, delivered the 2026 Christmas address at St Peter's Basilica."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261226-007"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "King Charles III warns of AI risks in annual Christmas speech",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Britain's King Charles III used his annual eight-minute Christmas broadcast to warn against the unchecked influence of artificial intelligence and new technologies. The monarch stressed that technological progress must not eclipse human empathy and compassion. He called on people to champion selfless service and care for those in need.",
+   "pointers": [
+    "King Charles III delivered his annual Christmas address as head of state and head of the Church of England.",
+    "The speech lasted eight minutes and focused on the rapid advancement of artificial intelligence.",
+    "He cautioned that technology must not eclipse the light of humanity within us.",
+    "The message emphasized human compassion, selflessness, and helping people in need.",
+    "The address was broadcast across the UK and the Commonwealth on Christmas Day."
+   ],
+   "examAngle": "May feature in general knowledge sections covering global heads of state or public speeches addressing AI ethics.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "What key concern did King Charles III highlight in his 2026 Christmas address?",
+    "options": [
+     "Climate change inaction",
+     "Unchecked AI and technological disruption",
+     "Global trade tariffs",
+     "Space exploration hazards"
+    ],
+    "answer": 1,
+    "explain": "King Charles III warned that rapid AI and technological advancements should not eclipse human compassion and empathy."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss"
+    }
+   ],
+   "id": "d20261226-008"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "China threatens countermeasures over US AI chip export controls",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Beijing warned of severe economic countermeasures after US President Donald Trump confirmed plans to sign tighter chip export legislation passed by Congress. The US law restricts access to advanced semiconductor technology and chipmaking equipment vital for artificial intelligence development. The escalation threatens the bilateral trade truce and has unsettled currency markets, causing the onshore yuan to soften to 6.6818 per dollar.",
+   "pointers": [
+    "US President Donald Trump announced he will sign Congress-passed legislation restricting chip export controls to China.",
+    "China's Commerce Ministry warned the law would trigger massive disruption in global semiconductor supply chains.",
+    "Global trade in computer chips and AI-enabling goods reached nearly $4.2 trillion last year.",
+    "Analysts estimate Nvidia could see 15% to 20% of its chip sales impacted under a worst-case scenario.",
+    "Beijing controls global rare earth supplies with around 90% of refining capacity, giving it leverage in trade talks.",
+    "China's onshore yuan softened to 6.6818 per dollar on December 25, 2026, following the trade announcement."
+   ],
+   "examAngle": "Questions can focus on global semiconductor supply chains, US-China trade dynamics, or rare earth element dominance.",
+   "interviewQ": "How will US export restrictions on semiconductor technology impact global tech supply chains and India's semiconductor ambitions?",
+   "upsc": "GS3: Effects of liberalization on the economy, industrial policy & IT/Semiconductors",
+   "keyTerms": [
+    {
+     "term": "Semiconductor",
+     "meaning": "A material or component essential for microchips used in computers, AI, and electronics."
+    }
+   ],
+   "quiz": {
+    "q": "What percentage of global rare earth refining capacity does China control, giving it leverage in trade disputes?",
+    "options": [
+     "Around 50%",
+     "Around 70%",
+     "Around 90%",
+     "Around 35%"
+    ],
+    "answer": 2,
+    "explain": "China controls around 90% of global rare earth refining capacity, which it has used as leverage in trade talks."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/stop-weaponizing-trade-china-urges-trump-to-block-us-chip-bill-warns-of-consequences/videoshow/137052468.cms"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms"
+    }
+   ],
+   "id": "d20261226-009"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Pakistan bans Al Jazeera operations following Reko Diq mine coverage",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Pakistan's government ordered the closure of Al Jazeera's offices and banned the Qatari news broadcaster from operating in the country. The move followed the network's coverage of an attack targeting the Reko Diq mine. Al Jazeera strongly condemned the ban, describing it as a serious escalation against journalistic independence and press freedom.",
+   "pointers": [
+    "Pakistan's Information Ministry ordered the closure of Al Jazeera's operations in the country.",
+    "The ban was triggered by Al Jazeera's coverage of a security attack on the Reko Diq mine.",
+    "Al Jazeera is an international news broadcaster headquartered in Qatar.",
+    "The broadcaster called the ban a serious escalation against international press freedom.",
+    "Reko Diq is a major copper and gold mining project located in Pakistan's Balochistan province."
+   ],
+   "examAngle": "Exam questions may test geographical knowledge of major regional mining projects like Reko Diq or international media censorship events.",
+   "interviewQ": "What are the implications of state-imposed bans on international media outlets for regional press freedom and foreign relations?",
+   "upsc": "GS2: India and its neighborhood- relations",
+   "keyTerms": [
+    {
+     "term": "Reko Diq",
+     "meaning": "A major copper and gold mining project located in Pakistan's Balochistan province."
+    }
+   ],
+   "quiz": {
+    "q": "Pakistan shut down Al Jazeera's operations following the channel's coverage of an attack on which major mining project?",
+    "options": [
+     "Reko Diq mine",
+     "Chagai mine",
+     "Thar coalfield",
+     "Saindak mine"
+    ],
+    "answer": 0,
+    "explain": "Pakistan banned Al Jazeera after its coverage of an attack on the Reko Diq copper and gold mine."
+   },
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
+    }
+   ],
+   "id": "d20261226-010"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Explosion at illegal Meghalaya coal mine kills workers from Assam",
+   "category": "environment",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "An explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills trapped several workers and killed migrant laborers from Assam. The incident highlights the persistent failure to stop illegal mining despite explicit court bans and environmental directives. Remote geography and holiday delays initially delayed rescue efforts by disaster response teams.",
+   "pointers": [
+    "The Hindu reports eight workers from Assam were killed; HT reports seven feared dead while Meghalaya Police stated no bodies were recovered yet.",
+    "The explosion occurred on December 24, 2026, at Thangsko village in East Jaintia Hills district, 30 km from Khliehriat.",
+    "The National Green Tribunal banned rat-hole coal mining in Meghalaya in 2014, a decision affirmed by the Supreme Court in July 2019.",
+    "Meghalaya Police registered a suo motu case under the Bharatiya Nyaya Sanhita, MMDR Act, and Explosive Substances Act.",
+    "An earlier blast in the same area on February 5, 2026, killed at least 33 miners."
+   ],
+   "examAngle": "Questions may focus on environmental regulation enforcement, NGT orders, and industrial safety laws.",
+   "interviewQ": "What structural administrative reforms are needed to eradicate illegal rat-hole mining in Northeastern states while addressing local economic distress?",
+   "upsc": "GS3: Environmental impact assessment and disaster management",
+   "keyTerms": [
+    {
+     "term": "Rat-hole mining",
+     "meaning": "A manual mining technique where miners crawl into narrow horizontal tunnels to scrape out coal."
+    }
+   ],
+   "quiz": {
+    "q": "In which year did the National Green Tribunal (NGT) ban rat-hole coal mining in Meghalaya?",
+    "options": [
+     "2012",
+     "2014",
+     "2018",
+     "2019"
+    ],
+    "answer": 1,
+    "explain": "The NGT banned rat-hole coal mining in Meghalaya in 2014 due to environmental degradation and worker safety hazards."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5"
+    }
+   ],
+   "id": "d20261226-011"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "India and Nepal pledge to deepen ties following prime ministerial talks",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Prime Minister Narendra Modi held a phone conversation with Nepalese counterpart Balendra Shah to review the implementation of their joint vision document. The dialogue follows recent bilateral commitments to enhance economic, energy, and connectivity cooperation after previous strains over boundary disputes. Both leaders reaffirmed reliance on established diplomatic channels to resolve outstanding issues.",
+   "pointers": [
+    "The Hindu body text notes an economic package of 24,000 crore Nepalese rupees; a storyline blurb in the paper reports a Rs 15,000 crore commitment.",
+    "The joint vision document is titled 'Viksit Bharat and Samunnat Nepal: Re-imagining the Partnership'.",
+    "The 17th meeting of the India-Nepal Bilateral Consultative Group on Security Issues was held recently in Kathmandu.",
+    "Disputed border territories between India and Nepal include Lipulekh, Limpiyadhura, and Kalapani in Uttarakhand.",
+    "The INBCGSI mechanism was formed in 2003 to oversee bilateral defence and security cooperation."
+   ],
+   "examAngle": "Exam questions may target India's Neighbourhood First strategy, cross-border infrastructure, and regional security groups.",
+   "interviewQ": "How can India build stronger economic integration with Nepal while constructively addressing bilateral territorial disputes?",
+   "upsc": "GS2: India and its neighborhood - relations",
+   "keyTerms": [
+    {
+     "term": "INBCGSI",
+     "meaning": "India-Nepal Bilateral Consultative Group on Security Issues, established in 2003 for defence cooperation."
+    }
+   ],
+   "quiz": {
+    "q": "Which of the following territories is part of the ongoing boundary dispute between India and Nepal?",
+    "options": [
+     "Doklam",
+     "Kalapani",
+     "Sir Creek",
+     "Kachchatheevu"
+    ],
+    "answer": 1,
+    "explain": "Kalapani, along with Lipulekh and Limpiyadhura in Uttarakhand, forms part of the boundary discussions between India and Nepal."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece"
+    }
+   ],
+   "id": "d20261226-012"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "EQT-backed AI firm Straive files draft papers for Rs 3,000 crore IPO",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Mumbai-headquartered AI enterprise services provider Straive has filed preliminary papers with SEBI to raise Rs 3,000 crore through an initial public offering. The entire issue comprises an Offer for Sale by private equity owner EQT's affiliate entities, meaning no fresh capital will enter the firm. The filing highlights ongoing private equity interest in tapping the domestic capital market for technology exits.",
+   "pointers": [
+    "The IPO is entirely an Offer for Sale (OFS) of Rs 3,000 crore with zero fresh issue component.",
+    "Selling shareholders SPI Global Content Holding and Starnmeer BV will offload shares worth up to Rs 2,051 crore and Rs 949 crore, respectively.",
+    "Straive reported revenue from operations of Rs 3,482.79 crore in FY26, a growth of 20.34% year-on-year.",
+    "Book-running lead managers include Axis Capital, BofA Securities India, Goldman Sachs India, and IIFL Capital Services.",
+    "Straive expanded its AI operations through acquisitions such as Gramener, SG Analytics, and NextGen Invent."
+   ],
+   "examAngle": "Business awareness sections test concepts like Offer for Sale, book-running lead managers, and private equity monetization.",
+   "interviewQ": "What are the implications for retail investors when an IPO is structured entirely as an Offer for Sale rather than bringing fresh capital to the business?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Offer for Sale",
+     "meaning": "A stock market transaction where existing promoters or investors sell their equity holding to the public without creating new shares."
+    }
+   ],
+   "quiz": {
+    "q": "What portion of Straive's proposed Rs 3,000 crore IPO will be raised as fresh capital for the company?",
+    "options": [
+     "Rs 1,000 crore",
+     "Rs 500 crore",
+     "Rs 1,500 crore",
+     "Nil (Rs 0)"
+    ],
+    "answer": 3,
+    "explain": "The entire Rs 3,000 crore issue is an Offer for Sale by existing shareholders, yielding no direct capital proceeds to the company."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOHRrdkxsXzhVUUtVWGpQS1l6YWJMckpSUThnZ09vVVAtQjBBbktyNEhmczBzU0RMcnRjSUM0ZHh2c29WWk5zUG5ZLV92NjlFREotUUM0NFMydlVYa2lKd2JROVVZNV83dHJQdF9fRDAzT3lJdFItUHFHbXVNUlV5RHo5c2h0cFlaazNja0lWUnRRbDVlclQ4VlpxenBTbGc3a1NvT1FCVGZqZE40U095Wk54REk0STFfeWZNRklSNi1PX05oeGhab0pSRzVuWmlaTEJZVGxn0gHbAUFVX3lxTFBUdlFwbEFMWWtseFVDdVlLaENxQ1UzblhwdjRybmpKbFUtblZ2Y3IxNmhoSUVqVGEyQmFHQTRQX0ZFQjVZSTdFaWZkU1dtSnpuMFhJU0VkUWtwUk11NlNoZFhmaVc0dHBlWkJnUkZ0RzZuY2pLT0diVE9CZU9vLWpfaWMxYU9oUHl4LUdkSy11aGZ4SVppYXdQWWFSX2Nma05TTlVNSVp4ejVyeWhTTHVTbXFmQ3FkaFhrWmxPSWp6ODlkbVBpR2ZCUmczaHl6Rmk3OWxEZ2NwdlNOaw?oc=5"
+    }
+   ],
+   "id": "d20261226-013"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Sarvam AI net loss widens to Rs 366 crore in FY26 on GPU spending",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Bengaluru-based artificial intelligence startup Sarvam AI reported its net loss widening to Rs 366.05 crore in FY26 despite a substantial surge in revenue. The higher cash burn was driven by a six-fold increase in computing and GPU infrastructure expenses required to build domestic foundation models. The startup is among the entities selected under the government's IndiaAI Mission to build sovereign language models.",
+   "pointers": [
+    "Sarvam AI (legal entity Axonwise Pvt Ltd) reported an FY26 net loss of Rs 366.05 crore, up from Rs 102.42 crore in FY25.",
+    "GPU and infrastructure expenditure rose over six-fold to Rs 339.99 crore in FY26.",
+    "Revenue from operations jumped to Rs 45.07 crore in FY26 from Rs 1.5 crore in FY25.",
+    "Total income rose to Rs 168.74 crore, supported by Rs 104.26 crore in government grant income.",
+    "The company's net worth turned negative at Rs 135.89 crore as of March 31, 2026."
+   ],
+   "examAngle": "Questions may cover national technology programs like the IndiaAI Mission and financial metrics of domestic tech startups.",
+   "interviewQ": "Should state funds heavily subsidize compute infrastructure for private domestic AI startups attempting to build sovereign large language models?",
+   "upsc": "GS3: Science and Technology - developments and their applications and effects in everyday life",
+   "keyTerms": [
+    {
+     "term": "Foundation model",
+     "meaning": "An AI model trained on broad data at scale that can be adapted to a wide range of downstream applications."
+    }
+   ],
+   "quiz": {
+    "q": "How much government grant income did Sarvam AI report receiving in FY26?",
+    "options": [
+     "Rs 45.07 crore",
+     "Rs 104.26 crore",
+     "Rs 339.99 crore",
+     "Rs 366.05 crore"
+    ],
+    "answer": 1,
+    "explain": "Sarvam AI received Rs 104.26 crore in government grant income under the IndiaAI Mission during FY26."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/sarvam-ais-fy26-loss-widens-to-366-crore-despite-six-fold-jump-in-income/article71856126.ece"
+    }
+   ],
+   "id": "d20261226-014"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Imperial Brands considers 30 billion pound takeover offer from US-Japan consortium",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The board of UK tobacco company Imperial Brands indicated it is minded to accept a 30 billion pound takeover bid from Altria and Japan Tobacco. If confirmed, the deal will result in the Bristol-based maker of Davidoff and Blu vapes delisting from the London Stock Exchange. The potential merger reflects global tobacco industry consolidation to adjust to falling cigarette sales and fund alternative products.",
+   "pointers": [
+    "The proposed takeover values Imperial Brands at 30 billion pounds, or 40 pounds per share.",
+    "The bidding consortium comprises US-based Altria (maker of Marlboro) and Japan Tobacco (maker of Camel).",
+    "Imperial Brands owns major tobacco and vaping brands including Davidoff, Blu, and Rizla.",
+    "The World Health Organisation reports global tobacco users decreased from 1.32 billion in 2015 to 1.2 billion.",
+    "Imperial Brands employs about 25,000 workers globally and set a deadline of January 15 for final decisions."
+   ],
+   "examAngle": "Business awareness tests may cover global corporate M&A deals, stock market delistings, and London market trends.",
+   "interviewQ": "Why are traditional consumer companies turning to aggressive cross-border M&A as their legacy product markets face regulatory and demographic contraction?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "FTSE 100",
+     "meaning": "A benchmark share index of the 100 largest companies listed on the London Stock Exchange by market capitalisation."
+    }
+   ],
+   "quiz": {
+    "q": "Which US and Japanese firms formed the consortium offering to buy Imperial Brands for 30 billion pounds?",
+    "options": [
+     "Philip Morris and Japan Tobacco",
+     "Altria and Japan Tobacco",
+     "Altria and British American Tobacco",
+     "Reynolds American and Japan Tobacco"
+    ],
+    "answer": 1,
+    "explain": "Altria (US) and Japan Tobacco (Japan) partnered to submit the 30 billion pound takeover bid for Imperial Brands."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261226-015"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Japan agrees to 50% increase in US troop presence funding",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Japan committed to a record 50 percent payment increase over five years to host U.S. military forces. The decision follows heavy pressure from the U.S. administration under Donald Trump, despite Japan carrying a large national debt.",
+   "pointers": [
+    "Japan agreed to a 50% increase in host-nation support for U.S. troops.",
+    "The funding commitment covers a five-year period.",
+    "The agreement followed pressure from the Trump administration.",
+    "Japan approved the payment hike despite its high national debt load."
+   ],
+   "examAngle": "Questions may cover bilateral defence agreements and U.S. military presence in East Asia.",
+   "interviewQ": "Should countries hosting foreign military bases bear a larger share of the financial burden, or does host-nation support compromise national sovereignty?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Host-nation support",
+     "meaning": "Financial and logistical support provided by a host country to maintain foreign military forces stationed within its borders."
+    }
+   ],
+   "quiz": {
+    "q": "By what percentage has Japan agreed to increase its payments for hosting U.S. military forces?",
+    "options": [
+     "25%",
+     "35%",
+     "50%",
+     "75%"
+    ],
+    "answer": 2,
+    "explain": "Japan agreed to a record 50 percent increase in payments to host U.S. military forces over five years."
+   },
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
+    }
+   ],
+   "id": "d20261226-016"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Brazil police foil extremist plot inspired by Nepal youth protests",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Federal police in Brazil arrested at least three suspects who planned to attack government buildings, courts, and transit networks in Brasilia. The group coordinated through Telegram channels named 'Nepalise Brazil' and 'Generation Z', drawing inspiration from 2025 youth protests in Nepal.",
+   "pointers": [
+    "Federal police raided 15 locations across eight Brazilian states on December 23, 2026.",
+    "At least three suspects were arrested, and an automatic rifle and explosives were seized in Sao Paulo.",
+    "Suspects coordinated via Telegram groups called 'Nepalise Brazil' and 'Generation Z'.",
+    "The group drew inspiration from violent 2025 youth protests in Nepal that targeted state institutions.",
+    "President Luiz Inacio Lula da Silva is scheduled to take oath for a fourth term on January 5, 2027."
+   ],
+   "examAngle": "Questions may test knowledge of political unrest in Latin America and the role of social platforms in political radicalisation.",
+   "interviewQ": "How can law enforcement agencies tackle radicalisation on encrypted messaging platforms without violating citizen privacy?",
+   "upsc": "GS3: Role of media and social networking sites in internal security challenges",
+   "keyTerms": [
+    {
+     "term": "Encrypted messaging",
+     "meaning": "Digital communication systems that encode message content so that only the sender and recipient can read it."
+    }
+   ],
+   "quiz": {
+    "q": "Which country's 2025 youth protests inspired the foiled extremist plot in Brazil?",
+    "options": [
+     "Sri Lanka",
+     "Nepal",
+     "Bangladesh",
+     "Peru"
+    ],
+    "answer": 1,
+    "explain": "Brazilian police found that suspects coordinated in Telegram groups inspired by the 2025 youth protests in Nepal."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece"
+    }
+   ],
+   "id": "d20261226-017"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Pro-unification coalition forms government in Northern Cyprus",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Political parties supporting the reunification of Cyprus agreed to form a new government in the self-declared Turkish Republic of Northern Cyprus. Led by incoming Prime Minister Sila Usar Incirli, this marks the first time since 2019 that both the president and prime minister favour a federal solution.",
+   "pointers": [
+    "Sila Usar Incirli's Republican Turkish Party (CTP) won 25 of 50 seats in the December 2026 election.",
+    "The CTP partnered with three additional lawmakers to secure a parliamentary majority.",
+    "Cyprus has been partitioned since Turkiye invaded the northern third of the island in 1974.",
+    "President Tufan Erhurman and PM Incirli both support a UN-sponsored federal solution.",
+    "UN Secretary-General Antonio Guterres announced an agreement to open new island crossing points."
+   ],
+   "examAngle": "Questions may test knowledge of UN-mediated peace talks and international territorial disputes.",
+   "interviewQ": "What are the major structural hurdles in resolving long-standing territorial divisions through UN-mediated negotiations?",
+   "upsc": "GS2: Important International institutions, agencies and fora - their structure, mandate",
+   "keyTerms": [
+    {
+     "term": "Federal solution",
+     "meaning": "A political settlement proposing a single sovereign state composed of self-governing federated units."
+    }
+   ],
+   "quiz": {
+    "q": "Who is the incoming Prime Minister of Northern Cyprus leading the pro-unification coalition?",
+    "options": [
+     "Sila Usar Incirli",
+     "Nikos Christodoulides",
+     "Tufan Erhurman",
+     "Cevdet Yilmaz"
+    ],
+    "answer": 0,
+    "explain": "Sila Usar Incirli leads the Republican Turkish Party and agreed to form a pro-unification coalition government."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
+    }
+   ],
+   "id": "d20261226-018"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Stampede at Christmas charity event in Nigeria kills 19",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "At least 19 people died and 12 were injured during a crowd crush at a Christmas food handout in Calabar, Nigeria. The tragedy highlights severe food insecurity and economic hardship following gasoline subsidy removals and currency devaluation.",
+   "pointers": [
+    "The stampede occurred on December 25, 2026, in Calabar, the capital of Cross River state.",
+    "At least 19 people were killed and 12 were injured in the crowd crush.",
+    "The event was organized by a senator at the secretariat of the pro-Tinubu City Boy Movement.",
+    "Amnesty International Nigeria linked the heavy turnout to severe food insecurity and economic crisis.",
+    "President Bola Tinubu eliminated gasoline subsidies in 2023, driving up living costs."
+   ],
+   "examAngle": "Questions may focus on economic reforms, subsidy removals, and social safety nets in developing nations.",
+   "interviewQ": "How can governments cushion the impact of sharp economic structural reforms like subsidy removal on low-income populations?",
+   "upsc": "GS2: Issues relating to poverty and hunger",
+   "keyTerms": [
+    {
+     "term": "Food insecurity",
+     "meaning": "A state where individuals lack reliable access to sufficient quantities of affordable, nutritious food."
+    }
+   ],
+   "quiz": {
+    "q": "In which Nigerian state capital did the Christmas charity stampede occur?",
+    "options": [
+     "Abuja",
+     "Lagos",
+     "Kano",
+     "Calabar"
+    ],
+    "answer": 3,
+    "explain": "The crowd crush occurred during a food distribution event in Calabar, the capital of Cross River state."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece"
+    }
+   ],
+   "id": "d20261226-019"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Skyroot Aerospace to build Rs 400 crore rocket campus in Tirupati",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Indian spacetech startup Skyroot Aerospace announced plans to build a Rs 400 crore manufacturing campus in Tirupati, Andhra Pradesh. The facility will help the company scale up production and assembly of its satellite launch vehicles.",
+   "pointers": [
+    "Skyroot Aerospace will invest Rs 400 crore to construct a rocket production campus in Tirupati.",
+    "The facility will scale up manufacturing and assembly of commercial launch vehicles.",
+    "Skyroot is an Indian private spacetech startup known for developing its Vikram rocket series.",
+    "The expansion reflects growing private sector investments in India's space ecosystem."
+   ],
+   "examAngle": "Questions may test awareness of private sector participation and commercial launch vehicles in India's space sector.",
+   "interviewQ": "How will domestic private launch vehicle manufacturing impact India's position in the global commercial satellite launch market?",
+   "upsc": "GS3: Awareness in the fields of Space, IT, Computers, robotics",
+   "keyTerms": [
+    {
+     "term": "Launch vehicle",
+     "meaning": "A rocket designed to transport payloads such as satellites from Earth into space."
+    }
+   ],
+   "quiz": {
+    "q": "Where is spacetech startup Skyroot Aerospace setting up its Rs 400 crore rocket campus?",
+    "options": [
+     "Sriharikota",
+     "Bengaluru",
+     "Tirupati",
+     "Hyderabad"
+    ],
+    "answer": 2,
+    "explain": "Skyroot Aerospace is building its Rs 400 crore rocket production campus in Tirupati, Andhra Pradesh."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNmhWUFMtRkstSHBIdWN2RC1vUFBSLTN4NW5ELUVOSzhqQnJ3dGlZSnN5M3FYcmhWbVJ5U3hoMWo5bTZqbURDaFJ5eDVMU3FXWHpSd0dXc1c2ZVc3SXIyQnBxdmNiM3g0UFhjdGZUYzdyX0NJT1AtZGJIN0xsNzE5aTdDeV9ZR0pvVGszSTVuLTk0MnJGbE94Z3VYZFNST1lmUm9WR0hGQ1dyUHZDb25wc29pRmM1a1B6c1hkR0hWejNZLXZESWEtYXFwNnFmMk9yT2ltRmJJaXXSAd4BQVVfeXFMTlpFWktiWTdmVHY5b2JCZEk0ODFpSGNoR0o4OHVxeE1FOV9GaXRMX0FFTmFmNDZkdmk3TlRXdGNTTkNLUXRKZGNvZU5saHNEc3BLLTlSZVU3OU9HZG9VOGhMQTVQRjlRQlJEUVRSenRKS0U4WEIxamN0ZHJwLWQtNTN1WVhBY0M1dHhjTjlGTk9NRjU4UW5HN1JKQWFwSkpDblZWZW5JMVVUb1JGeWFGRGpuR2ZHZk8zSnpjXzlyZkFGc1ViNXFlSU1vdm9ObFByeW5LMHpsSEsxN3Yzc0RB?oc=5"
+    }
+   ],
+   "id": "d20261226-020"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Government extends full-capacity mandate for Tata Power Mundra plant",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Indian government extended its emergency mandate requiring Tata Power's imported coal-based plant at Mundra to operate at full capacity. The order aims to maintain stable power supply during periods of high electricity demand.",
+   "pointers": [
+    "Section 11 of the Electricity Act empowers the central government to compel power plants to operate at full capacity during grid stress.",
+    "The directive applies to Tata Power's imported coal-fired generation unit in Mundra, Gujarat.",
+    "Reuters reports the mandate extension runs until May 2027, while Business Standard reports it is extended till May.",
+    "The emergency directive ensures adequate power generation to avoid supply deficits across the national grid."
+   ],
+   "examAngle": "Section 11 of the Electricity Act, 2003 allows the central government to direct generating companies to run plants at full capacity during emergencies.",
+   "interviewQ": "Should India mandate generation from expensive imported-coal power plants during peak demand or prioritize battery storage investments?",
+   "upsc": "GS3: Infrastructure - Energy",
+   "keyTerms": [
+    {
+     "term": "Section 11 of Electricity Act",
+     "meaning": "A statutory provision enabling the central government to direct power utilities to operate at full capacity during emergencies."
+    }
+   ],
+   "quiz": {
+    "q": "Under which law can the central government order power plants to run at full capacity during grid emergencies?",
+    "options": [
+     "Mines and Minerals Act, 1957",
+     "Electricity Act, 2003",
+     "Energy Conservation Act, 2001",
+     "Environment Protection Act, 1986"
+    ],
+    "answer": 1,
+    "explain": "Section 11 of the Electricity Act, 2003 allows the government to direct power plants to maintain full capacity generation during emergency periods."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pRUUR4Vk84eE84NF96NGJnUEZKamhWVUdSVkJtLWdhV0VBLVVaNFZBN2xJZkVYSkFLVWJhUzhhaXNldm1SR1FEWk51a0I2SHlYMjJNX3Rxbk5YU2JlSmJRdlY5U1BhYUlwN19KTVc4V3Z3ZVR6TW1HSjRqN1RKa0FEd0hzYzJ5WUEybkVmWWo1UGJ5ZXU3UEtzSGVZaWtjTDIxald3MF9ldmJtcXlIV29mRklaT2JpYlNCVGh2MlZmT3FTUXU3Mw?oc=5"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRTRJVjNCcVhIaHFUelA0a2R0WHpBZ1dWOXNuTGZfQWNLOVd4a2R6NFhIX2cyWjNURXA0ZWoyUmZ5emNaRW9LOEd0UWNvSGc0YnpCcThhcld5dEdhei1yeUtHMVN5WHVOOFdmVm1pYmN6ckxpM0NNLU1sd1B4czU5UGc3bVlIYXVHTExZNEhMQWlUQWM5RVVKaHIxaWtwN1JhWTh0Z0dBSEsyMFlFUjVXUkN2Q2w0aFNsRTJyT0xpTE1TQTh6d3U3ZjRpY2laS2ZwQVZaM1J6eTFuV0HSAeABQVVfeXFMUHNpdjFabzljbjgzbkpCeTZYVEdKZ3hpV2p0elNwS2hZVjNRbGVCUGN1bG1HRE5hMDNsdHRreXJ5TDZwT2h6dUdRYU9ETFVOcDJVOEdiNFI2dWYtelF2Q2ljcUdFRDdvSlQwN2o4dlFGQ3hsdTZtY3dfc3pyWGZ0cExqNFE0UlpNQ0Q3WjU5c1FKWDl0SVJwNEQ3bzFKRi0xV1MzQmNpZlBIcFpZZm9OMWdqc2F4MUlfSW1ubldSeDVUTzB0d0xuUUYxc3FDY2ZJcm1LaVFDQkNKSU9OUVY2WTI?oc=5"
+    }
+   ],
+   "id": "d20261226-021"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Unacademy co-founders launch Rs 700 crore deeptech fund Longshot Capital",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Unacademy co-founders Roman Saini and Sumit Jain are launching Longshot Capital, a venture capital firm with a target corpus of Rs 700 crore. The fund will back early-stage artificial intelligence and deeptech startups in sectors including manufacturing, space, defence, and robotics.",
+   "pointers": [
+    "Longshot Capital targets a corpus of Rs 700 crore and has secured commitments of about Rs 300 crore.",
+    "The fund aims for its first close in January 2027 and plans to invest in 25 to 28 seed and pre-Series A startups.",
+    "Initial cheques will range between $500,000 and $1.5 million for target equity stakes of 8% to 12%.",
+    "Unacademy co-founder Gaurav Munjal is joining the venture as an advisory partner.",
+    "The venture follows upGrad's September 2026 acquisition of Unacademy through an all-stock deal valued at over $200 million."
+   ],
+   "examAngle": "Questions on startup investments and edtech consolidation may cover the shift of founders into deeptech venture capital.",
+   "interviewQ": "Why are Indian startup founders pivoting from consumer internet businesses to funding deeptech and artificial intelligence ventures?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Deeptech",
+     "meaning": "Technology solutions based on substantial scientific research or engineering innovations with longer development cycles."
+    },
+    {
+     "term": "Pre-Series A",
+     "meaning": "An early funding round raised after seed funding but before a formal Series A investment."
+    }
+   ],
+   "quiz": {
+    "q": "What is the target corpus of Longshot Capital, launched by Unacademy's co-founders?",
+    "options": [
+     "Rs 300 crore",
+     "Rs 500 crore",
+     "Rs 700 crore",
+     "Rs 1,000 crore"
+    ],
+    "answer": 2,
+    "explain": "Longshot Capital targets a total corpus of Rs 700 crore, having already secured commitments of around Rs 300 crore."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html"
+    }
+   ],
+   "id": "d20261226-022"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Gujarat launches CGD Policy 2026 with PNG cash incentives",
+   "category": "schemes",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Gujarat government launched its City Gas Distribution Policy 2026 to transition residential areas into LPG-free zones. The two-year policy offers cash incentives up to Rs 6,000 for households surrendering LPG connections for piped natural gas alongside road tax exemptions for gas-powered commercial vehicles.",
+   "pointers": [
+    "PM Ujjwala Yojana 2.0 beneficiaries receive Rs 6,000 and other domestic consumers receive Rs 3,000 for switching to PNG.",
+    "The first 250 new registered LNG trucks receive an incentive of up to Rs 5 lakh or 10% of ex-showroom price.",
+    "A 100% road tax exemption applies to newly registered CNG buses, LNG trucks, and CNG goods vehicles weighing 20,000 kg or more.",
+    "Gujarat accounts for 25% of its primary energy consumption through natural gas, supported by a 52,000 inch-km city gas network.",
+    "The Energy and Petrochemicals Department serves as the nodal agency for implementing the policy."
+   ],
+   "examAngle": "Gujarat's policy illustrates state-level strategies to expand natural gas adoption toward India's target of 15% primary energy consumption by 2030.",
+   "interviewQ": "How effective are direct financial incentives in driving urban households to switch from LPG cylinders to piped natural gas?",
+   "upsc": "GS3: Government policies and interventions for development in various sectors; Infrastructure - Energy",
+   "keyTerms": [
+    {
+     "term": "Piped Natural Gas",
+     "meaning": "Methane fuel supplied through pipelines directly to domestic, commercial, and industrial consumers."
+    },
+    {
+     "term": "Inch-km",
+     "meaning": "A unit measuring pipeline length multiplied by inner pipe diameter in inches, used to quantify gas distribution infrastructure."
+    }
+   ],
+   "quiz": {
+    "q": "Under Gujarat's CGD Policy 2026, what incentive is provided to PM Ujjwala Yojana 2.0 beneficiaries switching to PNG?",
+    "options": [
+     "Rs 3,000",
+     "Rs 5,000",
+     "Rs 6,000",
+     "Rs 10,000"
+    ],
+    "answer": 2,
+    "explain": "PM Ujjwala Yojana 2.0 beneficiaries receive a one-time cash incentive of Rs 6,000 to switch from LPG to piped natural gas."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-maiden-cgd-policy-targets-lpg-free-housing-societies/article71856926.ece"
+    }
+   ],
+   "id": "d20261226-023"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Suspected AI cyberattack hits South Korea customs, exposing 860,000 records",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "South Korea's customs agency reported a suspected AI-powered cyberattack targeting its online traveller declaration system. The incident potentially compromised personal and travel information belonging to around 860,000 international travellers.",
+   "pointers": [
+    "The Korea Customs Service detected unauthorized system access on December 22 and disclosed the breach on December 25, 2026.",
+    "Around 860,000 travellers had data exposed, including names, birth dates, first three letters of passport numbers, and declaration details.",
+    "The Korea Customs Service is conducting a joint probe with South Korea's National Intelligence Service.",
+    "Authorities noted no technical evidence or suspects have confirmed AI involvement, though experts warn automated AI agents enable complex multi-stage attacks.",
+    "The breach follows recent cyber incidents affecting South Korea's financial sector, Justice Ministry, and state power utility PGC."
+   ],
+   "examAngle": "Emerging AI-driven cyberattack techniques pose new threat vectors for critical public infrastructure security.",
+   "interviewQ": "What policy and technical measures must governments adopt to safeguard critical public infrastructure against AI-driven cyber threats?",
+   "upsc": "GS3: Cyber security issues and basics of cybersecurity",
+   "keyTerms": [
+    {
+     "term": "AI-powered Cyberattack",
+     "meaning": "A cyberattack using artificial intelligence algorithms to automate vulnerability discovery, evasion, and system intrusion."
+    }
+   ],
+   "quiz": {
+    "q": "How many travellers were potentially affected by the South Korean customs agency system breach disclosed in December 2026?",
+    "options": [
+     "500,000",
+     "860,000",
+     "1,000,000",
+     "2,500,000"
+    ],
+    "answer": 1,
+    "explain": "The Korea Customs Service reported that personal details of approximately 860,000 travellers were potentially exposed in the breach."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+    }
+   ],
+   "id": "d20261226-024"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Toyota sets 2027 global vehicle production target at 10 million units",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Toyota Motor Corp. announced a global target to produce 10 million vehicles in 2027, capitalizing on strong demand for hybrid and electric vehicles in North America and China. The expansion follows a nine-month sales decline driven by tough competition and falling non-electric demand in China.",
+   "pointers": [
+    "Toyota aims to manufacture 10 million cars globally in 2027, up from an estimated 9.7 million in 2026.",
+    "Global hybrid vehicle output is projected to hit a record 5.3 million units in 2027, up from 5.1 million in 2026.",
+    "Toyota will build a new factory in Shanghai to develop and produce Lexus electric vehicles beginning in 2027.",
+    "Domestic sales in Japan are targeted to remain steady at 3.4 million vehicles.",
+    "Assembly lines at the Motomachi plant in Aichi Prefecture will be suspended from 2029 to 2033 for a complete renovation."
+   ],
+   "examAngle": "Toyota's focus on hybrid models reflects automakers' balancing strategies during the global transition to electric vehicles.",
+   "interviewQ": "Why are legacy automakers expanding hybrid vehicle portfolios alongside battery electric vehicles in major global markets?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Hybrid Electric Vehicle",
+     "meaning": "A vehicle powered by an internal combustion engine working alongside one or more electric motors to boost fuel efficiency."
+    }
+   ],
+   "quiz": {
+    "q": "What is Toyota's global production target for hybrid vehicles in 2027?",
+    "options": [
+     "3.4 million",
+     "5.1 million",
+     "5.3 million",
+     "9.7 million"
+    ],
+    "answer": 2,
+    "explain": "Toyota projects its global hybrid output to reach a record 5.3 million units in 2027, up from 5.1 million in 2026."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/toyota-sets-2027-production-target-at-10-million-cars-11798255154733.html"
+    }
+   ],
+   "id": "d20261226-025"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "FinMin raises spending limits for government conferences up to Rs 1 crore",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The Department of Expenditure has revised guidelines governing public spending on official conferences and meetings. Ministries can now spend up to Rs 1 crore on events at Bharat Mandapam and Yashobhoomi without prior Finance Ministry approval, up from Rs 40 lakh. Spending ceilings for other venues and official catering per head have also been raised to reflect rising costs.",
+   "pointers": [
+    "Replaces the 2018 spending guidelines following a Department of Expenditure office memorandum approved on December 24.",
+    "Raises the non-approval spending limit for events at Bharat Mandapam and Yashobhoomi from Rs 40 lakh to Rs 1 crore.",
+    "Sets a Rs 60 lakh limit for events at Vigyan Bhawan, Sushma Swaraj Bhawan, Dr Ambedkar International Centre, and venues outside Delhi.",
+    "Allows up to a 20% relaxation in spending limits for events attended by the President, Vice-President, Prime Minister, or Chief Justice of India.",
+    "Increases food ceilings per person: tea and snacks to Rs 350, high tea to Rs 900, and lunch or dinner to Rs 1,300.",
+    "Requires Cabinet Secretary approval for international events exceeding limits and Secretary (Expenditure) approval for domestic exceptions."
+   ],
+   "examAngle": "Questions on public expenditure management, administrative spending guidelines, and fiscal discipline are relevant for UPSC governance papers.",
+   "interviewQ": "Should spending limits on government events be periodically indexed to inflation, or does raising them encourage administrative overspending?",
+   "upsc": "GS3: Indian economy - expenditure management and fiscal policy",
+   "keyTerms": [
+    {
+     "term": "Department of Expenditure",
+     "meaning": "A department under the Ministry of Finance responsible for overseeing public expenditure management and financial rules."
+    }
+   ],
+   "quiz": {
+    "q": "Under revised guidelines, what is the new spending ceiling for official events at Bharat Mandapam without prior Finance Ministry approval?",
+    "options": [
+     "Rs 40 lakh",
+     "Rs 60 lakh",
+     "Rs 1 crore",
+     "Rs 2 crore"
+    ],
+    "answer": 2,
+    "explain": "The Department of Expenditure raised the spending limit for events at Bharat Mandapam and Yashobhoomi from Rs 40 lakh to Rs 1 crore."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/ministries-can-now-spend-up-to-rs-1-cr-on-events-without-finmin-nod-101798225900411.html"
+    }
+   ],
+   "id": "d20261226-026"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Antarctic cold front brings rare summer snow to eastern Australia",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "A pool of cool Antarctic air swept across south-eastern Australia during mid-summer, bringing unseasonal December snow to the Snowy Mountains in New South Wales. The sudden temperature drop followed a summer heatwave, pushing daytime temperatures up to 15 degrees Celsius below seasonal averages. The event marked mainland Australia's first significant Christmas-period snow since 2006.",
+   "pointers": [
+    "High-pressure systems south of Australia pulled cold Antarctic air into southern regions, breaking a mid-summer heatwave.",
+    "Snow fell above 1,700 metres in the Snowy Mountains of New South Wales, including at Charlotte Pass Snow Resort.",
+    "Maximum temperatures across low-lying south-eastern Australia dropped from around 40°C to 20–25°C.",
+    "Northern Ireland recorded its warmest Christmas Eve on record with a temperature of 15.0°C at Murlough.",
+    "BBC frames the event as mainland Australia's first white Christmas in 20 years, while The Guardian notes the last significant Christmas snow occurred in 2006."
+   ],
+   "examAngle": "UPSC Geography tests extreme weather anomalies, cold polar fronts, and atmospheric circulation patterns.",
+   "interviewQ": "How are shifting polar air masses contributing to unseasonal extreme weather events across both hemispheres?",
+   "upsc": "GS1: Important Geophysical phenomena - weather anomalies and climate patterns",
+   "keyTerms": [
+    {
+     "term": "Mesoscale Convective Complex",
+     "meaning": "A large, organized cluster of individual thunderstorm systems spanning hundreds of kilometers."
+    }
+   ],
+   "quiz": {
+    "q": "What atmospheric phenomenon directly caused the mid-summer snow in New South Wales?",
+    "options": [
+     "A high-pressure system drawing cold Antarctic air northward",
+     "A tropical cyclone moving south from the Pacific Ocean",
+     "An El Nino ocean current warming coastal waters",
+     "A mesoscale convective complex originating in northern Australia"
+    ],
+    "answer": 0,
+    "explain": "A high-pressure system moving east to the south of Australia drew a pool of cool Antarctic air into southern Australia."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20261226-027"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Michael Burry exits Nvidia to build major position in Broadcom",
+   "category": "business",
+   "exams": [
+    "xat",
+    "interview",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "Investor Michael Burry has closed his position in Nvidia and bought common shares and long-term call options in Broadcom. Burry stated that Broadcom is entering a high revenue growth phase as AI hardware demand shifts toward custom processors and smaller language models. Wall Street firms including JPMorgan, Jefferies, and Bernstein also issued bullish notes on Broadcom's custom AI chip outlook.",
+   "pointers": [
+    "Michael Burry bought Broadcom common stock and LEAPs (long-term options) after exiting his Nvidia position.",
+    "Broadcom reported Q4 fiscal revenue of $35.44 billion, with AI semiconductor sales surging 245% to $22.3 billion.",
+    "JPMorgan projects custom AI chips will account for 54% of accelerator units in 2027 and 55% in 2028.",
+    "Jefferies assigned Broadcom a $500 price target and designated it a Top Franchise Pick.",
+    "Broadcom generated $13.3 billion in free cash flow in Q4, representing 38% of total quarterly sales.",
+    "Mint's December 26 article puts Broadcom's year-to-date gain at 12.38%, whereas its December 25 report cites a 2026 gain of roughly 15%."
+   ],
+   "examAngle": "MBA finance and strategy interviews test market shifts from off-the-shelf GPUs to custom application-specific integrated circuits (ASICs) in AI.",
+   "interviewQ": "Why are tech hyperscalers increasingly designing custom AI chips rather than relying solely on general-purpose GPUs?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "LEAPs",
+     "meaning": "Long-Term Equity Anticipation Securities, which are options contracts with expiration dates extending beyond one year."
+    }
+   ],
+   "quiz": {
+    "q": "Why did investor Michael Burry pick Broadcom over Nvidia for his AI semiconductor bet?",
+    "options": [
+     "Broadcom manufactures low-cost consumer hardware",
+     "He expects AI demand to move toward custom chips and local models",
+     "Broadcom holds a monopoly over server liquid cooling systems",
+     "Nvidia was banned from selling AI chips globally"
+    ],
+    "answer": 1,
+    "explain": "Burry noted that Broadcom is positioned to benefit as AI hardware transitions toward custom-designed processors and localized small language models."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html"
+    }
+   ],
+   "id": "d20261226-028"
+  }
+ ]
+}
