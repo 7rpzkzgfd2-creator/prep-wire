@@ -1,0 +1,1538 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-27",
+   "headline": "Tel Aviv protests turn violent as right-wing demonstrators clash with police",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Violent clashes broke out in Tel Aviv as thousands of right-wing protesters rallied against Prime Minister Gadi Eisenkot's coalition government. Opposition leader Benjamin Netanyahu called for continued resistance against the administration, while Eisenkot warned against dangerous incitement targeting elected officials and Arab citizens.",
+   "pointers": [
+    "Protesters breached barricades and blocked Tel Aviv's Ayalon Highway, setting bonfires and letting off fireworks.",
+    "Police deployed over 2,000 officers, using stun grenades and water cannons to disperse crowds.",
+    "Official casualty reports varied: BBC, The Guardian, and Al Jazeera cited 31 injured police officers, while The Hindu initially reported 13; The Guardian reported around 100 arrests, while BBC and Al Jazeera reported 29 arrests.",
+    "Israel's Magen David Adom ambulance service treated 123 people, transferring 74 to hospitals.",
+    "Eisenkot's minority government was sworn in on 10 December 2026 after clearing the Knesset by a 58-50 vote with outside backing from Arab-led parties."
+   ],
+   "examAngle": "Questions may focus on West Asian domestic politics, coalition governance models, and political instability in Israel.",
+   "interviewQ": "How do domestic political fractures within West Asian democracies affect regional security and diplomatic stability?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Knesset",
+     "meaning": "The unicameral national legislature of Israel."
+    }
+   ],
+   "quiz": {
+    "q": "Who became the Prime Minister of Israel following Benjamin Netanyahu's ouster in December 2026?",
+    "options": [
+     "Yair Golan",
+     "Gadi Eisenkot",
+     "Bezalel Smotrich",
+     "Itamar Ben-Gvir"
+    ],
+    "answer": 1,
+    "explain": "Gadi Eisenkot took office on 10 December 2026 after forming a minority coalition supported by Arab-led parties."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+    }
+   ],
+   "id": "d20261227-001"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Israel targets Hezbollah chief of staff Bilal Abu Issa near Beirut",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The Israeli military conducted an air strike south of Beirut targeting Bilal Abu Issa, the chief of staff of Hezbollah's military wing. The strike represents the closest attack to the Lebanese capital in several months and the most significant operation against Hezbollah under Prime Minister Gadi Eisenkot.",
+   "pointers": [
+    "The air strike hit an apartment building in Dohat al-Hoss in the Mount Lebanon area, about 10 km south of Beirut airport.",
+    "Bilal Abu Issa serves as second-in-command to Hezbollah Secretary-General Naim Qassem.",
+    "Israeli officials stated the strike was executed in coordination with United States counterparts.",
+    "In a separate operation near Gaza City, Israel killed Shakib al-Awiwi, identified as the head of Hamas's West Bank headquarters.",
+    "The attack took place amid violations of the June 2026 ceasefire framework, which had called for Hezbollah's disarmament and Israeli troop withdrawals."
+   ],
+   "examAngle": "Exams frequently test regional security developments, non-state armed groups, and conflict flashpoints in West Asia.",
+   "interviewQ": "What are the strategic consequences of targeted assassinations of armed militia leaderships on ongoing peace settlements?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Yellow Line",
+     "meaning": "A demarcation boundary inside the Gaza Strip delineating the areas occupied by Israeli ground forces."
+    }
+   ],
+   "quiz": {
+    "q": "Which Hezbollah military leader was targeted by an Israeli air strike south of Beirut in late December 2026?",
+    "options": [
+     "Bilal Abu Issa",
+     "Naim Qassem",
+     "Shakib al-Awiwi",
+     "Abu Mahdi al-Muhandis"
+    ],
+    "answer": 0,
+    "explain": "The Israeli military struck a hideout in Mount Lebanon targeting Hezbollah's chief of staff, Bilal Abu Issa."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+    }
+   ],
+   "id": "d20261227-002"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Beirut airport suspends flights as Hezbollah protests block arterial roads",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Civil aviation authorities in Beirut suspended flight operations after Hezbollah supporters staged blockades on roads leading to Rafic Hariri International Airport. The demonstrations stem from a confrontation over government attempts to prosecute the group over seized explosives and curtail its military activities.",
+   "pointers": [
+    "Aviation authorities announced flight suspensions after airline crews, staff, and passengers could not access the terminal.",
+    "Discrepancy: Al Jazeera reported a six-hour suspension from 6 am to noon on Sunday, while the BBC noted authorities announced closures lasting until midday on Monday.",
+    "Middle East Airlines cancelled 36 flights, while international carriers like Lufthansa, Swiss, and Qatar Airways halted services.",
+    "Protesters used burning tyres and rubble from air strike sites to construct barricades.",
+    "The crisis began on 1 December 2026 after the Lebanese government referred a seizure of half a tonne of Hezbollah explosives to the Judicial Council."
+   ],
+   "examAngle": "Current affairs sections often test prominent international civil unrest events and geopolitical standoffs affecting regional transport nodes.",
+   "interviewQ": "How can weak state institutions maintain public order when dominant paramilitary groups exert direct control over key national infrastructure?",
+   "upsc": "GS2: Important International institutions, agencies and fora - their structure, mandate",
+   "keyTerms": [
+    {
+     "term": "Judicial Council",
+     "meaning": "Lebanon's highest judicial authority dedicated to handling major state security crimes."
+    }
+   ],
+   "quiz": {
+    "q": "What specific government action triggered the December 2026 airport blockade by Hezbollah supporters in Beirut?",
+    "options": [
+     "The signing of a bilateral trade pact with Israel",
+     "A complete ban on fuel imports from Iran",
+     "Referring the seizure of half a tonne of explosives to the Judicial Council",
+     "The deployment of UN peacekeepers inside Beirut's southern suburbs"
+    ],
+    "answer": 2,
+    "explain": "Hezbollah mobilised protests after the Lebanese government referred a seized arms shipment of half a tonne of explosives to the Judicial Council on 1 December 2026."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
+    }
+   ],
+   "id": "d20261227-003"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Iraq puts armed forces on highest alert following Kataib Hezbollah threats",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Iraq raised its military combat readiness to the highest level after the Iran-aligned militia Kataib Hezbollah threatened the United States Embassy in Baghdad and Prime Minister Ali al-Zaidi's financial interests. The showdown follows a state-led crackdown aimed at arresting militia commanders and bringing paramilitary units under sovereign authority.",
+   "pointers": [
+    "Kataib Hezbollah warned residents to stay at least 250 metres away from the US Embassy situated in Baghdad's Green Zone.",
+    "The group issued a three-day deadline for depositors to pull funds from Al-Janoub Bank, which is linked to Prime Minister Ali al-Zaidi.",
+    "Iraq's Counter-Terrorism Service pledged to respond 'with an iron fist' and launched arrests targeting commanders of Kataib Hezbollah and its Huqooq Movement.",
+    "Contradicting accounts emerged over recent explosions in Jurf al-Sakhar: a military spokesperson cited six deaths, whereas Security Media Cell head Lt. Gen. Saad Maan stated there were no casualties.",
+    "Prime Minister al-Zaidi had ordered Kataib Hezbollah to dissolve its distinct brigades and integrate fighters into standard Hashed al-Shaabi units."
+   ],
+   "examAngle": "Exams may test state-militia relations in the Middle East, non-state armed groups, and the strategic dynamics of the Persian Gulf.",
+   "interviewQ": "Why is the disarmament and integration of state-sponsored paramilitary forces often difficult for post-conflict nations?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Hashed al-Shaabi",
+     "meaning": "The Popular Mobilisation Forces, an umbrella network of predominantly Shia paramilitaries integrated into the Iraqi state security system."
+    }
+   ],
+   "quiz": {
+    "q": "Which financial institution was issued a three-day withdrawal warning by Kataib Hezbollah in Iraq?",
+    "options": [
+     "Rafidain Bank",
+     "Rasheed Bank",
+     "Trade Bank of Iraq",
+     "Al-Janoub Bank"
+    ],
+    "answer": 3,
+    "explain": "Kataib Hezbollah warned depositors to withdraw funds within three days from Al-Janoub Bank, an institution linked to Prime Minister Ali al-Zaidi."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece"
+    }
+   ],
+   "id": "d20261227-004"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Two killed in Riyadh by missile debris as Houthis intensify regional strikes",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "Debris from an intercepted cruise missile killed two women in Riyadh as Yemen's Houthi movement targeted the Saudi capital. Concurrently, Houthi forces advanced inside Yemen, launching a drone strike on a school hosting displaced civilians in the besieged city of Taiz.",
+   "pointers": [
+    "Saudi Civil Defence reported the two fatalities in Riyadh were Egyptian and Syrian nationals, with 24 others injured, including an Indian national.",
+    "The Saudi-led coalition intercepted a cruise missile over Riyadh after Houthis claimed strikes on two capital power stations.",
+    "In Yemen, a Houthi drone strike killed seven civilians and wounded 60 at a school housing displaced persons in Taiz.",
+    "Houthi fighters captured Mount al-Arous, a high-altitude position directly overlooking Taiz, advancing their long-running siege.",
+    "The Riyadh fatalities mark the first deaths in the Saudi capital from Houthi attacks since an airport strike in October."
+   ],
+   "examAngle": "Exams test major West Asian conflicts, rebel groups like the Houthis, and security risks impacting the Indian diaspora and Red Sea shipping.",
+   "interviewQ": "How do spillover attacks on civilian infrastructure in Gulf countries threaten India's energy security and diaspora safety?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Taiz",
+     "meaning": "A strategically located, mountainous city in southwestern Yemen under prolonged siege during the Yemeni civil war."
+    }
+   ],
+   "quiz": {
+    "q": "Which strategic mountain overlooking the besieged city of Taiz was captured by Houthi forces in late December 2026?",
+    "options": [
+     "Mount al-Arous",
+     "Mount Sinjar",
+     "Mount Hermon",
+     "Jebel Hafeet"
+    ],
+    "answer": 0,
+    "explain": "Houthi forces captured Mount al-Arous, allowing them to overlook and descend toward the city of Taiz."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5"
+    }
+   ],
+   "id": "d20261227-005"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Dominican Republic seizes Cuba-bound diesel as US pressure mounts",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "Authorities in the Dominican Republic seized 10 containers carrying 265,740 litres of diesel from the Comoros-flagged vessel MV Grace, which was bound for Cuba, with support from US agencies. Amid severe fuel shortages, blackouts, and a US naval buildup off the coast, Cuban President Miguel Díaz-Canel declared that his country will not surrender.",
+   "pointers": [
+    "The Dominican Ministry of Industry and Trade confiscated 10 containers holding 265,740 litres of diesel from the Comoros-flagged vessel MV Grace at the port of Haina.",
+    "The operation was carried out with assistance from US Homeland Security Investigations and Customs and Border Protection.",
+    "Cuba faces severe fuel shortages and prolonged blackouts following a US blockade on nearly all oil imports since January.",
+    "A US Navy vessel, the Hershel 'Woody' Williams, was spotted off the Cuban coast, and military exercises were held near Guantanamo Bay.",
+    "Cuban President Miguel Díaz-Canel stated in Villa Clara that his country has prepared for potential US aggression and will not surrender."
+   ],
+   "examAngle": "Questions can focus on geopolitical tensions in the Caribbean, maritime sanctions enforcement, or US-Cuba relations.",
+   "interviewQ": "How do you view the tightening US economic embargo and military signaling against Cuba in the current geopolitical climate?",
+   "upsc": "GS2: International relations - Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "MV Grace",
+     "meaning": "A Comoros-flagged vessel carrying diesel destined for Cuba that was seized in the Dominican Republic."
+    },
+    {
+     "term": "Guantanamo Bay",
+     "meaning": "A US naval base located on the southeastern coast of Cuba."
+    }
+   ],
+   "quiz": {
+    "q": "Which vessel carrying Cuba-bound diesel was seized by Dominican authorities with US assistance?",
+    "options": [
+     "MV Dali",
+     "MV Grace",
+     "MV Ruby",
+     "MV Ever Given"
+    ],
+    "answer": 1,
+    "explain": "The Comoros-flagged vessel MV Grace was carrying diesel destined for Cuba when it was seized at the Dominican port of Haina."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece"
+    }
+   ],
+   "id": "d20261227-006"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Boko Haram attack kills 56 Chadian soldiers near Niger border",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat",
+    "snap",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "An assault by Boko Haram militants on a Chadian military patrol near the Niger border in the Lake Chad region left 56 soldiers dead and 145 wounded. The Chadian army stated that over 200 militants were also killed in the five-hour clash, prompting President Mahamat Idriss Déby to vow continued counter-insurgency operations.",
+   "pointers": [
+    "The clash occurred on Thursday near Niger's border in the marshy Lake Chad basin.",
+    "Army spokesperson Gen Chanane Issakha Acheik said 56 soldiers died and 145 were wounded, with three seriously injured.",
+    "The military reported killing more than 200 Boko Haram fighters, including four senior leaders, and wounding 79 others.",
+    "President Mahamat Idriss Déby visited wounded soldiers in hospital and pledged to pursue fleeing militants.",
+    "French President Emmanuel Macron condemned the attack and expressed solidarity with Chad."
+   ],
+   "examAngle": "Aspirants should note the security dynamics of the Lake Chad basin, involving Nigeria, Chad, Niger, and Cameroon, and the persistence of jihadist insurgencies.",
+   "interviewQ": "What are the primary security and governance challenges facing the Sahel and Lake Chad regions in West Africa?",
+   "upsc": "GS2: International relations - Regional groupings and global security challenges",
+   "keyTerms": [
+    {
+     "term": "Lake Chad Basin",
+     "meaning": "A vast, marshy expanse across Nigeria, Cameroon, Niger, and Chad that serves as a stronghold for jihadist groups."
+    },
+    {
+     "term": "ISWAP",
+     "meaning": "Islamic State West Africa Province, a breakaway faction of Boko Haram."
+    }
+   ],
+   "quiz": {
+    "q": "How many Chadian soldiers were reported killed in the recent Boko Haram attack near the Niger border?",
+    "options": [
+     "23",
+     "145",
+     "56",
+     "200"
+    ],
+    "answer": 2,
+    "explain": "The Chadian army reported that 56 soldiers were killed and 145 wounded during the cross-border attack by Boko Haram."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVBoRmhINmlGSVlla1N0UzNJcEJKYnFtX3BmN0dpU0liUzlCcFhCeDdscXhocWhheC1BWDhoMmtLeHpYc21PZk83VUlCaWRNQXRCT2lGNGJYZnF0NGU4QmFrb19HMjA4Vnp1TWdfRFBfVXlWeldqUmJvTEZfNzNNZFpCLThkS2lKTGRxMGJWUdIBjwFBVV95cUxPcHNzM2hqTlpkWGNHY0dxVnhQWGgxcGE5UWNFS1Z5cUJJQ1NwX0xlbnpBNzZjdXF1a3QteDhINkl4Z3ppZkl2VW1wQ3p6QW50cWliMFY2SjZidkh6VmloX3dfdUM4TWxlYW13U3V1ZmZvZXh6UEt1d3M0ZGEyb3dQcE5TSXdjdnhYUVlxT3gwRQ?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    }
+   ],
+   "id": "d20261227-007"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Security tightens as ousted Bangladesh PM Sheikh Hasina plans return",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 3,
+   "summary": "Security has been heavily intensified along the India-Bangladesh border as ousted former Prime Minister Sheikh Hasina announced plans to return via the Petrapole-Benapole land crossing. While her party mobilized supporters and faced clashes, Bangladeshi authorities dispatched an International Crimes Tribunal team to arrest her upon arrival.",
+   "pointers": [
+    "Sheikh Hasina, sentenced to death in absentia, declared her intention to return to Bangladesh despite facing arrest warrants.",
+    "The Border Security Force (BSF) stepped up patrols at Petrapole in West Bengal, while Border Guard Bangladesh fortified Benapole with drones and high-power lights.",
+    "Clashes and roadblocks in districts like Faridpur left several injured and cut off southern road routes.",
+    "Dhaka sent ICT Chief Prosecutor Md. Aminul Islam with a 12-member team to the Benapole border to execute her arrest.",
+    "Bangladesh restricted Indian freight trains at Gede-Darsana and Petrapole-Benapole rail links until December 31."
+   ],
+   "examAngle": "Important for India-Bangladesh diplomatic relations, border management protocols, and cross-border security implications of political exile.",
+   "interviewQ": "How should India navigate its strategic and diplomatic commitments regarding former leaders of neighboring nations seeking shelter?",
+   "upsc": "GS2: India and its neighborhood- relations; Bilateral, regional and global groupings involving India",
+   "keyTerms": [
+    {
+     "term": "Petrapole-Benapole",
+     "meaning": "India's largest land port connecting West Bengal with Bangladesh."
+    },
+    {
+     "term": "International Crimes Tribunal (ICT)",
+     "meaning": "A tribunal in Bangladesh that issued a death sentence in absentia against Sheikh Hasina."
+    }
+   ],
+   "quiz": {
+    "q": "Through which major land port did the Awami League announce Sheikh Hasina's planned return crossing into Bangladesh?",
+    "options": [
+     "Agartala-Akhaura",
+     "Petrapole-Benapole",
+     "Hilli",
+     "Changrabandha"
+    ],
+    "answer": 1,
+    "explain": "The Awami League announced plans for Sheikh Hasina to return through the Petrapole-Benapole land border crossing."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/bsf-tightens-security-at-petrapole-border-amid-sheikh-hasina-return-speculation-on-december-28-101798333698871.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece"
+    }
+   ],
+   "id": "d20261227-008"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
+   "category": "awards",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "President Droupadi Murmu conferred the Pradhan Mantri Rashtriya Bal Puraskar upon 22 children from 16 states and Union territories at Vigyan Bhawan in New Delhi on Veer Bal Diwas. The awards recognized extraordinary acts of bravery, including three posthumous honors for children who drowned while saving others, alongside feats in sports, arts, and innovation.",
+   "pointers": [
+    "The ceremony took place on December 26, 2026, commemorating Veer Bal Diwas, which honors the sacrifice of Guru Gobind Singh's four Sahibzadas.",
+    "A total of 22 children from 16 states and Union territories were honored, with six receiving bravery awards for rescues from drowning.",
+    "Three children—Laxmi (Uttar Pradesh), Rohit Kumar (Bihar), and Lalbiakthara (Mizoram)—received the bravery award posthumously after dying while saving lives.",
+    "Other awardees included seven in sports, six in art and culture, and achievers in science and technology.",
+    "Union Ministers Rajnath Singh and Annpurna Devi attended the national programme at Bharat Mandapam."
+   ],
+   "examAngle": "Useful for questions on national civilian awards, government schemes for children, and historical observances like Veer Bal Diwas.",
+   "interviewQ": "What is the significance of Veer Bal Diwas, and how do youth icon awards help in fostering civic responsibility among children?",
+   "upsc": "GS1: Indian history - significant events; GS2: Social justice - welfare schemes for vulnerable sections",
+   "keyTerms": [
+    {
+     "term": "Veer Bal Diwas",
+     "meaning": "An annual observance on December 26 honoring the supreme sacrifice of Guru Gobind Singh's four sons."
+    },
+    {
+     "term": "Pradhan Mantri Rashtriya Bal Puraskar",
+     "meaning": "A national honor conferred annually by the Government of India on exceptional children."
+    }
+   ],
+   "quiz": {
+    "q": "On which day is Veer Bal Diwas commemorated annually in India?",
+    "options": [
+     "November 14",
+     "January 23",
+     "December 26",
+     "October 2"
+    ],
+    "answer": 2,
+    "explain": "Veer Bal Diwas is commemorated on December 26 to honor the supreme sacrifice of the four Sahibzadas."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355482"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/droupadi-murmu-annapurna-devi-who-died-while-saving-lives-who-scaled-mt-elbrus-among-awarded-top-kids-honour-101798335096753.html"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355573"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355502"
+    }
+   ],
+   "id": "d20261227-009"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "India becomes world's third-largest renewable energy producer",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "India has ascended to become the world's third-largest renewable energy producer after total renewable capacity crossed 309 GW. Driven by a 22 percent year-on-year increase in additions through November, non-fossil sources now account for over 55 percent of national electricity capacity.",
+   "pointers": [
+    "Total renewable energy installations reached 309.70 GW by November.",
+    "India added 51.69 GW of new renewable capacity during the year through November.",
+    "Capacity additions rose by 22 percent compared to the same period in 2025.",
+    "Total non-fossil energy sources reached 318.48 GW.",
+    "Non-fossil sources represent 55.9 percent of national electricity capacity."
+   ],
+   "examAngle": "Crucial for questions on India's green energy targets, INDCs under the Paris Agreement, and rankings in global renewable energy generation.",
+   "interviewQ": "How does India balance its aggressive renewable energy expansion targets with the continued reliance on coal for base-load power?",
+   "upsc": "GS3: Environment - Conservation, environmental pollution and degradation, environmental impact assessment",
+   "keyTerms": [
+    {
+     "term": "Non-fossil sources",
+     "meaning": "Electricity generation sources that do not burn fossil fuels, including renewables and nuclear power."
+    },
+    {
+     "term": "Renewable capacity",
+     "meaning": "The maximum output of renewable energy power plants installed in the country."
+    }
+   ],
+   "quiz": {
+    "q": "What is India's global ranking as a renewable energy producer following capacity crossing 309 GW?",
+    "options": [
+     "First",
+     "Second",
+     "Third",
+     "Fifth"
+    ],
+    "answer": 2,
+    "explain": "India has become the world's third-largest renewable energy producer with total installations crossing 309.70 GW."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/articleshow/137053416.cms"
+    }
+   ],
+   "id": "d20261227-010"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "India's forex reserves decline by $1.17 billion on gold drop",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's foreign exchange reserves fell by $1.17 billion to $700.87 billion in the week ended December 18, 2026. The decline was driven by a sharp drop in gold holdings, which outweighed gains in foreign currency assets and IMF reserve positions.",
+   "pointers": [
+    "Forex reserves dropped to $700.87 billion in the week ended December 18, 2026.",
+    "Gold reserves fell by $2.09 billion to $93.289 billion.",
+    "Foreign currency assets (FCA) increased by $920 million to $584.629 billion.",
+    "Special Drawing Rights (SDRs) fell by $133 million to $18.224 billion.",
+    "In rupee terms, reserves declined by ₹18,716 crore to ₹64.71 lakh crore."
+   ],
+   "examAngle": "Questions can be asked on the components of India's forex reserves and the factors causing weekly fluctuations, such as gold valuations and Foreign Currency Assets.",
+   "interviewQ": "What are the primary components of India's foreign exchange reserves, and why does the RBI hold gold alongside foreign currency assets?",
+   "upsc": "GS3: Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+   "keyTerms": [
+    {
+     "term": "Foreign Currency Assets (FCA)",
+     "meaning": "Assets held by the RBI in foreign currencies such as the US dollar, euro, and pound sterling, forming the largest share of India's forex reserves."
+    },
+    {
+     "term": "Special Drawing Rights (SDRs)",
+     "meaning": "An international reserve asset created by the IMF, allocated to member countries to supplement their official reserves."
+    }
+   ],
+   "quiz": {
+    "q": "What was the main contributor to the decline in India's forex reserves in the week ended December 18, 2026?",
+    "options": [
+     "Drop in Foreign Currency Assets",
+     "Decline in gold reserves",
+     "Reduction in IMF reserve position",
+     "Fall in Special Drawing Rights"
+    ],
+    "answer": 1,
+    "explain": "A $2.09 billion drop in gold reserves was the biggest contributor to the overall fall in foreign exchange reserves."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
+    }
+   ],
+   "id": "d20261227-011"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Infosys and TCS see higher H-1B approvals but registrations plunge",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Major Indian IT firms Infosys and TCS recorded a sharp rise in approvals for initial H-1B visa petitions in U.S. fiscal year 2026 due to processing times for earlier filings. However, their registrations for the subsequent cycle plummeted by over 90% following the introduction of a $1 lakh fee.",
+   "pointers": [
+    "Infosys secured 2,108 approvals for initial H-1B employment in FY26, up from 263 in the previous fiscal year.",
+    "TCS received 1,557 initial approvals in FY26, compared to 846 a year ago.",
+    "Registrations for the FY27 cap year plunged 91% for Infosys and 95% for TCS after a $1 lakh fee was imposed in September 2025.",
+    "Amazon led all companies with 6,035 approvals for initial employment, followed by Google with 2,204.",
+    "The overall denial rate eased to 4% for Infosys and rose to 3% for TCS."
+   ],
+   "examAngle": "Can be asked as part of business current affairs regarding Indian IT services sector exposure to US visa policy shifts and fee hikes.",
+   "interviewQ": "How do US immigration policy changes and fee hikes impact the operating model of Indian IT services giants?",
+   "upsc": "GS3: Indian Economy - Growth, Development and Employment / Effects of liberalisation on the economy.",
+   "keyTerms": [
+    {
+     "term": "H-1B Visa",
+     "meaning": "A non-immigrant visa in the United States that allows US companies to employ foreign workers in specialty occupations."
+    }
+   ],
+   "quiz": {
+    "q": "What caused the sharp plunge in H-1B registrations for Indian IT firms for the FY27 cap year?",
+    "options": [
+     "A complete ban on foreign IT workers",
+     "Imposition of a $1 lakh fee by Washington",
+     "Mandatory local hiring quotas enforced by the WTO",
+     "A massive cut in US corporate tax rates"
+    ],
+    "answer": 1,
+    "explain": "Registrations plunged over 90% after Washington imposed a $1 lakh fee on new H-1B visa holders in September 2025."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece"
+    }
+   ],
+   "id": "d20261227-012"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "India's fiscal deficit projected to narrow to 4-4.1% by FY28: EY",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "According to an EY report, India's fiscal deficit is projected to decline to 4-4.1% of GDP by 2027-28, bringing the central government's debt-to-GDP ratio down to 53.6%. However, challenges remain, including potential expenditure pressures from the Eighth Central Pay Commission.",
+   "pointers": [
+    "India's fiscal deficit is projected at 4.3% of GDP in 2026-27, narrowing to 4-4.1% in 2027-28.",
+    "The central government's debt-to-GDP ratio is expected to fall from 57.4% in 2025-26 to 53.6% by 2027-28.",
+    "Capital expenditure growth is projected at approximately 12.5% in 2026-27, matching nominal GDP growth.",
+    "Recommendations of the Eighth Central Pay Commission are identified as a major source of upcoming expenditure pressure.",
+    "Higher energy prices and resulting subsidy costs could pose risks to the fiscal consolidation path."
+   ],
+   "examAngle": "Useful for questions on India's macroeconomic indicators, fiscal consolidation targets, and debt sustainability metrics.",
+   "interviewQ": "What is fiscal consolidation, and what are the main hurdles India faces in meeting its medium-term debt reduction targets?",
+   "upsc": "GS3: Indian Economy - Government Budgeting, Fiscal Policy, and Debt Management.",
+   "keyTerms": [
+    {
+     "term": "Fiscal Deficit",
+     "meaning": "The gap between the government's total expenditure and its total receipts, excluding borrowings."
+    },
+    {
+     "term": "Debt-to-GDP Ratio",
+     "meaning": "The metric comparing a country's total sovereign debt to its gross domestic product, indicating its ability to pay back debt."
+    }
+   ],
+   "quiz": {
+    "q": "According to the EY report, what is the projected central government debt-to-GDP ratio by 2027-28?",
+    "options": [
+     "57.4%",
+     "55.3%",
+     "53.6%",
+     "4.1%"
+    ],
+    "answer": 2,
+    "explain": "The report projects the debt-to-GDP ratio to decline to 53.6% by 2027-28."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/indias-fiscal-deficit-seen-narrowing-to-4-41-in-fy28-debt-ratio-to-fall/article71858399.ece"
+    }
+   ],
+   "id": "d20261227-013"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Economic Survey 2026-27 to feature dedicated chapter on AI safety",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Chief Economic Adviser V. Anantha Nageswaran announced that the upcoming Economic Survey 2026-27 will focus on outcome-based budgeting, simplifying administrative processes before digitisation, and balancing artificial intelligence autonomy with human oversight.",
+   "pointers": [
+    "The Economic Survey 2026-27 will include a dedicated chapter on AI safety, regulation, and keeping humans in the loop.",
+    "CEA V. Anantha Nageswaran emphasized simplifying administrative procedures before putting them online.",
+    "Finance Minister Nirmala Sitharaman outlined five pillars for Viksit Bharat by 2047, focusing on inclusive prosperity, self-reliance, financial strength, skilling, and civilisational values.",
+    "The outcome budget currently sets performance targets for around 400 central schemes.",
+    "Digital public services must incorporate safety measures to prevent rising digital and telephone frauds."
+   ],
+   "examAngle": "Important for understanding current economic governance debates, administrative reforms, and policy frameworks for artificial intelligence in India.",
+   "interviewQ": "How can India balance the rapid adoption of artificial intelligence and digital public infrastructure with data security and citizen protection?",
+   "upsc": "GS3: Science and Technology - Awareness in the fields of IT and AI; Indian Economy - Planning and Governance.",
+   "keyTerms": [
+    {
+     "term": "Outcome Budget",
+     "meaning": "A budgeting tool that links financial outlays of government schemes to measurable physical targets and outcomes."
+    },
+    {
+     "term": "Viksit Bharat 2047",
+     "meaning": "India's national vision plan to transform the country into a developed nation by the centenary of its independence in 2047."
+    }
+   ],
+   "quiz": {
+    "q": "What specific topic will the Economic Survey 2026-27 feature a dedicated chapter on, according to the CEA?",
+    "options": [
+     "Cryptocurrency taxation",
+     "AI safety, regulation, and human oversight",
+     "Agricultural export subsidies",
+     "Defense manufacturing corridors"
+    ],
+    "answer": 1,
+    "explain": "The CEA announced that the upcoming Economic Survey will have a dedicated chapter on AI safety and regulation and maintaining human agency."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-cea-v-anantha-nageswaran-calls-for-reforms-based-on-outcome-simpler-digital-services/articleshow/137047702.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/viksit-bharat-by-2047-sitharaman-outlines-five-pillars-stresses-self-reliance-inclusive-growth-and-skilling/articleshow/137045791.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM210cEp0U0N6emRlTHFFMUExMGctV3p2RGltZEFQSUcxRVBGdU1SLXVUYlQ1N08xMWQwMXVlTGhRTnNBU1RQc3RpYWRUajlobFFUT1pvcTlnQ050OXJGUTZjcHNjMjBWTnVvbm40ZDRSRG5QdTNWdDlPenVPWERiRThZb3Q2ZDBHOUJrYmxXeEc2SXI2UWp0NG8tU01vLU5yTlQzZjZFbjVtRlBIQVQxTGIzLW1jbmtvUkx4TWdRMllIcUJjSXViWEdlT1ZzSlZSZ0JESDRR0gHbAUFVX3lxTE5NaXVnbGZEYVZYUGJfREhaZGpha2FMVVNibUp6ZkV3S19aMGJTV1U0WjItTWJwdS1DYXpvc3VmbDRtbjNOamszS2xvYmxIcUVUSWpXTV9YdU9oZ1pEN3RoUWJUQzF3ZmptUmNkdmFVTERhM2IzVzF4U1FVb1FnMTF3YjVXTzEtQWxuaGRTeDdSazVyY1RoeGt6ZHFhN0JDUzdNcmM3UjFGc1B3S3NDNkVJYWdCM2E1WEsycURHSFNvS29CelRlR2dONUFsQ1JNRFk1ZVVaT09FNGtEbw?oc=5"
+    }
+   ],
+   "id": "d20261227-014"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "India signs major trade pacts with EU, US, and UK",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India finalized major trade pacts with the European Union, the United States, and the United Kingdom, opening up access to markets spanning over $50 trillion. The agreements offer duty-free access for billions in exports while protecting sensitive domestic sectors like agriculture and data localization.",
+   "pointers": [
+    "The India-EU Free Trade Agreement was signed in Brussels on December 16, 2026, after nearly two decades of negotiations.",
+    "The EU-India pact provides duty-free access for nearly $33 billion of Indian exports, including textiles, leather, and gems.",
+    "The India-UK CETA officially entered into force on July 15, 2026, offering zero-duty access for nearly 99% of Indian exports.",
+    "The interim trade deal with the US covers about 30% of India's export basket while keeping Indian agriculture and data localization rules protected.",
+    "The EU offered an annual duty-free quota of 85,000 tonnes for Indian table grapes and 60,000 tonnes for gherkins."
+   ],
+   "examAngle": "A core topic for international trade questions in UPSC Mains and MBA interviews, focusing on bilateral trade pacts, non-tariff barriers, and strategic economic partnerships.",
+   "interviewQ": "How do India's recent trade agreements with Western economies balance export market access with the protection of sensitive domestic sectors like agriculture and data governance?",
+   "upsc": "GS2: International Relations - Bilateral, regional and global groupings involving India. GS3: Indian Economy - External Sector and Trade.",
+   "keyTerms": [
+    {
+     "term": "Free Trade Agreement (FTA)",
+     "meaning": "An international treaty between two or more economies to reduce or eliminate import tariffs and non-tariff barriers."
+    },
+    {
+     "term": "Carbon Border Adjustment Mechanism (CBAM)",
+     "meaning": "A carbon pricing policy introduced by the EU to impose levies on carbon-intensive imports based on their emissions."
+    }
+   ],
+   "quiz": {
+    "q": "On what date did the India-UK Comprehensive Economic and Trade Agreement (CETA) formally enter into force?",
+    "options": [
+     "January 1, 2026",
+     "July 15, 2026",
+     "September 16, 2026",
+     "December 16, 2026"
+    ],
+    "answer": 1,
+    "explain": "July 15 marked the date CETA formally entered into force following the resolution of steel import disputes."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/eu-trade-pact-opens-doors-for-indian-exporters-but-tough-standards-pose-challenge/article71858902.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/india-uk-free-trade-deal-implementation-propels-ties-in-2026/article71858570.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms"
+    }
+   ],
+   "id": "d20261227-015"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "SpiceJet denies fund diversion, says Ajay Singh invested over Rs 500 crore",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "SpiceJet has denied allegations of fund diversion and financial irregularities involving its promoter Ajay Singh. The airline stated that Singh has contributed over Rs 500 crore toward its revival, while trading in its shares remains suspended due to delayed financial results.",
+   "pointers": [
+    "SpiceJet reported a standalone net loss of Rs 1,842.77 crore for the financial year ended March 2026.",
+    "The airline's board approved a Rs 5,500 crore fundraising proposal on November 18.",
+    "Trading in SpiceJet shares was suspended from December 10 due to delayed financial results, affecting 4.43 lakh retail investors.",
+    "Minister of State for Civil Aviation Murlidhar Mohol confirmed in a written reply to the Rajya Sabha on December 21 that scheduled flights are suspended until December 31."
+   ],
+   "examAngle": "Useful for questions on corporate governance, aviation sector distress, and SEBI listing regulations.",
+   "interviewQ": "What are the primary factors contributing to financial distress in India's regional aviation sector?",
+   "upsc": "GS3: Indian Economy - Industrial growth, corporate governance and financial markets",
+   "keyTerms": [
+    {
+     "term": "Inter-se transfer",
+     "meaning": "A transfer of shares among promoters or within the same promoter group of a company."
+    }
+   ],
+   "quiz": {
+    "q": "Which Ministry confirmed in Parliament that SpiceJet had suspended its scheduled flight operations until December 31, 2026?",
+    "options": [
+     "Ministry of Finance",
+     "Ministry of Civil Aviation",
+     "Ministry of Corporate Affairs",
+     "Ministry of Commerce and Industry"
+    ],
+    "answer": 1,
+    "explain": "Minister of State for Civil Aviation Murlidhar Mohol gave a written reply in the Rajya Sabha confirming the suspension."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN3Z0dVc0R2ZhZWg4SEhvUUNCSG5YeTl4YWZjSjJnQ0t1VTlHdEJXai16ZVVBdEtMeHh0dW9FdmxRVmp1YlRlcVN4ZXVjMk5aUFdwc055M21kNnc4V0J1YWdTeFpfTXFmdDV0UUlHOFVCQWlUSUhQSG9rZWpmak5rWUh3VjdVUzB3WjRNR0NpVXJiZlM0cWtjZkZQYXc5M0hzeFBoUWhYWFVCTlEtUWdFTmliQmpFb1JHUURQQUhZVVBDVDFpWDRKMmlCZVhwa1VrNjFQd0tR0gHbAUFVX3lxTE43NGR4blo2ODNtS1Q2ZGZWNTNvS0ZlNUsxVE5tSHpkNXlVUnEwYWc1Zjk5YnlWZ3JLVE94VTJWbzVMUGZNUDI5ampDOWJzTGxPczI5NjhkYm1aZWtaSlFta2cwZVMtYTRqRFRHOW5CZlI2Ynh2OVFOd0N1blpKUGlNOVY0QTc1VzZoWVk0WFl2TWZGbkJfYlFZcHgtSlh5SmZocGZ1bXBaR0R3MzlhcUZiWUhLSnRHUHhkdlMwOTVYVG5uSWFQQV9YMEhjVF9GaUROT29mV1ZFTGdZYw?oc=5"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-denies-fund-diversion-allegations-says-efforts-underway-to-revive-airline/article71859024.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html"
+    }
+   ],
+   "id": "d20261227-016"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Cred gets RBI approval to acquire 100% stake in Newtap Finance",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Fintech firm Cred's parent company, Dreamplug Technologies, has received Reserve Bank of India approval to acquire a 100% stake in NBFC Newtap Finance. The move expands Cred's presence in regulated lending as its assets under management cross Rs 23,000 crore.",
+   "pointers": [
+    "RBI approval was granted via a letter dated December 22, 2026.",
+    "Cred parent Dreamplug Technologies previously held a 25.22% stake in Newtap Finance.",
+    "Cred's lending assets under management have exceeded Rs 23,000 crore.",
+    "In FY26, Cred's operating revenue rose 4% to Rs 2,846 crore while operating losses narrowed to Rs 159 crore."
+   ],
+   "examAngle": "Important for questions on fintech regulation, NBFC acquisitions, and RBI's oversight of digital lending platforms.",
+   "interviewQ": "How does the consolidation of NBFC ownership under digital platforms change the risk profile of consumer lending in India?",
+   "upsc": "GS3: Indian Economy - Banking sector reforms, monetary policy and financial inclusion",
+   "keyTerms": [
+    {
+     "term": "Assets Under Management (AUM)",
+     "meaning": "The total market value of investments managed by a financial institution on behalf of clients."
+    }
+   ],
+   "quiz": {
+    "q": "Which regulatory body approved Dreamplug Technologies' acquisition of a 100% stake in Newtap Finance?",
+    "options": [
+     "Securities and Exchange Board of India (SEBI)",
+     "Reserve Bank of India (RBI)",
+     "Insurance Regulatory and Development Authority (IRDAI)",
+     "National Housing Bank (NHB)"
+    ],
+    "answer": 1,
+    "explain": "The Reserve Bank of India approved the 100% stake acquisition through a letter dated December 22, 2026."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html"
+    }
+   ],
+   "id": "d20261227-017"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Reliance to acquire 52% stake in Hathway via inter-se transfer",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Reliance Industries Limited plans to acquire a 52.86% stake in Hathway Cable and Datacom through an inter-se transfer of shares among promoter entities. The transaction involves nearly 93.57 crore shares transferred across three promoter-group holdings.",
+   "pointers": [
+    "RIL will acquire shares from Jio Content Distribution Holdings, Jio Internet Distribution Holdings, and Jio Cable and Broadband Holdings.",
+    "The total shares slated for transfer amount to up to 93,57,17,360 equity shares.",
+    "Hathway Cable's market capitalisation stood at Rs 1,563 crore with shares closing at Rs 8.83 on BSE.",
+    "The restructuring follows SEBI takeover regulations and BSE filings made on December 18, 2026."
+   ],
+   "examAngle": "Relevant for questions on corporate restructuring, promoter share transfers, and telecom-cable industry consolidation in India.",
+   "interviewQ": null,
+   "upsc": "GS3: Indian Economy - Growth, development and corporate restructuring",
+   "keyTerms": [
+    {
+     "term": "Market Capitalisation",
+     "meaning": "The total market value of a company's outstanding shares of stock."
+    }
+   ],
+   "quiz": {
+    "q": "What type of share transaction is the proposed transfer of Hathway shares to Reliance Industries Limited?",
+    "options": [
+     "Initial Public Offering",
+     "Open market acquisition",
+     "Inter-se transfer among promoter group entities",
+     "Preferential allotment to institutional investors"
+    ],
+    "answer": 2,
+    "explain": "The transaction is structured as an inter-se transfer of shares among the existing promoter and promoter group entities."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/reliance-to-acquire-52-stake-in-hathway-how-has-the-cable-and-broadband-stock-performed-over-years-check-returns-11798281544848.html"
+    }
+   ],
+   "id": "d20261227-018"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Holiday crowd crushes kill dozens across Nigeria amid severe food crisis",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "At least 40 people died in separate holiday crowd crushes during charitable food and gift distributions in northern and southern Nigeria. Human rights organizations blamed the tragedies on worsening poverty and soaring food inflation.",
+   "pointers": [
+    "A crush at the Bauchi State Government House in north-eastern Nigeria killed 21 people.",
+    "A separate incident in Calabar, southern Nigeria, claimed at least 19 lives on the preceding day.",
+    "Amnesty International criticized the government response, citing severe economic distress and rising food prices.",
+    "Reuters notes at least 20 dead in northern Nigeria while BBC reports 21 dead in Bauchi."
+   ],
+   "examAngle": "Useful for questions on global humanitarian crises, food security, poverty alleviation, and public safety management.",
+   "interviewQ": "How do macroeconomic shocks and soaring inflation exacerbate vulnerabilities during public welfare distributions in developing nations?",
+   "upsc": "GS2: International Relations - Global poverty, welfare distribution, and human rights issues",
+   "keyTerms": [
+    {
+     "term": "Crowd Crush",
+     "meaning": "A disaster where a large group of people are compressed tightly against each other, causing asphyxiation or trampling."
+    }
+   ],
+   "quiz": {
+    "q": "In which Nigerian states did fatal crowd crushes occur during holiday relief distributions in December 2026?",
+    "options": [
+     "Lagos and Kano",
+     "Bauchi and Cross River",
+     "Kaduna and Rivers",
+     "Oyo and Anambra"
+    ],
+    "answer": 1,
+    "explain": "The fatal crushes took place in Bauchi State in the north-east and Cross River State (Calabar) in the south."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5"
+    }
+   ],
+   "id": "d20261227-019"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A fire at the Lírio do Campo retirement home in Porto Belo, southern Brazil, killed at least 14 people and injured eight others on Christmas Day. Local authorities have launched an investigation into the cause of the blaze as forensic teams survey the structurally unstable site.",
+   "pointers": [
+    "The fire broke out at 7:44 pm local time on Christmas Day in Santa Catarina state (The Guardian notes 7:24 pm).",
+    "The coastal municipality of Porto Belo declared a seven-day period of mourning.",
+    "Eight survivors were hospitalized, with displaced families hosted by a local church.",
+    "The Santa Catarina military fire department confirmed the blaze was brought under control."
+   ],
+   "examAngle": "Relevant for international current affairs, disaster management, and safety regulations in care facilities.",
+   "interviewQ": null,
+   "upsc": "GS3: Disaster Management - Preparedness, response, and structural safety regulations",
+   "keyTerms": [
+    {
+     "term": "Forensics",
+     "meaning": "The application of scientific methods and techniques to investigate crimes or disaster sites."
+    }
+   ],
+   "quiz": {
+    "q": "In which Brazilian state did the retirement home fire occur on Christmas Day 2026?",
+    "options": [
+     "Rio de Janeiro",
+     "São Paulo",
+     "Santa Catarina",
+     "Bahia"
+    ],
+    "answer": 2,
+    "explain": "The fire occurred at a facility in the municipality of Porto Belo in Santa Catarina state."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+    }
+   ],
+   "id": "d20261227-020"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "El Nino triggers deadly landslides and floods in Ecuador and Peru",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Severe El Nino weather has caused torrential rains and landslides across South America, killing at least 17 people in Ecuador and 73 in Peru. The climate phenomenon has prompted infrastructure damage and a 90-day national emergency declaration in Ecuador.",
+   "pointers": [
+    "At least 17 people died in landslides in Ecuador's Esmeraldas and Atacames cantons.",
+    "The death toll from a mudslide near San Gaban in Peru's Puno region reached 73, with about 60 missing.",
+    "Ecuador declared a 90-day national emergency in mid-December to cope with El Nino impacts.",
+    "Peru's President Keiko Fujimori cancelled a December 29 trip to the US due to the emergency."
+   ],
+   "examAngle": "UPSC aspirants should note the direct impacts of El Nino on South American geography and extreme weather patterns for climatology questions.",
+   "interviewQ": "How does the El Nino Southern Oscillation impact global weather patterns and monsoon systems?",
+   "upsc": "GS1: Geography - Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+   "keyTerms": [
+    {
+     "term": "El Nino",
+     "meaning": "A climate pattern involving the warming of surface waters in the eastern tropical Pacific Ocean."
+    }
+   ],
+   "quiz": {
+    "q": "Which South American nation declared a 90-day national emergency in December 2026 due to El Nino disasters?",
+    "options": [
+     "Brazil",
+     "Peru",
+     "Ecuador",
+     "Bolivia"
+    ],
+    "answer": 2,
+    "explain": "The Ecuadorian government declared a 90-day national emergency in mid-December over severe El Nino floods and landslides."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZENGa0ZwbnZSVmlWM1lyemdsRFJnUEw3LTd4WTk4WDVpb09ZUEZOX2lNWlNKMzdVeFJhZkVQNC1yaFd6NDYzNXd6ZU5SN0ZSSml5cDdUcnpIRl82N193SmhtU044NlF3VGdtWkJqM0c2ZnBXazRKdFBpMFZLdVZkZm5EWHVnd9IBhgFBVV95cUxOeG9hUWlCcjVQTlllRy1HRnh4dmhFTG1NSDhJdFRaYm1Jd1NINGQ4NDI3T0Q5ZTVzQjFuMVpqMmozemxBazF5NDRfTmhET2czTU9oc2tSdXBjeVprZ0N6YndrNmRJTF9IcDdBX1ZhMVZUNm1UX3lGOVptZGFtOEFLMElXMlpNQQ?oc=5"
+    }
+   ],
+   "id": "d20261227-021"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Indonesia denies plans to buy S-400 air defence from Turkey",
+   "category": "defence",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Indonesia has officially denied media reports suggesting it plans to purchase S-400 air defence systems from Turkey, addressing regional security speculations.",
+   "pointers": [
+    "Indonesia issued a direct denial regarding the acquisition of S-400 air defence systems.",
+    "The rumored procurement involved Turkey as the supplier.",
+    "No official defense contracts or agreements for the system exist between Jakarta and Ankara."
+   ],
+   "examAngle": "Useful for understanding geopolitical alignments and defence acquisitions in the Indo-Pacific region.",
+   "interviewQ": "How do Southeast Asian nations balance their defence procurements between major global powers?",
+   "upsc": "GS2: International Relations - Bilateral, regional and global groupings and agreements involving India.",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which country recently denied plans to buy S-400 air defence systems from Turkey?",
+    "options": [
+     "Indonesia",
+     "Malaysia",
+     "Vietnam",
+     "Philippines"
+    ],
+    "answer": 0,
+    "explain": "Indonesia explicitly denied media reports that it was planning to purchase S-400 air defence equipment linked to Turkey."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5"
+    }
+   ],
+   "id": "d20261227-022"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Serbia holds presidential election after arms factory blast",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "More than six million Serbians are heading to the polls for a presidential election. The vote takes place under the shadow of a recent arms factory explosion that killed at least 20 people.",
+   "pointers": [
+    "Over six million eligible voters are participating in the Serbian presidential election.",
+    "Front-runner Radomir Saicic leads the polls ahead of the vote.",
+    "The election is heavily overshadowed by a deadly arms factory explosion weeks prior that claimed at least 20 lives.",
+    "Saicic stated it is too early to blame Russia for the cause of the factory blast."
+   ],
+   "examAngle": "Important for questions on European political transitions and regional security dynamics.",
+   "interviewQ": "How do domestic industrial tragedies impact national elections in emerging democracies?",
+   "upsc": "GS2: International Relations - Important events and politics in foreign nations.",
+   "keyTerms": [],
+   "quiz": {
+    "q": "What major incident overshadowed Serbia's presidential election leading up to the polls?",
+    "options": [
+     "A major financial banking collapse",
+     "A deadly explosion at an arms factory",
+     "A severe border dispute closure",
+     "A nationwide power grid failure"
+    ],
+    "answer": 1,
+    "explain": "The Serbian presidential election was overshadowed by a deadly explosion at an arms factory that killed at least 20 people."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5"
+    }
+   ],
+   "id": "d20261227-023"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Snowstorms, avalanches and landslides claim nine lives in J&K",
+   "category": "places",
+   "exams": [
+    "upsc",
+    "snap",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Adverse weather conditions, avalanches, and landslides have struck Jammu and Kashmir, resulting in nine deaths, including four tourists. Flight operations at Srinagar airport remained suspended for the second consecutive day due to continuous snow accumulation.",
+   "pointers": [
+    "A total of nine people, including four tourists, died due to avalanches and landslides in Jammu and Kashmir.",
+    "Four individuals from Odisha were crushed under a boulder while travelling from Kashmir to Jammu.",
+    "Flight operations at Srinagar International Airport were suspended for the second straight day on Saturday.",
+    "The Army rescued 22 people in Udhampur and carried a patient for 1 km on foot in Kupwara through heavy snow."
+   ],
+   "examAngle": "Relevant for questions on disaster management in fragile Himalayan ecosystems and infrastructure vulnerability.",
+   "interviewQ": "What systemic measures are needed to mitigate transit disruptions during extreme winter weather in mountainous regions like Jammu and Kashmir?",
+   "upsc": "GS3: Disaster Management - Disasters and disaster management.",
+   "keyTerms": [],
+   "quiz": {
+    "q": "For how many consecutive days were flight operations suspended at Srinagar airport due to recent snowfall in December 2026?",
+    "options": [
+     "One day",
+     "Two days",
+     "Three days",
+     "Four days"
+    ],
+    "answer": 1,
+    "explain": "Flight operations at Srinagar airport were suspended for the second consecutive day due to persistent adverse weather and snow."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN29BQnV5WWZ5UWEtNk1HaWtWZ1d4d2c5Q2ZXcF8xbDlaMDRveDFZcnItYkZVUTVnZVMyaUx0UjVhX2FWX3hfS0dGSXZlUjFTczRZTVJBMG5GbWdIR2gtV3NvUE1mNjlFNFJYRVBsYXpjWEIxV3ZLTnBmQkh6ZjQxVlprdjhpY0J4bWRNdExBQ0dIX1lkUm12QWstTnhxa2hUUjkzV3Vra2tYMEpHamIyYW5SMm43Qm1uQThVaA?oc=5"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRnVXZzdPU1BxOFUydkp0VHdnNmpwV0RiSWtvbWI4ZnQwUUhlOEtNLUtKZXFBNXFRNVZxWjZXc241WVlXdkRaeFRRaGRkcFZJUzR3SFdOX3NiVkJnWjl6WHR4R2cxdFBOdXRob20yRkhkZ3FrcmtJOG9rVWNtdDRaRFp0MmRUc2hMVWJfbVlYNVFxVkFGQTZDMlRZNm9uN0R5SEpKc0doMWU4MTFBVnV4S0xnUklFNjM4QWw4TmozaGhiUdIByAFBVV95cUxOS3BBcExMU2xrX3JmV2JzNWdEMnRMdUlEVldaUGkyUW5DOFBrWHgtNjVQVVBXbWE5S0dKc0dWcFI4U2lzMnF5WDFVUjdsSENvOF9fZFhrYVhnNW9IZ1M3Rl8yWVpBbWJBVk5WVWZjOGIzZ2VxcGpNYzRDT3BaMUVhR05BcmlubkxaVEdCVk1jRUpVaEExSHRpU2RPY0NWdzJWRHZnSFFnMU1qZ3JlRkVnVFZHWUdhZjNpcUJxRE4yOTRCejhyMEJUUg?oc=5"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/all-flights-suspended-at-srinagar-airport-for-2nd-consecutive-day-amid-snowfall/article71858397.ece"
+    }
+   ],
+   "id": "d20261227-024"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Indian Railways cuts consequential train accidents by 95%",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Indian Railways reported a nearly 95 percent decline in consequential train accidents over the past decade, dropping from 135 in 2014-15 to seven in 2026-27 up to November. The safety improvement is driven by massive capital expenditure, track renewals, and the deployment of the indigenous Kavach system.",
+   "pointers": [
+    "Consequential accidents fell from 135 in 2014-15 to just 7 in 2026-27 up to November.",
+    "Kavach Version 4.0 has been commissioned across 3,085 route kilometres, with cumulative coverage reaching 4,309 route km.",
+    "Total safety-related expenditure rose to Rs 1.20 lakh crore allocated for 2026-27.",
+    "Electronic interlocking systems have been installed at 6,700 stations.",
+    "The Railways renewed 57,583 track km between 2014-15 and 2025-26."
+   ],
+   "examAngle": "Crucial for questions on infrastructure modernisation, indigenous safety technologies like Kavach, and capital expenditure trends in the Indian economy.",
+   "interviewQ": "How has the adoption of indigenous technology like the Kavach system transformed operational safety in Indian Railways?",
+   "upsc": "GS3: Infrastructure - Railways, roads, ports, etc.",
+   "keyTerms": [
+    {
+     "term": "Kavach",
+     "meaning": "An indigenous Automatic Train Protection (ATP) system developed in India to prevent train collisions."
+    },
+    {
+     "term": "Consequential Accidents",
+     "meaning": "Train accidents including collisions, derailments, level-crossing crashes, or fires that cause loss of life or heavy property damage."
+    }
+   ],
+   "quiz": {
+    "q": "Kavach Version 4.0 has been commissioned across how many route kilometres as of December 2026?",
+    "options": [
+     "1,924 route km",
+     "3,085 route km",
+     "4,309 route km",
+     "8,595 route km"
+    ],
+    "answer": 1,
+    "explain": "Kavach Version 4.0 was commissioned across 3,085 route kilometres out of a cumulative coverage of 4,309 route km."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/kavach-signalling-upgrades-help-cut-consequential-train-accidents-by-95-in-a-decade/article71858429.ece"
+    }
+   ],
+   "id": "d20261227-025"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Gandhinagar tehsil becomes India's first 100% PNG-connected rural administrative region",
+   "category": "places",
+   "exams": [
+    "upsc",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "Gandhinagar Tehsil in Gujarat has achieved 100% Piped Natural Gas (PNG) connectivity across all its villages, becoming the first administrative tehsil in the country to reach this milestone. Union Home Minister Amit Shah inaugurated the final gas connection at Ranasan village.",
+   "pointers": [
+    "Gandhinagar Tehsil in Gujarat is the first in India with 100% village PNG coverage.",
+    "Ranasan village served as the 58th and final village to be connected.",
+    "The project was executed through the joint efforts of Gujarat Energy Limited and Sabarmati Gas Limited.",
+    "Union Home Minister Amit Shah inaugurated the final connection on December 26, 2026."
+   ],
+   "examAngle": "Can be asked in Prelims regarding government clean energy and rural infrastructure milestones in Gujarat.",
+   "interviewQ": "How does last-mile clean energy infrastructure like 100% PNG connectivity in rural tehsils impact women's health and local carbon footprints?",
+   "upsc": "GS3: Infrastructure: Energy",
+   "keyTerms": [
+    {
+     "term": "PNG",
+     "meaning": "Piped Natural Gas supplied directly to residential and commercial establishments for cooking and heating."
+    }
+   ],
+   "quiz": {
+    "q": "Which Indian tehsil became the first in the country to have 100% of its villages connected to a Piped Natural Gas (PNG) network?",
+    "options": [
+     "Surat Tehsil, Gujarat",
+     "Gandhinagar Tehsil, Gujarat",
+     "Mehsana Tehsil, Gujarat",
+     "Anand Tehsil, Gujarat"
+    ],
+    "answer": 1,
+    "explain": "Gandhinagar Tehsil in Gujarat achieved 100% PNG connectivity across all 58 villages, inaugurated by Union Home Minister Amit Shah."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355531"
+    }
+   ],
+   "id": "d20261227-026"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "SK Hynix initiates HBM4E chip production amid rising competition",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "South Korean chipmaker SK Hynix has commenced production of HBM4E memory chips, escalating its competition with domestic rival Samsung in advanced semiconductor manufacturing.",
+   "pointers": [
+    "SK Hynix started production of HBM4E chips in late December 2026.",
+    "The production drive marks an escalation in competition against rival firm Samsung.",
+    "HBM4E chips are advanced high-bandwidth memory semiconductors used heavily in artificial intelligence hardware."
+   ],
+   "examAngle": "Useful for business awareness and tech developments involving global semiconductor supply chains.",
+   "interviewQ": "Why are High Bandwidth Memory (HBM) chips critical for the artificial intelligence hardware ecosystem?",
+   "upsc": "GS3: Science and Technology - Indigenization of Technology",
+   "keyTerms": [
+    {
+     "term": "HBM4E",
+     "meaning": "High Bandwidth Memory version 4 Extended, an advanced semiconductor architecture designed for high-performance AI processors."
+    }
+   ],
+   "quiz": {
+    "q": "Which company started production of HBM4E chips to intensify its rivalry with Samsung?",
+    "options": [
+     "TSMC",
+     "Intel",
+     "SK Hynix",
+     "Micron Technology"
+    ],
+    "answer": 2,
+    "explain": "SK Hynix initiated production of HBM4E chips to compete against Samsung in advanced semiconductor technology."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5"
+    }
+   ],
+   "id": "d20261227-027"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Brazil's President Lula to attend Davos after 20 years to push multilateralism",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Brazilian President Luiz Inacio Lula da Silva announced he will attend the World Economic Forum in Davos, Switzerland, for the first time in two decades. He aims to advocate for multilateralism and address the impact of global conflicts on the poor.",
+   "pointers": [
+    "Lula da Silva last attended the Davos meeting in 2007; a planned 2010 visit was cancelled due to health issues.",
+    "He is set to begin his fourth non-consecutive presidential term in January.",
+    "Brazil's third-quarter GDP contracted by 0.4% in 2026, its first quarterly decline since 2021.",
+    "Brazil's central bank halved its 2027 economic growth forecast to 0.7% and held its benchmark interest rate at 13.75%.",
+    "Incoming Finance Minister Luiz Carlos Trabuco takes office in January with a pledge to curb spending and stabilize debt."
+   ],
+   "examAngle": "Important for international relations and global economic trends, particularly regarding emerging market growth forecasts.",
+   "interviewQ": "How do slowing growth rates and high interest rates in major emerging economies like Brazil impact global capital flows?",
+   "upsc": "GS2: International Relations - Global Groupings and Agreements",
+   "keyTerms": [
+    {
+     "term": "Multilateralism",
+     "meaning": "An alliance of multiple countries pursuing common goals or addressing global issues cooperatively."
+    }
+   ],
+   "quiz": {
+    "q": "After how many years is Brazilian President Luiz Inacio Lula da Silva returning to attend the Davos annual meeting?",
+    "options": [
+     "10 years",
+     "20 years",
+     "15 years",
+     "25 years"
+    ],
+    "answer": 1,
+    "explain": "Lula da Silva is returning to Davos for the first time in two decades, having last attended in 2007."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece"
+    }
+   ],
+   "id": "d20261227-028"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Fresh Israeli strikes in Gaza kill multiple people as diplomatic pressure mounts",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Israeli military strikes in Gaza killed between eight and eleven people, including a child, according to Palestinian officials. The attacks coincide with mounting international pressure from U.S. President Donald Trump's Board of Peace urging Hamas to disarm.",
+   "pointers": [
+    "Palestinian health and civil defense officials reported between 8 and 11 deaths from Saturday strikes in Gaza.",
+    "The Hindu reports at least 57 Palestinians have been killed since Gadi Eisenkot took office as Israeli Prime Minister on December 10, 2026; France 24 puts the toll at at least 78.",
+    "U.S. President Donald Trump's Board of Peace has given diplomatic efforts a limited period to succeed in disarming Hamas.",
+    "Hamas criticized the Board of Peace for focusing solely on disarmament while ignoring alleged Israeli violations of the 2025 ceasefire."
+   ],
+   "examAngle": "Useful for understanding Middle East geopolitics, conflict updates, and international mediation efforts.",
+   "interviewQ": "What role do international boards and external mediators play in resolving protracted conflicts in West Asia?",
+   "upsc": "GS2: International Relations - Effect of Policies of Developed and Developing Countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Board of Peace",
+     "meaning": "An international diplomatic body involved in pushing for the demilitarization and post-conflict reconstruction of Gaza."
+    }
+   ],
+   "quiz": {
+    "q": "Who took office as the Prime Minister of Israel on December 10, 2026, amid ongoing military actions in Gaza?",
+    "options": [
+     "Benjamin Netanyahu",
+     "Yair Lapid",
+     "Gadi Eisenkot",
+     "Naftali Bennett"
+    ],
+    "answer": 2,
+    "explain": "Gadi Eisenkot assumed office as Israeli Prime Minister on December 10, 2026."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece"
+    }
+   ],
+   "id": "d20261227-029"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Ambuja Cements faces over Rs 102 crore in GST demands, plans appeal",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Adani group entity Ambuja Cements has received tax orders totaling more than Rs 102 crore across Punjab and Kerala concerning alleged Input Tax Credit irregularities for FY 2022-23. The company stated it plans to contest these demands through statutory appeals.",
+   "pointers": [
+    "The Assistant Commissioner of State Tax in Ropar, Punjab, raised a demand of Rs 68.85 crore tax, Rs 6.88 crore penalty, and Rs 21.23 crore interest.",
+    "The CGST Kochi Commissionerate in Kerala raised a separate tax demand of Rs 4.77 crore with a penalty of Rs 47.73 lakh.",
+    "Both orders relate to alleged wrongful availment and utilisation of Input Tax Credit (ITC) for FY 2022-23.",
+    "Ambuja Cements was acquired by the Adani Group in September 2022 from Swiss firm Holcim for $6.4 billion (approx. Rs 51,000 crore)."
+   ],
+   "examAngle": "Can be asked in banking and corporate exams regarding GST disputes, tax compliance, and corporate regulatory filings.",
+   "interviewQ": "How do Input Tax Credit (ITC) disputes impact the cash flows and compliance strategies of large manufacturing conglomerates in India?",
+   "upsc": "GS3: Indian Economy - Taxation and Fiscal Policy",
+   "keyTerms": [
+    {
+     "term": "Input Tax Credit (ITC)",
+     "meaning": "A mechanism allowing businesses to reduce the tax they pay on output by claiming credit for taxes already paid on inputs."
+    }
+   ],
+   "quiz": {
+    "q": "What is the total approximate amount of GST tax demands, penalties, and interest levied on Ambuja Cements across Punjab and Kerala for FY 2022-23?",
+    "options": [
+     "Over Rs 50 crore",
+     "Over Rs 102 crore",
+     "Over Rs 75 crore",
+     "Over Rs 150 crore"
+    ],
+    "answer": 1,
+    "explain": "Ambuja Cements received GST orders totaling more than Rs 102 crore in tax demands, penalties, and interest for FY 2022-23."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece"
+    }
+   ],
+   "id": "d20261227-030"
+  }
+ ]
+}
