@@ -2,642 +2,1593 @@
  "stories": [
   {
    "date": "2026-12-28",
-   "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "category": "economy",
+   "headline": "US strikes Cuban military targets and naval shipyard in Havana",
+   "category": "defence",
    "exams": [
+    "snap",
     "xat",
     "interview",
     "upsc"
    ],
    "importance": 3,
-   "summary": "Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December. The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.",
+   "summary": "The United States launched precision military strikes targeting a military facility and a naval shipyard in Havana to neutralize Cuba's drone and missile programs. US President Donald Trump warned of severe retaliation if Cuba responds militarily, while incoming US House Speaker Hakeem Jeffries condemned the strike as an unauthorized war of aggression.",
    "pointers": [
-    "The Hindu: President Donald Trump said on Sunday (December 27, 2026) he would allow a Bill meant ​to curb China’s access to advanced AI chips to become law without his signature, reversing his position ‌from three days earlier that he would sign it, and warned that ​it w",
-    "France 24: US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the",
-    "Published4 days agoTrump's refusal to sign the bill is likely driven by his \"fear of what he has proclaimed is his 'great relationship' with President Xi Jinping,\" said National University of Singapore business lecturer Alex Capri, a trade and geo-economics ex",
-    "China holds a near monopoly over the global processing of rare earths and threatened to tighten export restrictions in 2025 to counter Trump's tariff threat.",
-    "Published17 October 2025The legislation will have a particular impact on ASML, Europe's most valuable company and maker of the most advanced chip-making machines in the world."
+    "US President Donald Trump announced the precision strikes on Havana via Truth Social on December 28, 2026.",
+    "The operation was conducted through the US Southern Command and targeted a military facility and a naval shipyard.",
+    "Trump confirmed to The New York Times that no ground troops were deployed during the operation.",
+    "Trump stated that any retaliatory move by Cuba would trigger a much more powerful and severe counterattack.",
+    "House Minority Leader Hakeem Jeffries, set to take over as Speaker on January 3, 2027, labeled the strike a war of aggression."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
+   "examAngle": "Questions may test US military commands, their areas of responsibility, and US foreign policy developments in Latin America.",
+   "interviewQ": "What are the international law implications of unilateral military strikes conducted without prior legislative approval or a formal declaration of war?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [
+    {
+     "term": "US Southern Command",
+     "meaning": "A unified combatant command of the US Department of Defense responsible for military operations in Central America, South America, and the Caribbean."
+    }
+   ],
+   "quiz": {
+    "q": "Which combatant command executed the December 2026 US air strikes on Havana?",
+    "options": [
+     "US Northern Command",
+     "US Southern Command",
+     "US Central Command",
+     "US Indo-Pacific Command"
+    ],
+    "answer": 1,
+    "explain": "The strikes targeting Cuba's drone and missile infrastructure were directed through the US Southern Command."
+   },
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
     },
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+     "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
     }
    ],
-   "auto": true,
    "id": "d20261228-001"
   },
   {
    "date": "2026-12-28",
-   "headline": "Sheikh Hasina return: India issues advisory to its citizens in Bangladesh",
-   "category": "polity",
+   "headline": "Sheikh Hasina denied entry into Bangladesh at Petrapole border checkpost",
+   "category": "international",
    "exams": [
+    "snap",
+    "xat",
     "interview",
     "upsc"
    ],
    "importance": 3,
-   "summary": "Hasina arrived at Bangladesh’s border and addressed the media before crossing the border. She said wanted to “restore democracy” in Bangladesh.",
+   "summary": "Deposed former Bangladesh Prime Minister Sheikh Hasina attempted to return home through the Petrapole-Benapole border in West Bengal but was turned back by Bangladeshi authorities. India stated that Hasina acted of her own accord and that legitimate security precautions were taken during her movement.",
    "pointers": [
-    "France 24: Ousted Bangladesh Prime Minister Sheikh Hasina arrived at an Indian border crossing on Monday ahead of a controversial return to her country. Hasina had announced she would return to Bangladesh after more than two years in exile, despite fa",
-    "Economic Times: Ousted Bangladesh Prime Minister Sheikh Hasina plans to return from India through a land border crossing on Monday, more than two years after fleeing the country following the 2024 student-led uprising that ended her 15-year rule. Her retur",
-    "Hasina, who fled to India after a student-led uprising toppled her government in August 2024, attracted crowds of supporters on her proclaimed trip back to her homeland."
+    "Hasina arrived at Petrapole in West Bengal on December 28, 2026, marking her first public appearance since fleeing Bangladesh on August 5, 2024.",
+    "She was accompanied by over 300 Awami League leaders and supporters but was stopped from crossing at the immigration lounge.",
+    "Hasina wrote to Indian Foreign Secretary Vikram Misri on December 24 declaring her plan to return, a letter immediately shared with Dhaka.",
+    "Dhaka rejected her request for travel documents, insisting that official extradition remains the only valid route for her return.",
+    "The Hindu reports Hasina stated she will attempt to enter again next month; Reuters reports her son said she is unlikely to try again until the government changes.",
+    "Hasina was sentenced to death in absentia by Bangladesh's International Crimes Tribunal-1 on November 17, 2025."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
+   "examAngle": "Focus on India-Bangladesh border infrastructure, trade transit corridors, and international extradition procedures.",
+   "interviewQ": "How can India safeguard diplomatic and economic ties with Bangladesh while managing the sensitive domestic presence of Sheikh Hasina?",
+   "upsc": "GS2: India and its neighborhood - relations.",
+   "keyTerms": [
+    {
+     "term": "Extradition",
+     "meaning": "The formal legal process through which one state surrenders an individual accused or convicted of an offence to another state."
+    },
+    {
+     "term": "International Crimes Tribunal (Bangladesh)",
+     "meaning": "A domestic tribunal established in Bangladesh to prosecute individuals accused of genocide, crimes against humanity, and war crimes."
+    }
+   ],
+   "quiz": {
+    "q": "Through which border crossing did Sheikh Hasina attempt to return to Bangladesh on December 28, 2026?",
+    "options": [
+     "Fulbari-Banglabandha",
+     "Ghojadanga-Bhomra",
+     "Petrapole-Benapole",
+     "Hili-Hakimpur"
+    ],
+    "answer": 2,
+    "explain": "Sheikh Hasina arrived at the Petrapole Integrated Check Post in West Bengal to cross into Benapole in Bangladesh."
+   },
    "sources": [
     {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-acted-on-her-own-says-india-after-border-turn-back-cites-legitimate-precautions-101798449991340.html"
+    },
+    {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71864223.ece"
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/hasina-makes-1st-public-appearance-since-2024-as-she-makes-failed-attempt-to-return-home-101798449690636.html"
     },
     {
      "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5"
     },
     {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/international/world-news/explained-why-is-sheikh-hasinas-planned-return-to-bangladesh-contentious/articleshow/137095650.cms"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece"
     }
    ],
-   "auto": true,
    "id": "d20261228-002"
   },
   {
    "date": "2026-12-28",
-   "headline": "Serbia's student-led movement declares victory in presidential election",
+   "headline": "Singapore charges Megaspeed over illicit diversion of advanced Nvidia servers",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Singapore prosecutors filed two criminal charges against cloud firm Megaspeed under anti-money-laundering laws for its role in diverting advanced Nvidia AI servers. Megaspeed is accused of conspiring with Aperia International to transfer servers worth over $160 million to bypass trade restrictions.",
+   "pointers": [
+    "Singapore became the first country to bring criminal charges against Megaspeed on December 28, 2026.",
+    "The charges cite the transfer of 512 Dell H800 servers worth $142.8 million and 64 Asus H800 servers worth $19.04 million to Superphi.",
+    "Companies convicted under Singapore's serious crimes proceeds law face fines up to S$1 million ($770,000) or twice the value of criminal proceeds.",
+    "The court hearing was adjourned to February 22 following a request by Megaspeed's counsel Sreenivasan Narayanan.",
+    "Nvidia developed the H800 as a lower-tier chip for China after the A100 and H100 were restricted, before the H800 was also placed under export curbs."
+   ],
+   "examAngle": "Questions may assess semiconductor export controls, supply chain rerouting, and corporate compliance with international sanctions.",
+   "interviewQ": "How do trade restrictions on advanced semiconductors affect corporate compliance frameworks and global tech supply chains?",
+   "upsc": "GS3: Effects of liberalisation on the economy, changes in industrial policy and their effects on industrial growth.",
+   "keyTerms": [
+    {
+     "term": "Export Controls",
+     "meaning": "Government regulations restricting the export of specific technologies, dual-use products, and critical goods to protect national security."
+    }
+   ],
+   "quiz": {
+    "q": "Which downgraded Nvidia chip was at the center of the server diversion charges filed by Singapore against Megaspeed?",
+    "options": [
+     "H800",
+     "A100",
+     "H100",
+     "B200"
+    ],
+    "answer": 0,
+    "explain": "The charges involved 576 servers built with Nvidia's H800 chips, which were developed for the Chinese market after the H100 and A100 were banned."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU2FvZDFDTVhoeV9TNzJsZV9HTUlGQzhYLTZSM3l2TVpQeEdEcHVtNG1KRDQ2V1E5eHNBREd0T3BpYTJSWlp5eWU4NVlLbzh0SE10dEtJb2RDdk5vVW9xVXpUaU1MbzF4dElmZS1YNGF2eGExUWRVWFZ2MUg3TUVWV19RQVh2ZGJ2bVVfUmJZd1h6WmtHbzI0dkJwNHV1YkNqOTFmTTBOT3ZlVmthNHRNSHE4VGZkdFY5RnQ4RHJmOTJmX2luT3c?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/business/singapore-charges-5-people-7-firms-including-megaspeed-over-illegal-nvidia-chip-transfer/articleshow/137095631.cms"
+    }
+   ],
+   "id": "d20261228-003"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Iran confirms receiving US communication proposing direct bilateral negotiations",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Tehran confirmed receiving a communication from senior US officials proposing direct bilateral talks without third-party mediators to break the ongoing military standoff. Iranian officials described the message and subsequent leaks as an exercise in psychological warfare.",
+   "pointers": [
+    "US Vice President JD Vance and Treasury Secretary Scott Bessent sent a direct communication to Iran dated December 5, 2026.",
+    "The outreach proposed direct negotiations without intermediaries and included a WhatsApp contact number.",
+    "Iranian Foreign Ministry spokesperson Esmaeil Baqaei criticized the outreach and subsequent media leaks as cognitive and psychological warfare.",
+    "The broader military conflict started with US and Israeli air strikes against Iran on February 28, 2026.",
+    "A temporary ceasefire agreed in April and a framework agreement signed in June, mediated by Pakistan, collapsed in July 2026."
+   ],
+   "examAngle": "Tests could focus on West Asian geopolitical alignments, diplomatic mediation efforts, and maritime transit issues in the Persian Gulf.",
+   "interviewQ": "Why do direct diplomatic communications often fail to gain traction between hostile states during active military standoffs?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests.",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow waterway between the Persian Gulf and the Gulf of Oman that serves as a critical maritime corridor for global oil shipments."
+    }
+   ],
+   "quiz": {
+    "q": "Which country mediated the April ceasefire and June 2026 framework agreement between the US and Iran?",
+    "options": [
+     "Oman",
+     "Qatar",
+     "Switzerland",
+     "Pakistan"
+    ],
+    "answer": 3,
+    "explain": "A framework agreement negotiated between the US and Iran was mediated by Pakistan before falling apart in July 2026."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/jd-vance-proposed-direct-talks-with-iran-to-avert-renewed-war/articleshow/137094623.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5"
+    }
+   ],
+   "id": "d20261228-004"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Axis Bank detects cyber incident as attacks target Indian financial institutions",
    "category": "banking",
    "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Axis Bank notified stock exchanges that it detected a cybersecurity incident, adding that core banking operations and digital payment services remain unaffected. The disclosure comes amid a broader series of security breaches targeting public sector lenders and cooperative banks.",
+   "pointers": [
+    "Axis Bank made a regulatory filing under SEBI LODR Regulation 30 on December 27, 2026, disclosing a cybersecurity incident.",
+    "The bank confirmed that operational systems and customer-facing digital payment channels continue to function without interruption.",
+    "Saraswat Co-operative Bank suspended its digital services on December 26 following a separate cyber incident.",
+    "The Hindu reports Bank of Maharashtra had Rs 92.54 crore siphoned off earlier in December, while Mint puts the figure at Rs 92.5 crore.",
+    "Other lenders reporting security alerts include Bank of India, Punjab & Sind Bank, CSB Bank, and SBI Life Insurance.",
+    "The Nifty Bank index dropped 2.7% between November 30 and December 24 amid growing sector-wide security concerns."
+   ],
+   "examAngle": "Questions may assess banking cybersecurity frameworks, SEBI material disclosure regulations, and operational risk norms set by the RBI.",
+   "interviewQ": "How should Indian regulators enforce stronger cybersecurity resilience across banks facing rising volumes of digital transactions?",
+   "upsc": "GS3: Basics of cyber security; Indian economy and issues relating to banking.",
+   "keyTerms": [
+    {
+     "term": "SEBI LODR Regulations",
+     "meaning": "Listing Obligations and Disclosure Requirements regulations that mandate listed Indian firms to disclose material events promptly to stock exchanges."
+    }
+   ],
+   "quiz": {
+    "q": "Which national helpline number in India is designated for reporting financial cybercrime?",
+    "options": [
+     "1098",
+     "112",
+     "1930",
+     "155260"
+    ],
+    "answer": 2,
+    "explain": "The Indian government operates the national cybercrime reporting helpline 1930 to handle financial fraud and unauthorized transactions."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU3NfQlVQaENGQ2xWYXBfOHBoY3JYNnB6dW43eUtBenN2ZjluYlJzRThKQkktNjFxUGYwYk9QN1B4QUR6T0lSSFhjcU1wbkwyeHNxaFNFbEF3WldCNHpLLUxzNHVaTUx1aDhvNGs3SllaT2VmUkZWaWZtMFM2S1ZBOXE3Z0poZnZlWXAxUXRMY2VDOFBXVXl1ckJkYXFOWDJCRzJqUVlFS09yQmhfVHV1VlI4ZUJ4V2pTVUZpY3ItSGZtbDVTemt4UDg4Sm9vMnhobkxDYjBwb3rSAd4BQVVfeXFMTmd4UVhNanBWM3hJcGZ2bzV3bEI4emJwWEwxbHhnb3JudTNFYVRiYXFOMzhqdnNmbnAwTlJKV0pMQ0NIWlc3TmNVcjhndkg5WHBKZ3N5Y09HY0VmMktOM2RRSnRMMDgwX08wNXNpMlNvSXkwSmMyTGhrR3hWUmZlVnliNGpIeGY1T3ZuTEhsNjdkRXdKTHpPN3Jxc1JnVktidTFPcHJCZUpjTXBZNDVNaFZSSWUxWkEybzNrTVhkSW5YNGdhZ19YSEY5dktKZF9mRFhqcTZBbmFHYzlqTWh3?oc=5"
+    }
+   ],
+   "id": "d20261228-005"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Taiwan rejects Trump remarks calling island part of China",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Taiwan rejected statements by US President Donald Trump, who described the island as part of China and claimed a US bill restricting advanced AI chip exports to Beijing would make a Chinese invasion inevitable. Taipei reiterated that Beijing has never ruled the island and highlighted its symbiotic technology partnership with Washington. The exchange follows efforts by US lawmakers to tighten export rules on high-end semiconductors.",
+   "pointers": [
+    "Trump posted on Truth Social opposing the chip export control bill, claiming 'almost all Chips are made in China (Taiwan!)'.",
+    "Taiwan's Foreign Ministry stated that 'Taiwan is Taiwan' and 'made in Taiwan means made in Taiwan', noting Beijing has never governed the island.",
+    "Taiwan manufactures approximately 90% of the world's most advanced semiconductors, including critical chips powering artificial intelligence systems.",
+    "Axios reported Trump warned lawmakers that the bill would spark a feud that could lead to World War III and an 'inevitable' invasion of Taiwan.",
+    "The US Congress passed the chip export control legislation following concerns over chip export rules and Nvidia chip diversions to China."
+   ],
+   "examAngle": "Questions may test cross-strait geopolitics, semiconductor supply chain security, and US foreign policy in the Indo-Pacific.",
+   "interviewQ": "How do unilateral political statements on Taiwan affect global semiconductor supply chain stability?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "One China principle",
+     "meaning": "Beijing's position that there is only one China in the world and Taiwan is an inalienable part of its territory."
+    }
+   ],
+   "quiz": {
+    "q": "What proportion of the world's most advanced semiconductors does Taiwan manufacture?",
+    "options": [
+     "Around 50%",
+     "Around 70%",
+     "Around 90%",
+     "Around 30%"
+    ],
+    "answer": 2,
+    "explain": "Taiwan produces roughly 90% of the world's most advanced semiconductors powering AI and high-end computing."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5"
+    }
+   ],
+   "id": "d20261228-006"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Government introduces Motor Vehicles Amendment Bill in Lok Sabha",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Road Transport and Highways Minister Nitin Gadkari introduced the Motor Vehicles (Amendment) Bill, 2026, in the Lok Sabha to modernise traffic regulations and simplify transport rules. The bill proposes a points-based penalty system for repeat traffic offenders, graded overspeeding fines, and allows youths aged 16 to 18 to ride low-power electric two-wheelers. It also raises the mandatory medical certificate age limit for driving licence renewal from 40 to 60 years.",
+   "pointers": [
+    "Youths aged 16 to 18 will be permitted to drive electric motorcycles with power under 1,500 watts and a maximum speed of 40 kmph.",
+    "A driving licence points system will track repeat traffic offenders across regular and learner's licences.",
+    "The age threshold requiring a mandatory medical certificate for driving licence grant or renewal is raised from 40 to 60 years.",
+    "Gross vehicle weight limit for medium vehicles increases from 12,000 kg to 18,500 kg, with an extra 3,000 kg tolerance for electric vehicles.",
+    "Dangerous or hazardous goods driver licence validity is extended from 3 to 5 years, and registration mark retention upon interstate relocation extends from 12 months to 5 years."
+   ],
+   "examAngle": "Questions may cover road safety legislation, EV regulation for minors, and transport sector reforms in India.",
+   "interviewQ": "Will a points-based penalty system on driving licences effectively curb habitual traffic violations in urban India?",
+   "upsc": "GS2: Government policies and interventions for development in various sectors and issues arising out of their design and implementation",
+   "keyTerms": [
+    {
+     "term": "Points system",
+     "meaning": "A framework where demerit points are logged against a driving licence for traffic violations, leading to penalties or suspension."
+    }
+   ],
+   "quiz": {
+    "q": "Under the proposed Motor Vehicles Amendment Bill, what is the raised age limit for submitting mandatory medical certificates for driving licence renewal?",
+    "options": [
+     "50 years",
+     "55 years",
+     "60 years",
+     "65 years"
+    ],
+    "answer": 2,
+    "explain": "The bill raises the mandatory age for submitting a medical certificate for driving licence grant or renewal from 40 to 60 years."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/govt-proposes-graded-penalties-points-system-in-new-motor-vehicles-bill/article71864460.ece"
+    }
+   ],
+   "id": "d20261228-007"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Centre introduces Tobacco Board Amendment Bill to ease farmer compliance",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The Centre introduced the Tobacco Board (Amendment) Bill, 2026, in the Lok Sabha to simplify regulations for tobacco growers by replacing criminal prosecution for minor offences with civil penalties. The bill eliminates separate barn operator licence requirements for registered growers and increases farmer representation on the Tobacco Board. Congress MP Manish Tewari opposed the bill on grounds of legislative competence, arguing that agriculture falls under the State List.",
+   "pointers": [
+    "The bill amends the Tobacco Board Act, 1975, decriminalising minor and technical violations in favour of a civil penalty structure.",
+    "Representation of Virginia tobacco growers on the Tobacco Board increases from six to eight members, raising non-official members from 10 to 12.",
+    "Registered growers will no longer need a separate licence to operate on-farm curing barns.",
+    "Around 85,000 Flue-Cured Virginia (FCV) tobacco farmers, mostly in Andhra Pradesh and Karnataka, fall under the board's purview.",
+    "Congress MP Manish Tewari opposed the introduction under Rule 72(2), stating raw leaf production falls under State List Entries 14, 28, and 66."
+   ],
+   "examAngle": "Exams may focus on Union versus State legislative powers over agriculture and statutory commodity board governance.",
+   "interviewQ": "How should the government balance economic support for tobacco farmers with public health commitments against smoking?",
+   "upsc": "GS2: Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure",
+   "keyTerms": [
+    {
+     "term": "Flue-Cured Virginia (FCV) tobacco",
+     "meaning": "A high-grade cigarette tobacco cured in temperature-regulated closed barns."
+    }
+   ],
+   "quiz": {
+    "q": "By how many members does the Tobacco Board (Amendment) Bill, 2026, propose to increase the representation of Virginia tobacco growers on the Board?",
+    "options": [
+     "From 4 to 6",
+     "From 6 to 8",
+     "From 8 to 10",
+     "From 5 to 7"
+    ],
+    "answer": 1,
+    "explain": "The bill increases Virginia tobacco grower representation on the Tobacco Board from six to eight members."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/tobacco-board-amendment-bill-introduced-in-lok-sabha-to-ease-regulatory-burden-on-farmers/article71864468.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/farmers-time-should-be-spent-in-fields-not-govt-offices-piyush-goyal-introduces-tobacco-board-bill-in-lok-sabha-101798446241701.html"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaUc2bUpTNnhtd1VRVFhqNG96dzVUTXB4dE41MmtqZU9vUGVSZ1BVSHFMMFhBd2pUSWRTWHJPMThaSEVSeVdGenJZcXllQXV5eWoxM1hKNlVEV192M0pIUzVQeUg1Y1F6czJkR1VVMmI5S1hwYWcwWjZlNmlfYnYyeS1SNmgyZ1JSaTVpN05wSHoxZFc2MDkwNDZwUGFMQlBjUF80RmZKRWVOenFZX0JQamFMSE1XY1oyZl9iandfUkYtaFJMaEVjT9IBzwFBVV95cUxNeUFQZVVtX1pTaFY0d0ZEQWd6aFFwVnRsS0Vqelp2R2lITzIxcTdKZzVEZDNFRzhZSWs2RHRfSVA5T0ZERFk4Tmw3THhuRTFBLW1sQVp3aEpPYlMxMnRTMVVZNzk2ZGkxTE12QWtqdlVTalVCVVlnQ0Q3Nll6ZWFuTDhndFRTM3ZUZVZnWm1abS1nT2pGTGRMZmlkdlFBOGtsbDUzUVRod3NNV3h1cUtVTVE3U1pHOEVaVDF3VDRUNjF5Vm1CQlU2a092eEhPeXM?oc=5"
+    }
+   ],
+   "id": "d20261228-008"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Government introduces National Highways Amendment Bill to digitise land acquisition",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Road Transport and Highways Minister Nitin Gadkari introduced the National Highways (Amendment) Bill, 2026, in the Lok Sabha to streamline land acquisition for national highways. The legislation replaces arbitration with an appellate authority, sets a six-month deadline for appeal disposal, and integrates acquisition notifications with the BhoomiRashi digital portal. In parallel, the ministry announced plans for a dedicated 800-person maintenance wing in NHAI.",
+   "pointers": [
+    "The bill amends the National Highways Act, 1956, replacing arbitration with an appellate authority and High Court revisionary jurisdiction.",
+    "A strict six-month deadline is set for the appellate authority to dispose of land acquisition appeals.",
+    "Land acquisition notifications will be published in the state's local language and uploaded on the BhoomiRashi portal integrated with PFMS.",
+    "Disputes regarding land title or compensation apportionment will go directly to the principal civil court of original jurisdiction.",
+    "NHAI delayed projects (over three years) fell from 152 in April 2024 to 78 by late December 2026, with a Rs 30,000 crore monetisation target for FY28."
+   ],
+   "examAngle": "Questions may target digital infrastructure platforms like BhoomiRashi, land acquisition mechanisms, and highway sector maintenance.",
+   "interviewQ": "How does integrating land acquisition portals with direct financial management systems reduce infrastructure delays?",
+   "upsc": "GS3: Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+   "keyTerms": [
+    {
+     "term": "BhoomiRashi portal",
+     "meaning": "A single-window digital platform used by the road ministry and integrated with PFMS for direct compensation transfers to landowners."
+    }
+   ],
+   "quiz": {
+    "q": "What timeframe has been specified for the appellate authority to dispose of appeals under the National Highways (Amendment) Bill, 2026?",
+    "options": [
+     "3 months",
+     "6 months",
+     "9 months",
+     "12 months"
+    ],
+    "answer": 1,
+    "explain": "The bill prescribes a six-month time limit for the appellate authority to settle land acquisition appeals."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/policy/centre-moves-a-bill-to-strengthen-land-acquisition-process-for-roads/article71864411.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/government-shifts-focus-to-highway-upkeep-shipbuilding-capacity-expansion-in-2027/articleshow/137099755.cms"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
+    }
+   ],
+   "id": "d20261228-009"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Sitharaman flags rising digital loan fraud as SACHET complaints touch 8,936",
+   "category": "banking",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "Finance Minister Nirmala Sitharaman informed the Lok Sabha that complaints against digital lending apps on the RBI's SACHET portal reached 8,936 between April and November 2026. She called for intensified action against fraudulent loan apps, mule accounts, and shell entities linked to cyber frauds. The RBI has cancelled the licences of eight non-banking financial companies for outsourcing violations while MeitY works to block unauthorised apps.",
+   "pointers": [
+    "Complaints on RBI's SACHET portal rose to 8,936 between April and November 2026, up from 2,298 in 2025-26 and 3,965 in 2024-25.",
+    "The Reserve Bank of India revoked licences of eight NBFCs for rule violations and fraudulent practices by outsourced entities.",
+    "The RBI operationalised a public directory of legal Digital Lending Apps (DLAs) on its portal from July 1, 2025.",
+    "MeitY has set up an empowered body to identify and ban unauthorised digital lending applications not listed on the RBI whitelist.",
+    "The central bank published a financial fraud awareness booklet titled 'BE(A)WARE' in Hindi, English, and 11 regional languages."
+   ],
+   "examAngle": "Expect questions on financial inclusion risks, digital lending guidelines, cyber fraud prevention, and RBI consumer mechanisms like SACHET.",
+   "interviewQ": "Why are digital lending frauds and mule accounts difficult to curb despite regulatory whitelisting and automated account cancellation?",
+   "upsc": "GS3: Money and banking; Basics of cyber security; money laundering and its prevention",
+   "keyTerms": [
+    {
+     "term": "Mule account",
+     "meaning": "A legitimate bank account used by third parties to receive and transfer illegal funds on behalf of fraudsters."
+    }
+   ],
+   "quiz": {
+    "q": "What is the name of the financial awareness booklet published by the Reserve Bank of India to educate the public on financial frauds?",
+    "options": [
+     "ALERT",
+     "FINSAFE",
+     "BE(A)WARE",
+     "SACHET"
+    ],
+    "answer": 2,
+    "explain": "The Reserve Bank of India published the 'BE(A)WARE' booklet in Hindi, English, and 11 regional languages to raise awareness about digital financial frauds."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/nirmala-sitharaman-flags-rising-digital-loan-frauds-calls-for-stricter-action-against-illegal-apps-101798448910405.html"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/finance/rbis-sachet-portal-gets-8936-complaints-between-april-nov-against-digital-lending-apps-sitharaman/articleshow/137103287.cms"
+    }
+   ],
+   "id": "d20261228-010"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Indian IPO market raises record Rs 1.97 lakh crore in 2026",
+   "category": "business",
+   "exams": [
+    "snap",
     "xat",
     "interview",
     "upsc"
    ],
    "importance": 3,
-   "summary": "The Student List said their data showed Saičić won 86.6% of the vote, while pollster CRTA said his share was 83.7%. Sunday's vote was held to decide who would replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October's parliamentary vote in which he was ousted by Student List.",
+   "summary": "India's primary capital market recorded its highest-ever fundraising in 2026, with 138 mainboard companies raising Rs 1.97 lakh crore. Mega listings by Jio Platforms and the National Stock Exchange accounted for over a quarter of total mainboard proceeds. Deep domestic mutual fund liquidity and steady systematic investment plan inflows backed the record activity.",
    "pointers": [
-    "Economic Times: The president, however, draws authority from election in a popular vote.Vucic's SNS party cited a spate of detentions and investigations into alleged corruption during the previous government as the reason to stay away from the ballot.",
-    "Turnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.",
-    "Campaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured.",
-    "Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, stood without his backing and won 9.2% of the vote, according to CRTA.",
-    "Boguljub Karić, a wealthy businessman and former telecoms chief, also stood in the presidential election, winning 4.1%."
+    "138 mainboard IPOs raised Rs 1.97 lakh crore in 2026, surpassing the Rs 1.76 lakh crore raised in 2025.",
+    "Jio Platforms executed India's largest IPO ever at Rs 30,213 crore, followed by the National Stock Exchange at Rs 22,569 crore.",
+    "Small and medium enterprises raised Rs 9,946 crore through 208 public issues during the year.",
+    "Offers for sale comprised around 50 per cent of proceeds, down from nearly 60 per cent in 2025.",
+    "SEBI-approved proposals represent a potential 2027 pipeline of over Rs 3.56 lakh crore, including Rs 2.02 lakh crore already cleared."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
+   "examAngle": "Questions may focus on capital market instruments, SEBI regulatory frameworks, and differences between fresh equity issues and offers for sale.",
+   "interviewQ": "What structural factors are driving domestic retail and institutional liquidity in Indian equity markets despite global market headwinds?",
+   "upsc": "GS3: Indian economy - Mobilization of resources and capital markets",
+   "keyTerms": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
+     "term": "Offer for Sale (OFS)",
+     "meaning": "A capital market mechanism where existing promoters or shareholders sell their shares to buyers without creating new company equity."
+    }
+   ],
+   "quiz": {
+    "q": "Which entity launched India's largest initial public offering on record in 2026?",
+    "options": [
+     "National Stock Exchange",
+     "Hyundai Motor India",
+     "Jio Platforms",
+     "SBI Funds Management"
+    ],
+    "answer": 2,
+    "explain": "Jio Platforms raised Rs 30,213 crore in 2026, surpassing Hyundai Motor India's 2024 record of Rs 27,870 crore to become India's largest IPO."
+   },
+   "sources": [
     {
      "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/international/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/articleshow/137094721.cms"
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms"
     }
    ],
-   "auto": true,
-   "id": "d20261228-003"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Prime Minister Shri Narendra Modi interacts with Rashtriya Bal Puraskar awardees",
-   "category": "polity",
-   "exams": [
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "During the interaction, the Prime Minister appreciated the diverse talents and accomplishments of the young achievers and encouraged them to continue pursuing their interests with dedication and inspire other children as well. During the interaction, one of the awardees narrated the history of the Sahibzades and their supreme sacrifice for their faith.",
-   "pointers": [
-    "Shri Modi noted that the contribution of the Sahibzades had been forgotten for a long time and that the Government decided to observe 26 December as Veer Bal Diwas to commemorate their martyrdom.",
-    "A young sarod player shared his achievement of creating a world record by playing 11 ragas on 11 sarods in less than 9 minutes and 7 seconds.",
-    "He also spoke about a museum of 30 historical musical instruments established by his father and guru, Pandit Jaideep Mukherjee, whose name had earlier been mentioned by the Prime Minister in Mann Ki Baat.",
-    "Highlighting India's aspiration to become a Viksit Bharat, he said that the next 20 years would be extremely important in the lives of today's young generation.",
-    "Appreciating the awardee's understanding of the subject, the Prime Minister said that everyone should learn from the Sahibzades and their extraordinary courage."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "PIB",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355808"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-004"
-  },
-  {
-   "date": "2026-12-27",
-   "headline": "Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "CII believes this will make tax rules easier to understand and reduce the paperwork businesses have to complete.According to an NDTV Profit report, CII has also asked the government to resolve major tax disputes within 12 months and make the refund process faster.These are suggestions made by the industry body. The government has not approved them yet.",
-   "pointers": [
-    "Economic Times: The next step is to make the processes around the law equally predictable.",
-    "Budget 2027: CII wants 37 TDS rates reduced to 2 TDS is the tax deducted before certain payments are made to a person or business.",
-    "At present, there are 37 different TDS rates, ranging from 0.1% to 30%.",
-    "CII wants the government to replace these rates with just two options: 1% and 5%.",
-    "It wants the government to ensure that major tax cases are resolved within 12 months."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Mint",
-     "url": "https://www.livemint.com/economy/budget-expectation-2027-cii-seeks-faster-tax-dispute-resolution-and-simpler-tds-rates-11798385238307.html"
-    },
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-cii-seeks-time-bound-disposal-of-tax-appeals-two-tds-rates-rule-based-refunds-in-fy28-budget/articleshow/137076251.cms"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-005"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Winter Session of Parliament Day 5 LIVE: Discussion on tribal issues underway in Lok Sabha",
-   "category": "polity",
-   "exams": [
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "Follow The Hindu Live for the Parliament's winter session updates ahead of BJP's proposed discussion on tribal rights. Read for further developments on bills and discussions in Lok Sabha and Rajya Sabha.",
-   "pointers": [
-    "Hindustan Times: The BJP said it had already agreed to a discussion and accused Congress of unnecessarily creating a ruckus.The BJP is also fielding only its tribal MPs to speak during discussions on Adivasi issues in both Houses, news agency ANI reported on Sunday, citing sou"
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
-    },
-    {
-     "name": "Hindustan Times",
-     "url": "https://www.hindustantimes.com/india-news/parliament-session-live-updates-tribal-adivasi-issues-debate-bjp-congress-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-101798427753069.html"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-006"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Sheikh Hasina arrives in Kolkata, heads for Petrapole border: Awami League leader",
-   "category": "international",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "Kolkata Former Bangladesh Prime Minister Sheikh Hasina arrived in Kolkata on Monday (December 28, 2026) morning and is heading towards the Petrapole-Benapole land port on the India-Bangladesh border as part of her proposed return to her country by road, a senior Awami League leader said. The rise and fall of Sheikh Hasina storyline 1 https://www.thehindu.com/news/cities/kolkata/ The Awami League has announced that Ms",
-   "pointers": [
-    "Hasina would return to Bangladesh through the land port on Monday (December 28, 2026) and urged party leaders, workers and supporters to assemble near the border to receive her.",
-    "Also Read : Bangladesh remains tense ahead of Sheikh Hasina’s planned return | LIVE https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article718631",
-    "Security has been tightened along the India-Bangladesh border at Petrapole in West Bengal's North 24 Parganas district following the announcement, with the BSF intensifying surveillance and deploying additional personnel.",
-    "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh storyline 1 A high-level meeting involving senior BSF and state police officers was held to assess the security situation and coordinate arrangements, sources said.",
-    "Hasina's proposed return comes amid heightened political uncertainty in Bangladesh, where the Awami League has been seeking to mobilise its supporters following the political upheaval that led to the end of her 15-year rule in August 2024."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71863834.ece"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-007"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
-   "category": "international",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "Hasina’s party has said the 79-year-old, who faces a death sentence, will attempt to enter the country through the Benapole crossing on the border with India, where she fled after a student-led mass uprising in 2024 toppled her 15-year rule.",
-   "pointers": [
-    "France 24: Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in abs"
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-008"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "New York President Donald Trump asserted on Sunday (October 27, 2026) that the Federal Reserve was the country’s “most dangerous enemy,” imploring the U.S. central bank to lower interest rates once again. “The Federal Reserve, not China, Russia, or anyone else, is our Country’s biggest and most dangerous enemy,” Mr. Trump wrote on his Truth Social platform. “When they destroy our Wealth, and refuse to allow the Great",
-   "pointers": [
-    "Economic Times: Donald Trump called the Federal Reserve an enemy, urging officials to lower interest rates again. He said borrowing costs harmed activity and urged the United States to pursue lower rates. The Fed raised rates twice in 2026, including this ",
-    "Trump’s post on Sunday (December 27, 2026) reiterated an assertion he made the previous week, writing on December 23: “The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes!” Mr.",
-    "Since taking office for his second term, Mrc.",
-    "Trump has launched an unprecedented assault on the Fed’s independence, attempting to fire a Fed Governor and launching a criminal probe of Fed Chair Kevin Warsh’s predecessor Jerome Powell.",
-    "Trump had frequently berated and criticized Mr."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece"
-    },
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/articleshow/137094353.cms"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-009"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "President says domestically built cruise and ballistic missiles used in electronics factory attack; 11 killed across Ukraine. What we know on day 1,769 Prefer the Guardian on Google \n Ukrainian president Volodymyr Zelenskyy has hailed an “important” strike inside Russia using only domestically built cruise and ballistic missiles.",
-   "pointers": [
-    "BBC: The \"important\" operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles (120km) from Ukraine's border, he added.",
-    "President Alexander Stubb had already said the object was “highly likely” to have been a cruise missile, a suspicion confirmed by police, who said it was a “Russian Kh-101 cruise missile”.",
-    "Fico, serving his fourth term as Slovak premier since October 2023, last visited Moscow for the Victory Day celebrations in May – the only leader of an EU country to attend.",
-    "His government refused to provide any military aid to Ukraine when it took office in 2023 and also declined to back recent EU loans to Ukraine.",
-    "Two more pauses in fighting between Russia and Ukraine are planned over the holidays: from 31 December to 2 January, and from 6-8 January, for Orthodox Christmas."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-010"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "CPI(M) blames Keralam govt for TDB president’s death; Congress terms charges ‘political bankruptcy’",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "Thiruvananthapuram The CPI(M) on Monday (December 28, 2026) alleged that the stress due to the “undue pressure” from the Keralam government led to TDB president K Jayakumar’s death, while the Congress hit back saying that such allegations show the Left party’s “political bankruptcy”. CPI(M) leaders Kadakampally Surendran and V N Vasavan, both former Devaswom Ministers, on Monday claimed that the TDB president was und",
-   "pointers": [
-    "Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies K.",
-    "Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies storyline 1 They also alleged that there was a lack of coordination among the government departments and that attempts were made to sideline Jayakumar during the p",
-    "Jayakumar wore many hats with elan storyline 1 Meanwhile, Devaswom Minister K Muraleedharan said that both he and Jayakumar were under a lot of pressure during the pilgrimage season.",
-    "He said that he was not going to name now who were responsible for the pressure as it was “not the time to make such allegations or debate on the matter”. “He (Jayakumar) had been working continuously for more than 48 hours.",
-    "He claimed that during his time as Devaswom Minister in 2016, when a UDF-appointed TDB was managing the shrine, the coordination between it and the government was excellent. “The same was lacking this time."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/kerala/cpim-blames-keralam-govt-for-tdb-presidents-death-congress-terms-charges-political-bankruptcy/article71864267.ece"
-    }
-   ],
-   "auto": true,
    "id": "d20261228-011"
   },
   {
    "date": "2026-12-28",
-   "headline": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
-   "category": "economy",
+   "headline": "SpiceJet promoter Ajay Singh denies shutdown plans amid cash crunch",
+   "category": "business",
    "exams": [
+    "snap",
     "xat",
-    "interview",
-    "upsc"
+    "interview"
    ],
-   "importance": 1,
-   "summary": "The voters rejected the Republicans and handed over the state to the Democrats for the first time in nearly four decades.In October, a 19-year-old planned to carry out a mass shoot out at a temple in Aurora, a city in Illinois. However, tighter US policies on immigration and student visas saw a dip in Indians seeking to pursue higher education in the US.\"The only reason I think the relationship could be salvageable i",
+   "importance": 2,
+   "summary": "SpiceJet Chairman Ajay Singh assured employees during a virtual townhall that the budget airline will not shut down or file for insolvency, despite flight cancellations through December 31. The 21-year-old carrier faces severe financial distress, unpaid salaries for over six months, and pending stock exchange disclosures. Management denied employee allegations regarding fund diversion and personal luxury asset purchases.",
    "pointers": [
-    "India-US relations witnessed a turbulent 2026, marked by trade tensions, US tariffs, H-1B visa restrictions and anti-India rhetoric before President Donald Trump and Prime Minister Narendra Modi announced substantial progress on an interim "
+    "SpiceJet suspended scheduled flight operations through December 31, 2026, due to operational and cash flow distress.",
+    "The airline received Rs 150 crore under the Emergency Credit Line Guarantee Scheme and is awaiting further tranches.",
+    "SpiceJet denied employee allegations of fund diversion to a venture named Skyhop and personal asset purchases.",
+    "The carrier carries estimated liabilities exceeding Rs 6,000 crore while facing suspended BSE share trading over disclosure delays.",
+    "Ajay Singh claimed an agreement for 100 aircraft to be delivered over three years subject to securing fresh funding."
    ],
-   "examAngle": "",
-   "interviewQ": null,
+   "examAngle": "Business aptitude tests may frame questions around insolvency processes under NCLT and emergency credit guarantee schemes.",
+   "interviewQ": "How can aviation regulators protect passenger interests and employee welfare when private airlines face severe financial distress?",
    "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
+   "keyTerms": [
     {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms"
+     "term": "ECLGS",
+     "meaning": "Emergency Credit Line Guarantee Scheme, launched by the Indian government to provide guaranteed credit to credit-stressed businesses."
     }
    ],
-   "auto": true,
+   "quiz": {
+    "q": "How much funding has SpiceJet received so far under the government's Emergency Credit Line Guarantee Scheme?",
+    "options": [
+     "Rs 500 crore",
+     "Rs 150 crore",
+     "Rs 200 crore",
+     "Rs 1,000 crore"
+    ],
+    "answer": 1,
+    "explain": "SpiceJet has received Rs 150 crore under the government's ECLGS framework while awaiting the next tranche."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-in-talks-with-multiple-investors-ajay-singh-assures-staff-airline-will-not-shut-down/article71864448.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/net-worth-9-000-crore-spicejet-md-ajay-singh-accused-of-leading-lavish-lifestyle-amid-airline-crisis-reports-11798443859332.html"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/spicejet-to-prioritise-salary-payments-md-ajay-singh-says-willing-to-leave-if-necessary-report-11798441766873.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQXJSVXdld05sbGktZW9ra0ZqZ25KNXNzZnNsVEhDUVRlUjVQMUctcF9yZ3B4SEt2c3Nwb1NOSG91NFBHdk9DX25qMUxNRVI5elJ6U3p5YTN2djJBQ2liNkppS09fajBSSHJBd1NydmF2STdWMW1aTlZYY3YtOW9xbDBBUEJWbmhqd1B0azV0YmxrWDRhZGZXQWJVLWxLYWdtRm5CY1lUN1BoUEJTUEdCa3RWUGRSaE9Gb1hJTHV2a3ZtN0RNLUw0RXZwbmkzU0nSAdQBQVVfeXFMTWJEYkhDd1VlY3NNN0RaS2dlU0RrSkxjODJtV1FuQUxiYTJ4WlJUTkhGVVRFcXF2TWxsY0tqenl1aHVHemk4Z0tiMHljQnRYUEUwM2ZkelBtYi1KN1dYczNZZmtaY3ZjLUo5ZHBYRUM5eFMwS0I0dnpSaFJDRlRsOFY2M1JXSkVfVVBrSGVPTXdRZEdsdllEbWdYTU5FU1hnTnlhcXg3Z1ZUal9CLUdtelVlT0tGNHpVMWlfMERFWEVpY3NwUURBLWFPdHR2UmJCbjJ4RXM?oc=5"
+    }
+   ],
    "id": "d20261228-012"
   },
   {
    "date": "2026-12-28",
-   "headline": "India’s southern region heads for trouble as storage in reservoirs drops to 37%",
-   "category": "economy",
+   "headline": "JSW Group enters passenger vehicle market targeting one million annual sales",
+   "category": "business",
    "exams": [
+    "snap",
     "xat",
-    "interview",
-    "upsc"
+    "interview"
    ],
-   "importance": 1,
-   "summary": "Chennai India’s southern region looks heading for trouble with reservoirs’ storage in the region dropping to 37 per cent of the capacity. The level in the 178 major reservoirs dropped further this week to 54 per cent of the 184.762 billion cubic metres (BCM) capacity at 99.377 BCM, data from the Central Water Commission showed.",
+   "importance": 2,
+   "summary": "Industrial conglomerate JSW Group has entered India's passenger vehicle segment under Chairman Sajjan Jindal, aiming for annual sales of one million vehicles across its car brands by 2030. Its commercial vehicle division, JSW Greentech, aims to produce 100,000 electric trucks and buses by the same year. The group is leveraging legacy business operations and a Rs 7,173-crore bank credit facility to fund the venture.",
    "pointers": [
-    "Storage continues to be 33 percentage points lower than a year ago and 22.5 percentage points below normal (last 10 years level). 56% deficient Data from India Meteorological Department data showed that 56 per cent of the 736 districts received deficient rainf",
-    "The country received 30 per cent post-monsoon deficient rain.",
-    "This is in addition to the 13 per cent deficit in the South-West Monsoon.",
-    "Barring Kerala, storage in other States of the southern region was below 40 per cent in Karnataka and Tamil Nadu and lower than 30 per cent in Telangana and Andhra Pradesh.",
-    "The level in the five regions was below 70 per cent, except the eastern where it was 72 per cent."
+    "JSW Group launched its passenger car business in 2026 under the leadership of Chairman Sajjan Jindal.",
+    "The company aims to sell one million passenger vehicles annually across its brand portfolio by 2030.",
+    "Commercial vehicle arm JSW Greentech targets 100,000 electric trucks and buses by 2030.",
+    "The Sajjan Jindal family secured a Rs 7,173-crore bank loan facility backed by equity in the passenger vehicle business.",
+    "Capital mobilization is centered around privately held group entity JSW Projects Ltd alongside mining and logistics operations."
    ],
-   "examAngle": "",
-   "interviewQ": null,
+   "examAngle": "Exams may test corporate strategy, automotive market expansion plans, and corporate diversification strategies.",
+   "interviewQ": "What advantages and operational hurdles do traditional manufacturing conglomerates face when entering capital-intensive consumer car markets?",
    "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
+   "keyTerms": [
     {
-     "name": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-southern-region-heads-for-trouble-as-storage-in-reservoirs-drops-to-37/article71853463.ece"
+     "term": "Conglomerate",
+     "meaning": "A large business organization comprising multiple distinct companies operating across different industrial sectors."
     }
    ],
-   "auto": true,
+   "quiz": {
+    "q": "What annual sales figure does JSW Motors target for its passenger vehicle business by 2030?",
+    "options": [
+     "500,000 vehicles",
+     "750,000 vehicles",
+     "2,000,000 vehicles",
+     "1,000,000 vehicles"
+    ],
+    "answer": 3,
+    "explain": "JSW Motors has set a target of selling one million passenger vehicles annually across its brands by 2030."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/jsw-motors-india-passenger-vehicle-market-sajjan-jindal-automobile-expansion-plans-11796923219935.html"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/jsw-projects-funding-jsw-green-mobility-motors-sbi-loan-sajjan-jindal-ev-push-11798359577401.html"
+    }
+   ],
    "id": "d20261228-013"
   },
   {
    "date": "2026-12-28",
-   "headline": "Rupee hits one-month low on firm dollar, waning foreign equity inflows",
-   "category": "economy",
+   "headline": "Stadium crowd crush in Cameroon kills 21 at Tiakola concert",
+   "category": "international",
    "exams": [
+    "snap",
     "xat",
     "interview",
     "upsc"
    ],
-   "importance": 1,
-   "summary": "Rupee hits one-month low on firm dollar, waning foreign equity inflows",
+   "importance": 2,
+   "summary": "A crowd crush at the Ngoa-Ekelle military stadium in Yaoundé, Cameroon, resulted in at least 21 deaths and 31 injuries ahead of a musical performance by French rapper Tiakola. The 5,000-capacity venue was severely overwhelmed after thousands attempted to enter through narrow gates. Authorities detained event organizers for investigation, while the artist cancelled the rest of his African tour.",
    "pointers": [
-    ""
+    "At least 21 people were killed and 31 injured during a stadium entrance crush in Yaoundé on December 26, 2026.",
+    "The 5,000-capacity Ngoa-Ekelle military stadium was severely overcrowded due to an unofficial ticketing system.",
+    "Cameroonian authorities detained the concert organizers to investigate the circumstances of the crush.",
+    "French rapper Tiakola, born William Mundala, cancelled the remainder of his eight-city African concert tour.",
+    "In 2022, a similar stampede at Yaoundé's Olembe Stadium killed eight people during the Africa Cup of Nations."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
+   "examAngle": "General knowledge questions frequently cover locations of international human disasters and urban crowd control mechanisms.",
+   "interviewQ": "What safety regulations and administrative measures should municipal bodies enforce to prevent stadium crowd disasters during large public gatherings?",
+   "upsc": "GS1: Important International events and disaster management",
+   "keyTerms": [
     {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5"
+     "term": "Stampede",
+     "meaning": "A sudden panic-driven movement of a large crowd leading to uncoordinated pushing and physical injury."
     }
    ],
-   "auto": true,
+   "quiz": {
+    "q": "The fatal concert crowd crush in December 2026 occurred in which African capital city?",
+    "options": [
+     "Yaoundé",
+     "Abidjan",
+     "Kinshasa",
+     "Nairobi"
+    ],
+    "answer": 0,
+    "explain": "The disaster occurred at the Ngoa-Ekelle military stadium located in Yaoundé, the capital of Cameroon."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+    }
+   ],
    "id": "d20261228-014"
   },
   {
    "date": "2026-12-28",
-   "headline": "Rupee slips to 93.10 against US dollar as strong greenback, weak equities weigh",
-   "category": "economy",
+   "headline": "Sudan recalls ambassador to Ethiopia over escalating border tensions",
+   "category": "international",
    "exams": [
+    "snap",
     "xat",
     "interview",
     "upsc"
    ],
-   "importance": 1,
-   "summary": "The rupee fell nine paise to 93.10 against the dollar as global and domestic pressures weighed. Dollar strength, higher US Treasury yields, tight liquidity, Middle East tensions and holiday trading added strain.",
+   "importance": 2,
+   "summary": "Sudan's military government has recalled its ambassador to Ethiopia and announced plans to close the Gallabat-Metema border crossing due to security concerns. Sudanese officials accused Ethiopia of allowing paramilitary Rapid Support Forces fighters to gather inside its territory. The diplomatic rift adds regional instability to Sudan's ongoing internal armed conflict.",
    "pointers": [
-    "The rupee fell nine paise to 93.10 against the dollar as global and domestic pressures weighed. Dollar strength, higher US Treasury yields, tight liquidity, Middle East tensions and holiday trading added strain. Analysts anticipated further"
+    "Sudan recalled its ambassador to Ethiopia amid rising bilateral tensions along the border.",
+    "Sudan's foreign minister announced plans to close the Gallabat-Metema border crossing due to security concerns.",
+    "Sudan's military-led government alleged that Rapid Support Forces paramilitaries are assembling inside Ethiopian territory.",
+    "Gallabat in Sudan and Metema in Ethiopia form a key commercial border transit corridor between the two nations.",
+    "The diplomatic spat further complicates regional dynamics surrounding Sudan's ongoing internal civil conflict."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
+   "examAngle": "International relations questions frequently focus on Horn of Africa border disputes, military conflicts, and diplomatic recalls.",
+   "interviewQ": "How does internal civil strife in African nations spill over into regional diplomatic conflicts with neighboring countries?",
+   "upsc": "GS2: India and its neighborhood - Regional conflicts and international relations",
+   "keyTerms": [
     {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-slips-to-93-10-against-us-dollar-as-strong-greenback-weak-equities-weigh/articleshow/137097824.cms"
+     "term": "Rapid Support Forces",
+     "meaning": "A prominent Sudanese paramilitary organization engaged in armed conflict against the Sudanese Armed Forces."
     }
    ],
-   "auto": true,
+   "quiz": {
+    "q": "Which international border crossing did Sudan decide to close amid security disputes with Ethiopia?",
+    "options": [
+     "Wad Medani",
+     "Gallabat-Metema",
+     "Kassala",
+     "Port Sudan"
+    ],
+    "answer": 1,
+    "explain": "Sudan announced plans to shut down the Gallabat-Metema border crossing connecting Sudan and Ethiopia."
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TeXUxNDIyeTFEaFgtOVZRYldRSjAxcnBTZ3Nab3hoZWJDTWR0VnBkYVZmalNKaFFMV1FNcnJpRWoxaGdUMS1rVU42aUV6YzVyTUd4SS1zdw?oc=5"
+    }
+   ],
    "id": "d20261228-015"
   },
   {
-   "date": "2026-12-28",
-   "headline": "Rupee falls 9 paise to 93.10 against U.S. dollar in early trade",
-   "category": "banking",
+   "date": "2026-12-27",
+   "headline": "Eisenkot vows firm action after violent anti-government protests in Tel Aviv",
+   "category": "polity",
    "exams": [
-    "xat",
-    "interview",
-    "upsc"
+    "upsc",
+    "interview"
    ],
-   "importance": 1,
-   "summary": "Mumbai The rupee depreciated 9 paise to 93.10 against the U.S. dollar in early trade on Monday (December 28, 2026), weighed down by the broad strength of the American currency and a negative trend in domestic equities. Forex traders said broad U.S. dollar strength—with the U.S.",
+   "importance": 3,
+   "summary": "Israeli Prime Minister Gadi Eisenkot ordered an interministerial task force to tackle violence following clashes in Tel Aviv between police and supporters of former leader Benjamin Netanyahu. The unrest resulted in 31 police officers wounded, about 100 arrests, and 51 protesters taken to hospital with minor injuries.",
    "pointers": [
-    "Dollar Index (DXY) holding firm around 106.24-106.35-alongside weak domestic equities, elevated U.S.",
-    "In the interbank foreign exchange market, the rupee opened at 92.89, then lost ground to 93.10 against the U.S. dollar, a loss of 9 paise from the previous close.",
-    "Foreign outflows and elevated oil prices are the two factors that have accelerated the rupee’s fall Data | Hitting record lows: What is driving the rupee’s fall? storyline 1 On Thursday (December 24), the rupee depreciated 22 paise to close at 93.01 against th",
-    "Indian stock, currency, and commodity markets were closed on Friday (December 25) on account of Christmas.",
-    "According to Pabari, USD/INR is likely to gradually move towards 93.50–93.75 over the coming weeks, with the 92.40–92.50 zone acting as immediate support."
+    "Gadi Eisenkot took office as Israel's prime minister on December 10, 2026.",
+    "Protests erupted in Tel Aviv after Benjamin Netanyahu called for demonstrations until the new government falls.",
+    "Police reported 31 officers wounded and about 100 arrests during the unrest.",
+    "Kan, Israel's national broadcaster, reported 51 protesters were taken to hospital with minor injuries."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
+   "examAngle": "Useful for questions regarding political transitions, democratic governance challenges, and civil unrest in West Asia in international relations GS Paper 2.",
+   "interviewQ": "How does the resurgence of political polarization and street protests in Israel under Prime Minister Gadi Eisenkot impact regional stability in West Asia?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/business/Industry/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71864022.ece"
+     "term": "Knesset",
+     "meaning": "The unicameral legislature and national parliament of Israel."
     }
    ],
-   "auto": true,
+   "quiz": {
+    "q": "Who became Israel's prime minister in December 2026 following Benjamin Netanyahu's departure?",
+    "options": [
+     "Yair Golan",
+     "Gadi Eisenkot",
+     "Mansour Abbas",
+     "Naim Qassem"
+    ],
+    "answer": 1,
+    "explain": "Gadi Eisenkot took office as Israel's prime minister on December 10, 2026, succeeding Benjamin Netanyahu."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFVNUkVZQUtobjF4QkNKWUFQZ1B4dUdZUFFwa2NIN0Q3M1lTdGRVVEh2QURXelJBLTg3NE1NUHh1c0lGRVpOZGtkRlE1VHRXdWxoVV85T2VrWkhZTFd4ckYzSnVNbjhYQ0ZhQV9lcXQ3YmY4VHFELXhCTWE3RVBtajE4WUNXRlZSRFNfa2l2QUdsM21yYUFPR0ln0gGaAUFVX3lxTFBTQjhiakVMZzV5Y3N6Vm9mS3k1UHRRVExCTUptX0FDMXFCckJwc0pkeTdEU25vZS0xbnVDZHIyNjZyQ05BeGpEN0VVQkJndW0tdHZubVpCejJ0QzN1Smw2aVBVNWdfRUhralVMM1pob1lmTzFkQVZOa3hnVWtVOGtBZXNqYWhBSEVHQlllQlp3LWcyTkFnZUNtMVE?oc=5"
+    }
+   ],
    "id": "d20261228-016"
   },
   {
-   "date": "2026-12-28",
-   "headline": "Indian shares edge lower as banks slip on cybersecurity incidents",
-   "category": "banking",
+   "date": "2026-12-27",
+   "headline": "Israel launches airstrikes in Lebanon following killing of Hezbollah commander",
+   "category": "polity",
    "exams": [
-    "xat",
-    "interview",
-    "upsc"
+    "upsc",
+    "interview"
    ],
-   "importance": 1,
-   "summary": "Indian shares edge lower as banks slip on cybersecurity incidents",
+   "importance": 3,
+   "summary": "Following the targeted killing of Hezbollah chief of staff Mohammed Ali Sharf (Abu Issa) south of Beirut, Israel launched a wave of airstrikes in Lebanon's eastern Bekaa region. Lebanese President Joseph Aoun condemned the attacks as a flagrant violation of sovereignty and a breach of ceasefire agreements.",
    "pointers": [
-    ""
+    "Mohammed Ali Sharf, known as Abu Issa, was Hezbollah's chief of staff and military commander.",
+    "The strike occurred in Dohat al-Hoss in the Mount Lebanon area south of Beirut.",
+    "Airstrikes targeted the Bekaa region, including an arms store in Nabi Chit.",
+    "Lebanese President Joseph Aoun condemned the escalation as a violation of the US-brokered June ceasefire."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
+   "examAngle": "Important for tracking West Asian geopolitics, ceasefire breakdowns, and regional security dynamics for UPSC GS Paper 2 and MBA interview discussions.",
+   "interviewQ": "Assess the implications of the breakdown of the June ceasefire between Israel and Hezbollah for Lebanon's internal stability and regional security.",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Bekaa Region",
+     "meaning": "An agricultural and political stronghold of Hezbollah located in eastern Lebanon."
+    }
+   ],
+   "quiz": {
+    "q": "Who was killed in the Israeli airstrike near Beirut that triggered escalated tensions in late December 2026?",
+    "options": [
+     "Naim Qassem",
+     "Ali Damous",
+     "Mohammed Ali Sharf (Abu Issa)",
+     "Joseph Aoun"
+    ],
+    "answer": 2,
+    "explain": "Mohammed Ali Sharf, also known as Abu Issa, was Hezbollah's chief of staff and was killed in an Israeli strike south of Beirut."
+   },
    "sources": [
     {
      "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
     }
    ],
-   "auto": true,
    "id": "d20261228-017"
   },
   {
-   "date": "2026-12-28",
-   "headline": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
-   "category": "banking",
+   "date": "2026-12-27",
+   "headline": "El Niño-linked heatwave and floods kill 22 in Bolivia",
+   "category": "environment",
    "exams": [
-    "xat",
-    "interview",
-    "upsc"
+    "upsc",
+    "snap"
    ],
-   "importance": 1,
-   "summary": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
+   "importance": 2,
+   "summary": "Extreme weather driven by an intense El Niño phenomenon has caused 13 deaths from a heatwave in southern Bolivia and 9 deaths from floods in the capital, La Paz. The simultaneous disasters underscore how the cyclical warming of the Pacific Ocean triggers varied extreme weather events across different geographic regions.",
    "pointers": [
-    ""
+    "Thirteen people died due to extreme heat in the southern region of Tarija, specifically in Bermejo and Villa Montes.",
+    "President Rodrigo Paz announced the fatalities and linked the crisis to the intense El Niño phenomenon.",
+    "Temperatures in Tarija reached up to 40°C during the week.",
+    "Heavy rainfall and floods in the capital, La Paz, killed an additional nine people and affected about 2,000 families.",
+    "A separate flash flood trapped workers in a gold mine near La Paz, resulting in one death."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
+   "examAngle": "Questions can focus on the geographical impacts of El Niño, distinguishing between how Pacific warming causes droughts in some regions and heavy precipitation or heatwaves in others.",
+   "interviewQ": "How do climate phenomena like El Niño impact developing economies differently in terms of disaster management and economic loss?",
+   "upsc": "GS1: Geography - Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+   "keyTerms": [
     {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5"
+     "term": "El Niño",
+     "meaning": "A climate pattern involving the warming of sea surface temperatures in the central and eastern tropical Pacific Ocean, disrupting global weather patterns."
     }
    ],
-   "auto": true,
+   "quiz": {
+    "q": "The recent El Niño-linked heatwave that caused 13 deaths occurred in which South American country?",
+    "options": [
+     "Peru",
+     "Bolivia",
+     "Chile",
+     "Colombia"
+    ],
+    "answer": 1,
+    "explain": "President Rodrigo Paz confirmed that 13 people died from extreme heat in southern Bolivia's Tarija region due to a strong El Niño."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece"
+    }
+   ],
    "id": "d20261228-018"
   },
   {
    "date": "2026-12-28",
-   "headline": "India's LPG appetite grows: Imports may jump to 26.3 m tonnes by FY30 as demand rises",
+   "headline": "Deendayal Port signs Rs 2,276 crore pact with Essar for Kandla terminal",
    "category": "economy",
    "exams": [
+    "snap",
     "xat",
-    "interview",
-    "upsc"
+    "interview"
    ],
-   "importance": 1,
-   "summary": "Rising business use is set to reshape India’s LPG outlook: industrial and commercial demand could expand 15 per cent a year through FY30, helping push total consumption to 39.8 million tonnes from 33.2 million in FY26.",
+   "importance": 2,
+   "summary": "Deendayal Port Authority signed a 30-year concession agreement with Essar Multicargo Terminal Kandla to develop a multi-purpose cargo terminal at Tuna Tekra in Gujarat. The project, worth Rs 2,276.06 crore under the public-private partnership model, will add 18.33 million tonnes of annual cargo capacity.",
    "pointers": [
-    "Rising business use is set to reshape India’s LPG outlook: industrial and commercial demand could expand 15 per cent a year through FY30, helping push total consumption to 39.8 million tonnes from 33.2 million in FY26. Production may reach "
+    "The project cost is estimated at Rs 2,276.06 crore, developed under a build-operate-transfer model.",
+    "Essar Multicargo Terminal Kandla will invest Rs 1,552.57 crore, while DPA will invest Rs 723.49 crore for common infrastructure.",
+    "The terminal will feature four berths and handle Capesize vessels up to 1,70,000 DWT.",
+    "Commercial operations are expected to commence by 2031."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
+   "examAngle": "Useful for business awareness and questions on port infrastructure development and public-private partnerships in India's logistics sector.",
+   "interviewQ": "What role do Public-Private Partnerships play in expanding India's maritime cargo handling capacity and reducing logistics costs?",
+   "upsc": "GS3: Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+   "keyTerms": [
     {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/business/india-business/indias-lpg-appetite-grows-imports-may-jump-to-26-3-million-tonnes-by-fy30-as-demand-rises/articleshow/137096100.cms"
+     "term": "Capesize Vessels",
+     "meaning": "Large commercial cargo ships too large to pass through the Suez or Panama canals, requiring deepwater ports."
     }
    ],
-   "auto": true,
+   "quiz": {
+    "q": "What is the total estimated cost of the multi-purpose cargo terminal agreement signed between Deendayal Port Authority and Essar?",
+    "options": [
+     "Rs 1,552.57 crore",
+     "Rs 2,276.06 crore",
+     "Rs 3,500.00 crore",
+     "Rs 723.49 crore"
+    ],
+    "answer": 1,
+    "explain": "The total estimated project cost for the multi-purpose cargo terminal at Tuna Tekra is Rs 2,276.06 crore."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/deendayal-port-authority-in-gujarat-signs-30-year-concession-pact-with-essar/article71864451.ece"
+    }
+   ],
    "id": "d20261228-019"
   },
   {
    "date": "2026-12-28",
-   "headline": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
-   "category": "banking",
+   "headline": "Gujarat unveils tourism policy 2026-2030 with sops for gaming and homestays",
+   "category": "economy",
    "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Gujarat government unveiled its Tourism Policy 2026-2030, expanding incentives to live entertainment, e-sports, gaming, cruise tourism, and film infrastructure. The policy lowers entry investment thresholds to Rs 10 lakh for small ventures and introduces capital subsidies up to Rs 50 crore for large-scale tourism projects.",
+   "pointers": [
+    "The policy covers the period from 2026 to 2030, consolidating four previous tourism and cinematic policies.",
+    "Heritage cafes and art galleries with a minimum investment of Rs 10 lakh qualify for a 25% capital subsidy capped at Rs 3 crore.",
+    "A dedicated Orange Economy category covers animation, visual effects, gaming, comics, music, and e-sports.",
+    "Large theme parks and convention centres with investments over Rs 250 crore can receive land leases up to 100 acres at 6% of the Jantri rate."
+   ],
+   "examAngle": "Useful for state-level economic policies, tourism sector growth strategies, and questions on cultural and creative economy incentives in India.",
+   "interviewQ": "How can state-level policies targeting the 'Orange Economy'—such as gaming, animation, and live entertainment—drive employment and economic diversification?",
+   "upsc": "GS3: Indian Economy and issues relating to planning, mobilization of resources, growth and development",
+   "keyTerms": [
+    {
+     "term": "Orange Economy",
+     "meaning": "A sector comprising creative industries, cultural goods, services, intellectual property, and artistic expression."
+    }
+   ],
+   "quiz": {
+    "q": "What is the minimum investment threshold set for heritage cafes and art galleries to qualify for capital subsidies under Gujarat's new tourism policy?",
+    "options": [
+     "Rs 50 lakh",
+     "Rs 25 lakh",
+     "Rs 10 lakh",
+     "Rs 1 crore"
+    ],
+    "answer": 2,
+    "explain": "Heritage cafes, restaurants, art galleries, and craft centres require a minimum investment threshold of Rs 10 lakh to qualify for subsidies under the policy."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-unveils-new-tourism-policy-rolls-out-sops-for-concerts-gaming-creative-industries/article71864532.ece"
+    }
+   ],
+   "id": "d20261228-020"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "PM Modi urges states to leverage new free trade agreements",
+   "category": "economy",
+   "exams": [
+    "snap",
     "xat",
     "interview",
     "upsc"
    ],
-   "importance": 1,
-   "summary": "Sumitomo Mitsui Banking Corporation (SMBC), the core banking subsidiary of Sumitomo Mitsui Financial Group (SMFG), one of Japan's largest banking groups, is set to acquire one of India's leading private sector lenders, Yes Bank.",
+   "importance": 3,
+   "summary": "Prime Minister Narendra Modi urged state chief secretaries to set up dedicated facilitation desks to help businesses access international markets following recent free trade agreements with the US, Canada, and the European Union. Meanwhile, the government announced a nationwide outreach programme starting January 5, 2027, to assist exporters in manufacturing hubs like Tirupur, Bhadohi, and Ludhiana.",
    "pointers": [
-    "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. The acquisition would make Yes Bank a subsid"
+    "Combined merchandise and services exports reached USD 645.07 billion during April-November FY27, up 15.26% year-on-year.",
+    "Merchandise exports rose 20.47% to USD 350.85 billion, while services grew 9.60% to USD 294.21 billion.",
+    "Electronics exports surged 46.65% to USD 45.59 billion during the eight-month period.",
+    "The Commerce Department outreach programme runs from January 5 to February 5, 2027.",
+    "India signed major trade agreements with the EU, Canada, and the US between December 12 and 16, 2026."
    ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
+   "examAngle": "Aspirants should note the export figures for FY27 and the strategic push towards leveraging FTAs through district-level export strategies for UPSC GS-3 and MBA interviews.",
+   "interviewQ": "How can India overcome the challenge of low utilisation rates of its free trade agreements among MSMEs?",
+   "upsc": "GS3: Indian Economy and issues relating to mobilization of resources, growth, development and employment (Foreign Trade)",
+   "keyTerms": [
+    {
+     "term": "Free Trade Agreement (FTA)",
+     "meaning": "An international treaty between two or more economies to reduce or eliminate import tariffs and non-tariff barriers."
+    },
+    {
+     "term": "RoDTEP Scheme",
+     "meaning": "Remission of Duties and Taxes on Exported Products, a scheme designed to refund embedded central and state taxes on exports."
+    }
+   ],
+   "quiz": {
+    "q": "India's combined merchandise and services exports for the period April-November FY27 stood at approximately which of the following figures?",
+    "options": [
+     "USD 500.20 billion",
+     "USD 559.69 billion",
+     "USD 645.07 billion",
+     "USD 700.15 billion"
+    ],
+    "answer": 2,
+    "explain": "According to government data released in December 2026, combined merchandise and services exports stood at USD 645.07 billion during April-November FY27."
+   },
    "sources": [
     {
      "name": "Mint",
-     "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html"
+     "url": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVktieVBvVWdqcGstZE9WZDRxaHVPTHhmSzI3QnJpWVVqT2twWWtpSUFIU0NaMmktcUdrbEVFbE5FWjZEV25rV1FlRlo1aklrNmJJdWNlVFVxdFVMNFZrV3I4cUE1QzMxZlVwRkJNUFlUNGZ0dDNkX3pHTndoS3NQM2pTcGliMmRRZ0RfMTVkQnhYZzVRNXdqcks4Vk8ta3hYcGpKaWVROVpVWlAzNTBBYnpnNDk3Sk1qaDVyQndsemZsU3loVUg3ekI4alE2MU1SaUxfcXpB0gHbAUFVX3lxTFBtU0t5R2RrcEh6WW50bXU4WHFyQUJBSTFPNmdCVmcyLXVBOWpLMVVBVEsxODFsYWI1X0dFenVnMkdpM2RQVVV3MnR4WDBRQ3hlNVRjM2JsSTJkYXI4N3NNZ1VNUGgybjdOX2gtOFFNb3FzZUttVmdxQmNhRjAwZWdrLVV6bXh3Yy1MZlVhTTBCU1YtUHlRdjdSTUJQZ0ZoYmlFcFFraDB4STBrS3ZSUlRObmtEd1NrOUhjRVpISFFCWHlqTlQzRTJnaFFDaTZkVnZXVTRacm54S1lZWQ?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNmgtWThnNktzOEVNOUZsNUFXeU50aVE1dnhrT1R3Y3BJR2pxd3RvaEx0ekZnRmk4OXc1M1JkUndHeXlRQUlOY0pHQkQ4VktLODc5ei1TbUVtaXpzelRablFCQXRQd21taU1Tc0pXal9zRnlsdk5hbFJjVGFBNVYwV1RyOHJVVXFFeEFYUVE5ang1Y1o0blNKTzRUWnJoTHVXYm5ucW5IZUx1MTJXSzlSNWRtRVBUVW0zZ3c3U3VOakhGWl9jUENLTWdOSjNuZjRjN2ItV9IB2gFBVV95cUxQNEdMU01qXzlwR2FTby1YdlJ4b2kyRllYNm1xNk9uLXJCb3Z1MFZEMEJyZjk0UnRCOXdCUjNqUWtWTDNyVGtMUW13Zk93ZVU2ZGlDM00wa0hkMkhFUkhLUlhFaFhEUHQwV2hxTFIzV1ZOLW53bzQ4XzBjSklDQThxbEk1SS1aNGtwd244dUpoSlhaX0pQUnhXbkJyeUZscE5WdE9LMVFzME1LQWJpYUlvZGlyZkplSVdTbVVHMU1Vd2VJZzllRVU2Vkhqd0Q1eDR6clB1amhXUDZiZw?oc=5"
     }
    ],
-   "auto": true,
-   "id": "d20261228-020"
+   "id": "d20261228-021"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Lok Sabha extends JPC report deadline on simultaneous polls to 2027",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The Lok Sabha has extended the deadline for the Joint Parliamentary Committee examining the 'One Nation, One Election' proposal to submit its report by the final day of the Budget Session in 2027. Led by BJP leader PP Chaudhary, the 39-member panel is reviewing the Constitution (One Hundred and Twenty-Ninth Amendment) Bill, 2024, after conducting hearings across roughly 10 states.",
+   "pointers": [
+    "The JPC's report deadline was extended to the last day of the Budget Session in 2027.",
+    "The motion in the Lok Sabha was moved by JPC chairman and BJP leader PP Chaudhary.",
+    "The 39-member committee is reviewing the Constitution (One Hundred and Twenty-Ninth Amendment) Bill, 2024, and the Union Territories Laws (Amendment) Bill, 2024.",
+    "The panel has so far held stakeholder consultations and hearings in about 10 states.",
+    "The Union Cabinet previously accepted recommendations of the high-level committee headed by former President Ram Nath Kovind on September 18, 2024."
+   ],
+   "examAngle": "UPSC aspirants should note the constitutional mechanisms involved in simultaneous elections, including the specific bills referred to parliamentary committees and federal implications.",
+   "interviewQ": "Do you think simultaneous elections across India are practically feasible, and how do they impact the federal structure?",
+   "upsc": "GS2: Indian Constitution - historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+   "keyTerms": [
+    {
+     "term": "Joint Parliamentary Committee (JPC)",
+     "meaning": "An ad-hoc committee set up by Parliament for a specific purpose, such as detailed scrutiny of a particular bill."
+    },
+    {
+     "term": "Simultaneous Elections",
+     "meaning": "The proposal to hold elections to the Lok Sabha and all state Legislative Assemblies at the same time."
+    }
+   ],
+   "quiz": {
+    "q": "Until which parliamentary session has the Lok Sabha extended the JPC report deadline for the 'One Nation, One Election' proposal?",
+    "options": [
+     "Monsoon Session, 2026",
+     "Winter Session, 2026",
+     "Budget Session, 2027",
+     "Winter Session, 2027"
+    ],
+    "answer": 2,
+    "explain": "The Lok Sabha extended the JPC tenure to present its report up to the last day of the Budget Session in 2027."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/lok-sabha-extends-jpcs-report-deadline-on-one-nation-one-election-proposal-to-2027-101798445314472.html"
+    }
+   ],
+   "id": "d20261228-022"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Congress accuses government of pressuring Nicobar tribals to give up land",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Congress leaders alleged that the Union government is forcing indigenous Nicobarese communities to surrender claims over an ancestral village to facilitate the Great Nicobar Island infrastructure project. They also demanded that the High Powered Committee report on the project's environmental impact be made public.",
+   "pointers": [
+    "Congress MPs Pawan Khera and Jairam Ramesh criticized the government over tribal rights issues in Nicobar, Arunachal Pradesh, and Chhattisgarh.",
+    "The Tribal Council of Great and Little Nicobar submitted a letter to Andaman and Nicobar Islands Lieutenant-Governor Dinesh Sharma on December 23, 2026.",
+    "The Council alleged officials are pressing them to give up Chingenh village on the southern coast as a condition to return to west coast ancestral villages.",
+    "The Hindu reports the total project cost variously at Rs 72,000 crore, Rs 91,000 crore, or Rs 1,06,851 crore for the transhipment port at Galathea Bay.",
+    "A Calcutta High Court hearing is scheduled regarding challenges to forest clearances and alleged violations of the Forest Rights Act."
+   ],
+   "examAngle": "Aspirants should study the conflicts between large infrastructure projects and tribal rights under the Forest Rights Act, particularly concerning ecologically sensitive regions like the Andaman and Nicobar Islands.",
+   "interviewQ": "How do you balance national security and strategic infrastructure needs with the constitutional and statutory rights of indigenous tribal communities?",
+   "upsc": "GS2: Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+   "keyTerms": [
+    {
+     "term": "Forest Rights Act",
+     "meaning": "Legislation recognizing the forest rights of forest-dwelling tribal communities and traditional forest dwellers."
+    },
+    {
+     "term": "Great Nicobar Island Project",
+     "meaning": "A mega-infrastructure initiative intended to develop a transshipment port and defence hub."
+    }
+   ],
+   "quiz": {
+    "q": "The controversial transshipment port component of the Great Nicobar Island project is planned at which location?",
+    "options": [
+     "Galathea Bay",
+     "Chingenh Village",
+     "Rajiv Nagar",
+     "New Chingenh"
+    ],
+    "answer": 0,
+    "explain": "The transshipment port component of the project is planned at Galathea Bay on the southern coast of Great Nicobar Island."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece"
+    }
+   ],
+   "id": "d20261228-023"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Maybank restricts Singapore web banking after cyberattack steals Rs 1.62 crore",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Maybank Singapore restricted its web banking platform after a cyberattack led to unauthorized transfers totaling S$227,000 from 138 customer accounts. The lender stated that about 1,160 accounts were affected and promised full reimbursement to customers who suffered financial losses.",
+   "pointers": [
+    "Maybank identified suspicious activities on December 24, 2026, and limited access to Maybank2u SG on December 25.",
+    "A total of S$227,000 (about Rs 1.62 crore) was stolen from 138 customer accounts.",
+    "Approximately 1,160 customer accounts were impacted by unauthorized activities.",
+    "Mobile banking, card services, and ATM networks remain operational with temporary transfer limits.",
+    "The bank is coordinating its investigation with the Monetary Authority of Singapore and local police."
+   ],
+   "examAngle": "Questions can be framed around cross-border banking vulnerabilities, cybersecurity threats in Southeast Asia, and regulatory responses by agencies like the Monetary Authority of Singapore.",
+   "interviewQ": "How do recurring cybersecurity breaches at major commercial banks impact consumer trust in digital-only and web banking services?",
+   "upsc": "GS3: Science and Technology - developments and their applications and effects in everyday life; Security challenges and their management in border areas.",
+   "keyTerms": [
+    {
+     "term": "Monetary Authority of Singapore",
+     "meaning": "Singapore's central bank and integrated financial regulator."
+    },
+    {
+     "term": "Maybank2u SG",
+     "meaning": "The online and web banking portal operated by Maybank in Singapore."
+    }
+   ],
+   "quiz": {
+    "q": "Following a cyberattack in December 2026, which bank restricted its web banking operations in Singapore?",
+    "options": [
+     "DBS Bank",
+     "Maybank",
+     "UOB",
+     "OCBC Bank"
+    ],
+    "answer": 1,
+    "explain": "Maybank restricted its Maybank2u SG web banking platform after a cyberattack resulted in unauthorized transfers from customer accounts."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/maybank-confirms-cyberattack-in-singapore-rs-1-62-crore-stolen-from-customer-accounts-11798448070460.html"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/business/maybank-restricts-singapore-web-banking-after-cyberattack-causes-s227000-in-unauthorised-transfers/articleshow/137095442.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/business/singapore-cyber-breach-led-to-unauthorised-transfers-says-malayan-banking/articleshow/137095165.cms"
+    }
+   ],
+   "id": "d20261228-024"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Samsung vendor hack exposes employee data via stolen certificate",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Hackers breached Samsung Electronics' cloud systems by exploiting a security certificate stolen from an external vendor, exposing over 1,600 employee phone numbers. The incident highlights the growing cyber vulnerability of large corporations through third-party suppliers, prompting a probe by South Korea's Personal Information Protection Commission.",
+   "pointers": [
+    "Hackers spent about 53 hours inside a Microsoft cloud-based system between December 6 and 8.",
+    "Mint puts the total exposed records at 1,625, including 975 mobile numbers and 642 company numbers; ET mentions over 1,600 telephone numbers and 145 names.",
+    "Samsung detected the intrusion on December 9 and notified authorities on December 11.",
+    "South Korea's Personal Information Protection Commission launched a formal investigation on December 23.",
+    "Samsung's semiconductor technology and confidential business secrets were not compromised."
+   ],
+   "examAngle": "Can be asked in current affairs sections regarding supply chain cyber risks, data privacy regulations, or corporate governance in the tech sector.",
+   "interviewQ": "How do third-party vendor vulnerabilities expose major multinational corporations to cyber threats, and what internal controls can mitigate this risk?",
+   "upsc": "GS3: Science and Technology - developments and applications and effects in everyday life, cybersecurity",
+   "keyTerms": [
+    {
+     "term": "Security Certificate",
+     "meaning": "A digital certificate that uses encryption to secure communications and verify the identity of a device or user on a network."
+    },
+    {
+     "term": "Supply Chain Attack",
+     "meaning": "A cyberattack that targets less secure elements in a supply network, such as third-party vendors, to gain access to a larger primary target."
+    }
+   ],
+   "quiz": {
+    "q": "Which South Korean regulatory body launched an investigation into the recent data breach at Samsung Electronics?",
+    "options": [
+     "Financial Services Commission",
+     "Personal Information Protection Commission",
+     "Korea Communications Commission",
+     "Fair Trade Commission"
+    ],
+    "answer": 1,
+    "explain": "The Personal Information Protection Commission (PIPC) launched an investigation after Samsung reported the vendor-related data breach."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/business/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp/articleshow/137094745.cms"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/tech-news/samsung-data-breach-how-hackers-used-a-vendor-to-steal-1-600-employee-phone-numbers-and-145-names-11798431272871.html"
+    }
+   ],
+   "id": "d20261228-025"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "MeitY releases consultation paper on online safety and AI accountability",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Ministry of Electronics and Information Technology released a consultation paper on online safety proposing strict accountability for digital platforms, AI companies, and recommendation algorithms. Union Minister Ashwini Vaishnaw stressed that citizens' safety must take precedence over platform revenues and called for independent audits and user control over algorithms. Stakeholders have until January 31, 2027, to submit feedback.",
+   "pointers": [
+    "MeitY released the Consultation Paper on Online Safety in India on December 24, 2026.",
+    "Stakeholder comments are invited until January 31, 2027, via the MyGov portal or email.",
+    "The framework proposes mandatory safeguards for Synthetically Generated Information (SGI) service providers.",
+    "Platforms are urged to make their recommendation algorithms transparent and subject to independent expert audits.",
+    "Citizens can report cybercrimes and financial frauds by calling the helpline number 1930."
+   ],
+   "examAngle": "Aspirants can use this topic in Mains answers regarding digital regulation, balance between innovation and user safety, and the governance of artificial intelligence.",
+   "interviewQ": "How can the government regulate AI and social media recommendation algorithms without stifling digital innovation and free expression?",
+   "upsc": "GS3: Science and Technology - Awareness in the fields of IT and Computers",
+   "keyTerms": [
+    {
+     "term": "Synthetically Generated Information (SGI)",
+     "meaning": "Content created or modified using artificial intelligence, such as deepfakes or AI-generated images and videos."
+    }
+   ],
+   "quiz": {
+    "q": "What is the deadline for stakeholders to submit comments on MeitY's Consultation Paper on Online Safety in India?",
+    "options": [
+     "December 31, 2026",
+     "January 15, 2027",
+     "January 31, 2027",
+     "March 31, 2027"
+    ],
+    "answer": 2,
+    "explain": "The consultation paper released on December 24, 2026, invited comments from the public and experts until January 31, 2027."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355871"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355870"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355869"
+    }
+   ],
+   "id": "d20261228-026"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Dutch court bans Meta smart glasses sales over privacy breaches",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "An Amsterdam court banned the sale of Meta smart glasses in the Netherlands due to concerns over covert recording and privacy violations. The ruling also blocks Meta from using Dutch resident recordings to train artificial intelligence models, carrying daily non-compliance fines.",
+   "pointers": [
+    "A Dutch court ordered an immediate sales ban on Meta smart glasses in the Netherlands.",
+    "The court cited risks of large-scale and structural privacy breaches from built-in cameras.",
+    "Meta is barred from using recordings of Dutch residents to train AI models.",
+    "Fines of 100,000 euros per day apply from January 18 for non-compliance, up to a 10 million euro maximum.",
+    "Meta stated it fundamentally disagreed with the findings and will appeal the decision."
+   ],
+   "examAngle": "Important for UPSC GS Paper 3 questions on technology, data privacy, and the regulatory challenges posed by artificial intelligence and wearable devices.",
+   "interviewQ": "How do you balance consumer demand for advanced AI wearables with the protection of public privacy rights?",
+   "upsc": "GS3: Science and Technology - awareness in the fields of IT and AI",
+   "keyTerms": [
+    {
+     "term": "General Data Protection Regulation (GDPR)",
+     "meaning": "A comprehensive data privacy regulation in the European Union that sets strict rules on collecting and processing personal data."
+    }
+   ],
+   "quiz": {
+    "q": "Which European nation's court recently ordered a ban on the sale of Meta smart glasses over privacy concerns?",
+    "options": [
+     "Germany",
+     "The Netherlands",
+     "France",
+     "Norway"
+    ],
+    "answer": 1,
+    "explain": "A Dutch court ordered an immediate ban on the sale of Meta smart glasses in the Netherlands, citing structural privacy breaches."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece"
+    }
+   ],
+   "id": "d20261228-027"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "India beat Sri Lanka by 17 runs to sweep T20I series",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "India defeated Sri Lanka by 17 runs in the third T20I at Pune's MCA Stadium to complete a 3-0 series whitewash. Piled up 259 for six powered by fifties from Vaibhav Sooryavanshi, Shreyas Iyer, and Tilak Varma before restricting the visitors.",
+   "pointers": [
+    "Match venue: MCA Stadium in Pune",
+    "Result: India won by 17 runs to seal a 3-0 series sweep",
+    "Vaibhav Sooryavanshi scored 66 off 25 balls, reaching his fifty in 17 deliveries",
+    "Captain Shreyas Iyer contributed 51 runs off 26 balls",
+    "Vice-captain Tilak Varma made 54 runs off 31 balls",
+    "Dasun Shanaka top-scored for Sri Lanka with 76 off 29 balls"
+   ],
+   "examAngle": "Questions can test cricket records and series results, such as India's margin of victory or standout performers in bilateral series.",
+   "interviewQ": "How do you view the inclusion of young prodigies like 15-year-old Vaibhav Sooryavanshi in the Indian national cricket setup?",
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": {
+    "q": "What was India's total score in the third T20I against Sri Lanka in Pune?",
+    "options": [
+     "239 for 5",
+     "245 for 4",
+     "259 for 6",
+     "265 for 8"
+    ],
+    "answer": 2,
+    "explain": "India posted 259 for six in their 20 overs, driven by rapid half-centuries from Sooryavanshi, Shreyas, and Tilak."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/cricket/india-sweep-t20i-series-3-0-after-17-run-win-in-final-match-against-sri-lanka/article71862840.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeEl1eGd2OVFmVVdQbEtPdVl1M3htenlEeUI3a2JZd0o0SEFuWUxrV0ZJVVBjWUZEakRZbDIwM2ltaEF6Ri1pU1UwUEZrWlBYSlhXcDdCajNRZ0Z1cHdua2ZrMWpGY19CUEswQU5oM3Q2ZWN5ajc3U0swakhCYlUtSWRmV1kwWm5NbEdLSC1CR0tpN3NzSnlVM3BDWTJzQlVycVJzcWNEV3luNnY0Qmctd2FVaHJSeDl0U3NN?oc=5"
+    }
+   ],
+   "id": "d20261228-028"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Praggnanandhaa, Erigaisi and Carlsen share joint lead at World Rapid Championship",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Indian Grandmasters R. Praggnanandhaa and Arjun Erigaisi joined world No. 1 Magnus Carlsen at the top of the standings after nine rounds at the World Rapid Championship in Istanbul. In the women's section, Koneru Humpy climbed to joint second place with 6.5 points while Kateryna Lagno took the sole lead with seven points.",
+   "pointers": [
+    "R. Praggnanandhaa, Arjun Erigaisi and Magnus Carlsen share the lead with 7 points after nine rounds.",
+    "Koneru Humpy won all four of her matches on Sunday to reach 6.5 points and move into joint second.",
+    "Kateryna Lagno holds the sole lead in the women's section with 7 points.",
+    "The Open competition features a 13-round Swiss format held in Istanbul.",
+    "Nihal Sarin recovered from travel issues involving a lost passport to score 3 points on the opening day."
+   ],
+   "examAngle": "A question on current sports events can ask about Indian medalists or participants in international chess championships such as the World Rapid Championship.",
+   "interviewQ": "How has the rise of young Indian Grandmasters like Praggnanandhaa and Erigaisi changed the global chess landscape?",
+   "upsc": "GS1/GS3: Sports and achievements of Indians",
+   "keyTerms": [
+    {
+     "term": "Swiss-system tournament",
+     "meaning": "A non-elimination tournament format that features a predetermined number of rounds of competition."
+    }
+   ],
+   "quiz": {
+    "q": "At which venue is the World Rapid Championship featured in the text being held?",
+    "options": [
+     "Paris",
+     "Istanbul",
+     "Dubai",
+     "Singapore"
+    ],
+    "answer": 1,
+    "explain": "The tournament is taking place in Istanbul, Turkey."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/other-sports/praggnanandhaa-erigaisi-share-world-rapid-lead-with-carlsen-humpy-storms-into-joint-second/article71862942.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/other-sports/vaishali-vantika-shine-as-erigaisi-praggnanandhaa-stumble-at-world-rapid/article71862848.ece"
+    }
+   ],
+   "id": "d20261228-029"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Punjab defeats Odisha to win National women's hockey championship",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Punjab defeated Odisha 1-0 in the final in Kolkata to claim its first National women's hockey title since the formation of Hockey India in 2009. Rajwinder Kaur scored the decisive goal in the 38th minute, while Maharashtra secured third place by defeating Madhya Pradesh 3-0.",
+   "pointers": [
+    "Punjab beat Odisha 1-0 in the final held at Kolkata.",
+    "Rajwinder Kaur scored the winning goal in the 38th minute using a reverse hit.",
+    "The team was led by Olympian Udita Duhan.",
+    "This is Punjab's first national crown in 16 editions under Hockey India since 2009.",
+    "Maharashtra defeated Madhya Pradesh 3-0 to finish in third place."
+   ],
+   "examAngle": "Questions can be asked about domestic sports tournament winners, such as the victor of the National women's hockey championship.",
+   "interviewQ": "How do you analyze Odisha's defeat despite creating numerous scoring chances in the match?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Hockey India",
+     "meaning": "The national governing body for field hockey in India, formed in 2009."
+    }
+   ],
+   "quiz": {
+    "q": "Which state team won the National women's hockey championship in December 2026?",
+    "options": [
+     "Odisha",
+     "Punjab",
+     "Maharashtra",
+     "Haryana"
+    ],
+    "answer": 1,
+    "explain": "Punjab defeated Odisha 1-0 in the final in Kolkata to secure its first title under Hockey India."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/hockey/punjab-clinches-national-womens-hockey-title/article71862511.ece"
+    }
+   ],
+   "id": "d20261228-030"
   }
  ]
 }
