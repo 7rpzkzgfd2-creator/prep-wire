@@ -40,7 +40,43 @@
    ]
   },
   {
-   "title": "Asansol coal mine explosion",
+   "title": "US-Iran war and Hormuz",
+   "headlines": [
+    "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
+    "Iran says five tankers caught fire from mines in Strait of Hormuz",
+    "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base",
+    "Crude prices surge following tanker strikes in Persian Gulf and Basra",
+    "Saudi Arabia intercepts Houthi missile amid strike on Jazan power plant",
+    "Yemen's Houthis claim strikes on Saudi energy facilities",
+    "US Senate to probe war in Iran as service members exit",
+    "Tanker attacks in Strait of Hormuz push Brent crude to $90.50",
+    "Iran blames US for drone strike in Iraq killing four people",
+    "Iran targets US Patriot missile system at Kuwait airbase",
+    "Three merchant vessels carrying Indian crew struck by projectiles in West Asia",
+    "Kataeb Hezbollah targets US base in Kuwait as Hormuz tensions mount",
+    "Two killed in Riyadh by missile debris as Houthis intensify regional strikes"
+   ]
+  },
+  {
+   "title": "India-Canada trade and security pact",
+   "headlines": [
+    "India and Canada conclude CEPA negotiations targeting C$70 billion trade",
+    "India and Canada form joint security task force and annual summits",
+    "India, Australia, and Canada hold first ACITI Leaders' Summit in Miami",
+    "Canada commits $250 billion FDI to India over 15 years under CEPA"
+   ]
+  },
+  {
+   "title": "India-US trade deal framework",
+   "headlines": [
+    "Modi arrives in Miami for 21st G20 summit and Trump talks",
+    "Trump confirms Modi meeting at G20 as trade talks advance",
+    "Donald Trump announces India-US trade deal framework at Miami G20 summit",
+    "US Farm Act targets Basmati GI as India offers US agricultural quotas"
+   ]
+  },
+  {
+   "title": "Asansol coal mine explosion disaster",
    "headlines": [
     "Underground explosion at Asansol coal mine traps dozens of workers",
     "Bengal mine explosion traps over 50 workers at Chinakuri coal mine",
@@ -52,44 +88,21 @@
    ]
   },
   {
-   "title": "21st G20 summit in Miami",
+   "title": "Israel-Gaza war",
    "headlines": [
-    "Modi arrives in Miami for 21st G20 summit and Trump talks",
-    "Trump confirms Modi meeting at G20 as trade talks advance",
-    "Donald Trump announces India-US trade deal framework at Miami G20 summit",
-    "Modi announces 100 GW nuclear target and AI compute initiative at G20",
-    "PM Modi proposes DEEP, FAIR, and FAST initiatives at G20 summit"
+    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
+    "Israel and EU pledge to repair relations during Jerusalem meeting",
+    "Israeli Prime Minister Gadi Eisenkot vows crackdown after Jerusalem protests turn violent",
+    "Israeli artillery strike kills Nepalese UN peacekeepers in southern Syria",
+    "Trump and Israeli PM Eisenkot discuss Iran and Gaza at Mar-a-Lago",
+    "Fresh Israeli strikes in Gaza kill multiple people as diplomatic pressure mounts"
    ]
   },
   {
-   "title": "India-EU free trade agreement",
+   "title": "Philippine Vice President impeachment trial",
    "headlines": [
-    "India and European Union prepare to sign free trade agreement in Brussels",
-    "India and European Union sign free trade agreement in Brussels"
-   ]
-  },
-  {
-   "title": "India-Canada CEPA deal",
-   "headlines": [
-    "India and Canada conclude CEPA negotiations targeting C$70 billion trade",
-    "Canada commits $250 billion FDI to India over 15 years under CEPA"
-   ]
-  },
-  {
-   "title": "US-Iran war and Hormuz",
-   "headlines": [
-    "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz",
-    "Iran says five tankers caught fire from mines in Strait of Hormuz",
-    "Kuwait intercepts Iranian drone attack targeting Ali Al-Salem base",
-    "Crude prices surge following tanker strikes in Persian Gulf and Basra",
-    "US Senate to probe war in Iran as service members exit",
-    "Tanker attacks in Strait of Hormuz push Brent crude to $90.50",
-    "Iran blames US for drone strike in Iraq killing four people",
-    "Iran targets US Patriot missile system at Kuwait airbase",
-    "Three merchant vessels carrying Indian crew struck by projectiles in West Asia",
-    "US intelligence finds Nvidia chips in Iranian drones attacking US forces",
-    "Oil prices drop as Trump rules out immediate military action on Iran",
-    "Kataeb Hezbollah targets US base in Kuwait as Hormuz tensions mount"
+    "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
+    "Philippine Senate prepares for impeachment verdict on Sara Duterte"
    ]
   },
   {
@@ -100,23 +113,11 @@
     "Russia and Ukraine begin largest prisoner-of-war exchange of the war",
     "Russia and Ukraine complete record swap of 2,004 prisoners in Belarus",
     "Ukrainian drone attack damages Kerch rail bridge linking Crimea to Russia",
-    "Romania blames Russia after drone attacks hit Black Sea ships",
     "Ukrainian drone and missile strikes halt rail traffic on Crimean Bridge",
     "Russian strikes hit Kyiv and Zaporizhzhia before holiday ceasefire",
     "Fragile Christmas ceasefire begins in Ukraine after intense Russian missile strikes",
-    "SpaceX confirms it throttled Starlink speed in Ukraine over unauthorized drone use",
     "Zelensky and Putin say holiday truce holding as leaders urge extension",
     "Russian missiles hit Kyiv after 48-hour Christmas truce ends"
-   ]
-  },
-  {
-   "title": "Israel-Gaza war",
-   "headlines": [
-    "Israeli PM Eisenkot orders October 7 inquiry as Lapid denounces settler violence",
-    "Egypt and Board of Peace sign deal to train Gaza police",
-    "US administration bypasses Congress to approve $7 billion arms sale to Israel",
-    "Trump and Israeli PM Eisenkot discuss Iran and Gaza at Mar-a-Lago",
-    "Fresh Israeli strikes in Gaza kill multiple people as diplomatic pressure mounts"
    ]
   },
   {
@@ -127,25 +128,21 @@
    ]
   },
   {
-   "title": "Sheikh Hasina return to Bangladesh",
+   "title": "Bangladesh political unrest and Hasina return",
    "headlines": [
     "Seven killed in Bangladesh clashes over Sheikh Hasina's planned return",
     "Clashes erupt in Bangladesh over Sheikh Hasina's return, leaving eight dead",
+    "One dead after Hezbollah stages mass anti-government rally in Beirut",
+    "Beirut airport access disrupted as Hezbollah protests intensify",
     "India calls for peace as Hasina signals return to Bangladesh",
     "India states deposed Bangladesh PM Sheikh Hasina must obtain travel documents from Dhaka",
     "Bangladesh tightens security as exiled former leader Sheikh Hasina vows return",
+    "Beirut airport suspends flights as Hezbollah protests block arterial roads",
     "Security tightens as ousted Bangladesh PM Sheikh Hasina plans return"
    ]
   },
   {
-   "title": "Sara Duterte impeachment trial",
-   "headlines": [
-    "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
-    "Philippine Senate prepares for impeachment verdict on Sara Duterte"
-   ]
-  },
-  {
-   "title": "GST reform bills in Parliament",
+   "title": "GST enforcement and reform bills",
    "headlines": [
     "GST changes and anti-doping bill listed for winter session",
     "Finance minister introduces three bills in Lok Sabha to overhaul GST enforcement",
@@ -154,149 +151,19 @@
    ]
   },
   {
-   "title": "National Anti-Doping Amendment Bill",
-   "headlines": [
-    "Sports minister to move National Anti-Doping Amendment Bill",
-    "Rajya Sabha passes Anti-Doping Bill with up to 10-year jail for suppliers"
-   ]
-  },
-  {
-   "title": "CLAT-UG 2027 answer key dispute",
+   "title": "CLAT-UG 2027 answer key controversy",
    "headlines": [
     "NLU Consortium pauses CLAT-UG 2027 counselling amid answer key controversy",
     "NLU Consortium to move Supreme Court over CLAT-UG 2027 final answer key"
    ]
   },
   {
-   "title": "SpiceJet financial crisis",
+   "title": "SpiceJet financial crisis and grounded fleet",
    "headlines": [
     "SEBI investigates SpiceJet auditor resignation amid cash crunch",
     "SpiceJet chairman denies shutdown as staff protest over unpaid salaries",
     "Delhi HC allows Irish lessor to inspect grounded SpiceJet engines",
     "SpiceJet denies fund diversion, says Ajay Singh invested over Rs 500 crore"
-   ]
-  },
-  {
-   "title": "US deportation of Somali refugees",
-   "headlines": [
-    "United States orders deportation measures against Somali refugees without green cards",
-    "US orders Somali refugees to leave or face deportation",
-    "US federal judge halts Trump administration plan to deport Somali refugees"
-   ]
-  },
-  {
-   "title": "US AI chip export controls on China",
-   "headlines": [
-    "US Senate approves export control package to curb AI chips to China",
-    "US Congress approves strict controls on AI chip exports to China",
-    "Global markets rally as Trump questions US chip export curbs",
-    "China considers rare earth export ban amid US chip curbs",
-    "China threatens countermeasures over US AI chip export controls"
-   ]
-  },
-  {
-   "title": "Nvidia AI chip smuggling investigation",
-   "headlines": [
-    "Two Indians arrested in California with $200 million stolen Nvidia chips",
-    "US Commerce Secretary Lutnick grilled in Senate over Nvidia chip smuggling",
-    "Singapore to charge Megaspeed over Nvidia chip smuggling proceeds"
-   ]
-  },
-  {
-   "title": "El Niño severe weather in South America",
-   "headlines": [
-    "At least 13 killed in Peruvian Andes mudslide amid heavy El Niño rains",
-    "Severe El Niño weather triggers state of emergency across South America",
-    "Flash floods driven by El Niño leave 19 dead in Ecuador's San Vicente",
-    "Miners trapped in Bolivia and deadly mudslides hit Peru amid El Nino",
-    "El Niño rains trigger deadly landslides and floods in South America",
-    "El Nino triggers deadly landslides and floods in Ecuador and Peru"
-   ]
-  },
-  {
-   "title": "Finland airspace breaches and missile interceptions",
-   "headlines": [
-    "Finland intercepts and shoots down unidentified aerial object",
-    "Finland downs suspected Russian cruise missile and reports fresh airspace breach"
-   ]
-  },
-  {
-   "title": "Serbia arms factory explosion and fallout",
-   "headlines": [
-    "Serbia seeks international probe into deadly Barič explosives factory blast",
-    "EU investigators deploy to Serbia following deadly explosives plant blasts",
-    "Serbia holds presidential election after arms factory blast"
-   ]
-  },
-  {
-   "title": "UN Secretary-General selection 2026",
-   "headlines": [
-    "UN Security Council deadlocked in 11th straw poll for next secretary-general",
-    "UN Security Council deadlocked on next secretary-general, plans caretaker appointment",
-    "UN Security Council recommends Catherine Pollard as caretaker Secretary-General",
-    "Guyanese diplomat Catherine Pollard sworn in as UN interim chief"
-   ]
-  },
-  {
-   "title": "SpaceX Starship 16th test flight",
-   "headlines": [
-    "SpaceX postpones 16th Starship test flight after ground fuel leak",
-    "SpaceX catches Super Heavy booster during Starship double catch attempt"
-   ]
-  },
-  {
-   "title": "US-Cuba military tensions",
-   "headlines": [
-    "Cuban President warns of 'hell on Earth' following U.S. threats",
-    "US forces conduct military exercises near Cuba",
-    "US President Trump says weighing whether Cuba military action is necessary",
-    "Dominican Republic seizes Cuba-bound diesel as US pressure mounts"
-   ]
-  },
-  {
-   "title": "Netflix World Cup streaming rights",
-   "headlines": [
-    "Netflix wins US streaming rights for 2030 and 2034 Men's World Cups",
-    "Netflix secures U.S. broadcasting rights for 2030 and 2034 World Cups"
-   ]
-  },
-  {
-   "title": "Protests against Eisenkot government in Israel",
-   "headlines": [
-    "Israeli Prime Minister Gadi Eisenkot vows crackdown after Jerusalem protests turn violent",
-    "Thousands protest in Tel Aviv against Gadi Eisenkot's new government",
-    "Violent protests erupt in Tel Aviv against Eisenkot government",
-    "Israel increases security for minister amid violent right-wing protests",
-    "Tel Aviv protests turn violent as right-wing demonstrators clash with police"
-   ]
-  },
-  {
-   "title": "UN peacekeeper deaths in Syria",
-   "headlines": [
-    "Israeli artillery strike kills Nepalese UN peacekeepers in southern Syria",
-    "Nepal and Syria demand UN probe of peacekeeper deaths"
-   ]
-  },
-  {
-   "title": "Hezbollah protests in Beirut",
-   "headlines": [
-    "One dead after Hezbollah stages mass anti-government rally in Beirut",
-    "Beirut airport access disrupted as Hezbollah protests intensify",
-    "Beirut airport suspends flights as Hezbollah protests block arterial roads"
-   ]
-  },
-  {
-   "title": "Turkey-Indonesia S-400 missile deal reports",
-   "headlines": [
-    "Turkey to begin S-400 missile system transfer to Indonesia",
-    "Indonesia denies plans to buy S-400 air defence from Turkey"
-   ]
-  },
-  {
-   "title": "Nigeria holiday stampedes",
-   "headlines": [
-    "Stampede at Christmas charity event in Nigeria kills 19",
-    "Holiday crowd crushes kill dozens across Nigeria amid severe food crisis"
    ]
   }
  ]

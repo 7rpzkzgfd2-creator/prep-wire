@@ -2,6 +2,83 @@
  "stories": [
   {
    "date": "2026-12-28",
+   "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December. The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.",
+   "pointers": [
+    "The Hindu: President Donald Trump said on Sunday (December 27, 2026) he would allow a Bill meant ​to curb China’s access to advanced AI chips to become law without his signature, reversing his position ‌from three days earlier that he would sign it, and warned that ​it w",
+    "France 24: US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the",
+    "Published4 days agoTrump's refusal to sign the bill is likely driven by his \"fear of what he has proclaimed is his 'great relationship' with President Xi Jinping,\" said National University of Singapore business lecturer Alex Capri, a trade and geo-economics ex",
+    "China holds a near monopoly over the global processing of rare earths and threatened to tighten export restrictions in 2025 to counter Trump's tariff threat.",
+    "Published17 October 2025The legislation will have a particular impact on ASML, Europe's most valuable company and maker of the most advanced chip-making machines in the world."
+   ],
+   "examAngle": "",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": null,
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+    }
+   ],
+   "auto": true,
+   "id": "d20261228-001"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Sheikh Hasina return: India issues advisory to its citizens in Bangladesh",
+   "category": "polity",
+   "exams": [
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Hasina arrived at Bangladesh’s border and addressed the media before crossing the border. She said wanted to “restore democracy” in Bangladesh.",
+   "pointers": [
+    "France 24: Ousted Bangladesh Prime Minister Sheikh Hasina arrived at an Indian border crossing on Monday ahead of a controversial return to her country. Hasina had announced she would return to Bangladesh after more than two years in exile, despite fa",
+    "Economic Times: Ousted Bangladesh Prime Minister Sheikh Hasina plans to return from India through a land border crossing on Monday, more than two years after fleeing the country following the 2024 student-led uprising that ended her 15-year rule. Her retur",
+    "Hasina, who fled to India after a student-led uprising toppled her government in August 2024, attracted crowds of supporters on her proclaimed trip back to her homeland."
+   ],
+   "examAngle": "",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": null,
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71864223.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/explained-why-is-sheikh-hasinas-planned-return-to-bangladesh-contentious/articleshow/137095650.cms"
+    }
+   ],
+   "auto": true,
+   "id": "d20261228-002"
+  },
+  {
+   "date": "2026-12-28",
    "headline": "Serbia's student-led movement declares victory in presidential election",
    "category": "banking",
    "exams": [
@@ -13,10 +90,10 @@
    "summary": "The Student List said their data showed Saičić won 86.6% of the vote, while pollster CRTA said his share was 83.7%. Sunday's vote was held to decide who would replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October's parliamentary vote in which he was ousted by Student List.",
    "pointers": [
     "Economic Times: The president, however, draws authority from election in a popular vote.Vucic's SNS party cited a spate of detentions and investigations into alleged corruption during the previous government as the reason to stay away from the ballot.",
-    "Al Jazeera: Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
     "Turnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.",
     "Campaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured.",
-    "Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, stood without his backing and won 9.2% of the vote, according to CRTA."
+    "Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, stood without his backing and won 9.2% of the vote, according to CRTA.",
+    "Boguljub Karić, a wealthy businessman and former telecoms chief, also stood in the presidential election, winning 4.1%."
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -31,87 +108,41 @@
     {
      "name": "Economic Times",
      "url": "https://economictimes.indiatimes.com/news/international/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/articleshow/137094721.cms"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-001"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Donald Trump won’t sign China AI chip Bill but will let it become law",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 3,
-   "summary": "President Donald Trump said on Sunday (December 27, 2026) he would allow a Bill meant ​to curb China’s access to advanced AI chips to become law without his signature, reversing his position ‌from three days earlier that he would sign it, and warned that ​it would harm relations with Beijing. U.S. lawmakers pass chip export restrictions aimed at China storyline 1 U.S.",
-   "pointers": [
-    "BBC: Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.",
-    "France 24: US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the",
-    "House to consider Bill with new China tech curbs amid Nvidia scandal storyline 1 In a post on his ⁠Truth Social network, Mr.",
-    "Japan’s Economy Minister Ryosei Akazawa on December 22 said he was closely watching the progress of the bill.",
-    "Spokespeople for Senator Tom Cotton of Arkansas and Representative Brian Mast of Florida, the bill’s key ​Republican backers in the U.S."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-002"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Trump calls Fed the 'biggest' US enemy over China or Russia",
-   "category": "international",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "Donald Trump called the Federal Reserve an enemy, urging officials to lower interest rates again. He said borrowing costs harmed activity and urged the United States to pursue lower rates.",
-   "pointers": [
-    "The Hindu: New York President Donald Trump asserted on Sunday (October 27, 2026) that the Federal Reserve was the country’s “most dangerous enemy,” imploring the U.S. central bank to lower interest rates once again. “The Federal Reserve, not China, Russia, or anyone else",
-    "The Fed raised rates twice in 2026, including this"
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/articleshow/137094353.cms"
-    },
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece"
     }
    ],
    "auto": true,
    "id": "d20261228-003"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Prime Minister Shri Narendra Modi interacts with Rashtriya Bal Puraskar awardees",
+   "category": "polity",
+   "exams": [
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "During the interaction, the Prime Minister appreciated the diverse talents and accomplishments of the young achievers and encouraged them to continue pursuing their interests with dedication and inspire other children as well. During the interaction, one of the awardees narrated the history of the Sahibzades and their supreme sacrifice for their faith.",
+   "pointers": [
+    "Shri Modi noted that the contribution of the Sahibzades had been forgotten for a long time and that the Government decided to observe 26 December as Veer Bal Diwas to commemorate their martyrdom.",
+    "A young sarod player shared his achievement of creating a world record by playing 11 ragas on 11 sarods in less than 9 minutes and 7 seconds.",
+    "He also spoke about a museum of 30 historical musical instruments established by his father and guru, Pandit Jaideep Mukherjee, whose name had earlier been mentioned by the Prime Minister in Mann Ki Baat.",
+    "Highlighting India's aspiration to become a Viksit Bharat, he said that the next 20 years would be extremely important in the lives of today's young generation.",
+    "Appreciating the awardee's understanding of the subject, the Prime Minister said that everyone should learn from the Sahibzades and their extraordinary courage."
+   ],
+   "examAngle": "",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": null,
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355808"
+    }
+   ],
+   "auto": true,
+   "id": "d20261228-004"
   },
   {
    "date": "2026-12-27",
@@ -147,59 +178,20 @@
     }
    ],
    "auto": true,
-   "id": "d20261228-004"
-  },
-  {
-   "date": "2026-12-27",
-   "headline": "Who was Diwakar Nigam? Newgen Software founder-CMD passes away; the IIT alumnus was NASSCOM founding member",
-   "category": "international",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "Diwakar Nigam, founder, promoter, and Chairman and Managing Director of Newgen Software Technologies, passed away on Saturday, December 26, at 11.30 pm. He had been on the company’s Board of Directors since 1 April 1993.An alumnus of the University of Allahabad, IIT Delhi, and IIT Madras, Nigam was already an established tech entrepreneur before starting Newgen.",
-   "pointers": [
-    "Revenue rose 25% sequentially to ₹401 crore compared with ₹321 crore in the previous quarter.Operating profitability also expanded sharply.",
-    "Earnings Before Interest and Tax (EBIT) more than doubled from last year to ₹93.5 crore—a 166% jump from the June quarter—while EBITDA rose 138% sequentially to ₹102.6 crore.",
-    "EBIT margin surged by over 12 percentage points to 23.3% from 11.2% in June.While Newgen Software’s stock had jumped over 11% in response to its Q2 results, shares closed more than 1% lower on Thursday at nearly ₹368."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Mint",
-     "url": "https://www.livemint.com/companies/people/who-was-diwakar-nigam-newgen-software-founder-cmd-passes-away-the-iit-alumnus-was-nasscom-founding-member-11798380395595.html"
-    },
-    {
-     "name": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcFE3dkg3cWtmMldYc0hsMmw1cnVXLUFEd2JaQWN6V2pvZ0o3TWVXR1dROHBMQ050N3lUNXg5S3JXYmg2aXdkaFZsNGluMFAtMnBRYzM1QV9Mdm83YWtYSXNPQXN0a0UtNlFQNzVxdV9XMjZVNnV5V0tnLTh3bEtJamR3d3BEblFfaWV5NXlTcGYxeWtCWTZwSWlRNjNMcVV2V0lka2pOTm5qck5URDlGMWsyVEpnNnh3M3kxS01QU2VUQ185ZTluLURoTnNTSG_SAdQBQVVfeXFMT2ZGTWdPSUxqelZyTU42NmNNbjk1b1RDcXhaTVdFdlBUN0ltclJGRGliRGhOVTM4N3hpRkZDdU9UR0xqSTF6TlJ5cHhtdUk2Y2NQdWVTRFZFZmZ0TmM4Y1YwTDN6ZmxJT0E2Y2dwLW5MdHZySnVKTTZxTkFkSzdyQWY1XzVXMlFKck1MM3hOb1luel9NVjFMSGJYTGl5eWpNZmFfRjBkNE5HY0NOYkFFYXZ3N0JPM2FBMUluVDhrOF9xY2wtbXhwLWFZa3Q0YVZWNDFmVng?oc=5"
-    }
-   ],
-   "auto": true,
    "id": "d20261228-005"
   },
   {
-   "date": "2026-12-27",
-   "headline": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt",
-   "category": "economy",
+   "date": "2026-12-28",
+   "headline": "Winter Session of Parliament Day 5 LIVE: Discussion on tribal issues underway in Lok Sabha",
+   "category": "polity",
    "exams": [
-    "xat",
     "interview",
     "upsc"
    ],
    "importance": 2,
-   "summary": "New Delhi India's exports are likely to sustain their growth momentum in the remaining months of FY27, supported by expanding market access through trade agreements, rising shipments of value-added products and measures to improve export financing and logistics, according to a press release. India's total exports during April-November FY27 are estimated at $645.07 billion, registering a growth of 15.26 per cent over ",
+   "summary": "Follow The Hindu Live for the Parliament's winter session updates ahead of BJP's proposed discussion on tribal rights. Read for further developments on bills and discussions in Lok Sabha and Rajya Sabha.",
    "pointers": [
-    "Economic Times: Merchandise shipments increased 11.18 per cent to USD 42.08 billion, while services exports climbed 9.17 per cent to USD 37.40 billion.Electronics emerged as one of the major growth drivers, with exports surging 46.65 per cent to USD 45.59 billion during April",
-    "Merchandise exports rose 20.47 per cent to $350.85 billion, while services exports increased 9.60 per cent to $294.21 billion during the eight-month period.",
-    "The government said, \"India's export sector continued to strengthen its global presence in 2026 through record trade performance, expanded market access and growing sectoral diversification.\" The momentum was also visible in November, when total exports reache",
-    "Merchandise exports increased 11.18 per cent to $42.08 billion, while services exports rose 9.17 per cent to $37.40 billion.",
-    "Among key sectors, electronics exports grew 46.65 per cent to $45.59 billion during April-November FY27."
+    "Hindustan Times: The BJP said it had already agreed to a discussion and accused Congress of unnecessarily creating a ruckus.The BJP is also fielding only its tribal MPs to speak during discussions on Adivasi issues in both Houses, news agency ANI reported on Sunday, citing sou"
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -208,12 +200,12 @@
    "quiz": null,
    "sources": [
     {
-     "name": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/economy/indias-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt/article71861750.ece"
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
     },
     {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms"
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/parliament-session-live-updates-tribal-adivasi-issues-debate-bjp-congress-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-101798427753069.html"
     }
    ],
    "auto": true,
@@ -229,13 +221,13 @@
     "upsc"
    ],
    "importance": 2,
-   "summary": "Kolkata Former Bangladesh Prime Minister Sheikh Hasina arrived in Kolkata on Monday (December 28, 2026) morning and is heading towards the Petrapole-Benapole land port on the India-Bangladesh border as part of her proposed return to her country by road, a senior Awami League leader said. Hasina would return to Bangladesh through the land port on Monday (December 28, 2026) and urged party leaders, workers and supporte",
+   "summary": "Kolkata Former Bangladesh Prime Minister Sheikh Hasina arrived in Kolkata on Monday (December 28, 2026) morning and is heading towards the Petrapole-Benapole land port on the India-Bangladesh border as part of her proposed return to her country by road, a senior Awami League leader said. The rise and fall of Sheikh Hasina storyline 1 https://www.thehindu.com/news/cities/kolkata/ The Awami League has announced that Ms",
    "pointers": [
-    "Former Bangladesh PM Sheikh Hasina homecoming LIVE updates https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece \"Sheikh Hasina arr",
+    "Hasina would return to Bangladesh through the land port on Monday (December 28, 2026) and urged party leaders, workers and supporters to assemble near the border to receive her.",
+    "Also Read : Bangladesh remains tense ahead of Sheikh Hasina’s planned return | LIVE https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article718631",
     "Security has been tightened along the India-Bangladesh border at Petrapole in West Bengal's North 24 Parganas district following the announcement, with the BSF intensifying surveillance and deploying additional personnel.",
-    "Hasina's proposed return comes amid heightened political uncertainty in Bangladesh, where the Awami League has been seeking to mobilise its supporters following the political upheaval that led to the end of her 15-year rule in August 2024.",
-    "The former Bangladesh prime minister was sentenced to death in absentia for crimes against humanity over the 2024 crackdown on protesters.",
-    "Former Bangladesh PM Sheikh Hasina homecoming LIVE updates https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece \"Sheikh Hasina arr"
+    "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh storyline 1 A high-level meeting involving senior BSF and state police officers was held to assess the security situation and coordinate arrangements, sources said.",
+    "Hasina's proposed return comes amid heightened political uncertainty in Bangladesh, where the Awami League has been seeking to mobilise its supporters following the political upheaval that led to the end of her 15-year rule in August 2024."
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -257,7 +249,7 @@
   },
   {
    "date": "2026-12-28",
-   "headline": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+   "headline": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
    "category": "international",
    "exams": [
     "xat",
@@ -267,7 +259,7 @@
    "importance": 2,
    "summary": "Hasina’s party has said the 79-year-old, who faces a death sentence, will attempt to enter the country through the Benapole crossing on the border with India, where she fled after a student-led mass uprising in 2024 toppled her 15-year rule.",
    "pointers": [
-    "France 24: Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossi"
+    "France 24: Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in abs"
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -285,21 +277,21 @@
   },
   {
    "date": "2026-12-28",
-   "headline": "Oil falls as U.S. push for direct talks with Iran reduces West Asia tensions",
-   "category": "international",
+   "headline": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+   "category": "economy",
    "exams": [
     "xat",
     "interview",
     "upsc"
    ],
    "importance": 2,
-   "summary": "BEIJING Oil prices fell on Monday (December 28, 2026) morning as U.S. ​efforts to open direct talks with Iran raised hopes of ‌easing tensions in West Asia. West Texas Intermediate futures were down 50 cents, or 0.62%, at $80.43.",
+   "summary": "New York President Donald Trump asserted on Sunday (October 27, 2026) that the Federal Reserve was the country’s “most dangerous enemy,” imploring the U.S. central bank to lower interest rates once again. “The Federal Reserve, not China, Russia, or anyone else, is our Country’s biggest and most dangerous enemy,” Mr. Trump wrote on his Truth Social platform. “When they destroy our Wealth, and refuse to allow the Great",
    "pointers": [
-    "Both ‌benchmarks settled flat on Thursday (December 24, 2026) after U.S.",
-    "Recovering West Asian ‌exports, a surprise U.S. crude inventory build and expectations of a global supply surplus in 2027 are adding pressure, while thin year-end trading may amplify price moves, Mr.",
-    "President Donald Trump ruled out immediate military ‌action against Iran, easing concerns about further disruption ‌to ⁠West Asian supply.",
-    "Vice President J.D. ⁠Vance proposed direct talks with Iran in a message earlier this month to break a diplomatic stalemate and avert renewed fighting, a ​senior Iranian official ‌told Reuters on Sunday, but Tehran has yet to respond.",
-    "Treasury Secretary Scott Bessent also signed the message, which said Washington had a plan to ‌advance negotiations and was ready to present it ​to Iranian negotiators without intermediaries, Axios reported."
+    "Economic Times: Donald Trump called the Federal Reserve an enemy, urging officials to lower interest rates again. He said borrowing costs harmed activity and urged the United States to pursue lower rates. The Fed raised rates twice in 2026, including this ",
+    "Trump’s post on Sunday (December 27, 2026) reiterated an assertion he made the previous week, writing on December 23: “The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes!” Mr.",
+    "Since taking office for his second term, Mrc.",
+    "Trump has launched an unprecedented assault on the Fed’s independence, attempting to fire a Fed Governor and launching a criminal probe of Fed Chair Kevin Warsh’s predecessor Jerome Powell.",
+    "Trump had frequently berated and criticized Mr."
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -309,11 +301,11 @@
    "sources": [
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions/article71863847.ece"
+     "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece"
     },
     {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/articleshow/137094353.cms"
     }
    ],
    "auto": true,
@@ -356,36 +348,8 @@
    "id": "d20261228-010"
   },
   {
-   "date": "2026-12-27",
-   "headline": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-   "category": "international",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 2,
-   "summary": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-   "pointers": [
-    "New York Times: The truce, negotiated by the Trump administration, was the first of three planned for the holiday season."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-011"
-  },
-  {
    "date": "2026-12-28",
-   "headline": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
+   "headline": "CPI(M) blames Keralam govt for TDB president’s death; Congress terms charges ‘political bankruptcy’",
    "category": "banking",
    "exams": [
     "xat",
@@ -393,129 +357,13 @@
     "upsc"
    ],
    "importance": 1,
-   "summary": "While a detailed assessment is currently underway, the preliminary assessment indicates no impact on the Bank’s operations/business continuity. The private-sector lender has also not asked its customers to take any specific action.The disclosure from Axis Bank came over the weekend, ahead of Monday's trading session.",
+   "summary": "Thiruvananthapuram The CPI(M) on Monday (December 28, 2026) alleged that the stress due to the “undue pressure” from the Keralam government led to TDB president K Jayakumar’s death, while the Congress hit back saying that such allegations show the Left party’s “political bankruptcy”. CPI(M) leaders Kadakampally Surendran and V N Vasavan, both former Devaswom Ministers, on Monday claimed that the TDB president was und",
    "pointers": [
-    "The bank's shares last traded at ₹1,395.85 apiece on the BSE on Thursday (December 24), down 0.26% from the previous session's closing price of ₹1,399.55.",
-    "The services were subsequently restored, with the lender stating that it had found no evidence of a compromise of customer data.On December 19, Bank of Maharashtra reported a cybersecurity incident and said it had taken the necessary measures to address it.",
-    "Earlier this month, Kotak Mahindra Bank temporarily suspended some of its digital banking services after detecting suspicious activity in part of its cloud infrastructure.",
-    "Based on its preliminary findings, the bank said the incident was \"not expected to have a material impact\" on its operations or business continuity.",
-    "It added that a detailed assessment was underway."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Mint",
-     "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-012"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Japan's SMFG plans to buy India's Yes Bank, sources say",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "Japan's SMFG plans to buy India's Yes Bank, sources say",
-   "pointers": [
-    ""
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-013"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "How JSW is bankrolling its big auto bet",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "New Delhi: From mining to shipping, the Sajjan Jindal family is drawing on its legacy businesses to bankroll its ambitious foray into automobiles. At the centre of this capital mobilization is a relatively little-known, privately held group entity—JSW Projects Ltd.",
-   "pointers": [
-    "The Sajjan Jindal family is tapping its mining, logistics and investment businesses to fund its automotive ambitions, alongside a ₹7,173-crore bank loan facility secured against shares in its passenger vehicle venture."
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Mint",
-     "url": "https://www.livemint.com/companies/news/jsw-projects-funding-jsw-green-mobility-motors-sbi-loan-sajjan-jindal-ev-push-11798359577401.html"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-014"
-  },
-  {
-   "date": "2026-12-27",
-   "headline": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
-   "category": "banking",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
-   "pointers": [
-    ""
-   ],
-   "examAngle": "",
-   "interviewQ": null,
-   "upsc": null,
-   "keyTerms": [],
-   "quiz": null,
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU3NfQlVQaENGQ2xWYXBfOHBoY3JYNnB6dW43eUtBenN2ZjluYlJzRThKQkktNjFxUGYwYk9QN1B4QUR6T0lSSFhjcU1wbkwyeHNxaFNFbEF3WldCNHpLLUxzNHVaTUx1aDhvNGs3SllaT2VmUkZWaWZtMFM2S1ZBOXE3Z0poZnZlWXAxUXRMY2VDOFBXVXl1ckJkYXFOWDJCRzJqUVlFS09yQmhfVHV1VlI4ZUJ4V2pTVUZpY3ItSGZtbDVTemt4UDg4Sm9vMnhobkxDYjBwb3rSAd4BQVVfeXFMTmd4UVhNanBWM3hJcGZ2bzV3bEI4emJwWEwxbHhnb3JudTNFYVRiYXFOMzhqdnNmbnAwTlJKV0pMQ0NIWlc3TmNVcjhndkg5WHBKZ3N5Y09HY0VmMktOM2RRSnRMMDgwX08wNXNpMlNvSXkwSmMyTGhrR3hWUmZlVnliNGpIeGY1T3ZuTEhsNjdkRXdKTHpPN3Jxc1JnVktidTFPcHJCZUpjTXBZNDVNaFZSSWUxWkEybzNrTVhkSW5YNGdhZ19YSEY5dktKZF9mRFhqcTZBbmFHYzlqTWh3?oc=5"
-    }
-   ],
-   "auto": true,
-   "id": "d20261228-015"
-  },
-  {
-   "date": "2026-12-27",
-   "headline": "PM Modi calls on States to tap into opportunities from recent FTAs",
-   "category": "economy",
-   "exams": [
-    "xat",
-    "interview",
-    "upsc"
-   ],
-   "importance": 1,
-   "summary": "Three trade deals will propel economy to new heights, says PM Modi storyline 1 Discussing the impact of the FTAs, Mr. Modi emphasised the need for States to adopt proactive, product-specific, and district-level strategies to maximise the opportunities arising from these agreements.",
-   "pointers": [
-    "The two-day conference was held on December 26 and 27 in New Delhi.",
-    "He emphasised that the strength of 140 crore Indians must be channelised towards achieving national development goals.",
-    "He called for identifying and addressing exporters’ concerns, stressed the need to overcome entrepreneurs’ fear of unfamiliar markets, and urged that opportunities be explored for products manufactured by women’s Self-Help Groups to reach global consumers.",
-    "He was speaking at the Sixth National Conference of Chief Secretaries, which he chaired.",
-    "He suggested exploring India's potential to emerge as a regional hub for recycling and mineral recovery, including through cooperation with neighbouring countries."
+    "Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies K.",
+    "Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies storyline 1 They also alleged that there was a lack of coordination among the government departments and that attempts were made to sideline Jayakumar during the p",
+    "Jayakumar wore many hats with elan storyline 1 Meanwhile, Devaswom Minister K Muraleedharan said that both he and Jayakumar were under a lot of pressure during the pilgrimage season.",
+    "He said that he was not going to name now who were responsible for the pressure as it was “not the time to make such allegations or debate on the matter”. “He (Jayakumar) had been working continuously for more than 48 hours.",
+    "He claimed that during his time as Devaswom Minister in 2016, when a UDF-appointed TDB was managing the shrine, the coordination between it and the government was excellent. “The same was lacking this time."
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -525,15 +373,15 @@
    "sources": [
     {
      "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
+     "url": "https://www.thehindu.com/news/national/kerala/cpim-blames-keralam-govt-for-tdb-presidents-death-congress-terms-charges-political-bankruptcy/article71864267.ece"
     }
    ],
    "auto": true,
-   "id": "d20261228-016"
+   "id": "d20261228-011"
   },
   {
-   "date": "2026-12-27",
-   "headline": "India's FTA outreach begins January 5: How exporters in Tamil Nadu, UP and Punjab can benefit",
+   "date": "2026-12-28",
+   "headline": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
    "category": "economy",
    "exams": [
     "xat",
@@ -541,13 +389,9 @@
     "upsc"
    ],
    "importance": 1,
-   "summary": "India is preparing a nationwide push to help exporters turn the benefits of free trade agreements (FTAs) into actual overseas sales, as the government looks to ensure that lower tariffs and improved market access translate into stronger shipments. The Commerce Department plans to launch a month-long outreach programme from January 5 to February 5, 2027, with workshops in major export centres, including Tirupur in Tam",
+   "summary": "The voters rejected the Republicans and handed over the state to the Democrats for the first time in nearly four decades.In October, a 19-year-old planned to carry out a mass shoot out at a temple in Aurora, a city in Illinois. However, tighter US policies on immigration and student visas saw a dip in Indians seeking to pursue higher education in the US.\"The only reason I think the relationship could be salvageable i",
    "pointers": [
-    "India plans FTA workshops to help exporters access global markets The government is also considering deploying around 1,000 trained personnel to guide exporters, particularly micro, small and medium enterprises (MSMEs), through the process of claiming preferen",
-    "The Commerce Department is also expected to present the action plan to the Council of Ministers on December 30, while different ministries will be assigned responsibilities to improve the use of existing agreements.",
-    "India FTAs: Textile, leather and food exporters among key beneficiaries India has implemented trade agreements with several partners since 2021, including the UAE, Australia, the European Free Trade Association (EFTA) bloc, Oman, the UK, New Zealand and Maurit",
-    "The initiative will bring together exporters, industry associations, state governments and Indian diplomatic missions to help businesses identify overseas opportunities, connect with buyers and understand the benefits available under India's trade agreements.",
-    "India plans FTA workshops to help exporters access global markets The government is also considering deploying around 1,000 trained personnel to guide exporters, particularly micro, small and medium enterprises (MSMEs), through the process of claiming preferen"
+    "India-US relations witnessed a turbulent 2026, marked by trade tensions, US tariffs, H-1B visa restrictions and anti-India rhetoric before President Donald Trump and Prime Minister Narendra Modi announced substantial progress on an interim "
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -556,30 +400,30 @@
    "quiz": null,
    "sources": [
     {
-     "name": "Mint",
-     "url": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html"
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms"
     }
    ],
    "auto": true,
-   "id": "d20261228-017"
+   "id": "d20261228-012"
   },
   {
-   "date": "2026-12-27",
-   "headline": "Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor",
-   "category": "banking",
+   "date": "2026-12-28",
+   "headline": "India’s southern region heads for trouble as storage in reservoirs drops to 37%",
+   "category": "economy",
    "exams": [
     "xat",
     "interview",
     "upsc"
    ],
    "importance": 1,
-   "summary": "Mumbai Pramit Jhaveri, former CEO of Citibank India, has come on board Akasa Air as a minority investor, filings with the Ministry of Corporate Affairs show. Jhaveri and his wife, Mukeeta, were allotted shares along with global investors Amansa Capital and Massachusetts Institute of Technology Investment Management Company (MITIMCo) in a fundraising round earlier this month.",
+   "summary": "Chennai India’s southern region looks heading for trouble with reservoirs’ storage in the region dropping to 37 per cent of the capacity. The level in the 178 major reservoirs dropped further this week to 54 per cent of the 184.762 billion cubic metres (BCM) capacity at 99.377 BCM, data from the Central Water Commission showed.",
    "pointers": [
-    "Akasa Air raised Rs ₹451 crore through the share sale, with Amansa Capital and MITIMCo contributing Rs ₹260 crore and Rs ₹140 crore, respectively.",
-    "Asset management firm 360 One infused around Rs ₹50 crore, while Jhaveri invested Rs ₹1.5 crore.",
-    "This is the second such capital infusion in two months, taking the total amount raised by Akasa Air to Rs ₹900 crore through compulsorily convertible preference shares.",
-    "In the last fiscal year, Akasa Air reported a 35 per cent increase in revenue, even as its net loss widened year-on-year to Rs ₹2,716 crore.",
-    "While industry-wide capacity growth slowed this year, Akasa Air expanded its fleet and network, adding 16 aircraft in CY2026 and taking its fleet strength to 47 Boeing 737 MAX aircraft."
+    "Storage continues to be 33 percentage points lower than a year ago and 22.5 percentage points below normal (last 10 years level). 56% deficient Data from India Meteorological Department data showed that 56 per cent of the 736 districts received deficient rainf",
+    "The country received 30 per cent post-monsoon deficient rain.",
+    "This is in addition to the 13 per cent deficit in the South-West Monsoon.",
+    "Barring Kerala, storage in other States of the southern region was below 40 per cent in Karnataka and Tamil Nadu and lower than 30 per cent in Telangana and Andhra Pradesh.",
+    "The level in the five regions was below 70 per cent, except the eastern where it was 72 per cent."
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -589,15 +433,159 @@
    "sources": [
     {
      "name": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/economy/logistics/ex-citi-banker-pramit-jhaveri-onboards-akasa-air-as-minority-investor/article71862115.ece"
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-southern-region-heads-for-trouble-as-storage-in-reservoirs-drops-to-37/article71853463.ece"
+    }
+   ],
+   "auto": true,
+   "id": "d20261228-013"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Rupee hits one-month low on firm dollar, waning foreign equity inflows",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "Rupee hits one-month low on firm dollar, waning foreign equity inflows",
+   "pointers": [
+    ""
+   ],
+   "examAngle": "",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": null,
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5"
+    }
+   ],
+   "auto": true,
+   "id": "d20261228-014"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Rupee slips to 93.10 against US dollar as strong greenback, weak equities weigh",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "The rupee fell nine paise to 93.10 against the dollar as global and domestic pressures weighed. Dollar strength, higher US Treasury yields, tight liquidity, Middle East tensions and holiday trading added strain.",
+   "pointers": [
+    "The rupee fell nine paise to 93.10 against the dollar as global and domestic pressures weighed. Dollar strength, higher US Treasury yields, tight liquidity, Middle East tensions and holiday trading added strain. Analysts anticipated further"
+   ],
+   "examAngle": "",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": null,
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-slips-to-93-10-against-us-dollar-as-strong-greenback-weak-equities-weigh/articleshow/137097824.cms"
+    }
+   ],
+   "auto": true,
+   "id": "d20261228-015"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Rupee falls 9 paise to 93.10 against U.S. dollar in early trade",
+   "category": "banking",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "Mumbai The rupee depreciated 9 paise to 93.10 against the U.S. dollar in early trade on Monday (December 28, 2026), weighed down by the broad strength of the American currency and a negative trend in domestic equities. Forex traders said broad U.S. dollar strength—with the U.S.",
+   "pointers": [
+    "Dollar Index (DXY) holding firm around 106.24-106.35-alongside weak domestic equities, elevated U.S.",
+    "In the interbank foreign exchange market, the rupee opened at 92.89, then lost ground to 93.10 against the U.S. dollar, a loss of 9 paise from the previous close.",
+    "Foreign outflows and elevated oil prices are the two factors that have accelerated the rupee’s fall Data | Hitting record lows: What is driving the rupee’s fall? storyline 1 On Thursday (December 24), the rupee depreciated 22 paise to close at 93.01 against th",
+    "Indian stock, currency, and commodity markets were closed on Friday (December 25) on account of Christmas.",
+    "According to Pabari, USD/INR is likely to gradually move towards 93.50–93.75 over the coming weeks, with the 92.40–92.50 zone acting as immediate support."
+   ],
+   "examAngle": "",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": null,
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71864022.ece"
+    }
+   ],
+   "auto": true,
+   "id": "d20261228-016"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Indian shares edge lower as banks slip on cybersecurity incidents",
+   "category": "banking",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "Indian shares edge lower as banks slip on cybersecurity incidents",
+   "pointers": [
+    ""
+   ],
+   "examAngle": "",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": null,
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5"
+    }
+   ],
+   "auto": true,
+   "id": "d20261228-017"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
+   "category": "banking",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 1,
+   "summary": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
+   "pointers": [
+    ""
+   ],
+   "examAngle": "",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [],
+   "quiz": null,
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5"
     }
    ],
    "auto": true,
    "id": "d20261228-018"
   },
   {
-   "date": "2026-12-27",
-   "headline": "StatsGuru: EU deal may reverse India's widening trade deficit trend",
+   "date": "2026-12-28",
+   "headline": "India's LPG appetite grows: Imports may jump to 26.3 m tonnes by FY30 as demand rises",
    "category": "economy",
    "exams": [
     "xat",
@@ -605,9 +593,9 @@
     "upsc"
    ],
    "importance": 1,
-   "summary": "StatsGuru: EU deal may reverse India's widening trade deficit trend",
+   "summary": "Rising business use is set to reshape India’s LPG outlook: industrial and commercial demand could expand 15 per cent a year through FY30, helping push total consumption to 39.8 million tonnes from 33.2 million in FY26.",
    "pointers": [
-    ""
+    "Rising business use is set to reshape India’s LPG outlook: industrial and commercial demand could expand 15 per cent a year through FY30, helping push total consumption to 39.8 million tonnes from 33.2 million in FY26. Production may reach "
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -616,26 +604,26 @@
    "quiz": null,
    "sources": [
     {
-     "name": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMDR2RmJ1RDNYckdEWkNURHVlOHczcDFhQkhsb0VTbXlpbWJaUDVHdl9NcHNzUVk2YmJ6Skl6VkZsZkIxbW44SzYxQ3BPSmxwSmQ4bzE5Qkd1d25tS213SG1Vd3M1bVVIVXhLSmM0WDBweGxwclBXX183dURZd0RWQ3ZYckhHYVdmaTc3NFBobU95Tk0wRU5rVlU0YnJGY1JOTExkczg2dzNCZXlkTm5JXzliblktNlJPMFN1Q0J5TkM3eW1wQlgzX1g2WWxEd9IB0wFBVV95cUxOdHNkTlQtUmM3UWJMbTdEQkNsWGNQQXNiWUFiN0FyOW5LSzBZWWZLQ09kRXpfdHdNYS04X2hTZDhhd1gzdmtDWkNkSXZuMGRmeXVJZUN2WmNLcGVtUXEwcmRkb2dtZDlVVURUZ3VSdjdjN0c1WFNOWHBOdnJXNVJSME1PTU5PN3NqMEpBc2piSGhXOHBSMER6ZmdyLTBvM2ZMWnZYcnVjb2pxampmQ3E4bks0LWpQaExzeFBjd1NnR2N1My1WaVV0blBtSnBPelNEZ21B?oc=5"
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/indias-lpg-appetite-grows-imports-may-jump-to-26-3-million-tonnes-by-fy30-as-demand-rises/articleshow/137096100.cms"
     }
    ],
    "auto": true,
    "id": "d20261228-019"
   },
   {
-   "date": "2026-12-27",
-   "headline": "PM asks states to address exporter concerns, facilitate global mkt access",
-   "category": "economy",
+   "date": "2026-12-28",
+   "headline": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
+   "category": "banking",
    "exams": [
     "xat",
     "interview",
     "upsc"
    ],
    "importance": 1,
-   "summary": "PM asks states to address exporter concerns, facilitate global mkt access",
+   "summary": "Sumitomo Mitsui Banking Corporation (SMBC), the core banking subsidiary of Sumitomo Mitsui Financial Group (SMFG), one of Japan's largest banking groups, is set to acquire one of India's leading private sector lenders, Yes Bank.",
    "pointers": [
-    ""
+    "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. The acquisition would make Yes Bank a subsid"
    ],
    "examAngle": "",
    "interviewQ": null,
@@ -644,8 +632,8 @@
    "quiz": null,
    "sources": [
     {
-     "name": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVktieVBvVWdqcGstZE9WZDRxaHVPTHhmSzI3QnJpWVVqT2twWWtpSUFIU0NaMmktcUdrbEVFbE5FWjZEV25rV1FlRlo1aklrNmJJdWNlVFVxdFVMNFZrV3I4cUE1QzMxZlVwRkJNUFlUNGZ0dDNkX3pHTndoS3NQM2pTcGliMmRRZ0RfMTVkQnhYZzVRNXdqcks4Vk8ta3hYcGpKaWVROVpVWlAzNTBBYnpnNDk3Sk1qaDVyQndsemZsU3loVUg3ekI4alE2MU1SaUxfcXpB0gHbAUFVX3lxTFBtU0t5R2RrcEh6WW50bXU4WHFyQUJBSTFPNmdCVmcyLXVBOWpLMVVBVEsxODFsYWI1X0dFenVnMkdpM2RQVVV3MnR4WDBRQ3hlNVRjM2JsSTJkYXI4N3NNZ1VNUGgybjdOX2gtOFFNb3FzZUttVmdxQmNhRjAwZWdrLVV6bXh3Yy1MZlVhTTBCU1YtUHlRdjdSTUJQZ0ZoYmlFcFFraDB4STBrS3ZSUlRObmtEd1NrOUhjRVpISFFCWHlqTlQzRTJnaFFDaTZkVnZXVTRacm54S1lZWQ?oc=5"
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html"
     }
    ],
    "auto": true,
