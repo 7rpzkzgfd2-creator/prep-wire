@@ -1,0 +1,1577 @@
+{
+ "stories": [
+  {
+   "date": "2026-12-30",
+   "headline": "US faces global backlash at UN Security Council over Cuba strikes",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The United States faced diplomatic isolation at an emergency UN Security Council meeting after launching air strikes on a Havana shipyard in Cuba. NATO allies France and Britain joined Russia and China in criticizing the military action as a violation of international law. Washington defended the strikes by alleging that Cuba was developing suicide drones capable of threatening the US mainland.",
+   "pointers": [
+    "US forces dropped 32 bombs on a naval shipyard and four warehouse units in Havana on 28 December 2026.",
+    "Four of the five permanent UN Security Council members—France, the UK, Russia, and China—criticized or refused to support the US strikes.",
+    "US Ambassador to the UN Mike Waltz defended the strikes, citing threats to Florida located 90 miles from Cuba.",
+    "Outgoing UN Secretary-General António Guterres stated the strikes violated the UN Charter's prohibition on the threat or use of force.",
+    "Cuban representative Ernesto Soberón Guzmán denied harboring offensive weapons and called the action illegal aggression."
+   ],
+   "examAngle": "Questions may focus on UN Security Council dynamics, the UN Charter provisions on territorial sovereignty, or international law regarding pre-emptive strikes.",
+   "interviewQ": "Should international bodies like the UN have enforcement powers when permanent Security Council members act unilaterally?",
+   "upsc": "GS2: Important International institutions, agencies and fora - their structure, mandate",
+   "keyTerms": [
+    {
+     "term": "UN Charter Article 2(4)",
+     "meaning": "The principle of international law prohibiting member states from threatening or using force against another state's territorial integrity."
+    }
+   ],
+   "quiz": {
+    "q": "Which permanent UN Security Council member defended its military strikes on Cuba during an emergency Security Council session in December 2026?",
+    "options": [
+     "United States",
+     "United Kingdom",
+     "France",
+     "Russia"
+    ],
+    "answer": 0,
+    "explain": "The US defended its strikes on Havana, while the other four permanent council members expressed criticism or reservations."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/france-uk-break-ranks-with-nato-ally-us-over-cuba-strikes-at-un-trump-faces-growing-international-criticism/articleshow/137156280.cms"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+    }
+   ],
+   "id": "d20261230-001"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Russia strikes Kyiv ahead of 48-hour US-brokered New Year truce",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Russian forces launched ballistic missile strikes on Kyiv early on 30 December 2026, hours before a 48-hour ceasefire was set to begin. The truce is the second of three holiday pauses brokered by the United States alongside a planned swap of 700 prisoners from each side. Kyiv authorities advised residents to store emergency water supplies amid widespread utility disruptions.",
+   "pointers": [
+    "Ballistic missiles struck two sites on the eastern bank of the Dnipro river in Kyiv early on 30 December 2026.",
+    "A 48-hour US-brokered ceasefire was scheduled to begin at 2101 GMT on 30 December 2026.",
+    "US President Donald Trump stated the 700-prisoner exchange between Russia and Ukraine would take place in Belarus.",
+    "Kyiv municipal authorities recommended residents store at least three days of water ahead of potential utility disruptions.",
+    "Ukrainian drone commander Maj Robert Brovdi noted Ukraine's average deep-strike range increased from 904 km to over 2,500 km since July 2025."
+   ],
+   "examAngle": "Questions could examine diplomatic conflict resolution mechanisms or rules governing wartime prisoner exchanges.",
+   "interviewQ": "How effective are short-term humanitarian ceasefires during prolonged geopolitical conflicts?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Geneva Conventions",
+     "meaning": "International treaties establishing legal standards for humanitarian treatment during war, including prisoner of war swaps."
+    }
+   ],
+   "quiz": {
+    "q": "Where was the 700-prisoner exchange between Russia and Ukraine scheduled to take place in late December 2026?",
+    "options": [
+     "Turkey",
+     "Belarus",
+     "United Arab Emirates",
+     "Switzerland"
+    ],
+    "answer": 1,
+    "explain": "US President Donald Trump confirmed that the prisoner exchange would take place in Belarus."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+    }
+   ],
+   "id": "d20261230-002"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "India and Bangladesh trade words over Sheikh Hasina border entry attempt",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Tensions increased between India and Bangladesh after ousted Bangladeshi Prime Minister Sheikh Hasina attempted to enter Bangladesh via the Petrapole-Benapole land border crossing. Bangladeshi authorities refused entry, insisting on formal extradition, while violence surrounding her bid left 17 dead. India stated that Hasina opted to turn back after encountering locked gates, stone-pelting, and armed crowds.",
+   "pointers": [
+    "Sheikh Hasina approached the zero line at the Petrapole-Benapole border point on 28 December 2026 before returning to India.",
+    "Unrest and clashes surrounding Hasina's return attempt resulted in 17 deaths across Bangladesh.",
+    "Bangladesh summoned Indian High Commissioner Dinesh Trivedi to lodge a formal diplomatic protest.",
+    "India's External Affairs Ministry stated Hasina wrote to Foreign Secretary Vikram Misri on 24 December expressing a desire to return home.",
+    "Bangladesh Prime Minister Tarique Rahman called for national unity against destabilization by ousted political factions."
+   ],
+   "examAngle": "Questions may test knowledge of India's neighborhood policy, border management protocols, or extradition treaties.",
+   "interviewQ": "How should India balance its diplomatic commitments to ousted political figures with long-term strategic ties to neighboring nations?",
+   "upsc": "GS2: India and its neighborhood - relations",
+   "keyTerms": [
+    {
+     "term": "Petrapole-Benapole",
+     "meaning": "The main land border crossing point located between West Bengal in India and Jessore in Bangladesh."
+    }
+   ],
+   "quiz": {
+    "q": "Which land border crossing point was at the center of Sheikh Hasina's attempt to return to Bangladesh in December 2026?",
+    "options": [
+     "Dawki-Tamabil",
+     "Changrabandha-Burimari",
+     "Petrapole-Benapole",
+     "Akhaura-Agartala"
+    ],
+    "answer": 2,
+    "explain": "Sheikh Hasina attempted to enter Bangladesh through the Petrapole-Benapole land border crossing in West Bengal."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2szVU9IMTM2eEx6bVBkQVBPMFFxSjhiaTZHNmR5YVhONjI2UEt0R1ZIaHVjd0xBbHo2REtvZl9JakNEeEV5bEFSSWlPQlBJcFJiRmlZSEhRdTlBcGRaYW5wZmFXZ1FUTm5tRlZuZ1ZUeE9hbEdCMDFQdUxYd1lYNjdkRVpsOU53eUtZRXZsTS1hQlhBTklUREVsdHllYTlOVTRoRXVRdzJwUl9nY3pwdmMtekZkeE90SnNLSGdvTEk?oc=5"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/world/bangladesh-pm-tarique-rahman-india-sheikh-hasina-border-bid-dinesh-trivedi-summoned-11026014/"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX1pQLTFYN194OGstWFVOOVotUDh2eVFrUlM4eXdmRzRlaDNsSElncGt3RngwOEpSX3RuTnhFODZ0bDY3Rk1FRFc5bldMUWc3RUtFR3NOQjlyXzdCMXBMaTE3MTVhWHRrbkxFdTVLUVJFRlhqYk5lRHJpbHdGRUJtczhYamJLdlpYU3dpSnJaUjVoLVZhcDFIMVpRaDRGdmZQNE5wNDFiTEEyOUFEM3A0N2dGM2xGcTNnVlJXQUcyOVU0QnVJX1hzNkU5V1k4bGRKMEdaVnJHcjBseUtXbGdBTUhQONIB6gFBVV95cUxQTXhITkFIczEtbGtBOGlTeEZTWTByeU9OcWVVS2FrLXNSR0ZOVFJvbUphNlRiZ01BekF6OTZ5aTZHREoxSHVKSW8wWlp2SkdEYUd5LXJnUGNVM2c3ME9yOGszX3dPa1dDU1lYMmhTeURHLXZwMWp5NWhwX1RoaDZDVFFmWk4ybWdGYzlWRm9ISTFZNmVFWUIxdlhObUZaOU10bFhUcnlyRDdOemtsSmNEeXhjZnFCb19PY1JuZl9oS2hpcDdzM05DVGRUMnpjc2w1Z0p6TUJ6VlYxelRFNXBreXJGSUhhdnVJblE?oc=5"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHJhZmRZNkh0RVlsYWstbVJLVjBwbjNJUV9ybmVVdW1LcXIxVTN6LVJSTWpkTERpRF9WV013MHlZS256bW9La2Y0Z205ZEZaLXJfMmxQRlFEUEg3a3pQclJZTlpvaHJ3R1pYS2FSQ00xT2dyR2FaNTRnWUpCeEhpQThrcFFWRTlXd24wckdjSVRPaXZRb1Z6aFVxRUU2aGltVE0wRUtERmJDOTR4c3JOTFpzblRLRHc5SV9IN3RwRW9jZVZlZmU2Nm5BcnRuaU45TEllNjc3c3lLTHIy0gHjAUFVX3lxTE5Mb2kzNWlHSzZORjRwMDQzTzlzTDlkS0RpSm91QzVqTFN5V2RhV0dwWFZJN3dsT1gyT1VzZEMtS0U3OU53MkkwaUI3aG1lNmlNM2hhY0ttMjZsSEdydHRDZHdKekt3Mm5OSUVRS0lhWmcxaGxZU1VPRWtfaTE4ZExtTDd1U08zdVNFRG5wUmJUWjBnR0t3MkFQaktaNFdVYlpJV1BIclhnRnRPeHI5Y2lKUHdBUUIxMEozWU9aT3dyencxUUpPMkhEbHA4LXU2eHZsQVJ5VkxVbG1YWmF4UXNhSVFZ?oc=5"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/world/bangladesh-violence-sheikh-hasina-awami-league-dhaka-tarique-rahman-11025046/"
+    }
+   ],
+   "id": "d20261230-003"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Indian seafarer killed in Strait of Hormuz drone strike",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "An Indian seafarer was killed after a drone strike hit a commercial vessel navigating the Strait of Hormuz. The incident highlights growing security risks for merchant shipping and international crews passing through Middle Eastern maritime corridors. India remains one of the largest suppliers of seafaring personnel to global commercial shipping.",
+   "pointers": [
+    "An Indian national working as a seafarer was killed in a drone attack on a commercial vessel.",
+    "The attack occurred in the Strait of Hormuz, a key energy choke point connecting the Persian Gulf and the Gulf of Oman.",
+    "Commercial shipping safety risks have escalated across major Middle Eastern sea routes.",
+    "India is a primary supplier of global commercial maritime crew members."
+   ],
+   "examAngle": "Questions could focus on maritime geography, strategic energy choke points, or safety protocols for merchant shipping.",
+   "interviewQ": "What measures should India implement to safeguard its seafarers operating in high-risk international maritime zones?",
+   "upsc": "GS3: Security challenges and their management in border areas; maritime security",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow strategic waterway connecting the Persian Gulf and the Gulf of Oman through which a major portion of global crude oil passes."
+    }
+   ],
+   "quiz": {
+    "q": "The Strait of Hormuz connects which two major bodies of water essential for global petroleum transit?",
+    "options": [
+     "Red Sea and Gulf of Aden",
+     "Black Sea and Mediterranean Sea",
+     "South China Sea and Andaman Sea",
+     "Persian Gulf and Gulf of Oman"
+    ],
+    "answer": 3,
+    "explain": "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman and the Arabian Sea."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5"
+    }
+   ],
+   "id": "d20261230-004"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Houthis claim strikes on Saudi energy facilities and issue Red Sea warning",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Yemen's Houthi rebels claimed military strikes targeting Saudi energy facilities in Najran, Jazan, Abha airport, and an Aramco pumping station east of Yanbu. The group urged international shipping lines to evacuate seven Saudi Red Sea ports, declaring the area an active military theater. Despite the attacks, Brent crude fell to $88.62 per barrel following an 8.5-million-barrel increase in US crude inventories.",
+   "pointers": [
+    "Houthis targeted energy storage facilities in Najran and Jazan, Abha airport, and an Aramco pumping station near Yanbu.",
+    "The Houthis called for the evacuation of seven Saudi Red Sea ports including Jeddah, Yanbu, and NEOM.",
+    "Saudi-led coalition spokesperson Turki al-Maliki stated coalition jets destroyed Houthi missile and drone workshops in Yemen.",
+    "Brent crude fell 0.84% to $88.62 a barrel as US crude stockpiles rose by 8.5 million barrels according to API data.",
+    "Tensions have escalated since the Houthis captured strategic Red Sea coastal areas near the Bab el-Mandeb Strait in September 2026."
+   ],
+   "examAngle": "Questions may test knowledge of Red Sea geography, energy security chokepoints, or Middle Eastern regional dynamics.",
+   "interviewQ": "How do maritime disruptions in key choke points like the Red Sea impact energy security and inflation in developing economies?",
+   "upsc": "GS3: Energy security; effects of globalization on the economy",
+   "keyTerms": [
+    {
+     "term": "Bab el-Mandeb Strait",
+     "meaning": "A strategic strait connecting the Red Sea to the Gulf of Aden and the Indian Ocean."
+    }
+   ],
+   "quiz": {
+    "q": "Which major Saudi Red Sea oil export hub had an Aramco pumping station targeted in recent Houthi strikes?",
+    "options": [
+     "Ras Tanura",
+     "Yanbu",
+     "Dammam",
+     "Dhahran"
+    ],
+    "answer": 1,
+    "explain": "The Houthis claimed strikes on an Aramco pumping station east of Yanbu, a major Saudi Red Sea oil export hub."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
+    }
+   ],
+   "id": "d20261230-005"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "South Korea extends naval mandate near Oman; Iran issues warning",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "South Korea's parliament voted to extend its Cheonghae naval unit deployment until December 31, 2027, expanding operations to waters south of Oman. Iran warned Seoul that it would be held responsible for contributing to US belligerency in the region. South Korea relies on Gulf oil passing through the Strait of Hormuz for 60 to 70 percent of its crude imports.",
+   "pointers": [
+    "South Korean parliament approved the deployment extension by a 215 to 14 vote, with five abstentions.",
+    "The Cheonghae naval unit mandate was extended through December 31, 2027, expanding operations south of Oman.",
+    "Iranian Foreign Ministry spokesperson Esmaeil Baghaei warned Seoul against joining an unlawful US war of choice.",
+    "The unit will cap personnel at 395 with a 2027 budget of about 40.5 billion won ($30.25 million).",
+    "South Korea imports 60% to 70% of its crude oil through the Strait of Hormuz."
+   ],
+   "examAngle": "Questions can cover naval choke points such as the Strait of Hormuz and maritime security mandates in the Indian Ocean.",
+   "interviewQ": "How should energy-dependent nations balance maritime security cooperation with major allies against maintaining neutrality in regional conflicts?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A strategic maritime choke point between the Persian Gulf and the Gulf of Oman through which significant global oil trade passes."
+    }
+   ],
+   "quiz": {
+    "q": "Which South Korean naval unit had its mandate extended through December 2027?",
+    "options": [
+     "Dokdo unit",
+     "Cheonghae unit",
+     "Sejong unit",
+     "Hansando unit"
+    ],
+    "answer": 1,
+    "explain": "South Korea's parliament voted to extend the deployment of the Cheonghae naval unit until December 31, 2027."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+    }
+   ],
+   "id": "d20261230-006"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Google reports Christmas cyber breach exposing Gemini 4 AI model code",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Google disclosed that a hacker breached a standalone cloud testing environment over Christmas and stole source code for its Gemini 4 Hydrogen and Gemini 4 Carbon AI models. The intruder exploited a compromised employee credential to gain access. Google stated there were no signs of model tampering or customer data exfiltration, and it is working alongside the FBI to investigate.",
+   "pointers": [
+    "The intrusion occurred on December 24 and 25, 2026, targeting a standalone cloud testing environment.",
+    "Code was stolen from two recently released models: Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "Google reported the incident to the US Securities and Exchange Commission under material cybersecurity disclosure rules.",
+    "The company confirmed no evidence of model tampering, insider involvement, or compromise of customer and training data.",
+    "BBC notes Carbon is the more advanced model for autonomous tasks; Mint notes Carbon was withheld from the public due to advanced cybersecurity capabilities."
+   ],
+   "examAngle": "Questions may test cybersecurity concepts, corporate reporting standards for data breaches, and artificial intelligence safety.",
+   "interviewQ": "What measures should technology corporations adopt to prevent state-sponsored or industrial cyber espionage targeting proprietary artificial intelligence systems?",
+   "upsc": "GS3: Basics of cyber security; developments in science and technology",
+   "keyTerms": [
+    {
+     "term": "Model weights",
+     "meaning": "Numerical parameters learned by an AI model during training that dictate its outputs and performance."
+    },
+    {
+     "term": "Model distillation",
+     "meaning": "The technique of extracting knowledge from a larger, complex AI model to train a smaller model."
+    }
+   ],
+   "quiz": {
+    "q": "Which two AI models had their software code copied during the cyber intrusion reported by Google?",
+    "options": [
+     "Gemini 3 Pro and Gemini 3 Ultra",
+     "Claude 3 Opus and Claude 3 Sonnet",
+     "GPT-4o and GPT-4 mini",
+     "Gemini 4 Hydrogen and Gemini 4 Carbon"
+    ],
+    "answer": 3,
+    "explain": "Google confirmed that software code was copied from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html"
+    }
+   ],
+   "id": "d20261230-007"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "DRDO flight-tests advanced Pinaka long-range guided rocket in Odisha",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Defence Research and Development Organisation successfully flight-tested an advanced version of the Pinaka Long Range Guided Rocket from the Integrated Test Range in Chandipur, Odisha. Launched from an existing in-service launcher, the rocket met all Provisional Staff Qualitative Requirements of the Indian Army for maximum range. The test marks progress in indigenous long-range artillery and precision-strike technology.",
+   "pointers": [
+    "The flight test took place on December 29, 2026, at the Integrated Test Range in Chandipur, Odisha.",
+    "The Pinaka LRGR was launched from an existing in-service launcher, demonstrating multi-range launcher compatibility.",
+    "The rocket was designed by ARDE alongside HEMRL, with support from DRDL and Research Centre Imarat.",
+    "The test met the Indian Army's Provisional Staff Qualitative Requirements (PSQR) for maximum range.",
+    "The flight trial was coordinated by ITR and the Proof & Experimental Establishment (PXE)."
+   ],
+   "examAngle": "Questions frequently target indigenous missile systems, launching facilities like Chandipur, and DRDO development labs.",
+   "interviewQ": "How does the development of indigenous guided multi-barrel rocket launchers alter India's tactical firepower and deterrence along land borders?",
+   "upsc": "GS3: Indigenisation of technology and developing new technology; Security challenges and their management",
+   "keyTerms": [
+    {
+     "term": "PSQR",
+     "meaning": "Provisional Staff Qualitative Requirements, specifying performance parameters set by the military for equipment under evaluation."
+    }
+   ],
+   "quiz": {
+    "q": "Where did DRDO flight-test the advanced version of the Pinaka Long Range Guided Rocket?",
+    "options": [
+     "Sriharikota, Andhra Pradesh",
+     "Pokhran, Rajasthan",
+     "Chandipur, Odisha",
+     "Thumba, Kerala"
+    ],
+    "answer": 2,
+    "explain": "The DRDO conducted the flight test of the Pinaka LRGR from the Integrated Test Range in Chandipur, Odisha."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356769"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html"
+    }
+   ],
+   "id": "d20261230-008"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Atal Pension Yojana surpasses 10 crore gross enrolments milestone",
+   "category": "schemes",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Atal Pension Yojana surpassed 10 crore total gross enrolments, achieving the milestone on December 16, 2026. Administered by PFRDA, the scheme recorded its fastest single-year addition of 1 crore subscribers during FY 2026-27. Women accounted for 55.35% of new enrolments in the current financial year, demonstrating strong female participation in unorganised sector pension schemes.",
+   "pointers": [
+    "Total gross enrolments under Atal Pension Yojana crossed the 10 crore mark on December 16, 2026.",
+    "Women accounted for 55.35% of total gross enrolments during FY 2026-27.",
+    "APY was launched on May 9, 2015, targeting unorganised sector workers aged between 18 and 40 years.",
+    "The scheme offers a guaranteed minimum monthly pension ranging between Rs 1,000 and Rs 5,000 upon reaching 60 years.",
+    "Income tax payers are excluded from joining the scheme.",
+    "The scheme is administered by the Pension Fund Regulatory and Development Authority (PFRDA)."
+   ],
+   "examAngle": "Questions often ask about eligibility ages, pension limits, administrator body (PFRDA), and launching year of APY.",
+   "interviewQ": "Evaluate the role of social security schemes like Atal Pension Yojana in providing old-age income security to India's unorganised workforce.",
+   "upsc": "GS2: Welfare schemes for vulnerable sections of the population by the Centre and States",
+   "keyTerms": [
+    {
+     "term": "PFRDA",
+     "meaning": "Pension Fund Regulatory and Development Authority, the regulatory body governing pension schemes in India."
+    }
+   ],
+   "quiz": {
+    "q": "What is the eligible entry age group for subscribing to the Atal Pension Yojana?",
+    "options": [
+     "18 to 40 years",
+     "21 to 50 years",
+     "18 to 60 years",
+     "25 to 45 years"
+    ],
+    "answer": 0,
+    "explain": "Atal Pension Yojana is open to all Indian citizens aged between 18 and 40 years, provided they are not income tax payers."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356715"
+    }
+   ],
+   "id": "d20261230-009"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Mazagon Dock launches Coast Guard patrol vessels Parakram and Prashast",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Mazagon Dock Shipbuilders Limited launched 'Parakram' and 'Prashast' in Mumbai, the first two of 14 Fast Patrol Vessels under construction for the Indian Coast Guard. These are the first Coast Guard fast patrol vessels equipped with an indigenously developed AI-based predictive maintenance system. The vessels will perform coastal surveillance, EEZ protection, and search and rescue operations.",
+   "pointers": [
+    "Parakram and Prashast were launched on December 29, 2026, at Mazagon Dock Shipbuilders Limited in Mumbai.",
+    "They are the first two of 14 Fast Patrol Vessels being built by MDL for the Indian Coast Guard.",
+    "These are the first ICG fast patrol vessels integrated with an indigenously developed AI-based Predictive Maintenance System.",
+    "The launch ceremony was conducted by Smt Manmeen, with ADG Donny Michael attending as Chief Guest.",
+    "The vessels are designed for coastal patrolling, anti-smuggling, anti-piracy, and EEZ surveillance."
+   ],
+   "examAngle": "Questions may cover defence shipbuilders like MDL, new naval/Coast Guard ship inductions, or applications of AI in defence.",
+   "interviewQ": "How does integrating artificial intelligence into predictive maintenance enhance the operational availability of military and coast guard assets?",
+   "upsc": "GS3: Indigenisation of technology and developing new technology; Security challenges in border areas",
+   "keyTerms": [
+    {
+     "term": "Predictive Maintenance",
+     "meaning": "A data-driven maintenance technique that uses real-time monitoring and analytics to predict asset failures before they occur."
+    }
+   ],
+   "quiz": {
+    "q": "Which shipbuilding company launched the Indian Coast Guard vessels Parakram and Prashast?",
+    "options": [
+     "Garden Reach Shipbuilders & Engineers",
+     "Mazagon Dock Shipbuilders Limited",
+     "Cochin Shipyard Limited",
+     "Goa Shipyard Limited"
+    ],
+    "answer": 1,
+    "explain": "The vessels were indigenously constructed and launched by Mazagon Dock Shipbuilders Limited (MDL) in Mumbai."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356832"
+    }
+   ],
+   "id": "d20261230-010"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Parliament passes anti-doping amendment bill with criminal penalties for suppliers",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Parliament passed the National Anti-Doping (Amendment) Bill, 2026, introducing criminal sanctions for supplying performance-enhancing drugs. The legislation targets traffickers, suppliers, and administrators while exempting athletes from prison terms. It aligns India's anti-doping legal framework with the updated World Anti-Doping Agency code taking effect in 2027.",
+   "pointers": [
+    "The Lok Sabha passed the National Anti-Doping (Amendment) Bill, 2026 on December 29, following Rajya Sabha approval on December 23.",
+    "Suppliers, traffickers, and administrators face up to 5 years in prison and a Rs 2 lakh fine for distributing prohibited substances.",
+    "Offences involving athletes under 18 years, commercial trade, or organised crime syndicates draw up to 10 years in prison and a Rs 5 lakh fine.",
+    "Athletes remain exempt from criminal prosecution, staying subject to sporting suspensions under existing disciplinary rules.",
+    "The amendments align Indian law with the revised World Anti-Doping Agency (WADA) Code taking effect on January 1, 2027."
+   ],
+   "examAngle": "Questions may focus on statutory penalties introduced for drug suppliers under anti-doping legislation and WADA code alignment.",
+   "interviewQ": "Should sports governing bodies focus criminal liability on supply networks rather than penalising athletes directly?",
+   "upsc": "GS2: Governance - Government policies and interventions",
+   "keyTerms": [
+    {
+     "term": "WADA Code",
+     "meaning": "The global regulatory framework established by the World Anti-Doping Agency to harmonise anti-doping policies across sports and countries."
+    }
+   ],
+   "quiz": {
+    "q": "Under the National Anti-Doping (Amendment) Bill, 2026, what is the maximum prison term for supplying prohibited drugs to minor athletes?",
+    "options": [
+     "3 years",
+     "5 years",
+     "10 years",
+     "14 years"
+    ],
+    "answer": 2,
+    "explain": "Offences involving athletes under 18 years, commercial trade, or organised crime attract up to 10 years imprisonment and a Rs 5 lakh fine."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/lok-sabha-passes-anti-doping-bill-adds-criminal-penalties-for-suppliers-101798598496692.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/will-the-amended-anti-doping-law-change-indias-fight-against-doping-explained/article71871202.ece"
+    }
+   ],
+   "id": "d20261230-011"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Rajya Sabha passes GI bill granting permanent tags to traditional goods",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026 by voice vote. The bill eliminates the requirement to renew GI tags every 10 years, making them valid in perpetuity. It also extends direct GI rights to genuine producers without requiring separate registration as authorised users.",
+   "pointers": [
+    "The Rajya Sabha passed the GI Amendment Bill, 2026 by voice vote on December 29, 2026.",
+    "GI tag registrations will now remain valid in perpetuity, replacing the previous 10-year renewal cycle.",
+    "Producers receive direct GI rights meeting prescribed specifications, eliminating separate authorised user registration filings.",
+    "Protection expands to prohibit terms like 'kind', 'type', or 'style' on non-genuine imitation goods.",
+    "The statutory opposition period for GI registration claims is reduced from three months to two months.",
+    "Commerce Minister Piyush Goyal stated India has over 800 GI-registered products, including 125 added in 2025-26."
+   ],
+   "examAngle": "Exams may test key amendments to the GI Act, such as permanent validity and rules against imitation terms under trade pacts.",
+   "interviewQ": "How does removing individual authorised user registration affect the protection of traditional artisans and small-scale producers?",
+   "upsc": "GS3: Intellectual Property Rights - Geographical Indications",
+   "keyTerms": [
+    {
+     "term": "Geographical Indication",
+     "meaning": "An intellectual property right applied to products originating from a specific location, possessing qualities or a reputation attributable to that origin."
+    },
+    {
+     "term": "Geneva Act",
+     "meaning": "An international agreement under the Lisbon system allowing single-application protection for geographical indications across multiple countries."
+    }
+   ],
+   "quiz": {
+    "q": "What key change does the GI Amendment Bill, 2026 introduce regarding the validity period of GI tags in India?",
+    "options": [
+     "Extended from 5 to 15 years",
+     "Made valid in perpetuity without renewal",
+     "Reduced to 5 years with mandatory re-audit",
+     "Extended from 10 to 20 years"
+    ],
+    "answer": 1,
+    "explain": "The Bill eliminates the requirement to renew GI registrations every 10 years, making them valid in perpetuity."
+   },
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/india/gi-amendment-bill-2026-rajya-sabha-piyush-goyal-11026295/"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/gi-amendment-bill-seeks-to-leverage-ftas-strengthen-protection-for-indian-products/article71869495.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQazM1TS1DWUlZbG5Hc2JNenlNQzI0YTFwRGF3SzZaZVJHWUZGSzJyOFlPdGRGUWg5Z0l5LWFoNWtHc3FfVXhqbWpid3gtUlFWeFpWeGl4SEotbnZPM3lGRmtaTC1LX2NtTkZHNVFmdnZ1ck1rc3k2ZW5QY25EWmR0d3hIWldIX0Nta0F1LWcyeHBRNXlldUlselp2SVhHTEt5aWYxY0x4a2JWSmF0Zl9DXzNET2VSbDFCeHNESGNHUDZPWmE5SGlmY0RiYnRQczhuNUV1X9IB2gFBVV95cUxQb0xlQkxBcEs2TU5lSThfSmd0ZjdwT2k4R1F3VURkdGFmWGVmQVBpWlZpMVFTYng0LWMtWkJReUszOEZjZ01TVkFTTWUxU2tZd3NnUzZyMWplS25pWk5VRVp4RkhtWmFHaWlaRFVWOHdRQ1FIZno3d3lRcHBnOFR3eUh5V2VyS0t3VDhjRG9nLVgwV1JMTFBQM1hzUGRzZURuWlloeEZQblZFbkFGamtjbDVycmo0T1d2SF94STg1eHVJNEdXZVZLTFNPa1NUZkt6Uks3TTZzMXpWUQ?oc=5"
+    }
+   ],
+   "id": "d20261230-012"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Parliamentary panel advises against full crypto regulations citing monetary risks",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Parliamentary Standing Committee on Finance submitted its report on Virtual Digital Assets to the Lok Sabha. The panel concluded that India is not currently prepared for a comprehensive crypto regulatory framework due to risks to monetary sovereignty and financial stability. It recommended reviewing current tax rules and protecting investors through existing statutes.",
+   "pointers": [
+    "The Standing Committee on Finance tabled its report titled 'Study on Virtual Digital Assets and Way Forward' in the Lok Sabha on December 29, 2026.",
+    "The committee advised CBDT to assess the impact of the 30% capital gains tax and 1% TDS on domestic trading and offshore user migration.",
+    "It urged creating a functional taxonomy separating unbacked cryptoassets, stablecoins, and NFTs from sovereign digital currency.",
+    "The panel recommended requiring stablecoin issuers such as USDT to appoint an Indian point of contact for law enforcement requests.",
+    "It highlighted monetary risks including bank deposit migration, loss of seigniorage, capital flow evasion, and currency substitution."
+   ],
+   "examAngle": "Questions may cover recommendations of the Standing Committee on Finance regarding Virtual Digital Asset taxation and stablecoin oversight.",
+   "interviewQ": "Should India ban private stablecoins to protect its monetary sovereignty, or establish a regulated regime for digital assets?",
+   "upsc": "GS3: Indian Economy - Financial sector regulation and digital currency",
+   "keyTerms": [
+    {
+     "term": "Virtual Digital Assets",
+     "meaning": "A statutory category under Indian tax law including cryptocurrencies, stablecoins, and non-fungible tokens."
+    },
+    {
+     "term": "Stablecoin",
+     "meaning": "A cryptocurrency designed to maintain a stable value by pegging to a reserve asset such as the US dollar."
+    }
+   ],
+   "quiz": {
+    "q": "What tax review did the Parliamentary Standing Committee on Finance recommend regarding Virtual Digital Assets?",
+    "options": [
+     "Reviewing the 30% capital gains tax and 1% TDS for offshore migration impact",
+     "Increasing TDS on all crypto transfers to 5%",
+     "Eliminating 30% capital gains tax completely",
+     "Introducing a mandatory 18% GST on wallet creation"
+    ],
+    "answer": 0,
+    "explain": "The panel recommended that CBDT evaluate the 30% tax and 1% TDS to measure their impact on compliance and offshore migration."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWJxT0tBbFdFaC1qVVo3SG42d2NiMEJ6eUNCTVVmMWcxQ050UmkzV3c1TnFtVVVIRlFQU1dBTF95Z1NfR2liWEFvdkQwSUpGSDdvMThzTFgwbm10ejZnNUE4Z2tiejYzRGQyaVFsU0tVYUdyS2xYZG9vMWE2emdESTduNk5nNW81bC10SVNEd0Jrc1lTZlFsS3d6aVpaeF9OWnRpTDJ5QllFX284V1RpSlZScXBRZw?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/india-not-prepared-to-introduce-comprehensive-regulatory-framework-for-cryptocurrencies-advises-govt-to-develop-functional-taxonomy-parl-panel/articleshow/137142346.cms"
+    }
+   ],
+   "id": "d20261230-013"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "RBI shifts 70 percent of state oil refiners dollar buying to spot market",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Reserve Bank of India shifted 70% of foreign exchange dollar purchases by state-owned oil refiners to the open spot market. State refiners previously sourced foreign currency through a dedicated facility operated via two public sector banks. The transition, which began in October, signals central bank confidence in spot market liquidity.",
+   "pointers": [
+    "The RBI moved 70% of state-run oil refiners' dollar requirements to the open forex market.",
+    "State refiners previously sourced US dollars through a special window managed by two public sector banks.",
+    "The central bank began phasing in the policy transition in October 2026.",
+    "Oil refiners represent India's largest corporate dollar buyers due to crude import bills."
+   ],
+   "examAngle": "Questions could examine central bank foreign exchange management tools and intervention mechanisms.",
+   "interviewQ": "What are the implications of shifting crude oil dollar demand to the open foreign exchange market on Rupee volatility?",
+   "upsc": "GS3: Indian economy - Foreign exchange reserves and monetary management",
+   "keyTerms": [
+    {
+     "term": "Forex Market",
+     "meaning": "The global decentralised market for trading currencies, determining foreign exchange rates."
+    }
+   ],
+   "quiz": {
+    "q": "What percentage of dollar purchases by state-owned oil refiners did the RBI shift to the open market?",
+    "options": [
+     "50%",
+     "70%",
+     "85%",
+     "100%"
+    ],
+    "answer": 1,
+    "explain": "The RBI shifted 70% of state oil refiners' dollar buying to the open spot market after using a special bank window."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-eases-dollar-curbs-for-oil-refiners-as-rupee-stabilises-shifts-70-buying-to-open-market/articleshow/137156499.cms"
+    }
+   ],
+   "id": "d20261230-014"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Payment fraud losses rise 28 percent to Rs 5,022 crore, RBI data shows",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Data released by the Reserve Bank of India showed domestic payment fraud losses rose 28% year-on-year to Rs 5,022.4 crore between January and November 2026. Concurrently, Parliament was informed that cybersecurity incidents at RBI-regulated entities doubled to 384 in 2026, causing losses of Rs 419.23 crore. The surge in attacks prompted the Finance Ministry to direct public sector banks to review cybersecurity readiness.",
+   "pointers": [
+    "Domestic payment fraud losses rose 28% to Rs 5,022.4 crore between January and November 2026, up from Rs 3,923.7 crore in 2025.",
+    "The volume of fraudulent payment transactions grew 40.6% to 35.2 lakh in 2026 from 25.03 lakh in 2025.",
+    "Reported cybersecurity incidents at RBI-regulated entities doubled to 384 in 2026 from 181 in 2025, with associated losses rising to Rs 419.23 crore.",
+    "The Hindu notes overall payment fraud losses at Rs 5,022.4 crore; Mint reports direct entity cyber losses disclosed in Rajya Sabha at Rs 419.23 crore.",
+    "Revised RBI instructions enhancing customer liability protections for electronic banking frauds take effect on January 1, 2027.",
+    "The Finance Ministry asked public sector banks on December 28 to review their cybersecurity preparedness and incident recovery plans."
+   ],
+   "examAngle": "Exams may test statistics on domestic payment frauds, RBI customer liability rules, and financial cybersecurity metrics.",
+   "interviewQ": "Given the rapid rise in banking cyber frauds, should banks be held financially liable for customer losses from social engineering scams?",
+   "upsc": "GS3: Cyber security - Money laundering and cyber security challenges in banking",
+   "keyTerms": [
+    {
+     "term": "Limiting Liability Framework",
+     "meaning": "RBI regulations defining the conditions under which bank customers are protected from loss due to unauthorised electronic banking transactions."
+    }
+   ],
+   "quiz": {
+    "q": "According to RBI data for January to November 2026, how much money was involved in domestic payment frauds?",
+    "options": [
+     "Rs 3,923.7 crore",
+     "Rs 419.2 crore",
+     "Rs 5,022.4 crore",
+     "Rs 8,500.0 crore"
+    ],
+    "answer": 2,
+    "explain": "RBI data shows total money involved in payment frauds rose to Rs 5,022.4 crore between January and November 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZV9GR3JrbjNXMnlWM09zazB1Y1FTbUMyYU5INW5mZDNKT1ZWaTZ3Z1hmVWVqM0ZpLVNJQUh1WUxwZlpjWFF4YWZFa0J1V1BsN1FCY2h4VTdnd3RzazhiRC1sRVJ4cm9EQjgzZDQzYWx4RGpVRjBsbjFsekxndWlsNTFNYVliMFlkbjVQT0wzOEJBUjVEUWNQZnBDZ3AyalVvN0t1RjNxTU9BQzBfWjh0Q2otaHB0aFZoNExlbFJCZk1JcURhbXRZVDVubG9lZFpmLTVDQUlfX2bSAd4BQVVfeXFMT2hkZDFEMERyRzFwQmdxRF80VzhKMjdtQzctOE8xYUtIODhpRlRPRGZEQTgxS05iY0V5dDF5Z05aR3B5SW9pbEtPWXRlUWltdnk1NE5ZX0lTX09xdlBOVWdxOUpydlBCYlU4ekdSOHRXNEpKTEs1RUx3eENBRlVjaXZDVXlxVmRFNk5GTFpETnhzMjhGTndrRkxvTENYdjY1cXYyVEpxZGxidzJsTlZISkgtNzA4Vjh6RWtaZEtsMXlMRDVhSjl3WGExUmlZT3RVYmJ3RnFtNU02TFJfLUhn?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/cybersecurity-incidents-in-2026-double-to-384-financial-entities-suffer-rs-419-cr-loss-11798554654352.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html"
+    }
+   ],
+   "id": "d20261230-015"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "RBI updates digital banking norms and proposes flexible NBFC branch closures",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Reserve Bank of India issued updated directions on digital banking channels authorization to ensure strict compliance with IT outsourcing, cybersecurity, and fraud risk guidelines amid rising cyber threats. Separately, the RBI published draft rules offering non-banking financial companies greater operational flexibility when closing branches while retaining a mandatory two-month notice period for customers.",
+   "pointers": [
+    "Updated digital banking directions mandate strict adherence to IT outsourcing, cybersecurity, and fraud risk management frameworks.",
+    "Banks outsourcing financial services must implement a board-approved policy defining material outsourcing criteria and risk delegations.",
+    "Draft rules allow non-banking financial companies (NBFCs) to notify customers of branch closures via SMS, email, or letters.",
+    "Non-deposit-taking NBFCs can choose any one prescribed communication channel to announce planned branch closures.",
+    "NBFCs must still provide customers at least two months advance notice before closing any branch or office.",
+    "Public comments on the draft NBFC branch authorization directions are open until January 19, 2027."
+   ],
+   "examAngle": "Questions can test RBI regulatory frameworks for digital banking channels, IT outsourcing rules, or proposed NBFC branch closure notification terms.",
+   "interviewQ": "Should non-banking financial companies be granted regulatory relaxation for branch closures in the digital era?",
+   "upsc": "GS3: Indian economy - RBI regulation of banks and NBFCs",
+   "keyTerms": [
+    {
+     "term": "Material Outsourcing",
+     "meaning": "Outsourcing arrangements that could significantly impact a financial institution's business operations, reputation, or regulatory compliance if disrupted."
+    }
+   ],
+   "quiz": {
+    "q": "Under the RBI's draft directions, what is the mandatory advance notice period NBFCs must give customers before closing a branch?",
+    "options": [
+     "15 days",
+     "1 month",
+     "2 months",
+     "90 days"
+    ],
+    "answer": 2,
+    "explain": "The draft RBI directions retain the requirement that NBFCs give customers at least two months' notice before closing a branch or office."
+   },
+   "sources": [
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-gives-nbfcs-more-flexibility-in-proposed-branch-closure-rules/articleshow/137142723.cms"
+    },
+    {
+     "name": "RBI",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278"
+    }
+   ],
+   "id": "d20261230-016"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Heavy Industries Ministry sanctions Rs 1,177 crore for EV charging stations",
+   "category": "schemes",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Ministry of Heavy Industries sanctioned proposals worth Rs 1,177 crore under the PM e-Drive scheme to set up 11,864 public electric vehicle chargers across India. The allocations cover 14 states, three Union Territories, and three state-run oil marketing companies to expand charging infrastructure.",
+   "pointers": [
+    "Rs 1,177 crore sanctioned to install 11,864 public EV chargers across 14 states, 3 UTs, and 3 oil marketing companies.",
+    "The PM e-Drive scheme sets aside a total allocation of Rs 2,000 crore specifically for public EV charging infrastructure.",
+    "The total PM e-Drive scheme outlay is Rs 11,900 crore and runs until March 31, 2028.",
+    "Sanctioned UTs include Delhi, Jammu & Kashmir, and Ladakh, alongside oil refiners IOCL, BPCL, and HPCL.",
+    "PM e-Drive was launched in October 2024 to support e-2Ws, e-3Ws, e-buses, e-trucks, and e-ambulances."
+   ],
+   "examAngle": "Questions may focus on total outlays, key targets, and implementing ministries of the PM e-Drive scheme for EV infrastructure.",
+   "interviewQ": "How effective are government subsidies under the PM e-Drive scheme in addressing range anxiety for EV adopters in India?",
+   "upsc": "GS3: Infrastructure - Energy and Electric Mobility",
+   "keyTerms": [
+    {
+     "term": "PM e-Drive Scheme",
+     "meaning": "A central scheme launched in October 2024 with a budget of Rs 11,900 crore to promote electric mobility and charging infrastructure in India."
+    }
+   ],
+   "quiz": {
+    "q": "What total allocation has been set aside specifically for public EV charging infrastructure under the overall PM e-Drive scheme?",
+    "options": [
+     "Rs 1,177 crore",
+     "Rs 2,000 crore",
+     "Rs 11,900 crore",
+     "Rs 5,000 crore"
+    ],
+    "answer": 1,
+    "explain": "While Rs 1,177 crore was sanctioned in this round, the PM e-Drive scheme designates Rs 2,000 crore specifically for public EV charging infrastructure."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/policy/mhi-sanctions-proposals-worth-1177-crore-for-ev-chargers-under-pm-e-drive-scheme/article71869640.ece"
+    }
+   ],
+   "id": "d20261230-017"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Charity Commissioner asks two Ratan Tata Trust trustees to end lifetime tenure",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Maharashtra Charity Commissioner partially lifted a seven-month freeze on the Sir Ratan Tata Trust, allowing board meetings and new trustee appointments while ordering two lifetime trustees to yield their perpetual status. The authority also directed the principal Tata Trusts to resolve internal governance disputes by January 15, 2027.",
+   "pointers": [
+    "Maharashtra Charity Commissioner eased a seven-month freeze on board meetings of the Sir Ratan Tata Trust (SRTT).",
+    "Ordered two of SRTT's three lifetime trustees to give up their perpetual trustee status.",
+    "Permitted SRTT to hold board meetings and appoint three new trustees to its board.",
+    "Set a January 15, 2027 deadline for Sir Ratan Tata Trust and Sir Dorabji Tata Trust to resolve internal governance disputes.",
+    "Sir Ratan Tata Trust and Sir Dorabji Tata Trust together hold over 51% controlling stake in Tata Sons."
+   ],
+   "examAngle": "Business awareness questions might focus on corporate governance challenges and major shareholding structures in top Indian conglomerates.",
+   "interviewQ": "What governance mechanisms can protect philanthropic trusts holding controlling stakes in commercial conglomerates from leadership deadlocks?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Charity Commissioner",
+     "meaning": "A state regulatory authority responsible for supervising public charitable trusts and ensuring compliance with trust laws."
+    }
+   ],
+   "quiz": {
+    "q": "Combined, what percentage of equity stake in Tata Sons do the Sir Ratan Tata Trust and Sir Dorabji Tata Trust hold?",
+    "options": [
+     "Over 51%",
+     "Over 25%",
+     "Exactly 75%",
+     "Over 90%"
+    ],
+    "answer": 0,
+    "explain": "Sir Ratan Tata Trust and Sir Dorabji Tata Trust are the primary Tata Trusts that collectively control over 51% of Tata Sons."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/sir-ratan-tata-trust-freeze-lifted-charity-commissioner-section-30a-tata-sons-agm-11798554034073.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQai01VVIwWV9sSGNneUhyRW5ZbzZZQmNMdTAxY2tCdkN3MFl2RFFrN1M5Y2Fta3ZLaGpRbzJ4YU1OVmdZRUxyZElSZ0xGYjVQbnladHozbjBHU2hOcmNDWGRFZEs2S3JaNEhBOHNGY0hBenl5cHlaaGRXQW96dWdCTmFwU0xPQjRyTVRrR1FzclRwZVdGREptRzkxOUdGczRkOEJOYktIa1pFNXhaNkUzVkg2a1hwekhuQUJsMmN2U1VwbFZZSjIzbmVVa1llZVZPV2poRW9lYlVPVWfSAeABQVVfeXFMTnQtcXY0V0RObWJuR1dPdURXUEJKOWUyRkdyMXZfV1JfVjBYY2xoSEM2TEJRRm4xN3dtSG5ReERZSzdBZ0JFMVU0OUNNMW1IVzZNY3Bnc2d0YzhVdmtsU29HM3R0Y1lOdEdwQngyb1I5UVR4cldkM0k2SV9KTUxMOHhTWHVyZE9LNVZ3TFF3Sl9lX19TcHozOGg0QS05eGFtelExaUc4MmU5VGUtVmYweFJWU1RPTnJVUU1LeDV5VU0xTjBFempiaTJvOUh0d2t3YWFTcmNLRHBoUmtJclRqTS0?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/january-4-tata-trusts-meeting-under-spotlight-amid-charity-commissioners-warning/article71869720.ece"
+    }
+   ],
+   "id": "d20261230-018"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "SpiceJet extends flight suspension until January 21 amid funding crunch",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Cash-strapped airline SpiceJet extended the suspension of its commercial flights for a third time until January 21 after failing to secure fresh investor funding. The carrier has not operated flights since December 3 and faces shrinking operational fleets, unpaid employee salaries for seven months, and regulatory scrutiny.",
+   "pointers": [
+    "SpiceJet extended its flight suspension until January 21, 2027, marking its third extension since halting operations on December 3.",
+    "Promoter Ajay Singh met DGCA officials requesting a three-week extension to arrange operational cash.",
+    "The airline has secured only Rs 150 crore out of a sanctioned Rs 1,500 crore government-backed ECLGS loan.",
+    "SpiceJet's active operational fleet has declined from six aircraft in October to just three (one jet and two turboprops).",
+    "Employees have gone without salaries for seven months, alongside pending statutory PF and TDS dues.",
+    "SpiceJet shares are currently restricted to trading only on the first day of each week under the Z category."
+   ],
+   "examAngle": "Exam questions may touch upon Indian aviation crises, ECLGS scheme application, or regulatory mechanisms for grounded airlines.",
+   "interviewQ": "Should the government step in to bail out private airlines facing liquidity crises to protect consumer choices and market competition?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "ECLGS",
+     "meaning": "Emergency Credit Line Guarantee Scheme launched by the Indian government to provide collateral-free credit to businesses facing financial distress."
+    }
+   ],
+   "quiz": {
+    "q": "How much funding has SpiceJet managed to receive so far out of the Rs 1,500 crore government-backed ECLGS loan?",
+    "options": [
+     "Rs 500 crore",
+     "Rs 1,000 crore",
+     "Rs 550 crore",
+     "Rs 150 crore"
+    ],
+    "answer": 3,
+    "explain": "SpiceJet promoter Ajay Singh revealed that banks have disbursed only Rs 150 crore out of the targeted Rs 1,500 crore government-backed loan under ECLGS."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkF2SGpJdkdhcmpNZGlJWGc3RUJ1aWVrZTRrdjZGaXVWY3ZyaEk3UlV0c200RXBqXzA4aC1NNWdlMEN4SkhNYzVnYjhPWkpnQjhnc24ydWRyMmx4ZFhLZEtSMWp2TzY3ei1zMkFEb1RNSnlVdG5sSTU5OWM1YWI2ZFBqdzdjckRtdmRDbjJSRE1MTjJrUlF2czlUdXM5TGthdmlRaURXWEhvaFdZVjl1OVhTcW8ydlNhbGV5cmNrc0VzZw?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/three-extensions-no-take-off-spicejet-flights-grounded-till-21-january-11798555998688.html"
+    }
+   ],
+   "id": "d20261230-019"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "LPG under-recovery reaches Rs 339 per cylinder as accumulated losses top Rs 74,000 crore",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "State-owned oil marketing companies registered an under-recovery of Rs 339.40 on every 14.2 kg domestic LPG cylinder sold in November due to high benchmark Saudi Contract Prices. Total accumulated under-recoveries for state oil refiners exceeded Rs 74,000 crore, while Middle East supply disruptions led India to shift over 50% of its LPG imports to the United States.",
+   "pointers": [
+    "LPG under-recovery stood at Rs 339.40 per 14.2 kg domestic cylinder in November 2026, up from Rs 257.54 in October.",
+    "Accumulated under-recoveries of state oil marketing companies surpassed Rs 74,000 crore as of November 30.",
+    "Benchmark Saudi Contract Price (CP) remained elevated at $766 per metric tonne in December 2026.",
+    "US share in India's LPG import basket rose to 50.7% (3.76 million tonnes) between April and September 2026.",
+    "Middle East LPG import share dropped from 89.1% to 39.6% year-on-year due to Strait of Hormuz supply disruptions."
+   ],
+   "examAngle": "General awareness questions may focus on energy economics, fuel under-recoveries, or shifting import geography due to West Asian geopolitics.",
+   "interviewQ": "How can India balance domestic energy price stabilization with the heavy financial under-recovery burden placed on state-owned oil marketing companies?",
+   "upsc": "GS3: Indian economy - Energy sector, subsidies, and fiscal deficit",
+   "keyTerms": [
+    {
+     "term": "Under-recovery",
+     "meaning": "The difference between the market-determined cost price of a product and the lower regulated retail selling price realized by oil marketing companies."
+    }
+   ],
+   "quiz": {
+    "q": "Which country emerged as India's largest source of LPG imports between April and September 2026, accounting for over 50% of total imports?",
+    "options": [
+     "Saudi Arabia",
+     "Qatar",
+     "United States",
+     "United Arab Emirates"
+    ],
+    "answer": 2,
+    "explain": "Disruption in the Strait of Hormuz led India to shift imports, making the United States its top LPG supplier with a 50.7% share between April and September 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/companies/monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-november-may-hit-370-in-december-2026/article71867900.ece"
+    }
+   ],
+   "id": "d20261230-020"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Government extends and relaxes sugar stock limits for bulk consumers",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Union Ministry of Consumer Affairs, Food and Public Distribution extended stockholding limits on bulk consumers of sugar until March 31, 2027. Bulk consumers using over 10 tonnes a month can hold up to 30 days of stock, provided quantities beyond 15 days are sourced from imported sugar. The measure aims to maintain domestic market stability while ensuring sufficient supply for industrial users.",
+   "pointers": [
+    "Economic Times reports the 15-day stock limit for bulk consumers was extended to March 31, 2027; The Hindu notes the limit was relaxed to 30 days for stock sourced from imported sugar.",
+    "Bulk consumers are defined as entities consuming over 10 metric tonnes of sugar monthly as raw material.",
+    "The restrictions apply to industrial buyers such as soft drink makers, confectioners, and food processing units, but exclude government institutions.",
+    "Bulk consumers importing sugar under Registration Certificates from DGFT must refine it through domestic sugar mills for their own consumption.",
+    "Affected industrial users must upload weekly stock details every Friday on the designated government portal."
+   ],
+   "examAngle": "Questions can cover essential commodities regulations, stockholding limits, and agricultural trade policies.",
+   "interviewQ": "How do government stockholding limits on agricultural commodities balance domestic price stability with industrial supply requirements?",
+   "upsc": "GS3: Major crops-cropping patterns in various parts of the country, issues related to direct and indirect farm subsidies and minimum support prices",
+   "keyTerms": [
+    {
+     "term": "Bulk Consumer",
+     "meaning": "An institutional buyer that uses more than 10 metric tonnes of sugar per month as a raw material."
+    }
+   ],
+   "quiz": {
+    "q": "What is the monthly consumption threshold for an institutional buyer to be classified as a bulk sugar consumer under the government stockholding norms?",
+    "options": [
+     "5 metric tonnes",
+     "10 metric tonnes",
+     "15 metric tonnes",
+     "25 metric tonnes"
+    ],
+    "answer": 1,
+    "explain": "Bulk consumers are defined as entities using more than 10 metric tonnes of sugar per month as raw material."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/sugar-stock-limits-relaxed-until-march-31-2027/article71869633.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/agriculture/govt-extends-sugar-stock-limits-for-bulk-consumers-till-march-31-2027/articleshow/137140555.cms"
+    }
+   ],
+   "id": "d20261230-021"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "SEBI tightens advertising code for online bond platforms from April 2027",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Securities and Exchange Board of India issued a revised advertising code for Online Bond Platform Providers, effective April 8, 2027. Digital platforms selling debt securities must display a mandatory risk warning clarifying that fixed debt returns are not guaranteed. The regulator aims to prevent misleading promotional claims and protect retail investors trading fixed-income instruments.",
+   "pointers": [
+    "The new advertising rules for Online Bond Platform Providers (OBPPs) come into effect on April 8, 2027.",
+    "Platforms must display a mandatory warning stating that fixed returns are not guaranteed and debt investments face market, credit, and default risks.",
+    "Terms like 'Fixed Returns' and 'Passive Income' can only describe the general nature of debt securities and cannot promise guaranteed returns.",
+    "Advertisements listing interest rate ranges must display all rates in the same font size without giving prominence to the higher limit.",
+    "Platforms are required to display a Credit Risk-o-meter and disclose details including credit rating, maturity period, and yield to maturity.",
+    "The updated regulations replace the previous advertisement code contained in SEBI's master circular dated October 15, 2025."
+   ],
+   "examAngle": "Exam questions may test SEBI regulations governing online debt platforms and retail investor protection measures.",
+   "interviewQ": "Why is SEBI tightening advertising norms for online bond platforms, and how does retail participation in debt instruments impact financial market stability?",
+   "upsc": "GS3: Indian Economy - Mobilization of resources, capital market regulations",
+   "keyTerms": [
+    {
+     "term": "Online Bond Platform Provider",
+     "meaning": "A digital entity registered with SEBI that enables investors to buy and sell debt securities online."
+    }
+   ],
+   "quiz": {
+    "q": "Which mandatory disclosure indicator must online bond platforms display under SEBI's updated advertising framework?",
+    "options": [
+     "NAV Tracker",
+     "Credit Risk-o-meter",
+     "Equity Beta Meter",
+     "Liquidity Index"
+    ],
+    "answer": 1,
+    "explain": "SEBI mandated that online bond platforms display a Credit Risk-o-meter to indicate the credit risk associated with debt securities."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms"
+    }
+   ],
+   "id": "d20261230-022"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "IRDAI grants general insurance licence to Jio Allianz General Insurance",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Insurance Regulatory and Development Authority of India granted a general insurance licence to Jio Allianz General Insurance at its 139th Authority meeting. The approval increases the total number of general insurance companies operating in India to 30. Jio Allianz General Insurance is a joint venture between Jio Financial Services and Germany's Allianz Group.",
+   "pointers": [
+    "IRDAI approved the certificate of registration for Jio Allianz General Insurance at its 139th Authority meeting on December 29.",
+    "The approval increases the total count of general insurers operating in India to 30.",
+    "Jio Allianz General Insurance is promoted by Jio Financial Services and Allianz Europe B.V.",
+    "This marks the fifth registration granted by IRDAI in the calendar year 2026, comprising three general insurers, one standalone health insurer, and one reinsurer.",
+    "The joint venture partners previously received registration for Allianz Jio Reinsurance in March 2026."
+   ],
+   "examAngle": "Questions can focus on Indian insurance sector developments, IRDAI regulatory approvals, and market composition.",
+   "interviewQ": "How will the entry of large joint ventures like Jio Allianz impact competition and insurance penetration in India's financial sector?",
+   "upsc": "GS3: Indian Economy - Financial sector regulation and insurance market growth",
+   "keyTerms": [
+    {
+     "term": "IRDAI",
+     "meaning": "Insurance Regulatory and Development Authority of India, the statutory regulatory body for the Indian insurance industry."
+    }
+   ],
+   "quiz": {
+    "q": "With the registration of Jio Allianz General Insurance in December 2026, how many general insurers are operating in India?",
+    "options": [
+     "25",
+     "28",
+     "30",
+     "32"
+    ],
+    "answer": 2,
+    "explain": "The registration of Jio Allianz General Insurance brought the total number of general insurance players operating in India to 30."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRDlQNmdYWXFENU43TGJhUnF4dXRTRkNXX0tySVA4Z055a3pRWlpMZmpOeWVGbm1PYWR2TFpZR1diZXlKMDlqUkpXa0NkYWk4MUFqNWlsaXozRU10WEpWVzB4b0Mxcm04Q0tNR29sZlYtS1ZvVEtBd0dZRm01ZmkyWlNuN3VTYi1sZEt5MkdfR1k5TlpwVDZqdlRkT3ZuNER2MkVpZEpCcmJmTTZFdHpRX0wwVThJTjdjTUtNdHlSazBKYUFfZHVaby1wX0JsVnJMbEE1VTdaYnZNZ9IB3wFBVV95cUxQN3dwUDBMeDJsN3RmNmdjM1BCRXB3dDFIWS1KLUE3NXVaemUteEYtdDJKczMyelNZcl9uZ0E1S09sY2NWMnVSMWRMQ3VmS2RKUlZHYktlSmZvbzNvQ1NUQWg4QWhUS3hQT1F1bl8zZmZFNVhHTTZ5VFNjaTUtWm4tZVFDekZDcm56NUhTNk9TUkxnT1pmOFlUWEFPVWNlYVJRTGdaUjkwSEZROXlMWFBPMGRYVmxjS0FvejlnUXlxUjNUUk1lMl84cnhIWE1uYkJ3cVhyMmU0R0V3VFd2RUp3?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/jio-allianz-general-insurance-gets-irdai-approval-for-business/article71869624.ece"
+    }
+   ],
+   "id": "d20261230-023"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "IAF deploys helicopters for disaster relief after severe snowfall hits North India",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Indian Air Force deployed Cheetal and Chinook helicopters for Humanitarian Assistance and Disaster Relief operations following severe snowfall and avalanches across Kashmir and Ladakh. The extreme weather event caused by an active Western Disturbance claimed 28 lives across Kashmir, Ladakh, and Himachal Pradesh. Relief teams evacuated stranded civilians and air-dropped essential supplies.",
+   "pointers": [
+    "PIB reported that civil and IAF helicopters air-dropped 125 kg of supplies at Minamarg, while Hindustan Times reported that civil helicopters hired by the army dropped 270 kg of medicines and meals at the same location.",
+    "IAF deployed Cheetal helicopters to evacuate six critically injured personnel from Minamarg and a Chinook helicopter to airlift 28 civilians.",
+    "The severe winter weather, triggered by an active Western Disturbance, resulted in 28 recorded fatalities across Kashmir, Ladakh, and Himachal Pradesh.",
+    "Sonamarg recorded 274 cm (nine feet) of fresh snow between December 25 and December 29 morning, cutting off local road networks.",
+    "The IAF constituted a dedicated Task Force at Kargil and conducted a joint aerial reconnaissance mission along the Kargil-Zojila route with Power Grid Corporation officials to evaluate grid damage."
+   ],
+   "examAngle": "Questions could examine Indian Armed Forces HADR missions, meteorological causes of Western Disturbances, and Himalayan disaster management.",
+   "interviewQ": "How can inter-agency coordination between the armed forces, local administration, and infrastructure utilities be improved during extreme weather events in high-altitude regions?",
+   "upsc": "GS3: Disaster and disaster management - High-altitude hazards and HADR operations",
+   "keyTerms": [
+    {
+     "term": "HADR",
+     "meaning": "Humanitarian Assistance and Disaster Relief operations conducted by military forces during natural or man-made disasters."
+    },
+    {
+     "term": "Western Disturbance",
+     "meaning": "An extratropical storm originating in the Mediterranean region that brings winter rain and snow to northern India."
+    }
+   ],
+   "quiz": {
+    "q": "Which weather phenomenon caused the intense late-December snowfall and avalanches across Kashmir, Ladakh, and Himachal Pradesh?",
+    "options": [
+     "Tropical Cyclone",
+     "Active Western Disturbance",
+     "Northeast Monsoon",
+     "Polar Vortex"
+    ],
+    "answer": 1,
+    "explain": "An active Western Disturbance originating from the Mediterranean region brought heavy snowfall and avalanches to Northern India."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356753"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/28-dead-as-lethal-blanket-of-snow-covers-hill-states-101798592436986.html"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/rescue-relief-operations-intensified-as-winter-fury-continues-in-jammu-and-kashmir-all-maharashtra-tourists-safe-101798599457752.html"
+    }
+   ],
+   "id": "d20261230-024"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "NASA and CSA astronauts complete spacewalks to repair ISS cooling system",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a six-and-a-half-hour spacewalk outside the International Space Station to restore its primary cooling system. The operation was the third in a series of spacewalks required to replace a faulty pump module that shut down on December 21. Ground controllers confirmed that the newly installed spare pump started successfully.",
+   "pointers": [
+    "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed a spacewalk lasting 6 hours and 27 minutes on December 30.",
+    "The mission was the third and final spacewalk in a series to fix an external cooling loop that failed on December 21.",
+    "The spacewalk marked the 289th overall spacewalk conducted for space station assembly, maintenance, and upgrade operations.",
+    "This was the eighth career spacewalk for NASA astronaut Anil Menon and the fifth for Canadian astronaut Joshua Kutryk.",
+    "The astronauts connected four fluid lines to integrate a spare pump module and stored the faulty pump on an external truss platform."
+   ],
+   "examAngle": "Questions may test international space missions, Indian-origin astronauts like Anil Menon, and ISS technical operations.",
+   "interviewQ": null,
+   "upsc": "GS3: Science and Technology - Developments and their applications in space exploration",
+   "keyTerms": [
+    {
+     "term": "Cooling Loop",
+     "meaning": "An external fluid circulation system on the International Space Station that regulates thermal conditions by shedding waste heat into space."
+    }
+   ],
+   "quiz": {
+    "q": "Which space agencies conducted the joint spacewalks to repair the International Space Station's external cooling loop in December 2026?",
+    "options": [
+     "NASA and ESA",
+     "NASA and CSA",
+     "NASA and JAXA",
+     "NASA and ISRO"
+    ],
+    "answer": 1,
+    "explain": "The spacewalks were conducted jointly by NASA (United States) and the Canadian Space Agency (CSA)."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
+    }
+   ],
+   "id": "d20261230-025"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Kim Jong Un vows to expand nuclear arsenal and condemns US strikes",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "North Korean leader Kim Jong Un addressed the Supreme People's Assembly in Pyongyang, pledging to permanently cement the country as a nuclear state. He condemned recent US military strikes on Cuba, Venezuela, and Iran as tyrannical and warned that expanding North Korea's long-range nuclear arsenal would protect against American aggression. He also announced that two strategic mobile intercontinental ballistic missile (ICBM) units will enter combat alert status in January 2027.",
+   "pointers": [
+    "Speech delivered at North Korea's Supreme People's Assembly in Pyongyang on December 29, 2026.",
+    "Condemned US airstrikes on Cuba following military actions in Venezuela and Iran.",
+    "Announced two new strategic units handling mobile ICBMs will enter combat alert status in January 2027.",
+    "Demanded the US drop denuclearization demands as a precondition for resuming talks.",
+    "Confirmed meeting Chinese President Xi Jinping twice in 2026 in Pyongyang and Beijing.",
+    "Defended adding mines and anti-tank barriers to physically sever border ties with South Korea."
+   ],
+   "examAngle": "Questions may focus on North Korea's leadership, nuclear stance, or East Asian security dynamics.",
+   "interviewQ": "How should international non-proliferation frameworks adapt when states link nuclear deterrence directly to regime survival?",
+   "upsc": "GS2: International relations - Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "ICBM",
+     "meaning": "Intercontinental Ballistic Missile designed for long-range weapon delivery."
+    }
+   ],
+   "quiz": {
+    "q": "When are North Korea's two new strategic mobile ICBM units scheduled to enter combat alert status?",
+    "options": [
+     "March 2027",
+     "January 2027",
+     "December 2026",
+     "June 2027"
+    ],
+    "answer": 1,
+    "explain": "Kim Jong Un stated that two strategic military units handling mobile ICBMs will enter combat alert status in January 2027."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country/articleshow/137155490.cms"
+    }
+   ],
+   "id": "d20261230-026"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Five tech CEOs to testify before US House panel on AI safety",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Chief executive officers of five major technology and artificial intelligence companies have agreed to testify before the US House Energy and Commerce Committee on February 9, 2027. Incoming committee chairman Representative Frank Pallone Jr. announced the hearing to establish enforceable guardrails for artificial intelligence. The announcement follows a 10-point plan released by incoming House Speaker Hakeem Jeffries that proposes mandatory AI shutdown mechanisms.",
+   "pointers": [
+    "Hearing scheduled for February 9, 2027, before the US House Energy and Commerce Committee.",
+    "Organised by incoming committee chairman Representative Frank Pallone Jr.",
+    "Witnesses include Sundar Pichai, Sam Altman, Elon Musk, Mark Zuckerberg, and Dario Amodei.",
+    "All five CEOs agreed to testify voluntarily without requiring subpoenas.",
+    "Follows a 10-point AI safety plan released by incoming House Speaker Hakeem Jeffries."
+   ],
+   "examAngle": "Questions may test knowledge of major tech CEOs and global AI regulatory frameworks.",
+   "interviewQ": "Should artificial intelligence development be governed by statutory state standards or self-regulation by technology firms?",
+   "upsc": "GS3: Science and Technology - developments and their applications and effects in everyday life",
+   "keyTerms": [
+    {
+     "term": "Frontier AI",
+     "meaning": "Cutting-edge foundation models that possess advanced capabilities in artificial intelligence."
+    }
+   ],
+   "quiz": {
+    "q": "Who is the incoming chairman of the US House Energy and Commerce Committee who called the February 2027 AI hearing?",
+    "options": [
+     "Hakeem Jeffries",
+     "Frank Pallone Jr.",
+     "Sam Altman",
+     "Greg Brockman"
+    ],
+    "answer": 1,
+    "explain": "Representative Frank Pallone Jr. announced the hearing as incoming chairman of the House Energy and Commerce Committee."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece"
+    }
+   ],
+   "id": "d20261230-027"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "India examines entry refusal of Maldivian presidential aide at Chennai airport",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's Ministry of External Affairs confirmed it is examining an incident where Mohamed Ikram Abdul Latheef, Under Secretary for Strategic Communications in the Maldivian President's Office, was denied entry at Chennai airport. Latheef arrived from Sri Lanka on a private family trip when immigration authorities questioned him and returned him to the Maldives after six hours. Government sources indicated he may have attempted entry using an incorrect visa category.",
+   "pointers": [
+    "Latheef is the Under Secretary for Strategic Communications in the Maldivian President's Office.",
+    "Arrived in Chennai from Sri Lanka on December 28, 2026, for a private family holiday.",
+    "Detained and questioned for six hours before being sent back to the Maldives.",
+    "MEA spokesperson Randhir Jaiswal confirmed the Indian government is examining the matter.",
+    "An Indian government source suggested entry denial was due to an incorrect visa type."
+   ],
+   "examAngle": "May be asked in international relations contexts regarding India-Maldives bilateral ties and immigration protocols.",
+   "interviewQ": "How do minor administrative disputes like visa denials affect diplomatic efforts between neighboring countries?",
+   "upsc": "GS2: International relations - India and its neighborhood-relations",
+   "keyTerms": [
+    {
+     "term": "Diplomatic immunity",
+     "meaning": "Exemption from host nation laws granted to foreign diplomats, which does not cover private visits without valid visas."
+    }
+   ],
+   "quiz": {
+    "q": "Who is the Ministry of External Affairs spokesperson who stated that India is examining the Maldivian official's entry refusal?",
+    "options": [
+     "Arindam Bagchi",
+     "Vinay Kwatra",
+     "Randhir Jaiswal",
+     "Mohamed Muizzu"
+    ],
+    "answer": 2,
+    "explain": "MEA spokesperson Randhir Jaiswal confirmed that the Indian government is examining the incident at Chennai airport."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html"
+    }
+   ],
+   "id": "d20261230-028"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Malaysian Prime Minister Anwar Ibrahim drops deputy PM Ahmad Zahid",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Malaysian Prime Minister Anwar Ibrahim has removed Ahmad Zahid Hamidi from his position as deputy prime minister. Anwar offered Zahid a new role within the government administration as part of executive portfolio changes.",
+   "pointers": [
+    "Prime Minister Anwar Ibrahim announced executive portfolio changes in Malaysia.",
+    "Ahmad Zahid Hamidi was dropped from the position of deputy prime minister.",
+    "Zahid was offered an alternative government role by the Prime Minister.",
+    "Zahid previously served as deputy prime minister in Anwar's coalition government."
+   ],
+   "examAngle": "Questions may cover political leaders and government restructuring in Southeast Asian nations.",
+   "interviewQ": null,
+   "upsc": "GS2: International relations - Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [],
+   "quiz": {
+    "q": "Which Malaysian leader was dropped as deputy prime minister by Prime Minister Anwar Ibrahim in December 2026?",
+    "options": [
+     "Mahathir Mohamad",
+     "Muhyiddin Yassin",
+     "Ismail Sabri Yaakob",
+     "Ahmad Zahid Hamidi"
+    ],
+    "answer": 3,
+    "explain": "Malaysian Prime Minister Anwar Ibrahim dropped Ahmad Zahid Hamidi from his post as deputy prime minister."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5"
+    }
+   ],
+   "id": "d20261230-029"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Gaza death toll passes 75,000 as conflict violence persists",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The total death toll in Gaza has passed 75,000 since 2023, according to health officials. About 85 people have been killed in airstrikes and shootings since Israel's Prime Minister Gadi Eisenkot took office on December 10, 2026. More than 1,700 Palestinians have died since a US-brokered ceasefire was implemented in October 2025.",
+   "pointers": [
+    "Total Palestinian death toll in Gaza surpassed 75,000 since 2023.",
+    "Gadi Eisenkot assumed office as Israel's Prime Minister on December 10, 2026.",
+    "Over 1,700 Palestinians killed since the US-brokered ceasefire in October 2025.",
+    "Over 1,000 deaths caused by unexploded ordnance in Gaza recorded since April 2025.",
+    "UN humanitarian envoy Ramiz Alakbarov highlighted severe ongoing shortages of food and essential supplies."
+   ],
+   "examAngle": "Focuses on global international conflicts, key diplomatic figures, and international humanitarian operations.",
+   "interviewQ": "Why do formal ceasefire agreements often fail to eliminate localized conflict violence in war-torn regions?",
+   "upsc": "GS2: International relations - Important International institutions, agencies and fora - their structure, mandate",
+   "keyTerms": [
+    {
+     "term": "Unexploded Ordnance",
+     "meaning": "Explosive weapons such as bombs or shells that failed to detonate when deployed, remaining dangerous."
+    }
+   ],
+   "quiz": {
+    "q": "Who took office as Israel's Prime Minister on December 10, 2026?",
+    "options": [
+     "Yair Lapid",
+     "Gadi Eisenkot",
+     "Benjamin Netanyahu",
+     "Naftali Bennett"
+    ],
+    "answer": 1,
+    "explain": "Gadi Eisenkot assumed office as Israel's Prime Minister on December 10, 2026."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+    }
+   ],
+   "id": "d20261230-030"
+  }
+ ]
+}
