@@ -1,0 +1,1550 @@
+{
+ "stories": [
+  {
+   "date": "2027-01-01",
+   "headline": "Oil prices spike as US weighs fresh strikes against Iran",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Global crude oil prices rose sharply following reports that US President Donald Trump discussed potential major combat operations against Iran with his national security team. Iranian Foreign Minister Abbas Araghchi declared that Iranian armed forces were ready for war, though Trump later stated there was nothing imminent.",
+   "pointers": [
+    "BBC reports Brent crude rose to $89.46 per barrel and WTI to $81.12; Times of India reports Brent topped $90 per barrel while WTI reached $80.87.",
+    "US President Donald Trump met Defence Secretary Pete Hegseth and military chief Gen Dan Caine at Mar-a-Lago to deliberate military options.",
+    "Iranian Foreign Minister Abbas Araghchi delivered warnings at the site of the Shajareh Tayyebeh Primary School in Minab, hit by a missile strike on 28 February.",
+    "BBC reports at least 156 people were killed in the Minab school strike; Al Jazeera puts the death toll at 175 children and teachers.",
+    "Foreign ministers from Qatar, Turkiye, Saudi Arabia, Egypt, and Pakistan planned visits to Tehran for regional diplomatic talks."
+   ],
+   "examAngle": "Questions may focus on Middle East geopolitics, Strait of Hormuz maritime security, and crude oil price volatility.",
+   "interviewQ": "How should India navigate its strategic autonomy and energy requirements amid escalating Middle East conflicts?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow waterway connecting the Persian Gulf and the Gulf of Oman, handling a major portion of global sea-borne petroleum trade."
+    }
+   ],
+   "quiz": {
+    "q": "Which waterway is central to the maritime trade tension between the US and Iran mentioned in the reports?",
+    "options": [
+     "Strait of Malacca",
+     "Strait of Hormuz",
+     "Bab-el-Mandeb Strait",
+     "Suez Canal"
+    ],
+    "answer": 1,
+    "explain": "The Strait of Hormuz is a key petroleum shipping choke point where attacks on commercial vessels and a US naval blockade have disrupted global energy trade."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+    }
+   ],
+   "id": "d20270101-001"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Avalanche buries Kashmir village in Gurez valley leaving dozens dead",
+   "category": "environment",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A massive avalanche triggered by heavy snowfall buried GG Sheikh village in northern Kashmir's Gurez valley, killing dozens of residents. Severe weather conditions and blocked mountain passes hampered rescue efforts by the Indian military and the National Disaster Response Force.",
+   "pointers": [
+    "The avalanche struck GG Sheikh village in the high-altitude Gurez valley near the Line of Control in Bandipora district.",
+    "Emergency teams worked to transport injured residents to a helipad in Usangam for airlifting to Bandipora.",
+    "Temperatures dropped to -13 degrees Celsius in Gulmarg and Pahalgam, while over 1,000 tourists were evacuated from Sonamarg.",
+    "Authorities issued avalanche warnings across 12 districts in Jammu and Kashmir.",
+    "BBC initially reported 31 dead and 25 missing; Union Minister Jitendra Singh and Reuters later put the death toll at 65."
+   ],
+   "examAngle": "Questions may test knowledge of high-altitude Himalayan geography, disaster risk reduction, and NDRF deployment.",
+   "interviewQ": "What structural and technological improvements can strengthen early warning and rescue operations in snowbound Himalayan valleys?",
+   "upsc": "GS3: Disaster management and disaster risk reduction",
+   "keyTerms": [
+    {
+     "term": "Line of Control",
+     "meaning": "The de facto military border dividing the Indian and Pakistani-administered parts of Jammu and Kashmir."
+    }
+   ],
+   "quiz": {
+    "q": "Through which high-altitude pass does the primary road connecting Gurez valley to the rest of Kashmir run?",
+    "options": [
+     "Rohtang Pass",
+     "Khardung La Pass",
+     "Razdan Pass",
+     "Zoji La Pass"
+    ],
+    "answer": 2,
+    "explain": "The Razdan Pass, located over 3,000 metres above sea level, provides the single road link connecting Gurez valley to Kashmir."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+    }
+   ],
+   "id": "d20270101-002"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "US raises tariffs on Canadian vehicles and auto parts to 35 percent",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "US President Donald Trump signed a proclamation raising customs duties on Canadian passenger vehicles and core auto parts from 25 percent to 35 percent. Canadian Prime Minister Mark Carney condemned the decision as an unjustified breach of trade commitments and warned of retaliatory action.",
+   "pointers": [
+    "US tariffs on imported Canadian passenger vehicles and core auto parts will rise from 25 percent to 35 percent within a week of Federal Register publication.",
+    "For vehicles covered under USMCA, the 35 percent duty applies exclusively to non-US component value.",
+    "The North American automotive sector directly employs 125,000 workers in Canada, 800,000 in Mexico, and 1 million in the US.",
+    "Through October 2026, total US-Canada trade in new cars, trucks, and auto components reached nearly $80 billion.",
+    "Trump had threatened a 50 percent tariff hike in August 2026; the final proclamation set the rate at 35 percent."
+   ],
+   "examAngle": "Questions may assess North American trade dynamics, tariff escalation mechanisms, and USMCA framework provisions.",
+   "interviewQ": "What impact do protectionist tariffs by major economies have on global supply chain stability?",
+   "upsc": "GS3: Indian economy - effects of globalization and international trade",
+   "keyTerms": [
+    {
+     "term": "USMCA",
+     "meaning": "The United States-Mexico-Canada Agreement, a trilateral trade deal replacing NAFTA."
+    }
+   ],
+   "quiz": {
+    "q": "Under USMCA rules cited by the White House, how will the new 35 percent tariff apply to qualifying Canadian vehicles?",
+    "options": [
+     "On total vehicle retail price",
+     "On non-US component value",
+     "On imported engine units only",
+     "On commercial freight trucks only"
+    ],
+    "answer": 1,
+    "explain": "For qualifying USMCA vehicles, the 35 percent duty applies only to the value of non-US component parts."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/articleshow/137213803.cms"
+    }
+   ],
+   "id": "d20270101-003"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "India notifies import duty cuts on British, Australian, and Norwegian goods",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Finance Ministry notified revised customs duties taking effect on January 1, 2027, under trade agreements with the UK, Australia, Norway, and EFTA. The tariff cuts lower import taxes on Scotch whisky, chocolates, cosmetics, premium vehicles, seafood, and agricultural products.",
+   "pointers": [
+    "The second tranche under the India-UK Comprehensive Economic and Trade Agreement covers over 3,000 tariff lines valued at $8.13 billion in imports.",
+    "Duty on UK sweet biscuits and gingerbread drops to 18 percent from 24 percent, while high-engine luxury car tariffs fall to 25-40 percent under quotas.",
+    "Under the Australia ECTA, tariffs on mid-tier Australian wines ($5-$15 per bottle) decline from 75 percent to 70 percent.",
+    "Customs duty on Australian seafood, macadamia nuts, avocados, and blueberries drops from 8.6 percent to 4.3 percent.",
+    "Mint reports applicable customs duty on eligible Scotch whisky falls from 75 to 71.1 percent; ET notes basic customs duty on specified UK spirits falls from 10 to 6.1 percent."
+   ],
+   "examAngle": "Questions may focus on India's bilateral Free Trade Agreements (FTAs), tariff reductions, and foreign trade policy.",
+   "interviewQ": "How do lower import tariffs under FTAs balance consumer benefits with the protection of domestic producers?",
+   "upsc": "GS3: Indian economy - trade policy and international agreements",
+   "keyTerms": [
+    {
+     "term": "Basic Customs Duty",
+     "meaning": "The standard tax levied on goods imported into India under the Customs Act, 1962."
+    }
+   ],
+   "quiz": {
+    "q": "Which trade agreement governs the tariff reductions on UK goods taking effect on January 1, 2027?",
+    "options": [
+     "India-UK CETA",
+     "India-Australia ECTA",
+     "India-EFTA TEPA",
+     "India-UAE CEPA"
+    ],
+    "answer": 0,
+    "explain": "The tariff reductions on British imports were notified under the second tranche of the India-UK Comprehensive Economic and Trade Agreement (CETA)."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGJEMlh1R1E0ZU1zTUNrVEFiaXVwU0g4UUJMektrYWVQanY5a0U4QWxTNDRiQUtFUk02LWtwOWhkZE8zVlgyaEwzRXFCUVJGTGotVjd6ZHdmSmNSS3lWT0JnaG1OMkZkd1o0YjNCdTF5T1U4cEU5XzlfajJzc3VtVmU2ZDhvR3lDcS1BSDRIQmVUeUR4SDE1aEI2M0FmNFpYeDBkbVVYQmRzYWFQYVZaN1ZrSnRmLW1OSjNzVmZNVUdBcmozUWxSTGRYOWhyWmVC0gHWAUFVX3lxTE0ydXVrMW44RFlRUy1vdDlZbnZYS2pDbXJacnFCQThUQ1ZadDJiQW82VTdHalRHY1VsRUhUSl9pVmJ6NlNObFBGYjFmS2RjUkdNTzRYVEptN2xJWlREZkdwbC1JV25ZT2pTa1FyYnM2cUM0bUo3WW84QUVidmo3TjJQaUJJbnRhT3ZCNmEwVWNHOU93S1FFaVVNQkVOeG04Z2k5RTZMcWVRWG9RcXRhX0VfZTA5SlJZbkFlZXl4NDF3bHQzdEh6YTRvdTUwblVZTTVSejJUZGc?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/new-uk-import-rules-from-jan-1-2027-johnnie-walker-cadbury-more-which-british-goods-are-getting-cheaper-in-ind-11798711003009.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQWVhMDVTMXB2NUF4eGNSSUE2aEdrcTdUOHhoRGVyVE5Sa1RNQlo4MkJuNWpVMVlYZjdSeE1ieC1XaUNiUHFVeUlQbWpPQ1hfSHpHUTEwNzY3Sy1ib1VkbW41OTRQMnJ3M2tvYmhGZnlJMDVGTFFKZndZdlM1ZjAwejJuekZFTlFIc3YyazNDckdaZmpqaGU3ck56WWwyVEtHNDQ0YkdTdk5LdVpvSG5udDlwdVhaSUt0OUZVOFgwRkZjRk91WS16WTlRRkZXRkJKS2hfTzNR0gHbAUFVX3lxTE9OTnEyOHFRck0wLU5yMG9ZY1hobjJaVFN5NlNkc095Tmd1ZzBBNTFWWlJfM2lyUWV4T3pHeWJsV1ExVDQwaTJ2bXNxVWJxcFp5eXc0WU9neXkyOVY5dFE1QlVVZHpncUxVT0g1TzRsSGY4SUF0VkowT19xQzVRUEZTTE9FVFFoRXg0R2tkblhtNUF1YUlTNndSQkVQdDg2RmRGdXl2Vnk2aHI1U0NtR2I2dWU0RWtOZjdjOGU4dU5uaWxKMXl1REdaX25yTzFnbjBRV1lEWTZyeVZUdw?oc=5"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-revises-customs-duties-on-multiple-imports-from-australia-and-norway/articleshow/137194116.cms"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY1JHODFsWExxY0ZlenlaX3JfblVoR3ZrbkZsSU1wV0oxejhjQl9FUExJLTJicnFMTEstR082WHBCaXRhV1V6S3l3SEI1LWc5VzRPT1k1d2IydGJMS0RjYVFaU1JReVUteEhZQzl4QXRieGhDT01YbzlhcWRBV2llS0ZFN2tmSHdFNGoxT1J1X0hVUWZYRHJJRExjTHRxYWdzNnRQSEtpQWV0UGlZWlJQVWUweW5GNzVIdmtieG5BNGtaT2dFbzJCcFdwQ091d2hTMUNN0gHYAUFVX3lxTE82YWx6NGVVclMwZEtkSjA0REwtcFN2RWN3blZmZHpBT0dDMkxhZGJvTUZKX051Uy1tVlFCV3lBb2gySUl4WEoxVDFNM2lLWUZVSEpDRk5SS2tRelR0N2FrZDJMWlZzRHdEclY2UVBQRGJJcUMxTHlmaVM1dExVVUFpczZud2dIRGtnd2tJX0l6OXJsR192cjZHZm1sckFBVVBZbVFUVFFNOUdubnNiSVZaX1NXUDdveG5iclBsVTlQQlk0Zm5lS2NPUDlPYl9Nekp1c1lTYzdrcQ?oc=5"
+    }
+   ],
+   "id": "d20270101-004"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "MoSPI releases 2022-23 GDP back series showing stronger post-pandemic recovery",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Ministry of Statistics and Programme Implementation released national accounts back-series data using 2022-23 as the new base year, updating historical economic data back to 1950-51. The revised figures show GDP grew 11.9 percent in FY22 and 10.6 percent in FY23, indicating a stronger post-pandemic recovery than recorded under the 2011-12 base year.",
+   "pointers": [
+    "Real GDP expanded by 11.9 percent in FY22 and 10.6 percent in FY23 under the 2022-23 series, up from 9.7 percent and 7.6 percent under the 2011-12 series.",
+    "The pandemic contraction in FY21 was revised to 4.1 percent, compared with the 5.8 percent decline estimated under the previous series.",
+    "Average annual GDP growth during 12 years of NDA rule (FY15 to FY26) stood at 6.1 percent, down from 6.3 percent under the old base year.",
+    "Growth during 10 years of UPA rule (FY05 to FY14) averaged 7.0 percent under the new series, up from 6.8 percent previously.",
+    "The new series replaces single deflation in manufacturing with double deflation, adjusting input and output prices separately."
+   ],
+   "examAngle": "Questions may cover base-year revisions, national income accounting, double deflation, and historical economic growth trends.",
+   "interviewQ": "Why are periodic revisions of GDP base years essential for reflecting structural shifts in an economy?",
+   "upsc": "GS3: Indian economy - national income accounting and GDP estimation",
+   "keyTerms": [
+    {
+     "term": "Double Deflation",
+     "meaning": "A national accounting method where output and intermediate input values are deflated separately using specific price indices to determine real value added."
+    }
+   ],
+   "quiz": {
+    "q": "Which accounting methodology did MoSPI adopt for the manufacturing sector in the 2022-23 GDP series?",
+    "options": [
+     "Single deflation",
+     "Chain-linked volume indexing",
+     "Implicit price deflator",
+     "Double deflation"
+    ],
+    "answer": 3,
+    "explain": "The new GDP series adopted double deflation for manufacturing, which separately adjusts output prices and input prices for inflation."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVGItdG1CZDNRY1F6UnZhUTRRWnhuR1BvSVFqYXBQNjdWV2hrOEhwQTBLdlJRZDVLcmo4ejl2TXd3VC1OWktIM21vTzhwT2Vxb1dhcVE0c0tlb0NyNFBzRnlERFFZYnQ1ejd6Z2xxelgzRk0wTEZhUHlocHozeDhRdmRhU1VmRWhEOFdHTlU2Y1FNSHlob2tsUHJnTk1uY1VCTDNCenQtc0FMOFRiTWVQTHBJRXdza1l3cy0xbUlPN3ZhbDBLd01wbU04WkzSAdIBQVVfeXFMT25oWm5aaGs0UUgyQ0hNQnRsY2dRMUxrdUhyQ0c1SUtYeENocVcwcVM0OU9pWlRkanFhWDRtWVdXMncyYi16U1NjTWlMQlFLY2lQeW1wNHYwVlpnbkVlZnZkYnllM0pya1pYUUxPTWdyendWczBUeTY2ZjJqdHZZeWZ5LVRybzFkbHVHcW5KQ2lGUDZFeXZpWnhXZDMyNXBRRFp2UDNWb3hEN3JPWUV4YWZjRWFVMVRXN1RmUFdBN0ZQekpVZVdGWk9IWWhGMmppSkt3?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/india-gdp-growth-new-back-series-indian-economy-11798720875405.html"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/business/economy/govt-releases-gdp-back-series-fy22-and-fy23-saw-double-digit-growth-11028373/"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/explained/explained-economics/india-gdp-back-series-historical-growth-data-1950-revision-explained-11028669/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece"
+    }
+   ],
+   "id": "d20270101-005"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "2026 was warmest year on record in India: IMD",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The India Meteorological Department announced that 2026 was India's warmest year since 1901, with annual mean temperatures 0.67 degrees Celsius above the long period average. Driven by a strong El Nino, the year surpassed the previous record set in 2024 and witnessed 1,778 deaths due to extreme weather events.",
+   "pointers": [
+    "Annual mean land surface air temperature was 0.67 degree Celsius above the long period average.",
+    "Surpassed the previous record of 2024, which was 0.65 degree Celsius above the long period average.",
+    "Total of 1,778 extreme weather deaths recorded, including 1,208 from lightning and thunderstorms.",
+    "Annual rainfall was 86 percent of the long period average, making it the sixth lowest since 1901.",
+    "El Nino is expected to persist till May 2027."
+   ],
+   "examAngle": "Important for UPSC Prelims regarding IMD climate data, El Nino impacts, and extreme weather statistics in India.",
+   "interviewQ": "How do phenomena like El Nino directly impact India's monsoon patterns and agricultural economy?",
+   "upsc": "GS3: Environment - Conservation, environmental pollution and degradation, environmental impact assessment",
+   "keyTerms": [
+    {
+     "term": "Long Period Average",
+     "meaning": "The average rainfall or temperature recorded over a specific region for a long period used as a baseline."
+    },
+    {
+     "term": "El Nino",
+     "meaning": "A climate pattern characterized by the warming of surface waters in the eastern equatorial Pacific Ocean."
+    }
+   ],
+   "quiz": {
+    "q": "According to the IMD, by how much was India's annual mean land surface air temperature above the long period average in 2026?",
+    "options": [
+     "0.54 degrees Celsius",
+     "0.65 degrees Celsius",
+     "0.67 degrees Celsius",
+     "0.87 degrees Celsius"
+    ],
+    "answer": 2,
+    "explain": "The IMD stated that the annual mean land surface air temperature in 2026 was 0.67 degrees Celsius above the long period average, making it the warmest year since 1901."
+   },
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/2026-was-warmest-year-on-record-in-india-since-1901-imd-101798769294940.html"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/india/india-hottest-year-2026-imd-report-11028959/"
+    }
+   ],
+   "id": "d20270101-006"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Centre extends cotton import duty exemption till June 2027",
+   "category": "economy",
+   "exams": [
+    "upsc",
+    "interview",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "The Department of Revenue extended the 11 percent customs duty exemption on cotton imports by six months until June 30, 2027. The move aims to bridge the domestic supply-demand gap and ease input costs for textile manufacturers ahead of free trade agreements.",
+   "pointers": [
+    "Customs duty exemption on cotton imports extended till June 30, 2027.",
+    "Estimated domestic cotton production for 2026-27 is 248 lakh bales against industry demand of around 354 to 360 lakh bales.",
+    "Aims to aid MSMEs and support the textile industry ahead of free trade agreements.",
+    "The 11 percent duty waiver was originally scheduled to expire on December 31, 2026."
+   ],
+   "examAngle": "Useful for UPSC GS3 questions on agricultural trade policies, industrial raw material security, and the textile sector.",
+   "interviewQ": "Why is duty-free import of cotton necessary for India despite being one of the world's largest cotton producers?",
+   "upsc": "GS3: Indian Economy - growth, development and employment, agricultural pricing and issues",
+   "keyTerms": [
+    {
+     "term": "Cotton Bale",
+     "meaning": "A standardized unit for packaging raw cotton, typically weighing 170 kg in India."
+    }
+   ],
+   "quiz": {
+    "q": "Until which date has the Centre extended the import duty exemption on cotton?",
+    "options": [
+     "March 31, 2027",
+     "June 30, 2027",
+     "December 31, 2027",
+     "March 31, 2028"
+    ],
+    "answer": 1,
+    "explain": "The Department of Revenue extended the 11 percent cotton import duty exemption by six months until June 30, 2027."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/cotton-import-duty-waiver-extension-a-new-year-gift-for-textile-industry-offers-relief-ahead-of-ftas/article71878931.ece"
+    }
+   ],
+   "id": "d20270101-007"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Trump urges use of 1954 law to target Cuba ties",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "US President Donald Trump issued a presidential memorandum directing federal agencies to explore prosecuting individuals and organizations linked to Cuba under the 1954 Communist Control Act. Free speech experts criticized the move as an unconstitutional attempt to chill dissent.",
+   "pointers": [
+    "Trump issued a presidential memorandum citing the 1954 Communist Control Act.",
+    "Addressed to the Justice Department, State Department, CIA, and Director of National Intelligence.",
+    "Aims to investigate persons and organizations involved with the Communist Cuban regime.",
+    "The Communist Control Act was originally signed by President Dwight D. Eisenhower in 1954.",
+    "Legal experts argue the directive violates First Amendment protections for freedom of speech and association."
+   ],
+   "examAngle": "Relevant for international relations and comparative studies on constitutional executive powers and civil liberties in the US.",
+   "interviewQ": "How do historic Cold War-era legislations continue to influence modern domestic political conflicts in western democracies?",
+   "upsc": "GS2: International Relations - Effect of policies of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Communist Control Act of 1954",
+     "meaning": "A US federal law enacted during the Red Scare that outlawed the Communist Party and restricted rights of its members."
+    }
+   ],
+   "quiz": {
+    "q": "Which US President originally signed the Communist Control Act into law in 1954?",
+    "options": [
+     "Harry S. Truman",
+     "Dwight D. Eisenhower",
+     "John F. Kennedy",
+     "Richard Nixon"
+    ],
+    "answer": 1,
+    "explain": "The Communist Control Act was signed into law by then-US President Dwight Eisenhower in 1954."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/articleshow/137214035.cms"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
+    }
+   ],
+   "id": "d20270101-008"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "India and Pakistan exchange lists of nuclear installations",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview",
+    "snap"
+   ],
+   "importance": 2,
+   "summary": "India and Pakistan have exchanged lists of their nuclear installations and facilities under a bilateral agreement that prohibits attacks on each other's atomic facilities. This 36-year-old diplomatic tradition continues annually on the first day of January despite broader geopolitical tensions.",
+   "pointers": [
+    "The exchange takes place annually on January 1.",
+    "It follows the bilateral agreement signed in December 1988.",
+    "The pact prohibits both nations from attacking listed nuclear installations.",
+    "Diplomatic channels in New Delhi and Islamabad executed the simultaneous exchange."
+   ],
+   "examAngle": "Can be asked as a factual current affairs question in UPSC Prelims regarding bilateral confidence-building measures.",
+   "interviewQ": "How effective are traditional confidence-building measures like the nuclear installations exchange in managing India-Pakistan relations?",
+   "upsc": "GS2: India and its neighborhood - relations",
+   "keyTerms": [
+    {
+     "term": "Confidence-Building Measure",
+     "meaning": "Actions taken by nations to reduce mistrust and prevent accidental military escalation."
+    }
+   ],
+   "quiz": {
+    "q": "The bilateral agreement between India and Pakistan prohibiting attacks on nuclear facilities was signed in which year?",
+    "options": [
+     "1985",
+     "1988",
+     "1991",
+     "1998"
+    ],
+    "answer": 1,
+    "explain": "The agreement on the prohibition of attack against nuclear installations and facilities was signed in December 1988."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/india-pakistan-to-swap-nuclear-info-today-inside-the-36-yr-old-tradition/articleshow/137214261.cms"
+    }
+   ],
+   "id": "d20270101-009"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Muizzu accuses neighbor of interference, faces backlash",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Maldives President Mohamed Muizzu claimed an unnamed neighboring country wanted to control the island nation and interfere in its domestic affairs, sparking sharp criticism from the Maldivian opposition. The diplomatic friction follows an incident where a Maldivian presidential office official was denied entry at Chennai airport.",
+   "pointers": [
+    "Muizzu claimed a neighbor wants to treat the Maldives as part of its territory and interfere in its affairs.",
+    "Maldivian opposition leader and former president Mohamed Nasheed condemned the remarks, stating picking fights with India harms national interests.",
+    "Bilateral tensions rose after Ikram Abdul Latheef, a senior undersecretary in Muizzu's office, was denied entry at Chennai airport on December 27.",
+    "Bilateral trade stood at $771.76 million in 2025-26, making India the Maldives' second-largest trading partner.",
+    "Muizzu later offered condolences to PM Modi over avalanche deaths in Jammu and Kashmir's Gurez Valley."
+   ],
+   "examAngle": "Crucial for UPSC GS2 questions on India's Neighborhood First policy and strategic dynamics in the Indian Ocean Region.",
+   "interviewQ": "How should India balance strategic friction with smaller neighboring nations while maintaining regional hegemony in the Indian Ocean?",
+   "upsc": "GS2: International Relations - India and its neighborhood- relations",
+   "keyTerms": [
+    {
+     "term": "Neighborhood First Policy",
+     "meaning": "India's diplomatic initiative prioritizing ties and economic cooperation with its immediate South Asian neighbors."
+    }
+   ],
+   "quiz": {
+    "q": "Which former Maldivian President criticized President Mohamed Muizzu for picking fights with India?",
+    "options": [
+     "Ibrahim Mohamed Solih",
+     "Abdulla Yameen",
+     "Mohamed Nasheed",
+     "Mohammed Waheed Hassan"
+    ],
+    "answer": 2,
+    "explain": "Former Maldivian President Mohamed Nasheed criticized Muizzu's comments, stating it is not in the Maldives' interest to continually pick fights with India."
+   },
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/india/muizzu-india-maldives-diplomatic-row-11028902/"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/world/maldives-president-mohamed-muizzu-india-sovereignty-remarks-mohamed-nasheed-backlash-chennai-airport-11028702/"
+    }
+   ],
+   "id": "d20270101-010"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Centre notifies Chief Justice appointments and transfers across five high courts",
+   "category": "polity",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "The Central Government notified the appointment of new chief justices for the high courts of Gujarat, Delhi, Telangana, Uttarakhand, and Tripura, alongside judicial transfers for Karnataka and Jharkhand. These changes follow recommendations made by the Supreme Court Collegium.",
+   "pointers": [
+    "Justice Manash Ranjan Pathak appointed Chief Justice of Gujarat High Court.",
+    "Justice P Sam Koshy appointed Chief Justice of Delhi High Court.",
+    "Justice Tapabrata Chakraborty appointed Chief Justice of Telangana High Court.",
+    "Justice Sudhir Singh appointed Chief Justice of Uttarakhand High Court.",
+    "Justice Vivek Singh Thakur appointed Chief Justice of Tripura High Court.",
+    "Justice Vibhu Bakhru transferred from Karnataka to Jharkhand, and Justice M.S. Ramachandra Rao moved from Tripura to Karnataka."
+   ],
+   "examAngle": "Important for polity questions regarding the appointment and transfer of high court judges under Articles 217 and 222 of the Constitution.",
+   "interviewQ": "How does the Collegium system function in the appointment and transfer of High Court Chief Justices in India?",
+   "upsc": "GS2: Indian Constitution - Appointment of judges and constitutional posts",
+   "keyTerms": [
+    {
+     "term": "Collegium System",
+     "meaning": "A body consisting of the Chief Justice of India and four senior-most judges of the Supreme Court that recommends appointments and transfers of judges."
+    }
+   ],
+   "quiz": {
+    "q": "Under which Article of the Constitution of India is the transfer of a Judge from one High Court to another effected by the President?",
+    "options": [
+     "Article 217",
+     "Article 222",
+     "Article 226",
+     "Article 235"
+    ],
+    "answer": 1,
+    "explain": "Article 222 of the Constitution of India provides for the transfer of a judge from one High Court to another by the President after consultation with the Chief Justice of India."
+   },
+   "sources": [
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-chief-justices-at-five-high-courts-564493"
+    },
+    {
+     "name": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/centre-clears-appointments-of-justice-vibhu-bakhru-as-jharkhand-hc-chief-justice-justice-ramachandra-rao-as-karnataka-hc-chief-justice-564507"
+    }
+   ],
+   "id": "d20270101-011"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "India delays UPI market-share cap, easing path for major apps",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India has delayed the implementation of the proposed market-share cap on the Unified Payments Interface (UPI). This decision provides immediate relief to dominant third-party application providers like PhonePe and Google Pay.",
+   "pointers": [
+    "The UPI market-share cap policy has been delayed by authorities.",
+    "The move eases regulatory pressure on dominant payment apps.",
+    "PhonePe and Google Pay are primary beneficiaries of the delay.",
+    "UPI transactions continue to grow rapidly across India's digital economy ecosystem."
+   ],
+   "examAngle": "Useful for economics and business questions surrounding digital payments regulation, fintech market concentration, and NPCI policies.",
+   "interviewQ": "What are the systemic risks associated with a duopoly or high market concentration in UPI payment applications?",
+   "upsc": "GS3: Indian Economy - Mobilisation of resources, growth and digital payments",
+   "keyTerms": [
+    {
+     "term": "Unified Payments Interface",
+     "meaning": "An instant real-time payment system developed by the National Payments Corporation of India facilitating inter-bank transactions."
+    }
+   ],
+   "quiz": {
+    "q": "Which institution operates and manages the Unified Payments Interface (UPI) framework in India?",
+    "options": [
+     "Reserve Bank of India",
+     "National Payments Corporation of India",
+     "Securities and Exchange Board of India",
+     "Telecom Regulatory Authority of India"
+    ],
+    "answer": 1,
+    "explain": "UPI is built and managed by the National Payments Corporation of India (NPCI)."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUtuenNTd3V4di1oRlJHTmwzenpkeFdmMXFCWlR6V2JFTGV0bmxLTFZxNXQyZGZwMFJnZE9aai1wYjVMZ2RfalRTdXEyamRyNjdnby0zeEFxcksxUndhYXB5d1JXQmZub3NWR1h5TTJwVWp0aXRSdXhyV19UcFU2dmJOazRyYlZUMjlxdXN1T3hnTjRCaWFuRUFwYzNQbFd5NEVnZ3Fxc3F6U2xwOF9yNTlR?oc=5"
+    }
+   ],
+   "id": "d20270101-012"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "RBI rolls out new customer protection norms and loan recovery rules",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "A comprehensive set of updated Reserve Bank of India rules came into effect, introducing partial payouts for low-value cyber frauds, tighter oversight on loan recovery agents, and restrictions on product mis-selling. Victims of unauthorized digital transactions can claim 85% of net loss capped at ₹25,000 under specific notification conditions.",
+   "pointers": [
+    "Victims of cyber fraud can claim a one-time lifetime payout covering 85% of net loss, capped at ₹25,000 for losses up to ₹50,000.",
+    "Complaints must be reported to banks and the National Cyber Crime Reporting Portal within five calendar days.",
+    "SMS alerts remain compulsory for electronic transactions above ₹500, while no fees can be charged for lower amounts.",
+    "Aggregate Ways and Means Advances (WMA) limit for State governments and UTs rises to ₹67,839 crore."
+   ],
+   "examAngle": "Crucial for banking awareness, financial sector regulations, and consumer protection in digital banking.",
+   "interviewQ": "How do the new RBI guidelines balance consumer liability with customer negligence in digital banking fraud cases?",
+   "upsc": "GS3: Indian Economy - Banking sector reforms and monetary policy",
+   "keyTerms": [
+    {
+     "term": "Ways and Means Advances",
+     "meaning": "Temporary loan facilities given by the RBI to the central and state governments to tide over mismatch in cash flows."
+    }
+   ],
+   "quiz": {
+    "q": "Under the new RBI customer liability norms effective January 2027, what is the maximum payout cap for qualifying low-value cyber fraud losses?",
+    "options": [
+     "₹10,000",
+     "₹25,000",
+     "₹50,000",
+     "₹1,00,000"
+    ],
+    "answer": 1,
+    "explain": "The RBI framework provides a one-time payout covering 85% of net loss, capped at ₹25,000, for qualifying gross losses up to ₹50,000."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-new-rules-on-fraud-misselling-kick-in-today/articleshow/137214211.cms"
+    }
+   ],
+   "id": "d20270101-013"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "US President Donald Trump appointed Environmental Protection Agency Administrator Lee Zeldin as acting United Nations ambassador, succeeding Mike Waltz. Waltz is returning to Washington to assume the role of White House press secretary.",
+   "pointers": [
+    "Lee Zeldin serves concurrently as EPA Administrator and acting U.S. Ambassador to the UN.",
+    "Mike Waltz leaves the UN post to become White House press secretary starting January 1.",
+    "Zeldin's acting tenure is legally limited to 210 days without formal Senate confirmation.",
+    "Control of the U.S. Senate shifts to the Democratic Party on January 3."
+   ],
+   "examAngle": "Useful for international relations questions involving US diplomatic leadership, multilateral bodies like the UN, and executive branch appointments.",
+   "interviewQ": "How do domestic political shifts in the United States affect its engagement with international multilateral bodies like the United Nations?",
+   "upsc": "GS2: International Relations - Important international institutions and grouping policies",
+   "keyTerms": [
+    {
+     "term": "Environmental Protection Agency",
+     "meaning": "An independent agency of the United States federal government tasked with environmental protection matters."
+    }
+   ],
+   "quiz": {
+    "q": "Who did Lee Zeldin succeed as the acting United States ambassador to the United Nations?",
+    "options": [
+     "Marco Rubio",
+     "Mike Waltz",
+     "Tammy Bruce",
+     "Joe Biden"
+    ],
+    "answer": 1,
+    "explain": "Lee Zeldin succeeded Mike Waltz, who returned to Washington to serve as White House press secretary."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-epas-lee-zeldin-will-serve-as-acting-us-ambassador-to-the-un-replacing-mike-waltz/articleshow/137213709.cms"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+    }
+   ],
+   "id": "d20270101-014"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Jet fuel prices cut by ₹19.68 per litre in second straight monthly reduction",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "State-owned oil firms reduced aviation turbine fuel (ATF) prices by ₹19.68 per litre, tracking softening international benchmark rates. This follows a previous reduction of ₹23.5 per litre in December, offering relief to domestic airlines operating on thin margins.",
+   "pointers": [
+    "ATF prices dropped to ₹95.327 per litre from ₹115.008 per litre in Delhi.",
+    "This marks the second consecutive monthly reduction after a ₹23.5 per litre cut on December 1.",
+    "Domestic and commercial LPG rates, along with petrol and diesel prices, remained unchanged.",
+    "Jet fuel accounts for up to 40% of the operating costs of airlines."
+   ],
+   "examAngle": "Important for economics questions on energy pricing, international crude benchmarks, and transport sector input costs in India.",
+   "interviewQ": "How do fluctuations in international crude oil prices and jet fuel costs impact the financial viability of domestic aviation companies in India?",
+   "upsc": "GS3: Indian Economy - Energy security, infrastructure, and pricing mechanisms",
+   "keyTerms": [
+    {
+     "term": "Aviation Turbine Fuel",
+     "meaning": "A specialized type of petroleum-based fuel used to power aircraft-turbine engines."
+    }
+   ],
+   "quiz": {
+    "q": "What proportion of operating costs for domestic airlines is typically accounted for by aviation turbine fuel (ATF)?",
+    "options": [
+     "Up to 10%",
+     "Up to 25%",
+     "Up to 40%",
+     "Up to 60%"
+    ],
+    "answer": 2,
+    "explain": "Jet fuel accounts for up to 40% of the operating costs of airlines."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/jet-fuel-prices-cut-in-second-straight-monthly-reduction-lpg-prices-international-benchmarks-101798773236609.html"
+    }
+   ],
+   "id": "d20270101-015"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Anthropic blocks hack attempt as Google AI code is stolen",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Anthropic thwarted an attempted cyberattack on its systems around the time hackers stole software code from two of Google's AI models on December 24 and 25. The incidents highlight escalating cybersecurity vulnerabilities targeting major artificial intelligence firms.",
+   "pointers": [
+    "Google disclosed that hackers copied code on December 24 and 25 from its Gemini 4 Hydrogen and Gemini 4 Carbon models.",
+    "Anthropic CEO Dario Amodei confirmed on X that his firm avoided being compromised in a parallel hacking campaign.",
+    "Google stated there were no signs of model tampering, insider involvement, or unauthorized access to user data.",
+    "SpaceX used Anthropic's Claude models for over a year to train Grok via distillation before cutting off access in November."
+   ],
+   "examAngle": "Can be asked as a current affairs MCQ on recent cybersecurity breaches affecting major artificial intelligence labs.",
+   "interviewQ": "How do recent high-profile breaches at AI firms impact the race for artificial intelligence supremacy and regulatory oversight?",
+   "upsc": "GS3: Science and Technology - Awareness in the fields of IT and Computers",
+   "keyTerms": [
+    {
+     "term": "AI Distillation",
+     "meaning": "A technique where one artificial intelligence model is trained using responses generated by another model."
+    }
+   ],
+   "quiz": {
+    "q": "Which two artificial intelligence models had their software code stolen by hackers on December 24 and 25?",
+    "options": [
+     "Claude 3 and Claude 3.5",
+     "Gemini 4 Hydrogen and Gemini 4 Carbon",
+     "GPT-5 and GPT-6 Cyber",
+     "Grok 2 and Grok 3"
+    ],
+    "answer": 1,
+    "explain": "Google disclosed that hackers accessed code from two of its newly tested models, Gemini 4 Hydrogen and Gemini 4 Carbon."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece"
+    }
+   ],
+   "id": "d20270101-016"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Britain enacts landmark law to create smoke-free generation",
+   "category": "polity",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Britain has implemented an anti-smoking law that permanently bans tobacco sales to anyone born after December 31, 2008. The legislation forms part of a public health strategy to eliminate smoking for future generations.",
+   "pointers": [
+    "The Tobacco and Vapes Act 2026 passed overwhelmingly with cross-party support in the UK Parliament in April.",
+    "Anyone born after December 31, 2008, faces a lifetime ban on buying tobacco products, herbal items, and cigarette wrapping papers.",
+    "University College London estimated that 360 young adults aged 18 to 25 take up smoking daily in the United Kingdom.",
+    "Official figures show smoking causes about 80,000 deaths annually in the UK, remaining the primary preventable cause of death."
+   ],
+   "examAngle": "Useful for questions on global public health policies, legislative precedents, and preventive healthcare measures.",
+   "interviewQ": "Should countries with high tobacco consumption adopt total generational bans similar to the United Kingdom's new legislation?",
+   "upsc": "GS2: Governance - Issues relating to Development and Management of Social Sector/Services relating to Health",
+   "keyTerms": [
+    {
+     "term": "Generational Tobacco Ban",
+     "meaning": "A public health policy that permanently outlaws the sale of tobacco products to anyone born after a specified cutoff date."
+    }
+   ],
+   "quiz": {
+    "q": "Under Britain's anti-smoking law effective January 1, 2027, tobacco sales are banned for anyone born after which date?",
+    "options": [
+     "December 31, 2004",
+     "December 31, 2006",
+     "December 31, 2008",
+     "December 31, 2010"
+    ],
+    "answer": 2,
+    "explain": "The landmark UK law bans tobacco sales to anyone born after December 31, 2008."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece"
+    }
+   ],
+   "id": "d20270101-017"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "France takes down ID and passport website after hacks",
+   "category": "defence",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "France faced an unprecedented wave of AI-powered cyberattacks, prompting authorities to temporarily pull offline national identity, passport, and driving licence processing websites after personal data was stolen.",
+   "pointers": [
+    "Prime Minister Lecornu highlighted the unprecedented scale of the ongoing AI-driven cyberattack wave.",
+    "The official French website handling IDs, passports, and driving licences was taken offline temporarily as a precautionary measure.",
+    "User personal data was compromised in what marks the second major security breach for the portal in 2026."
+   ],
+   "examAngle": "Can be asked in current affairs regarding critical infrastructure vulnerabilities and state-level cybersecurity threats.",
+   "interviewQ": "How should national governments balance the digitization of citizen services with escalating risks from advanced AI-driven cyberattacks?",
+   "upsc": "GS3: Security Challenges and their Management in Border Areas - Linkages of Organized Crime with Cyber Security",
+   "keyTerms": [
+    {
+     "term": "Critical Infrastructure Cyberattack",
+     "meaning": "Malicious digital intrusions targeting essential government, administrative, or commercial systems to disrupt services or steal data."
+    }
+   ],
+   "quiz": {
+    "q": "Which critical citizen service website was temporarily pulled offline in France following a data breach?",
+    "options": [
+     "Tax and revenue portal",
+     "ID, passport, and driving licence processing website",
+     "National healthcare and insurance portal",
+     "Military recruitment and veteran portal"
+    ],
+    "answer": 1,
+    "explain": "The French website for processing ID cards, passports and driving licences was temporarily taken offline after user data was stolen."
+   },
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0JRMUc1eVVpU1BPNmxBY1lBWWU4SUtnVDhoYUtqVUR2Q3NRUW0welFUZ2FRczZuZjRiSWhSN0xnWXdVZW9mSzRTa0VxcW5WWXJjaXQwWXcxSFlwUjZaRWtjeEVmcHoyMVBMaFhWQ1k0OWZuZVplSmkyWEdfTXN4dkw5djlwU2xVMm5FU2Z6N0Y3a1VEZURYcG9R0gGaAUFVX3lxTFB6bk9qOGk3TGFxY2VYMmVEeS0zVlVoTjViaXY3TWxQcU9mRG5LMFBJN2ZFMVU3QmdVTnVLZFJ6R21zM2FhOGhMeVVGMm1MNnJsbUEwdWF2RW9oTVJGVGpCZWNLb2c2clNWZjRJMDY3SS03aGZYSHpFRnRZakhfcmhrRkwxREI5NU1LNUlpMWIxajdNRzhKM25sNVE?oc=5"
+    }
+   ],
+   "id": "d20270101-018"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "India's April-November fiscal deficit hits 63.2% of full-year target",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India's fiscal deficit widened to Rs 10.71 lakh crore, or 63.2% of the full-year budget estimate, during the first eight months of FY27. Elevated subsidy spending and expenditure growth outpacing revenue receipts placed pressure on government finances.",
+   "pointers": [
+    "Controller General of Accounts data showed the April-November fiscal deficit reached Rs 10.71 lakh crore.",
+    "Mint puts the full-year fiscal deficit target at Rs 16.96 lakh crore (4.3% of GDP); BusinessLine notes a fiscal deficit touch of 63% of Budget Estimates while Mint states 63.2%.",
+    "Capital expenditure reached Rs 7.54 lakh crore, accounting for 61.8% of the annual budget estimate.",
+    "Major subsidy spending stood at Rs 2.87 lakh crore, representing 70% of the annual allocation."
+   ],
+   "examAngle": "Crucial for questions on fiscal management, deficit targets, tax collections, and macroeconomic indicators in India.",
+   "interviewQ": "What are the primary factors driving the expansion of India's fiscal deficit in the first eight months of the fiscal year?",
+   "upsc": "GS3: Indian Economy - Budgeting, Fiscal Policy, and Mobilization of Resources",
+   "keyTerms": [
+    {
+     "term": "Fiscal Deficit",
+     "meaning": "The gap between total government expenditure and non-debt receipts, indicating total borrowing requirements."
+    }
+   ],
+   "quiz": {
+    "q": "What percentage of the full-year budget estimate did India's fiscal deficit reach during the April-November period of FY27 according to CGA data?",
+    "options": [
+     "52.5%",
+     "58.4%",
+     "63.2%",
+     "70.0%"
+    ],
+    "answer": 2,
+    "explain": "The fiscal deficit reached Rs 10.71 lakh crore, amounting to 63.2% of the full-year budget estimate."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/economy/india-fiscal-deficit-november-revenue-receipts-subsidy-spending-government-finances-11798698634916.html"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM0lvUndNbEphZVBMVlREbEFVVmNySDlsZF9OTldfQnl2ZTFaUUdnTm1zNUxSdk5jZF9rWkpodUxoZkt2TnRNY21Tcy1TTGtKOVAtSFlRSkZxSmlwNzRqRTZSTkU3cHhsb2dwajk2S3FVc2RhVGVjNjZrejFrWlNMMTMyallrRzNyVHdFU19QeTJENjdOSkYwcEdPb05zTThKcjhnazJreFN0am9Ec09EWmlXYzZ5SVd3NHo0S2stNktuVDBJcjFMTWhsTU5BMElWLTNHSXhn0gHbAUFVX3lxTE1PNkh6cVh0X2ZhSVdOUDBXbFI4OEh4YmpkM0tWQS0yeGdlaFFNNGcxSGFRYW5hUWNlU2RjdmdianZoSGw4RGZpYjN4Skg2RmFLbXdjQWNGVEcwaUo0S0MtMkd4Z3VBajNrblB5X0czaHhXTzBkS2dYaURSUWVDbEVweXVtdVpENXo2N0JiZUx6eTNjUVVfUXBRdDUzRk9GaVg5azNKTHZIaU54VTRGN2lCUmVmM09VZHNwNS03Z25JdGFoOVZTVGEwSERyeWx6bGhxaXlvS2ZMUUlGTQ?oc=5"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSXVXcEFBN3VUbWVsSmx3ZVhmY0dfS0FFaDFmSUVhOG1LR1Q1VTVYeUhMSHo4czhOemE0RlladUlPVE9UWU9CWnZqbTdXbm41Q2MwbUFyZUJ5UE13akVncElRREM1alplZG1MNjlMdFJ3STRHUm1BT2tnYXNGNEg3cXl1OUs5UEJCMDMxQ2x6NU0xWDhFcU03dkdzWHFJOWxrZzkwdXVBb2VZLWRNMHhJYjZhT3pQX25tYmZ5aXlTVHZjOGU1Y3loc09RNkVjY25nczVzR0N4SdIB3AFBVV95cUxPR0gyU193TGhmc3NrMTZGX280Yjc2ZTVHczRpVDhSbnFHOU45WW1VaVc3OGlfNk5wZ0lpaTNzdVhwRVZ6MXpjMTVRVzVmMXlDSUtVV3BZWTMzY2FLSDhOZl9mYjZTS0JRYmoxREpFb3A4Wmk3emNPTHhaakp4NGF2V2lBSFBjUnlXNnk4eHc3RUl6eUctbVZVXzc5VXZOWXRGRVFGNGd0VHlGYk14MmItSmRldlRDV24tRWlRSTM5OG1hTHNLY055eTluWEhtLWowYk5QRnhKeFlyTmRH?oc=5"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/capex-grows-by-over-146-in-april-nov/article71876670.ece"
+    }
+   ],
+   "id": "d20270101-019"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "China cuts import tariffs on 936 product categories",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "China implemented new trade rules on January 1, 2027, reducing provisional import tariffs on 936 product categories while introducing stricter export regulations and technology transfer restrictions. The changes impact Indian exporters across pharma, shrimp, and EV sectors.",
+   "pointers": [
+    "China lowered provisional import tariffs on 936 product categories, benefiting Indian pharmaceutical firms like Sun Pharma and Dr Reddy's.",
+    "Shrimp aquaculture exporters such as Avanti Feeds gain from reduced tariffs on feed-grade shrimp meal.",
+    "Removal of VAT export rebates on battery products increases cost pressures for Indian EV manufacturers dependent on Chinese components.",
+    "China also imposed licensing restrictions on tunnel-boring machines and heavy excavators, potentially impacting infrastructure projects."
+   ],
+   "examAngle": "Important for questions on international trade policy, bilateral trade dynamics between India and China, and sectoral impacts.",
+   "interviewQ": "How will China's new trade rules and tariff adjustments impact Indian manufacturing and export sectors?",
+   "upsc": "GS2: International Relations - Bilateral, Regional and Global Groupings and Agreements involving India",
+   "keyTerms": [
+    {
+     "term": "Provisional Import Tariffs",
+     "meaning": "Temporary tax rates levied on imported goods by a government to regulate domestic market supply and trade balances."
+    }
+   ],
+   "quiz": {
+    "q": "How many product categories had their provisional import tariffs reduced under China's trade rules effective January 1, 2027?",
+    "options": [
+     "500",
+     "750",
+     "936",
+     "1,200"
+    ],
+    "answer": 2,
+    "explain": "China reduced provisional import tariffs across 936 product categories starting January 1, 2027."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html"
+    }
+   ],
+   "id": "d20270101-020"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "India, USA and three others secure direct LA28 cricket spots",
+   "category": "sports",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India, hosts USA, Great Britain, Australia and South Africa have secured direct qualification for the men's T20 cricket event at the 2028 Los Angeles Olympics based on ICC rankings, with the Indian women's team also qualifying. Cricket returns to the Olympic programme after a gap of 128 years at the Fairgrounds Cricket Stadium in Pomona.",
+   "pointers": [
+    "Cricket returns to the Olympics after 128 years in the T20 format",
+    "Direct men's qualifiers: India, USA, Great Britain, Australia and South Africa",
+    "Sixth and final men's spot to be decided at a qualifier in Bangladesh from February 5 to 13, 2028",
+    "Indian women's team also secured direct qualification",
+    "Matches will be played at Fairgrounds Cricket Stadium in Pomona, Southern California"
+   ],
+   "examAngle": "Candidates should note the format (T20) and the return timeline (128 years) of cricket at the LA28 Olympics.",
+   "interviewQ": "What impact do you think cricket's inclusion in the Olympic Games will have on its global expansion, particularly in non-traditional markets like the United States?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "LA28",
+     "meaning": "The 2028 Summer Olympic Games to be held in Los Angeles, United States."
+    },
+    {
+     "term": "T20 format",
+     "meaning": "Twenty20 cricket, the short format chosen for the Olympic return."
+    }
+   ],
+   "quiz": {
+    "q": "In which format will cricket be played at the 2028 Los Angeles Olympics?",
+    "options": [
+     "ODI",
+     "Test",
+     "T10",
+     "T20"
+    ],
+    "answer": 3,
+    "explain": "Cricket will make its return to the Olympics at LA28 in the T20 format."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sport/cricket/india-hosts-usa-among-5-teams-to-secure-direct-qualification-in-mens-cricket-event-at-la-olympics/article71877741.ece"
+    }
+   ],
+   "id": "d20270101-021"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "UN General Assembly adopts trimmed $3.39 billion budget for 2027",
+   "category": "international",
+   "exams": [
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The UN General Assembly adopted a trimmed budget of $3.39 billion for the year 2027. The session also marked the close of the UN chief's tenure as he paid tribute to fallen personnel.",
+   "pointers": [
+    "UN General Assembly adopted a $3.39 billion budget for 2027",
+    "The budget figure represents a trimmed financial plan for the global body",
+    "Outgoing UN chief laid a wreath in honour of fallen UN personnel",
+    "The session coincided with the conclusion of the UN chief's tenure at year-end 2026"
+   ],
+   "examAngle": "UPSC aspirants can cite UN budgetary figures and administrative procedures in questions relating to international organizations.",
+   "interviewQ": "How does the UN fund its annual budget, and what are the primary challenges in securing timely contributions from member states?",
+   "upsc": "GS2: Important International institutions, agencies and fora - structure, mandate",
+   "keyTerms": [
+    {
+     "term": "UN General Assembly",
+     "meaning": "The main deliberative, policy-making and representative organ of the United Nations."
+    }
+   ],
+   "quiz": {
+    "q": "What is the approved UN budget amount for 2027 adopted by the General Assembly?",
+    "options": [
+     "$2.89 billion",
+     "$3.39 billion",
+     "$4.12 billion",
+     "$5.00 billion"
+    ],
+    "answer": 1,
+    "explain": "The UN General Assembly adopted a trimmed budget of $3.39 billion for 2027."
+   },
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tajgxbnl3UkJKbl9kaFFmQWVtUlFMcnh6LTloeHNwX0Nkd0h5ZGhaQUdMMndhbC13bDJha1BXQ093eHRvRjBhbmt6UDJ5SjBIdFJiODNlRQ?oc=5"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKTzNGUUp0V2VMVGx0X2ZVUFk5VFo4cHZmWUJtZ09ZV0N2SG1WbmNNMU42a09ZZ1Y3ZU1rX2ZfakVCZ2w0cTFDa2lHbVFXeGtYbDBZSHpnVQ?oc=5"
+    }
+   ],
+   "id": "d20270101-022"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Zoho reports security breach after employee accounts compromised",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Zoho Corporation issued a security notice stating that customer records were exposed after two employee accounts were compromised in a social engineering attack. The company confirmed that data stored directly within Zoho applications remained unaffected and customer passwords were safe.",
+   "pointers": [
+    "Two employee accounts were compromised in a social engineering attack",
+    "Customer passwords, authentication tokens and financial account numbers were not exposed",
+    "Data stored in Zoho applications remains unaffected",
+    "Company advised customers to be cautious of suspicious messages or payment requests"
+   ],
+   "examAngle": "Business and management students should note how corporate entities handle cybersecurity disclosures and incident transparency.",
+   "interviewQ": "How should technology companies balance transparency with customer reassurance during a data security incident?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Social engineering attack",
+     "meaning": "Manipulating individuals into divulging confidential information or granting unauthorized system access."
+    }
+   ],
+   "quiz": {
+    "q": "Which of the following was confirmed to be safe during the recent Zoho security incident?",
+    "options": [
+     "Employee email passwords",
+     "Customer passwords and financial account numbers",
+     "Internal server hardware",
+     "Physical office records"
+    ],
+    "answer": 1,
+    "explain": "Zoho explicitly stated that customer passwords, authentication tokens and financial account numbers were not exposed."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnVrbVNUSkM5MkkwYTJQUHdUZ3pNTzJ0OFIzV2NDRkdLR0pzejJxYVZRc05zVllvOGQzQ2tadTM3TU5LV2NqeHBDYXJUSFpUSDBRcW5WYnQzLXVRLUt3TGJILVcyM1JvaDYxMko4NWRvdDJTS2h1cldLYkoyNXNIdURpN3ZVVS01SWIzNU5NWHBXUnRCVHRJX1hUNll3SEJURVJjalYxV3ZqZTZJRWVuVG9Oc3ctNnBBSnZIYzk3eExpOFBfVEIwMWxiZncwYjkwZGIwUtIB2gFBVV95cUxNcU9TYk5kclprVkZWaUI1bThhdU9BcldVM05CM2JwTjQ2RWtLNUQwTS1qcm02UzdwSUt3Y3VhSm9kamd2ektzQzlrREQzYVBzNTU2bmRNdzRWNHRoUG5NOEFQUnNRV3pIbGNGSFBsRUk5ZkExVHd5U0ktc2Zvb3VzYXp4blFnUzZESkx1TGVYbHlQYnhVVktrX1dXcE1OYjFQYl9FREJKeFFSa2pLTUdMVC01dXpEZ3YzTmZyNWFULXBtWnFpTnJaRzBLX3NmV01zRG8xdVVWWjVaQQ?oc=5"
+    }
+   ],
+   "id": "d20270101-023"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Two Indian seafarers missing after tanker attacked near Strait of Hormuz",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Two Indian seafarers are missing after a Liberia-flagged oil tanker, MT Al Faya, carrying 13 Indians was struck by a projectile near the Strait of Hormuz. This incident follows an attack days prior on MV Ocean Freedom, which resulted in the death of an Indian crew member.",
+   "pointers": [
+    "Liberia-flagged VLCC MT Al Faya was carrying 13 Indian seafarers",
+    "Vessel was struck by a projectile while heading towards Fujairah on December 31, 2026",
+    "Three crew members are missing, including two Indian nationals",
+    "Union Shipping Minister Sarbananda Sonowal confirmed firefighting and rescue operations",
+    "Comes days after an attack on MV Ocean Freedom killed Indian seafarer Tudar Bellarmine Fernando"
+   ],
+   "examAngle": "UPSC GS2 questions on security challenges in critical global trade chokepoints like the Strait of Hormuz can draw directly on this event.",
+   "interviewQ": "How should India navigate its diplomatic and energy security interests amidst escalating maritime security threats in the Middle East?",
+   "upsc": "GS2: India and its neighbourhood- relations; Bilateral, regional and global groupings involving India",
+   "keyTerms": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A critical maritime chokepoint between the Persian Gulf and the Gulf of Oman carrying a vast portion of global oil shipments."
+    },
+    {
+     "term": "VLCC",
+     "meaning": "Very Large Crude Carrier, a type of large oil tanker."
+    }
+   ],
+   "quiz": {
+    "q": "Name the oil tanker struck by a projectile near the Strait of Hormuz on December 31, 2026, leaving two Indian seafarers missing.",
+    "options": [
+     "MV Ocean Freedom",
+     "MT Al Faya",
+     "MS Atlantic Star",
+     "MV Pride of India"
+    ],
+    "answer": 1,
+    "explain": "The Liberia-flagged VLCC MT Al Faya was struck by a projectile, leading to missing Indian crew members."
+   },
+   "sources": [
+    {
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/india/two-indian-seafarers-missing-oil-tanker-attack-strait-of-hormuz-mt-al-faya-11029082/"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/two-indian-seafarers-missing-after-liberia-flagged-tanker-hit-near-strait-of-hormuz-101798769540338.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5"
+    }
+   ],
+   "id": "d20270101-024"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "New accounting standard Ind AS 118 to change profit reporting from FY28",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Ministry of Corporate Affairs notified Ind AS 118, requiring companies following Indian Accounting Standards to present operating profit or loss as a separate subtotal starting April 1, 2027. The rule standardizes income and expense categories into five groups to make corporate earnings comparisons easier for investors.",
+   "pointers": [
+    "Ministry of Corporate Affairs notified Ind AS 118 on December 16, 2026",
+    "Applicable from financial year 2027-28 for all companies under the Ind AS framework",
+    "Income and expenses must be sorted into five categories: operating, investing, financing, income taxes, and discontinued operations",
+    "Companies using management-adjusted profit measures must explain calculations and reconcile them in a single note",
+    "Standard changes presentation and explanation of financial performance rather than measurement"
+   ],
+   "examAngle": "Finance and MBA interviewees should understand how Ind AS 118 improves financial comparability by isolating operating profits.",
+   "interviewQ": "How will the mandatory subtotal for operating profit under Ind AS 118 impact financial statement analysis and valuation for investors?",
+   "upsc": "GS3: Indian Economy - Mobilization of Resources, Growth and Development",
+   "keyTerms": [
+    {
+     "term": "Ind AS 118",
+     "meaning": "A newly notified Indian Accounting Standard governing presentation and disclosure in financial statements."
+    },
+    {
+     "term": "Operating profit",
+     "meaning": "Profit realized from core business operations after deducting operating expenses."
+    }
+   ],
+   "quiz": {
+    "q": "From which financial year will Ind AS 118 become applicable for companies following Indian Accounting Standards?",
+    "options": [
+     "2026-27",
+     "2027-28",
+     "2028-29",
+     "2029-30"
+    ],
+    "answer": 1,
+    "explain": "The Ministry of Corporate Affairs notified Ind AS 118 to be applicable from financial year 2027-28 onwards."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/new-accounting-rules-to-change-how-companies-report-profits-in-next-fiscal/articleshow/137198756.cms"
+    }
+   ],
+   "id": "d20270101-025"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Dutch court bans sales of Meta AI glasses over privacy",
+   "category": "scitech",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "A Dutch court banned sales of Meta's AI-enabled smart glasses on Christmas Eve due to security and privacy concerns over non-consensual recording. The ruling highlights growing regulatory scrutiny of wearable recording devices.",
+   "pointers": [
+    "The ban was issued by a Dutch court on Christmas Eve.",
+    "Meta's smart glasses feature cameras capable of recording images and videos without consent.",
+    "Critics and regulators have raised major security concerns about the wearable devices.",
+    "The verdict carries legal implications for smart recording devices across the European Union."
+   ],
+   "examAngle": "Can be asked in UPSC Prelims under Science and Technology regarding data privacy regulations and compliance for smart wearables.",
+   "interviewQ": "How should tech companies balance the utility of wearable AI devices with individual privacy rights and non-consensual recording laws?",
+   "upsc": "GS3: Science and Technology - awareness in the fields of IT and computers",
+   "keyTerms": [
+    {
+     "term": "Smart glasses",
+     "meaning": "Eyewear equipped with computer displays, cameras, or artificial intelligence capabilities."
+    }
+   ],
+   "quiz": {
+    "q": "Which nation's court banned sales of Meta's AI smart glasses on Christmas Eve?",
+    "options": [
+     "Germany",
+     "France",
+     "Netherlands",
+     "Sweden"
+    ],
+    "answer": 2,
+    "explain": "A Dutch court in the Netherlands banned Meta's AI smart glasses over privacy and unauthorized recording concerns."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/why-meta-ai-glasses-are-banned-in-the-netherlands-explained/article71875912.ece"
+    }
+   ],
+   "id": "d20270101-026"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Storm Eric brings snow, ice, and gales to UK and France",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "Storm Eric has triggered amber and yellow weather warnings across the UK and severe transport disruptions in France on New Year's Day. The system brings freezing temperatures, ice, and gale-force winds following an unusually mild December.",
+   "pointers": [
+    "Storm Eric was named by the French national weather service Météo-France.",
+    "Amber and yellow cold health alerts were enforced across England through the weekend.",
+    "The Channel Islands issued a red weather warning for severe gales with gusts of 80mph or higher.",
+    "The UK Health Security Agency warned of health risks for older people and those with medical conditions."
+   ],
+   "examAngle": "Useful for geography and environment questions regarding extreme weather events and meteorological naming conventions in Europe.",
+   "interviewQ": "How do extreme winter storms impact critical infrastructure and public health preparedness in developed nations?",
+   "upsc": "GS1: Geography - important Geophysical phenomena such as cyclones/storms",
+   "keyTerms": [
+    {
+     "term": "Met Office",
+     "meaning": "The UK's national meteorological service."
+    }
+   ],
+   "quiz": {
+    "q": "Which meteorological service named winter Storm Eric?",
+    "options": [
+     "Met Office (UK)",
+     "Météo-France",
+     "Jersey Met",
+     "European Centre for Medium-Range Weather Forecasts"
+    ],
+    "answer": 1,
+    "explain": "Storm Eric was named by the French national weather service Météo-France."
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "d20270101-027"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Tens of thousands of Mahamid Arabs flee Niger amid expulsion order",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Tens of thousands of Mahamid Arab nomads have fled Niger into Nigeria and Chad ahead of a junta-backed expulsion order over alleged ties to armed groups. Human rights groups warn the banishment risks leaving thousands stateless.",
+   "pointers": [
+    "Niger's interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs.",
+    "About 27,000 displaced nomads crossed into Yobe state, Nigeria, while 10,000 fled to Chad.",
+    "Rights groups including Observatoire Kisal and Human Rights Watch condemned the actions as unlawful.",
+    "Niger is governed by a military junta that ousted president Mohamed Bazoum in July 2023.",
+    "Nigeria's president Bola Tinubu ordered the closure of selected crossings along the border."
+   ],
+   "examAngle": "Important for UPSC GS2 (International Relations / Regional Security) and questions concerning refugee crises and instability in the Sahel region.",
+   "interviewQ": "What are the geopolitical and humanitarian consequences of ongoing military coups and state instability in the Sahel region of Africa?",
+   "upsc": "GS2: International Relations - Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Mahamid Arabs",
+     "meaning": "A nomadic pastoralist ethnic group originally from Chad and Sudan who migrated to Niger in the 1970s."
+    },
+    {
+     "term": "Sahel",
+     "meaning": "The ecoclimatic and biogeographic realm of transition between the Sahara desert to the north and the Sudanese savanna to the south."
+    }
+   ],
+   "quiz": {
+    "q": "Into which Nigerian state did the majority of the displaced Mahamid nomads flee after being expelled from Niger?",
+    "options": [
+     "Lagos state",
+     "Yobe state",
+     "Borno state",
+     "Kano state"
+    ],
+    "answer": 1,
+    "explain": "Approximately 27,000 displaced Mahamid Arabs crossed into Yobe state in north-eastern Nigeria."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+    }
+   ],
+   "id": "d20270101-028"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Pakistan reports 45 militants and 23 soldiers killed in clashes",
+   "category": "international",
+   "exams": [
+    "upsc",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "Official reports indicate that 45 militants and 23 soldiers were killed in two separate clashes in Pakistan. The incident highlights ongoing security challenges and counter-insurgency operations in the country.",
+   "pointers": [
+    "A total of 45 militants were killed in the operations.",
+    "23 soldiers lost their lives in the line of duty.",
+    "The casualties occurred across two separate military engagements."
+   ],
+   "examAngle": "Relevant for understanding security dynamics in India's immediate western neighbourhood.",
+   "interviewQ": null,
+   "upsc": "GS2: International Relations - India and its neighborhood- relations",
+   "keyTerms": [],
+   "quiz": {
+    "q": "According to official reports, how many soldiers were killed in two separate clashes in Pakistan?",
+    "options": [
+     "12",
+     "23",
+     "35",
+     "45"
+    ],
+    "answer": 1,
+    "explain": "Pakistan reported 23 soldiers killed alongside 45 militants in two separate clashes."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5"
+    }
+   ],
+   "id": "d20270101-029"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Delhi records average AQI of 187 in 2026, lowest since 2018",
+   "category": "environment",
+   "exams": [
+    "upsc",
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 3,
+   "summary": "Delhi recorded an average Air Quality Index of 187 in 2026, marking its lowest level since 2018 excluding the COVID lockdown year 2020. The Commission for Air Quality Management attributed the improvement to sustained enforcement actions and targeted policy measures across the National Capital Region.",
+   "pointers": [
+    "Delhi's average AQI in 2026 was 187, compared to 185 during the 2020 lockdown year.",
+    "Only two days in 2026 fell under the 'Severe to Severe+' air quality category.",
+    "October, November, and December 2026 recorded average AQI values of 166, 299, and 270 respectively.",
+    "CAQM Flying Squads carried out inspections at 29,240 entities across the NCR up to December 24, 2026.",
+    "A total of 1,877 closure directions and 1,529 resumption orders were issued by the commission."
+   ],
+   "examAngle": "Extremely high yield for UPSC Prelims regarding environmental pollution control bodies like CAQM and urban air quality metrics.",
+   "interviewQ": "What institutional mechanisms have contributed to the recent improvements in Delhi's air quality, and what challenges remain?",
+   "upsc": "GS3: Environment - Conservation, environmental pollution and degradation, environmental impact assessment",
+   "keyTerms": [
+    {
+     "term": "CAQM",
+     "meaning": "Commission for Air Quality Management in NCR and Adjoining Areas, a statutory body set up in 2021 for better coordination and research on air pollution."
+    },
+    {
+     "term": "AQI",
+     "meaning": "Air Quality Index, a tool for effectively communicating air quality status to people in terms tolerable or hazardous to health."
+    }
+   ],
+   "quiz": {
+    "q": "What was Delhi's average Air Quality Index (AQI) for the year 2026?",
+    "options": [
+     "166",
+     "185",
+     "187",
+     "270"
+    ],
+    "answer": 2,
+    "explain": "Delhi recorded an average AQI of 187 in 2026, the lowest since 2018 excluding the COVID year 2020."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357856"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357858"
+    }
+   ],
+   "id": "d20270101-030"
+  }
+ ]
+}
