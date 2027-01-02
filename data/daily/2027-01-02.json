@@ -1,0 +1,1574 @@
+{
+ "stories": [
+  {
+   "date": "2027-01-02",
+   "headline": "US and Israel strike Iran targeting leadership and nuclear infrastructure",
+   "category": "international",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The United States and Israel launched joint air, missile, and drone strikes across major Iranian cities, targeting leadership figures and military sites. Tehran retaliated with missile and drone salvos toward Israel, resuming direct regional warfare and threatening global oil markets.",
+   "pointers": [
+    "Strikes hit targets in Tehran, Tabriz, and Mashhad, destroying the Shahid Kalantari causeway and Aji Chay bridges along the Urmia-Tabriz highway.",
+    "US media and Israeli reports indicated Iran's Supreme Leader Ayatollah Mojtaba Khamenei was targeted in Mashhad; Donald Trump estimated a 50-50 to 70-30 chance he was killed.",
+    "Iranian media reported that former chief nuclear negotiator Saeed Jalili was killed in an airstrike.",
+    "Israeli Prime Minister Gadi Eisenkot said the operation was launched after diplomatic efforts failed to stop Iran from accelerating its nuclear and non-conventional weapons programs.",
+    "Iran's Islamic Revolutionary Guards Corps (IRGC) fired retaliatory missiles and drones toward Tel Aviv and Jerusalem, stating it would dictate when and how the war ends."
+   ],
+   "examAngle": "Current affairs sections test leadership transitions in West Asia, regional conflict geography, and global oil supply disruptions.",
+   "interviewQ": "How do escalating military hostilities between the US, Israel, and Iran affect India's energy security and foreign policy neutrality in West Asia?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Mother of all bombs",
+     "meaning": "Informal name for the GBU-43/B Massive Ordnance Air Blast, a high-yield conventional weapon deployed by the US military."
+    },
+    {
+     "term": "IRGC",
+     "meaning": "Islamic Revolutionary Guard Corps, an elite branch of the Iranian military responsible for protecting the state's political system."
+    }
+   ],
+   "quiz": {
+    "q": "Who became Iran's supreme leader following the death of Ayatollah Ali Khamenei in February 2026?",
+    "options": [
+     "Mohammad Bagher Ghalibaf",
+     "Saeed Jalili",
+     "Mojtaba Khamenei",
+     "Ebrahim Raisi"
+    ],
+    "answer": 2,
+    "explain": "Ayatollah Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, after the latter was killed in an Israeli strike in February 2026."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+    },
+    {
+     "name": "DW",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NNEpDc3B2TGRXcjhVOVVrRENMUm14VjBKQnd4YS1YdGhEMm42RlhSdWQ1U3hvOXVFamlQUU1jOTlPZnJFLXpRbW50SmFaSmxfMXBMMmJZN0drWjdwZTJpTzhLb2haUEZKZVFXM0R5Z3dwcjJGTUZva1didkE?oc=5"
+    }
+   ],
+   "id": "d20270102-001"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "Russia and Ukraine trade violation charges as 48-hour ceasefire ends",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A 48-hour US-brokered New Year truce between Russia and Ukraine ended on Friday amid accusations of thousands of front-line violations by both sides. Despite localized skirmishes, military monitors confirmed an absence of long-range missile strikes as the European Union's ban on Russian LNG took effect.",
+   "pointers": [
+    "The 48-hour ceasefire expired at 21:01 GMT on January 1, 2027, marking the second of three planned holiday pauses.",
+    "Ukraine's general staff reported 44 clashes, 6 civilian deaths, 15 injuries, and over 5,000 Russian violations, citing 4,624 drone launches and 761 shelling attacks.",
+    "Moscow accused Ukraine of 4,007 ceasefire violations after initially reporting 420.",
+    "US European Command (EUCOM) noted that the lack of major long-range strikes was a notable milestone ahead of the planned Orthodox Christmas truce on January 6-7.",
+    "The European Union's ban on imports of Russian liquefied natural gas (LNG) took effect at midnight on December 31, though pipeline gas imports remain permitted until the end of 2027."
+   ],
+   "examAngle": "Questions may assess diplomatic holiday pauses, frontline monitoring, and European sanctions on Russian fossil fuels.",
+   "interviewQ": "Do short-term humanitarian truces provide meaningful foundations for peace in protracted conflicts, or do they primarily serve tactical regrouping?",
+   "upsc": "GS2: Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "keyTerms": [
+    {
+     "term": "Confidence-building measure",
+     "meaning": "A planned action or protocol adopted by warring parties to lower tension and prevent unintended military escalations."
+    },
+    {
+     "term": "EUCOM",
+     "meaning": "United States European Command, a unified combatant command of the US military handling operations across Europe."
+    }
+   ],
+   "quiz": {
+    "q": "Which European Union energy sanction took effect at midnight on December 31, 2026?",
+    "options": [
+     "A complete ban on pipeline natural gas imports from Russia",
+     "An outright import ban on Russian liquefied natural gas (LNG)",
+     "A mandatory price cap on refined Russian fuels",
+     "A shutdown of the Druzhba oil pipeline"
+    ],
+    "answer": 1,
+    "explain": "The EU's ban on Russian LNG imports took effect at the end of 2026, while pipeline gas imports remain permitted until late 2027."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+    }
+   ],
+   "id": "d20270102-002"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "Israeli strikes kill up to 20 Palestinians in Gaza on New Year",
+   "category": "international",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Israeli air and artillery strikes across the Gaza Strip on New Year's Day killed up to 20 Palestinians, the highest single-day toll under Prime Minister Gadi Eisenkot. The strikes show the continued fragility of the October 2025 ceasefire as broader negotiations over disarmament and military withdrawal remain stalled.",
+   "pointers": [
+    "BBC and The Guardian reported at least 20 Palestinians killed, while The New York Times reported 18.",
+    "Seven members of the al-Khalili family, including two children and a paramedic with the Palestine Medical Relief Society, died when a strike hit an apartment in Gaza City.",
+    "The Israeli military stated its strikes targeted more than five armed militants, including a sniper involved in the October 7, 2023 attacks.",
+    "The overall death toll among Palestinians in Gaza reached 75,000, with more than 1,800 killed since the US-brokered ceasefire started in October 2025.",
+    "Talks on the 20-point peace deal remain deadlocked over Israel's insistence that Hamas fully disarm before Israeli forces withdraw from the 60% of Gaza they hold."
+   ],
+   "examAngle": "Exams test major West Asian political appointments and structural deadlocks in international ceasefire frameworks.",
+   "interviewQ": "Why do ceasefires in asymmetric urban conflicts frequently break down despite mediation by major powers?",
+   "upsc": "GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Yellow Line",
+     "meaning": "A demarcation line separating Israeli-controlled sectors of Gaza from areas held by Hamas."
+    },
+    {
+     "term": "Disarmament conditionalities",
+     "meaning": "Specific requirements in peace accords demanding combatants surrender arms prior to or alongside troop pullbacks."
+    }
+   ],
+   "quiz": {
+    "q": "Who took office as Israel's Prime Minister in late 2026, succeeding Benjamin Netanyahu?",
+    "options": [
+     "Gadi Eisenkot",
+     "Yoav Gallant",
+     "Benny Gantz",
+     "Yair Lapid"
+    ],
+    "answer": 0,
+    "explain": "Gadi Eisenkot assumed office as Israel's Prime Minister in late 2026 following the tenure of Benjamin Netanyahu."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+    }
+   ],
+   "id": "d20270102-003"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "DR Congo and rebel alliance agree to month-long humanitarian pause",
+   "category": "international",
+   "exams": [
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Democratic Republic of the Congo and the FRN rebel alliance agreed to a one-month humanitarian pause across North Kivu and South Kivu provinces. The truce allows health agencies to combat an Ebola outbreak that has infected over 14,000 people and killed more than 7,000.",
+   "pointers": [
+    "The humanitarian pause took effect late on December 31, 2026, covering active conflict zones across North Kivu and South Kivu provinces.",
+    "The truce was brokered by the United States, Qatar, Switzerland, and Togo acting on behalf of the African Union.",
+    "An Ebola outbreak declared in May has registered 14,324 confirmed cases and over 7,000 deaths, mostly in Ituri and North Kivu.",
+    "The Front for the Refoundation of the Nation (FRN) was formed in October under former Congolese president Joseph Kabila, bringing together the M23 group and the Congo River Alliance.",
+    "More than 5 million people remain displaced by ongoing fighting in the mineral-rich eastern DRC."
+   ],
+   "examAngle": "Questions may assess public health crises in conflict zones and regional peace diplomacy in Central Africa.",
+   "interviewQ": "How do ongoing civil conflicts complicate international containment efforts during deadly infectious disease outbreaks?",
+   "upsc": "GS2: Issues relating to development and management of Social Sector/Services relating to Health",
+   "keyTerms": [
+    {
+     "term": "FRN",
+     "meaning": "Front for the Refoundation of the Nation, a Congolese rebel coalition formed under former president Joseph Kabila."
+    },
+    {
+     "term": "Humanitarian pause",
+     "meaning": "A temporary cessation of hostilities agreed upon to allow aid delivery, medical relief, and civilian movement."
+    }
+   ],
+   "quiz": {
+    "q": "Which country represented the African Union in mediating the one-month humanitarian ceasefire in eastern DR Congo?",
+    "options": [
+     "Rwanda",
+     "Kenya",
+     "South Africa",
+     "Togo"
+    ],
+    "answer": 3,
+    "explain": "Togo acted on behalf of the African Union, alongside the US, Qatar, and Switzerland, to negotiate the truce."
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4WU5JMW5jU1hjUlJUMHZLVkhwOGtpZVA5U0RVVklISUx2QmtzeTlZUHg3WVo2OWwxV2hUckJ0M3A1T0RGR3otVW9pLTZseWxYVnkzUy1jMA?oc=5"
+    }
+   ],
+   "id": "d20270102-004"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Gross GST collections climb 24% to Rs 2.16 lakh crore in December",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "India's gross GST revenue rose 24% year-on-year to over Rs 2.16 lakh crore in December 2026, driven by robust festive and wedding demand. Supported by record UPI payments, the tax collection provides fiscal leeway to the Centre ahead of the Union Budget.",
+   "pointers": [
+    "Gross GST collections rose 24% year-on-year to over Rs 2.16 lakh crore in December 2026, marking three straight months of more than 20% growth.",
+    "The Hindu BusinessLine puts net GST collections at over Rs 1.74 lakh crore; The Hindu and Business Standard report Rs 1.75 lakh crore.",
+    "Domestic GST collections grew around 18% to over Rs 1.44 lakh crore, while GST on imports surged 38% to roughly Rs 72,000 crore.",
+    "Tax refunds jumped 44% to over Rs 41,700 crore, partly driven by an automated, risk-based provisional refund system introduced in November 2026.",
+    "UPI processed a record 25.85 billion transactions worth Rs 32.37 lakh crore in December, lifting the full-year 2026 volume to 281.27 billion."
+   ],
+   "examAngle": "Tested in MBA and banking exams via monthly GST revenues, year-on-year growth rates, and annual UPI transaction statistics.",
+   "interviewQ": "Why is import GST growing faster than domestic GST collections, and what does this say about domestic value addition in Indian manufacturing?",
+   "upsc": "GS3: Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment",
+   "keyTerms": [
+    {
+     "term": "Input Tax Credit",
+     "meaning": "A mechanism permitting businesses to reduce their tax liability on output sales by the amount of GST already paid on inputs."
+    },
+    {
+     "term": "Inverted Duty Structure",
+     "meaning": "A tax situation where taxes on intermediate inputs or raw materials are higher than those on finished output goods."
+    }
+   ],
+   "quiz": {
+    "q": "What was the year-on-year growth rate of India's gross GST mop-up in December 2026?",
+    "options": [
+     "18%",
+     "20%",
+     "24%",
+     "38%"
+    ],
+    "answer": 2,
+    "explain": "Gross GST revenue grew 24% year-on-year in December 2026 to exceed Rs 2.16 lakh crore."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQWVaLUxndDJBQ3h1ajNfamthQWNSd1hSMUs5VXJ0aDRqNXhtQUE3cXhhUjNRMTcxWjNOY3lUNXNnZkdHc25lRHZDUnRnSmtEUG03bUR3OVprNnE0RzQteXR0SkUzUDN2c0JiRnNhbENDb3ZEb0FMSlEta0M3YkRZWnNGR294c0FBVU1fZWNkVmFhZU5KS201OTVaN0pZMGhVdHR2dXg0bW5WdEpTT1k1R3oxSE1UTnVmTlB1R3pFRTV0WjRiQkRLdk11emVtMFRKcmfSAdcBQVVfeXFMTm5sZEw5eE03djZVam5JVElQYVZWQjJ2LUd1UURmbzdhUWxjWExtbVp0VWc4SkFYSkNteFVqUUtqMFVGOFptUmdpOTJjMTc3Q3ZhQ2ZNMW15X2lZejRIZHRqQUl1QlR6NjRzQ1JBaUdaQ0lUVjJyRG5VT0pvS3p3bWJfc1VuRF9uRGJXRTdoczFhQVBzLWpoRkpHMENYSnl3T3VJSjY4a011MzdpaXhoOWhsdU9XQ216ZFZXTzc3MEhkLXUtZGtFS0xlcjNVcGFNNVdoSUtUZzQ?oc=5"
+    }
+   ],
+   "id": "d20270102-005"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "India forex reserves rise to $702.43 billion as swap collections expand",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "India's foreign exchange reserves rose by $1.56 billion to reach $702.43 billion in the week ended December 25, 2026. The rebound followed an outflow in the previous week and was supported by foreign currency asset gains alongside strong inflows into concessional forex swap schemes.",
+   "pointers": [
+    "Foreign currency assets increased by $3.621 billion to $588.25 billion during the week ended December 25, 2026.",
+    "Gold reserves fell by $2.026 billion to $91.264 billion, while SDRs slipped $5 million to $18.22 billion.",
+    "India's reserve position with the IMF declined by $30 million to stand at $4.696 billion.",
+    "Reuters reports $166.88 billion collected under concessional forex swap schemes, while TOI reports $167 billion; The Hindu notes banks previously raised a record $133 billion under a diaspora swap.",
+    "India's forex reserves had previously reached an all-time peak of $785.706 billion during the week ended September 4, 2026."
+   ],
+   "examAngle": "Examiners often ask about the components of India's foreign exchange reserves and the role of RBI swap schemes in building foreign currency buffers.",
+   "interviewQ": "How do concessional forex swap schemes help the RBI stabilise the rupee without stoking domestic inflation?",
+   "upsc": "GS3: Indian economy - External sector and RBI reserve management",
+   "keyTerms": [
+    {
+     "term": "Foreign Currency Assets",
+     "meaning": "Foreign currency banknotes, deposits, and sovereign bonds held by a central bank, adjusted for exchange rate movements."
+    },
+    {
+     "term": "Special Drawing Rights",
+     "meaning": "An international reserve asset created by the IMF to supplement its member countries' official reserves."
+    }
+   ],
+   "quiz": {
+    "q": "What was the level of India's foreign exchange reserves during the week ended December 25, 2026?",
+    "options": [
+     "$785.71 billion",
+     "$702.43 billion",
+     "$588.25 billion",
+     "$166.88 billion"
+    ],
+    "answer": 1,
+    "explain": "According to the Reserve Bank of India, foreign exchange reserves stood at $702.429 billion (approximately $702.43 billion) for the week ended December 25, 2026."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5"
+    }
+   ],
+   "id": "d20270102-006"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Avalanches in Jammu and Kashmir Gurez valley leave at least 72 dead",
+   "category": "places",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Severe avalanches struck remote villages in the Gurez valley of Bandipora district in Jammu and Kashmir, killing at least 72 people. Heavy snowfall disrupted road and telecom links, delaying rescue efforts by the Indian Army, Air Force, and disaster response teams.",
+   "pointers": [
+    "At least 47 deaths occurred in GG Sheikh village, while 13 bodies were recovered from Abdulahan village in Gurez valley.",
+    "BBC, The Hindu, France 24, and TOI put the Gurez death toll at 72, while Reuters reported at least 65 dead; TOI reported an overall 85 deaths across J&K and Ladakh since December 26.",
+    "J&K Chief Minister Omar Abdullah called the event the outcome of the heaviest snowfall in the region since 1990.",
+    "Severe weather and road blockages forced joint rescue teams from the Army, NDRF, and police to attempt parts of the rescue on foot.",
+    "Authorities issued avalanche warnings across 12 districts in Jammu and Kashmir following the tragedy."
+   ],
+   "examAngle": "Questions may focus on disaster management systems, vulnerability mapping of Himalayan regions, or Gurez valley geography.",
+   "interviewQ": "Why do remote Himalayan border regions continue to suffer severe communication and evacuation bottlenecks during natural disasters?",
+   "upsc": "GS3: Disaster management - Avalanche hazards and relief administration in Himalayan zones",
+   "keyTerms": [
+    {
+     "term": "Gurez Valley",
+     "meaning": "A high-altitude Himalayan valley located in Bandipora district of Jammu and Kashmir, near the Line of Control."
+    }
+   ],
+   "quiz": {
+    "q": "The deadly January 2027 avalanches in Jammu and Kashmir primarily struck the Gurez valley in which district?",
+    "options": [
+     "Anantnag",
+     "Baramulla",
+     "Bandipora",
+     "Kupwara"
+    ],
+    "answer": 2,
+    "explain": "The Gurez valley, where villages such as GG Sheikh and Abdulahan suffered major casualties, is located in Bandipora district."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5"
+    }
+   ],
+   "id": "d20270102-007"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Ambuja Cements completes merger of ACC and Orient Cement",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Ambuja Cements completed the merger of ACC and Orient Cement into itself, consolidating the Adani Group's cement assets into a single operating structure. The transaction achieved a corporate restructuring that former promoter Holcim had explored for decades but was unable to complete under earlier mining rules.",
+   "pointers": [
+    "The merger integrates ACC and Orient Cement directly under Ambuja Cements.",
+    "The Adani Group completed the consolidation within two years of acquiring the assets from Swiss building materials group Holcim.",
+    "The transaction relied on regulatory flexibility introduced by amendments to India's mining laws in 2021.",
+    "The move is designed to streamline supply chains and lower operational costs across the group's cement business."
+   ],
+   "examAngle": "Corporate restructuring questions in MBA exams frequently test major domestic mergers and acquisitions in core infrastructure sectors.",
+   "interviewQ": "How do regulatory shifts in natural resource laws influence corporate restructuring and M&A timelines in capital-intensive sectors like cement?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Corporate Consolidation",
+     "meaning": "The combination of multiple operating companies within a business group into a single corporate entity to improve scale and operational efficiency."
+    }
+   ],
+   "quiz": {
+    "q": "Which operating company absorbed ACC and Orient Cement to consolidate the Adani Group's cement business?",
+    "options": [
+     "Adani Enterprises",
+     "Ambuja Cements",
+     "Adani Power",
+     "Holcim India"
+    ],
+    "answer": 1,
+    "explain": "Ambuja Cements completed the merger of both ACC and Orient Cement into itself, creating a unified entity."
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNEstT0x0djQ4MklndHpVVVBfcnIwc09iX0p1clMwR2ladlNqNTRyQWl2RlE4cGpNY0ZUZU1mcFd4OWc1RlRHX0h3eFRVUHZrbUM3RWhVMEstb2pmenU2RHkycmtKcmJlcnJJQWppRWZSalE0b1k0VXNkLWxvOXZkcjQyTEdWSEtIMXBlSHZWbmNvVzFfRFF6YVk3ZkxxX0xTUjJlcEl3dk5wRkVyWVdLc0tGYkJmV0pSZHg2MTZKZFBoekZzTTJoY3FTM2hpOTlRSnFlSjVBVTMwSFnSAeABQVVfeXFMTklaaGlfb25OMjhiaEJGMlU0blBwYXQ2blRYYVFBeWhhejUwSVV6eXllS0QteVNCOG9CcFNFYzlqOE56WEtBTWphdVFhR2VBZ0M1YWlCYUdrM1FiVUJzRFNiTldCVS1rSXlzdGJiTk9ZekYzS3E3ekFGend6eklkRzNybnNWRlROY1BHcTVMaDNOc2pKQlAzRU9sZFRpYVZkWlVPOHZXMGowQ0FSaXYzMU1LTVZzZDN4Yko4NURzX2xOeGkwTTM3bm5WdHlkX0RmYUlEcFJ4ZEx3MDgteEc2RFA?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html"
+    }
+   ],
+   "id": "d20270102-008"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Adani Group plans Rs 2.5 lakh crore nuclear energy and $100 billion AI push",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Adani Group committed over Rs 2.5 lakh crore to nuclear energy and $100 billion to develop green-powered AI data centres by 2035. The strategic expansion covers nuclear power, artificial intelligence, renewable energy, aluminium, and aircraft manufacturing to build domestic industrial capabilities.",
+   "pointers": [
+    "The plan targets 10 GW of nuclear power capacity, with land acquisition underway across four Indian states.",
+    "The group plans 5 GW of green-powered sovereign AI data centre capacity by 2035, targeting 3 GW by 2030.",
+    "AI infrastructure will be supported by partnerships with Google in Visakhapatnam and Jabil for AI hardware.",
+    "Aerospace plans include entering final assembly for regional aircraft and building a domestic helicopter manufacturing ecosystem.",
+    "Adani Enterprises previously signed a pact with the Odisha government alongside Abu Dhabi's International Resources Holding to develop an integrated greenfield aluminium project."
+   ],
+   "examAngle": "General awareness and economy tests often check capex targets, baseload power plans, and major corporate entries into sovereign AI infrastructure.",
+   "interviewQ": "Is private sector capital commitment toward nuclear power viable in India given long project gestation periods and liability frameworks?",
+   "upsc": "GS3: Infrastructure and Energy - Nuclear power, green energy transitions, and digital infrastructure",
+   "keyTerms": [
+    {
+     "term": "Sovereign AI",
+     "meaning": "A country's physical and digital capability to develop, train, and host artificial intelligence systems locally using domestic infrastructure and data."
+    },
+    {
+     "term": "Compute-as-a-Service",
+     "meaning": "A cloud delivery model providing scalable processing and computational power on demand for intensive workloads like AI model training."
+    }
+   ],
+   "quiz": {
+    "q": "How much nuclear power capacity has the Adani Group committed to build under its Rs 2.5 lakh crore investment plan?",
+    "options": [
+     "5 GW",
+     "10 GW",
+     "20 GW",
+     "3 GW"
+    ],
+    "answer": 1,
+    "explain": "The group committed over Rs 2.5 lakh crore to build 10 GW of nuclear power capacity, with land acquisition underway in four states."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/gautam-adani-lays-out-five-big-bets-for-2027-to-strengthen-indias-ai-energy-and-manufacturing-capabilities/articleshow/137219929.cms"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/companies/from-ai-to-aircraft-adani-charts-growth-path-mahindra-calls-for-bold-bets-in-2027/article71880243.ece"
+    }
+   ],
+   "id": "d20270102-009"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "RoDTEP tax refund scheme lapses as government considers new framework",
+   "category": "schemes",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Remission of Duties and Taxes on Exported Products (RoDTEP) and RoSCTL export tax refund schemes expired on December 31, 2026. The commerce and textiles ministries are preparing a revamped mechanism to refund embedded levies and support small exporters while the budget allocation was reduced to Rs 10,000 crore for FY27.",
+   "pointers": [
+    "RoDTEP and RoSCTL lapsed on December 31, 2026, prompting exporter bodies like FIEO to demand a five-year extension.",
+    "The scheme allocation was reduced by nearly 45% to Rs 10,000 crore for FY27 from over Rs 18,230 crore in FY26.",
+    "In FY26, MSMEs made up roughly 97% of the 1.12 lakh exporting beneficiaries and received about 65% of total RoDTEP remissions.",
+    "The proposed revamp includes an evidence-based mechanism for normative rate setting and an online trading platform for e-scrips.",
+    "RoDTEP was introduced in 2021 to refund uncredited central, state, and local duties embedded in manufactured export goods."
+   ],
+   "examAngle": "Questions regularly test the difference between export subsidies and tax remission schemes under WTO compliance, along with RoDTEP mechanisms.",
+   "interviewQ": "Why is the RoDTEP tax remission scheme structured to comply with WTO guidelines, unlike earlier export incentive programmes like MEIS?",
+   "upsc": "GS3: Indian economy - Effects of liberalization on the economy and government policies on exports",
+   "keyTerms": [
+    {
+     "term": "RoDTEP",
+     "meaning": "Remission of Duties and Taxes on Exported Products; a WTO-compliant scheme reimbursing uncredited local and state taxes embedded in export goods."
+    },
+    {
+     "term": "e-Scrip",
+     "meaning": "A digital duty credit certificate issued to exporters that can be used to pay basic customs duties or traded electronically."
+    }
+   ],
+   "quiz": {
+    "q": "What proportion of total RoDTEP remissions was received by MSMEs in 2025-26?",
+    "options": [
+     "45%",
+     "97%",
+     "65%",
+     "35%"
+    ],
+    "answer": 2,
+    "explain": "MSMEs represented approximately 97% of beneficiary exporters and collectively received around 65% of the RoDTEP remissions in 2025-26."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/commerce-and-textiles-ministries-working-on-revamped-rodtep-after-scheme-expiry/article71881111.ece"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/exporters-seek-continuation-of-tax-rebate-schemes-as-govt-weighs-new-system/articleshow/137231932.cms"
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/commerce-dept-textile-ministry-understood-to-be-working-on-new-rodtep-framework-for-exporters-sources/articleshow/137228357.cms"
+    }
+   ],
+   "id": "d20270102-010"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "DoT enforces mandatory SIM binding for messaging apps to curb cyber fraud",
+   "category": "scitech",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "The Department of Telecommunications has mandated SIM binding for instant messaging apps starting January 1, 2027, requiring the registered SIM card to remain in the device. The rule applies immediately to new accounts on platforms like WhatsApp and Telegram, while existing users face phased verification. The government introduced the measure to curb remote cybercrime, digital arrest scams, and the operation of Indian accounts from abroad.",
+   "pointers": [
+    "From January 1, 2027, all new accounts on eight messaging apps—including WhatsApp, Telegram, Signal, Snapchat, JioChat, ShareChat, Josh, and Arattai—require active SIM binding.",
+    "Apps will run periodic background checks to verify whether the registered SIM card is active in the handset.",
+    "If the SIM card is removed or deactivated, platforms will gradually restrict account access, though chat history will not be deleted immediately.",
+    "WhatsApp Web continues to operate provided the primary smartphone retains the registered SIM card.",
+    "A Home Ministry-chaired panel rejected Meta's proposal to apply SIM binding to only 3% to 4% of high-risk users."
+   ],
+   "examAngle": "Questions can focus on telecom security regulations, cyber fraud countermeasures, and IT compliance norms for over-the-top communication platforms.",
+   "interviewQ": "Can government-mandated SIM binding effectively eliminate remote cyber scams without unduly compromising consumer convenience and privacy?",
+   "upsc": "GS3: Internal security - cyber security and challenges to internal security through communication networks.",
+   "keyTerms": [
+    {
+     "term": "SIM binding",
+     "meaning": "A security mechanism linking an application account directly to the physical SIM card inside the handset, preventing the app from functioning if the SIM is absent."
+    }
+   ],
+   "quiz": {
+    "q": "Which regulatory entity mandated the SIM-binding rules for instant messaging platforms in India from January 1, 2027?",
+    "options": [
+     "Ministry of Electronics and Information Technology",
+     "Telecom Regulatory Authority of India",
+     "Department of Telecommunications",
+     "Reserve Bank of India"
+    ],
+    "answer": 2,
+    "explain": "The Department of Telecommunications (DoT) issued the directive mandating SIM binding for messaging platforms starting January 1, 2027."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/whatsapp-rolls-out-sim-binding-on-android-and-iphone-why-is-india-enforcing-it-and-how-does-it-work-11798807274011.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/videos/watch-new-sim-binding-rules-come-into-effect-what-changes-for-whatsapp-and-telegram/article71880810.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/how-sim-binding-will-change-the-way-india-messages/article71813230.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-down-january-1-sim-binding-rules-explained-how-does-it-affect-users/article71786312.ece"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/will-your-whatsapp-and-telegram-stop-working-starting-today-check-new-sim-binding-rules-from-january-1-2027-11798784507337.html"
+    }
+   ],
+   "id": "d20270102-011"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "Government proposes motor insurance premium surcharge for traffic offences",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Ministry of Road Transport and Highways has published draft rules linking third-party motor insurance premiums to a vehicle's traffic violation history. Drivers with clean records will earn premium discounts of up to 2%, while traffic offenders will face surcharges of 1% to 2% on their base rates. The revisions also implement a Supreme Court directive requiring multi-year third-party coverage for new vehicles.",
+   "pointers": [
+    "Under the draft rules, 1 to 5 specified traffic offences in the preceding year incur a 1% base premium surcharge, rising to 2% for more than 5 offences.",
+    "Vehicles with zero violations receive a 1% discount after one year and a 2% discount after two consecutive violation-free years.",
+    "The surcharge applies exclusively to the base third-party premium, leaving own-damage and personal accident covers unaffected.",
+    "Following an August 4, 2026 Supreme Court ruling, new private cars will require four-year upfront third-party insurance, and new two-wheelers will require six-year coverage.",
+    "For new two-wheelers between 75 cc and 150 cc, the proposed annual base premium increases by 17.6%, from Rs 714 to Rs 840."
+   ],
+   "examAngle": "Tests may explore economic disincentives for traffic enforcement or the regulatory framework governing third-party motor insurance in India.",
+   "interviewQ": "Will a 1% to 2% surcharge on third-party motor insurance premiums provide a sufficient financial deterrent against hazardous driving?",
+   "upsc": "GS3: Infrastructure and economic regulation - road safety and insurance sector reforms.",
+   "keyTerms": [
+    {
+     "term": "Third-party motor insurance",
+     "meaning": "Mandatory insurance coverage that indemnifies the insured against legal liability for bodily injury, death, or property damage caused to external third parties."
+    }
+   ],
+   "quiz": {
+    "q": "What upfront third-party insurance tenures were mandated for new cars and two-wheelers under the Supreme Court order referenced in the draft rules?",
+    "options": [
+     "3 years for cars and 5 years for two-wheelers",
+     "4 years for cars and 6 years for two-wheelers",
+     "5 years for cars and 5 years for two-wheelers",
+     "2 years for cars and 3 years for two-wheelers"
+    ],
+    "answer": 1,
+    "explain": "In compliance with the Supreme Court order dated August 4, 2026, new private cars must obtain four-year and new two-wheelers six-year third-party coverage."
+   },
+   "sources": [
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358288"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://www.hindustantimes.com/india-news/vehicle-insurance-premiums-may-rise-1-2-for-traffic-violations-fall-for-clean-records-101798829978910.html"
+    }
+   ],
+   "id": "d20270102-012"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Government eliminates windfall tax on export of diesel from January 1",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Union Finance Ministry has reduced the Special Additional Excise Duty on export-bound diesel to nil, effective January 1, 2027. With levies on petrol and aviation turbine fuel already at zero, export duties across all three refined petroleum products now stand at nil for the first time in nine months. The decision is calibrated based on international fuel crack spreads and will not impact domestic fuel prices.",
+   "pointers": [
+    "The windfall gain tax on diesel exports was slashed to zero starting January 1, 2027.",
+    "Levies on outbound shipments of petrol and aviation turbine fuel (ATF) remain at nil.",
+    "This marks the first time in nine months that all three major refined fuel exports carry zero windfall tax.",
+    "The government re-introduced windfall taxes on fuel exports on March 27, 2026, amid West Asian geopolitical supply disruptions.",
+    "Revisions occur fortnightly based on average international prices; the previous fortnightly review took place on December 17, 2026."
+   ],
+   "examAngle": "Questions can assess fiscal policy instruments such as windfall taxes, fuel export duties, and fortnightly price parity revisions.",
+   "interviewQ": null,
+   "upsc": "GS3: Indian economy - government budgeting, tax policy, and external trade.",
+   "keyTerms": [
+    {
+     "term": "Special Additional Excise Duty",
+     "meaning": "A duty imposed under excise law on extraordinary profits earned by domestic producers and refiners due to sharp swings in global market prices."
+    }
+   ],
+   "quiz": {
+    "q": "When were windfall taxes on petrol, diesel, and ATF exports re-introduced prior to their drop to nil?",
+    "options": [
+     "January 1, 2026",
+     "March 27, 2026",
+     "August 15, 2026",
+     "December 17, 2026"
+    ],
+    "answer": 1,
+    "explain": "Windfall levies on refined fuel exports were re-introduced on March 27, 2026, to ensure domestic product availability during West Asia market disruptions."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/after-petrol-and-atf-diesel-to-attract-nil-windfall-gain-levy/article71880434.ece"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSjIwRnliUUhDZ2FEdFVySkR5am9WX3prV3pJalptRFV1UEM2WWZLdEVZYU1mVmYwNnhLRkdDa1RsbTVaNmlHOTRLRHRNN2dwamlZQmNXS05FVlM1MEJFV1luREx2bUMxMTN6U1p0aFdRZjZvWVowa0RYLXFqYV9SQUc4QTN0cE1Yd2xZQjEyR1hkdzZzaEFVT0djLW9yM0I5RUw4TE1nZzJSNGt2OWpab1h4YWpxd3hIYW45Tm15U3pHWFFpSTl6ZUJnV0hxUdIB0wFBVV95cUxORmRnLU1ua05IV2dscUxOVWZaRTF0eDJjT0RBSTlGOFVWT2JYaVhzSU9VZkdYTGgwVXNXX3hrZ0hQNkZoc0d2WlZnTWZ0cU1Mc3VqZnlsWE50MFA3eDgtWWtTbTlCbzM1SzRfY0YxRkRzanU5eHhrU1ZPWlZmSExic0xlcEJBYThOMHMzZXpGUVNxaWczM2RIM25xclUyX2t3RXVucWlsZE9hV1JpMWRUMk5uM0ZyWWw2VnFsTGctUVJLSXFfTW1vUGJOXzREZEdRLWpr?oc=5"
+    }
+   ],
+   "id": "d20270102-013"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "RBI Governor Sanjay Malhotra launches four initiatives to streamline banking",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Reserve Bank of India Governor Sanjay Malhotra unveiled four operational initiatives aimed at reducing regulatory complexity and improving public information access. The rollout includes the Unified Lead Bank Scheme Portal to consolidate operational reporting and the upgraded UDGAM 2.0 platform. The moves seek to modernize reporting workflows for commercial lenders and simplify citizen-facing financial tracking.",
+   "pointers": [
+    "RBI Governor Sanjay Malhotra launched four banking-streamlining initiatives on January 2, 2027.",
+    "The Unified Lead Bank Scheme Portal unifies and replaces 36 separate operational reporting systems.",
+    "The central bank unveiled UDGAM 2.0 to enhance public access to banking information and unclaimed balances.",
+    "The reforms target process simplification for scheduled banks and transparent data access for depositors."
+   ],
+   "examAngle": "Exams often feature newly launched regulatory portals, governor appointments, and major RBI governance initiatives.",
+   "interviewQ": "How does regulatory consolidation through unified portals benefit operational efficiency and compliance monitoring in commercial banking?",
+   "upsc": "GS3: Indian economy - banking sector reforms and regulatory governance.",
+   "keyTerms": [
+    {
+     "term": "UDGAM Portal",
+     "meaning": "An RBI portal designed to facilitate public search and claims across multiple banks for unclaimed deposits in one centralized place."
+    }
+   ],
+   "quiz": {
+    "q": "How many disparate operational platforms does the new Unified Lead Bank Scheme Portal replace?",
+    "options": [
+     "12",
+     "24",
+     "36",
+     "48"
+    ],
+    "answer": 2,
+    "explain": "The RBI's Unified Lead Bank Scheme Portal replaces 36 disparate platforms with a single consolidated operational reporting mechanism."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-launches-4-digital-initiatives-to-simplify-banking-what-changes-for-banks-and-customers/articleshow/137237753.cms"
+    }
+   ],
+   "id": "d20270102-014"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "RBI introduces varnished Rs 100 notes and upgraded security for smaller currency",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 2,
+   "summary": "The Reserve Bank of India has announced the issuance of varnished Rs 100 banknotes to enhance durability and extend circulation life against moisture and wear. Concurrently, the central bank is releasing updated Rs 10 and Rs 20 banknotes featuring thicker paper substrates and three-coloured UV-fluorescent security fibres. All previously issued currency in these denominations will remain legal tender.",
+   "pointers": [
+    "New Rs 100 banknotes will feature a protective varnish layer on the existing design to repel dirt, moisture, and extreme environmental wear.",
+    "New Rs 10 and Rs 20 banknotes will be slightly thicker to improve physical durability.",
+    "Security upgrades on Rs 10 and Rs 20 notes include a clearer Mahatma Gandhi watermark and three-coloured UV-fluorescent fibres, up from two colours.",
+    "All existing series of Rs 10, Rs 20, and Rs 100 banknotes remain legal tender.",
+    "RBI subsidiary BRBNMPL previously invited bids for 68,000 reams of biaxially oriented polypropylene substrate to explore polymer-based notes."
+   ],
+   "examAngle": "Current affairs questions frequently test currency security features, legal tender notifications, and central bank printing initiatives.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Varnished banknote",
+     "meaning": "A paper currency note coated with a thin protective layer of varnish to resist soil, moisture, and tearing, thereby extending its circulation lifespan."
+    }
+   ],
+   "quiz": {
+    "q": "What change has been introduced to the UV-fluorescent security fibres in the new Rs 10 and Rs 20 banknotes?",
+    "options": [
+     "Increased from two colours to three colours",
+     "Reduced to single-colour fluorescence",
+     "Replaced with metallic threads",
+     "Removed entirely in favour of watermarks"
+    ],
+    "answer": 0,
+    "explain": "The RBI upgraded the security fibres in Rs 10 and Rs 20 notes to three-coloured UV-fluorescent fibres from the earlier two-coloured ones."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece"
+    }
+   ],
+   "id": "d20270102-015"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "SEBI scraps additional disclosure framework for foreign portfolio investors",
+   "category": "economy",
+   "exams": [
+    "interview",
+    "upsc",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "SEBI has withdrawn the Additional Disclosure Framework for foreign portfolio investors and offshore derivative instrument subscribers with immediate effect. The step follows regulatory amendments notified on December 29, 2026, that deleted provisions mandating granular investor disclosures. Foreign funds will no longer face investment realignment rules, liquidation mandates, or purchase freezes.",
+   "pointers": [
+    "SEBI issued a circular on January 1, 2027, withdrawing the Additional Disclosure Framework (ADF).",
+    "The move follows amendments notified on December 29, 2026, deleting provisions 22(6) and 22(7) of the SEBI (Foreign Portfolio Investors) Regulations, 2019.",
+    "The relief applies to foreign portfolio investors (FPIs), their segregated portfolios, and subscribers of Offshore Derivative Instruments (ODIs).",
+    "Standard Operating Procedures for depositories, custodians, designated depository participants (DDPs), and ODI-issuing FPIs have been scrapped.",
+    "Intermediaries have been directed to remove purchase freezes and related compliance curbs previously imposed under the framework."
+   ],
+   "examAngle": "SEBI's regulatory easing on FPI disclosures highlights capital market reforms aimed at improving ease of investing for foreign funds.",
+   "interviewQ": "How should regulators balance the need for ultimate beneficial ownership transparency against the ease of foreign portfolio capital flows?",
+   "upsc": "GS3: Indian economy - Mobilization of resources and capital market regulation",
+   "keyTerms": [
+    {
+     "term": "Offshore Derivative Instruments",
+     "meaning": "Investment vehicles such as participatory notes issued by registered foreign investors to overseas buyers without direct domestic registration."
+    },
+    {
+     "term": "Foreign Portfolio Investors",
+     "meaning": "Entities or funds established outside India that invest in Indian financial assets like equities, bonds, and derivatives."
+    }
+   ],
+   "quiz": {
+    "q": "Which provisions of the SEBI (Foreign Portfolio Investors) Regulations, 2019 were deleted to scrap the Additional Disclosure Framework?",
+    "options": [
+     "Provisions 22(6) and 22(7)",
+     "Provisions 11(2) and 11(3)",
+     "Provisions 18(1) and 18(4)",
+     "Provisions 29(a) and 29(b)"
+    ],
+    "answer": 0,
+    "explain": "SEBI notified amendments on December 29, 2026, deleting provisions 22(6) and 22(7) of the 2019 regulations to withdraw the framework."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/sebi-scraps-additional-disclosure-rules-for-fpis-offers-major-compliance-relief-to-foreign-investors/articleshow/137224853.cms"
+    }
+   ],
+   "id": "d20270102-016"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "Six killed in Gopalganj clashes as Bangladesh cracks down on Awami League",
+   "category": "international",
+   "exams": [
+    "interview",
+    "upsc",
+    "xat"
+   ],
+   "importance": 3,
+   "summary": "Clashes between security forces and banned Awami League activists killed six people and injured 20 in Bangladesh's Gopalganj district. The violence followed nationwide operations launched after ousted prime minister Sheikh Hasina's planned return to the country. Amid the political tension, Prime Minister Narendra Modi exchanged New Year greetings with Bangladesh Prime Minister Tarique Rahman, reaffirming bilateral ties.",
+   "pointers": [
+    "Violent clashes broke out in Tungipara Upazila of Gopalganj district on January 1, 2027, leaving six dead and 20 injured.",
+    "The Gopalganj district administration imposed Section 144 of the Code of Criminal Procedure, prohibiting assemblies of five or more people.",
+    "Unrest across Bangladesh has claimed at least 17 lives since December 26, following Hasina's planned return attempt.",
+    "Hasina was sentenced to death in absentia in November 2025 by Bangladesh's International Crimes Tribunal over the 2024 protest crackdown.",
+    "Prime Minister Narendra Modi thanked Bangladesh Prime Minister Tarique Rahman on January 1 for New Year wishes, emphasizing historical and cultural ties."
+   ],
+   "examAngle": "Questions on India's neighbourhood diplomacy often explore the management of bilateral ties during regime changes and political volatility in Bangladesh.",
+   "interviewQ": "How should India calibrate its diplomatic posture toward Bangladesh given internal political volatility and leadership transitions in Dhaka?",
+   "upsc": "GS2: India and its neighbourhood - relations",
+   "keyTerms": [
+    {
+     "term": "Section 144 CrPC",
+     "meaning": "A legal provision empowering an executive magistrate to prohibit the assembly of people in an area to prevent public disorder."
+    }
+   ],
+   "quiz": {
+    "q": "In which district of Bangladesh did deadly clashes break out between joint security forces and Awami League supporters in early January 2027?",
+    "options": [
+     "Chattogram",
+     "Sylhet",
+     "Gopalganj",
+     "Rajshahi"
+    ],
+    "answer": 2,
+    "explain": "The clashes took place in Sheikh Hasina's home district of Gopalganj, primarily around Tungipara Upazila."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece"
+    },
+    {
+     "name": "PIB",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358301"
+    }
+   ],
+   "id": "d20270102-017"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "Railways to add 24 Amrit Bharat trains and overhaul ticketing system",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Union Minister Ashwini Vaishnaw announced that Indian Railways will operationalise 24 new Amrit Bharat train services in 2027, starting with the Delhi-Howrah route. The 40-year-old Passenger Reservation System is being overhauled to expand ticket handling capacity six-fold to 1.5 lakh bookings per minute by June. India's first bullet train section is also scheduled for inauguration in the second half of 2027.",
+   "pointers": [
+    "Indian Railways plans to introduce 24 Amrit Bharat train services in 2027, adding to the 88 services already running across the country.",
+    "The Delhi-Howrah Amrit Bharat train will have 11 general and nine sleeper coaches, with general fares at Rs 350 and sleeper at Rs 558 for about 1,000 km.",
+    "The legacy Passenger Reservation System (PRS) built in the 1980s will be upgraded to process 1.5 lakh bookings per minute from June, up from 25,000.",
+    "Indian Railways operated 75,000 special trains in 2025 and 80,000 in 2026, while the RailOne app logged more than six crore downloads.",
+    "Asia's largest semiconductor Assembly, Testing, Marking and Packaging (ATMP) facility and the bullet train project are slated for opening in 2027."
+   ],
+   "examAngle": "The expansion of affordable passenger rail infrastructure and digital upgrades in ticket booking are relevant for infrastructure development questions.",
+   "interviewQ": "How can Indian Railways balance heavy capital expenditures on modern rolling stock with the social imperative to keep passenger fares affordable?",
+   "upsc": "GS3: Infrastructure - Railways and digital public infrastructure",
+   "keyTerms": [
+    {
+     "term": "Amrit Bharat Express",
+     "meaning": "An affordable, non-air-conditioned passenger train service designed with push-pull technology for long-distance travel across India."
+    },
+    {
+     "term": "ATMP Facility",
+     "meaning": "An Assembly, Testing, Marking, and Packaging facility that completes the back-end manufacturing and quality verification of semiconductor chips."
+    }
+   ],
+   "quiz": {
+    "q": "What will be the ticket booking capacity of Indian Railways' upgraded Passenger Reservation System from June 2027?",
+    "options": [
+     "75,000 bookings per minute",
+     "1.5 lakh bookings per minute",
+     "2.5 lakh bookings per minute",
+     "50,000 bookings per minute"
+    ],
+    "answer": 1,
+    "explain": "The upgraded Passenger Reservation System will scale up handling capacity six-fold from 25,000 to 1.5 lakh bookings per minute."
+   },
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/indian-railways-to-add-24-amrit-bharat-trains-boost-ticket-booking-capacity-six-fold/article71882502.ece"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1pkYVk2X0FBVFNBQlAxVkpzWmY0ZDJxM3cxRjZRSzA0bUY4bWtsMFR3TEJOM0NYOWRHZV9QYngzdHlzLVB2bnN0ckZJbWpwMkNHelh3N3A5aHYtcnlfZE5FdXBEMzlWLWRxb2VCTndfNmp2VVg4dEVOSFhfVVN2VllXd1hnVWRuUWhCN2lqVEFNUWtIM3htX3k3OGx2REXSAaYBQVVfeXFMUExoOTZ5X1Bodm9FQkk2alVCSGdEMVFTZV9xYV92alEyTnlLYUZ6Y0M3YWVUb2x0bWpsTGZJLUZtTHRCVXNzSTZ2Ym45c01YdURScUdvRlItZldZVEtNRmdiYnlyUWtzYzNCLXd2eWVpdUNKQ09QUXB2Ty1KcjNYczJkc2RMRkNpUjhJMFdjYmRtRThXMXI5TlU5RnROWU5uczlXNGNkZw?oc=5"
+    },
+    {
+     "name": "Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmMzQWZrWDJndkcyUUpqWWNCdDFzanlFUFFTdTdiQmhiTnhRcEtSV0pGNTRsNmR4ZUVFa2tuZmhUaWlWckJubHE1WHB2aUlWVGRSOHVsejhZNTd5WjM3RVhHb1BiNEl3aUtmMnNSM3Zhd0cyWkxMenluamFUYi00RmNOdjk0RjduUVVVcHBRRjctWllGZEpycl9rSndtZ9IBpAFBVV95cUxNR1Zpb05wc1VKd0tEVF95Um1QWEp2cXZTMzVtd0pUb29DeS0tVlVTSDJFQ2VzbVFsWGlEVEdNcG9jNDlXUmRFTmZRdDJSNzdFUlh5b0lJcU5KOUpaLUdzd0JwR0Zrb1VSOURJcU1na1pQVzNCQzBENWZMUllWMnVhcTRDLVF5TFdTZW9YMzFmSVBwUmoxYU5wTUJ1OTg5OUV0NDZJcA?oc=5"
+    }
+   ],
+   "id": "d20270102-018"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "TotalEnergies to invest 166 million dollars in Adani Green joint venture",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat",
+    "interview"
+   ],
+   "importance": 1,
+   "summary": "French energy group TotalEnergies has agreed to invest an additional $166 million in its joint venture with Adani Green Energy. The capital infusion reinforces the clean energy partnership between the two companies in India. It also reflects sustained foreign direct investment into India's expanding renewable energy sector.",
+   "pointers": [
+    "TotalEnergies committed an additional $166 million into its joint venture partnership with Adani Green Energy.",
+    "The transaction deepens the clean energy tie-up between the French energy giant and the Adani Group.",
+    "Adani Green Energy continues to build utility-scale solar and wind power generation projects across India.",
+    "Global energy conglomerates continue to use joint ventures to expand exposure to India's green transition."
+   ],
+   "examAngle": "Business awareness questions frequently track foreign direct investments and joint ventures involving major Indian renewable developers.",
+   "interviewQ": "Why are global oil and gas majors aggressively expanding their joint ventures in Indian clean energy developers?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Joint Venture",
+     "meaning": "A commercial arrangement where two or more separate business entities agree to pool resources to accomplish a specific project or business activity."
+    }
+   ],
+   "quiz": {
+    "q": "How much additional investment did TotalEnergies commit to its joint venture with Adani Green Energy in January 2027?",
+    "options": [
+     "$250 million",
+     "$100 million",
+     "$166 million",
+     "$340 million"
+    ],
+    "answer": 2,
+    "explain": "TotalEnergies agreed to invest an additional $166 million in its joint venture with Adani Green Energy."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5"
+    }
+   ],
+   "id": "d20270102-019"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Coal India December production rises 9% to 82.2 million tonnes",
+   "category": "economy",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "Coal India reported a 9% year-on-year increase in output to 82.2 million tonnes in December, boosting supplies to domestic thermal power plants. Total Indian coal output rose 9.5% to 111.22 million tonnes, with Coal India supplying nearly three-fourths of the total. Thermal power plant coal inventories climbed 61% from late October to 28 million tonnes by the end of 2026.",
+   "pointers": [
+    "Coal India's December output increased by 9% year-on-year to 82.2 million tonnes (MT).",
+    "Supplies to the power sector rose 19% to 60.5 MT, supported by an average of 332 dedicated railway rakes loaded daily.",
+    "India's overall coal production grew 9.5% to 111.22 MT in December, with Coal India contributing nearly 74%.",
+    "Singareni Collieries Company Ltd produced 6.19 MT, while captive and commercial mines generated 22.81 MT.",
+    "Thermal power plant coal stocks reached 28 MT by year-end, rising 61% from 17.4 MT recorded in the third week of October 2026.",
+    "Coal India's production in the first nine months of FY27 reached a record 541.6 MT against an annual target of 815 MT."
+   ],
+   "examAngle": "Questions on energy security and primary industry performance test understanding of domestic coal logistics and power sector fuel buffers.",
+   "interviewQ": "Even as India pushes for rapid renewable energy deployment, what role does domestic coal production play in ensuring grid stability?",
+   "upsc": "GS3: Infrastructure - Energy and mineral resources",
+   "keyTerms": [
+    {
+     "term": "Coal Offtake",
+     "meaning": "The total quantity of coal dispatched or delivered from mineheads and stockyards to consumers during a given period."
+    }
+   ],
+   "quiz": {
+    "q": "What was Coal India's share in India's total coal production of 111.22 million tonnes in December 2026?",
+    "options": [
+     "Around 55%",
+     "Around 62%",
+     "Around 85%",
+     "Nearly 74%"
+    ],
+    "answer": 3,
+    "explain": "Coal India produced 82.2 million tonnes out of India's total 111.22 million tonnes in December, accounting for nearly 74%."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece"
+    }
+   ],
+   "id": "d20270102-020"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "NMDC nine-month iron ore production rises 19.5% to 44 million tonnes",
+   "category": "business",
+   "exams": [
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "State-owned miner NMDC reported a 19.46% year-on-year increase in iron ore production to 44.07 million tonnes for the nine months ended December. The company aims to achieve a record 60 million tonnes of output in FY27 to feed growing domestic steel capacity.",
+   "pointers": [
+    "NMDC produced 44.07 million tonnes (MT) of iron ore during April-December, up 19.46% year-on-year.",
+    "Nine-month sales stood marginally lower at 34.92 MT compared to 34.94 MT in the previous year.",
+    "December production rose 6.3% to 5.74 MT, while monthly sales gained 1.5% to reach 4.72 MT.",
+    "The public sector enterprise has set a target of 60 MT production for FY27 and plans to reach 100 MT capacity by 2030.",
+    "In FY26, NMDC recorded full-year production of 53.16 MT and sales of 50.24 MT from its Chhattisgarh and Karnataka mines."
+   ],
+   "examAngle": "Questions may test output targets of major mineral PSUs and India's raw material supply chain for domestic steelmaking.",
+   "interviewQ": "How can public sector miners balance aggressive production expansion with logistics and environmental challenges?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Evacuation efficiency",
+     "meaning": "The speed and logistical capability with which mined minerals are transported away from pitheads to processing plants or buyers."
+    }
+   ],
+   "quiz": {
+    "q": "What is NMDC's annual iron ore production capacity target set for 2030?",
+    "options": [
+     "75 million tonnes",
+     "100 million tonnes",
+     "60 million tonnes",
+     "120 million tonnes"
+    ],
+    "answer": 1,
+    "explain": "NMDC is targeting 60 million tonnes of production in FY27 and an annual production capacity of 100 million tonnes by 2030."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece"
+    }
+   ],
+   "id": "d20270102-021"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "IRDAI proposes major overhaul of insurance products, claims, and grievance systems",
+   "category": "banking",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "The Insurance Regulatory and Development Authority of India has proposed wide-ranging reforms to simplify policy wordings and enforce real-time claims tracking. The regulator also approved steps to operationalise a Public Insurance Registry and upgrade its grievance platform.",
+   "pointers": [
+    "IRDAI approved draft proposals to standardise policy wordings, exclusions, and pricing principles across insurers.",
+    "Proposed reforms mandate real-time claims tracking for policyholders and committee reviews of repudiated claims.",
+    "Health insurance rules propose standard formats and broader rollout of the National Health Claims Exchange (NHCX).",
+    "The Bima Bharosa portal will be transformed into an integrated, multilingual digital platform linked to insurer databases.",
+    "The regulator's 139th meeting deliberated on operationalising the Public Insurance Registry for consent-based access to policy data."
+   ],
+   "examAngle": "Exams may test initiatives around digital public infrastructure in insurance, such as the Bima Bharosa portal or NHCX.",
+   "interviewQ": "How will standardising policy exclusions and mandating claim tracking curb mis-selling in India's insurance sector?",
+   "upsc": "GS3: Indian economy - Mobilisation of resources and financial sector regulators",
+   "keyTerms": [
+    {
+     "term": "Bima Bharosa",
+     "meaning": "IRDAI's centralised digital grievance redressal portal that connects policyholders directly with insurers."
+    },
+    {
+     "term": "National Health Claims Exchange (NHCX)",
+     "meaning": "A digital platform enabling standardised, interoperable exchange of health insurance claim information between hospitals and insurers."
+    }
+   ],
+   "quiz": {
+    "q": "Which platform does IRDAI plan to expand into an integrated, multilingual grievance resolution platform?",
+    "options": [
+     "Bima Sugam",
+     "Bima Vistaar",
+     "Bima Bharosa",
+     "Bima Seva"
+    ],
+    "answer": 2,
+    "explain": "IRDAI decided at its 139th meeting to transform the Bima Bharosa grievance portal into an integrated, multilingual digital platform."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece"
+    }
+   ],
+   "id": "d20270102-022"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "SpiceJet delays June quarter results to January 30 following auditor change",
+   "category": "business",
+   "exams": [
+    "interview",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Cash-strapped budget carrier SpiceJet postponed the announcement of its financial results for the quarter ended June 2026 to January 30, 2027. The postponement follows a change in statutory auditors amid employee salary protests and flight suspensions.",
+   "pointers": [
+    "SpiceJet deferred its June 2026 quarter results deadline for the second time, pushing it from December 31, 2026, to January 30, 2027.",
+    "The airline appointed SRGA & Co. as statutory auditors on December 13 after Kalyaniwalla & Mistry LLP resigned on December 5.",
+    "Results for the September 2026 quarter will only be reviewed after the June quarter numbers are finalised.",
+    "The carrier extended flight suspensions until January 21 as it negotiates term sheets with potential investors.",
+    "Chairman and Managing Director Ajay Singh informed staff that clearing unpaid salaries remains the airline's immediate priority."
+   ],
+   "examAngle": "Case studies could touch upon corporate governance lapses, compliance under LODR regulations, and financial distress in Indian aviation.",
+   "interviewQ": "Why do Indian budget carriers frequently run into liquidity crises despite rapid passenger traffic growth?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Statutory auditor",
+     "meaning": "An independent external professional appointed to audit financial records and ensure compliance with statutory reporting standards."
+    }
+   ],
+   "quiz": {
+    "q": "Which auditing firm was appointed by SpiceJet in December 2026 following the resignation of Kalyaniwalla & Mistry LLP?",
+    "options": [
+     "BSR & Co.",
+     "SRGA & Co.",
+     "Deloitte Haskins & Sells",
+     "Walker Chandiok & Co."
+    ],
+    "answer": 1,
+    "explain": "SpiceJet appointed SRGA & Co. on December 13 after Kalyaniwalla & Mistry LLP resigned on December 5."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUQ0blVsSEM4bVdGV1ZSODAzbWdXd0tOZDloYUFqQTFiNlJJa3hIQm4wM01ja19ZOW4yTnFIUi1ITTlUaVh6THNTNGJaRnU5dTViN2w4em9Ydk1VN3NpTjBxdWJoSjNRRGIzUVlDMW90cEJzVlR3bFRZMGg1WmhQZmlKODhYc1hmb3FyYnpiLVBVWGl1dVpsVHlOc0s3Qk9KTXFTZ1Z0N2psenlSNUdoa1dQMFRuNENiYVV3?oc=5"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html"
+    }
+   ],
+   "id": "d20270102-023"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "SEBI clears initial public offerings of Royal Chain and Shreejikrupa Project",
+   "category": "business",
+   "exams": [
+    "snap",
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Markets regulator SEBI approved initial public offering proposals for jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project. Together, the two firms plan to raise Rs 1,500 crore through primary market listings on the BSE and NSE.",
+   "pointers": [
+    "SEBI issued observation letters between December 30, 2026, and January 1, 2027, clearing public issues worth Rs 1,500 crore.",
+    "Royal Chain plans to raise Rs 1,000 crore, comprising an Rs 850 crore fresh issue and an offer for sale of Rs 150 crore.",
+    "Royal Chain operates a manufacturing unit in Mahape, Maharashtra, and manufactures for retail chains like Titan and Kalyan Jewellers.",
+    "Shreejikrupa Project will raise Rs 500 crore via an Rs 410 crore fresh issue and an Rs 90 crore offer for sale.",
+    "Economic Times reports Shreejikrupa's FY26 revenue at Rs 1,385.68 crore; Mint reports Rs 1,385 crore."
+   ],
+   "examAngle": "Questions may assess understanding of primary market instruments such as fresh issues versus offers for sale.",
+   "interviewQ": null,
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Offer for Sale (OFS)",
+     "meaning": "A mechanism in an IPO where existing shareholders sell their equity holding rather than the company issuing new shares."
+    }
+   ],
+   "quiz": {
+    "q": "What total amount do Royal Chain and Shreejikrupa Project plan to raise through their approved IPOs?",
+    "options": [
+     "Rs 1,000 crore",
+     "Rs 1,200 crore",
+     "Rs 1,500 crore",
+     "Rs 2,000 crore"
+    ],
+    "answer": 2,
+    "explain": "SEBI cleared the public issues of Royal Chain (Rs 1,000 crore) and Shreejikrupa Project (Rs 500 crore), totalling Rs 1,500 crore."
+   },
+   "sources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html"
+    }
+   ],
+   "id": "d20270102-024"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Petronet declares force majeure as Strait of Hormuz conflict disrupts LNG imports",
+   "category": "economy",
+   "exams": [
+    "snap",
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 3,
+   "summary": "Petronet LNG issued force majeure notices to domestic offtakers after maritime attacks near the Strait of Hormuz and infrastructure damage in Qatar curtailed gas supplies. The shipping crisis also drove India's crude import bill up by more than 48% between March and November 2026.",
+   "pointers": [
+    "Petronet LNG issued force majeure notices to GAIL, Indian Oil Corporation, and BPCL due to delivery disruptions from Qatar.",
+    "QatarEnergy informed Petronet that contracted LNG supplies for 2027 will be cut by one-third, from 7.5 MT to roughly 5 MT.",
+    "Two of Qatar's 14 LNG trains at Ras Laffan suffered damage affecting 12.8 MT of annual capacity, with repairs expected until 2029.",
+    "India's crude import bill rose over 48% between March and November 2026, while the LNG import bill jumped about 41%.",
+    "Amid Hormuz security risks, container transshipment at Indian major ports surged more than 270% during April-November year-on-year."
+   ],
+   "examAngle": "Tests could focus on India's energy dependence on the Persian Gulf, geographic chokepoints like the Strait of Hormuz, and economic effects on trade balances.",
+   "interviewQ": "How can India insulate its energy security from geopolitical chokepoint risks in West Asia?",
+   "upsc": "GS3: Energy security and infrastructure; GS2: Effect of policies and politics of developed and developing countries on India's interests",
+   "keyTerms": [
+    {
+     "term": "Force majeure",
+     "meaning": "A legal clause releasing parties from contractual obligations due to extraordinary, unavoidable events like war or natural disasters."
+    },
+    {
+     "term": "Transshipment hub",
+     "meaning": "A port where cargo or containers are offloaded from one ship and transferred to another to complete a journey."
+    }
+   ],
+   "quiz": {
+    "q": "By how much has QatarEnergy informed Petronet LNG that its contracted supply will be reduced in 2027?",
+    "options": [
+     "One-fourth",
+     "One-third",
+     "One-half",
+     "Two-thirds"
+    ],
+    "answer": 1,
+    "explain": "QatarEnergy informed Petronet that 2027 supplies will be cut by one-third, from 7.5 million tonnes to around 5 million tonnes."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/business/Economy/oil-and-gas-navigated-dire-straits-in-2026-as-import-costs-surge-48/article71873608.ece"
+    }
+   ],
+   "id": "d20270102-025"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "BYD sales growth hits six-year low amid price wars and tariffs",
+   "category": "business",
+   "exams": [
+    "xat",
+    "interview"
+   ],
+   "importance": 2,
+   "summary": "Chinese electric vehicle maker BYD sold 4.6 million vehicles in 2026, recording its slowest annual sales expansion in six years. Fierce domestic price competition and mounting international trade barriers have curtailed the company's export pace.",
+   "pointers": [
+    "BYD delivered 4.6 million vehicles globally in 2026, little changed from the prior year and below 2025's 7.7% growth rate.",
+    "Export growth slowed to 76.5% in 2026, down from 150.7% in 2025.",
+    "US President Donald Trump signed legislation prohibiting Chinese-made cars from sale in the United States until at least 2042.",
+    "To meet upcoming European Union local-content rules, BYD began exclusive talks to buy an Ineos Automotive factory in France and plans Hungary production in 2027.",
+    "Rival Geely Auto topped 1 million overseas sales in 2026, lifting overall deliveries 3% to more than 3.1 million vehicles."
+   ],
+   "examAngle": "Management entrance exams test global automotive business developments, electric vehicle adoption, and major international trade restrictions.",
+   "interviewQ": "How do trade restrictions and tariffs by Western economies alter the global expansion strategy of Chinese electric vehicle manufacturers?",
+   "upsc": null,
+   "keyTerms": [
+    {
+     "term": "Local-content rules",
+     "meaning": "Regulations requiring companies to source a specified proportion of components or manufacturing inside a domestic market or trading bloc."
+    }
+   ],
+   "quiz": {
+    "q": "Under legislation enacted by US President Donald Trump, Chinese-made cars are banned from sale in the United States until at least which year?",
+    "options": [
+     "2035",
+     "2040",
+     "2042",
+     "2050"
+    ],
+    "answer": 2,
+    "explain": "The US enacted legislation barring the sale of Chinese vehicles in the domestic market until at least 2042."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html"
+    }
+   ],
+   "id": "d20270102-026"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027",
+   "category": "economy",
+   "exams": [
+    "xat"
+   ],
+   "importance": 1,
+   "summary": "Saudi Arabia has formally approved a sovereign borrowing programme worth $67 billion for the calendar year 2027. The plan addresses government financing requirements as the country manages pressure on its economy.",
+   "pointers": [
+    "The Saudi government approved a $67 billion debt borrowing plan for 2027.",
+    "The debt programme comes amid growing economic and fiscal pressure across the kingdom.",
+    "The plan marks one of the largest sovereign financing blueprints announced in the Middle East for 2027."
+   ],
+   "examAngle": "General knowledge sections in MBA entrance tests periodically ask about large-scale sovereign debt programmes and fiscal targets of major oil economies.",
+   "interviewQ": null,
+   "upsc": "GS3: Mobilization of resources, economic growth, and development.",
+   "keyTerms": [
+    {
+     "term": "Sovereign borrowing",
+     "meaning": "The process by which a national government issues debt instruments or loans to fund public spending and budget deficits."
+    }
+   ],
+   "quiz": {
+    "q": "What is the total value of the sovereign borrowing programme approved by Saudi Arabia for 2027?",
+    "options": [
+     "$52 billion",
+     "$67 billion",
+     "$78 billion",
+     "$85 billion"
+    ],
+    "answer": 1,
+    "explain": "Saudi Arabia sanctioned a $67 billion borrowing plan for 2027 to manage budget and economic pressures."
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5"
+    }
+   ],
+   "id": "d20270102-027"
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "AIIMS-led trial secures European certification for Supernova stroke retriever",
+   "category": "scitech",
+   "exams": [
+    "xat",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "An Indian multicentre clinical study led by AIIMS has helped the Supernova stent retriever obtain regulatory certification in Europe. The device demonstrated strong clinical efficacy in restoring cerebral blood supply in patients suffering acute ischaemic strokes.",
+   "pointers": [
+    "The clinical evaluation of the Supernova stent retriever was led by AIIMS across eight Indian hospitals.",
+    "The multicentre trial evaluated 32 adult patients diagnosed with ischaemic stroke.",
+    "The mechanical retriever successfully restored cerebral blood flow in 93.8% of treated patients.",
+    "Functional recovery outcomes reached 50% at the 90-day evaluation mark.",
+    "Trial outcomes directly supported the device in securing European medical regulatory certification."
+   ],
+   "examAngle": "UPSC Prelims and GK exams frequently assess indigenous clinical trials, public health innovations, and biomedical devices developed or evaluated by premier Indian institutes.",
+   "interviewQ": null,
+   "upsc": "GS3: Science and Technology - developments and their applications and effects in everyday life.",
+   "keyTerms": [
+    {
+     "term": "Stent retriever",
+     "meaning": "A self-expanding, wire-mesh device introduced via catheter to trap and extract blood clots from blocked cerebral arteries."
+    },
+    {
+     "term": "Ischaemic stroke",
+     "meaning": "A medical emergency where a blood clot blocks blood and oxygen flow to the brain."
+    }
+   ],
+   "quiz": {
+    "q": "The Supernova stent retriever, evaluated in an AIIMS-led multicentre Indian trial, is designed to treat which medical condition?",
+    "options": [
+     "Pulmonary fibrosis",
+     "Ischaemic stroke",
+     "Coronary artery disease",
+     "Aortic aneurysm"
+    ],
+    "answer": 1,
+    "explain": "The Supernova stent retriever is a thrombectomy device used to restore blood flow in acute ischaemic stroke patients."
+   },
+   "sources": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/aiims-led-indian-trial-helps-stroke-device-secure-european-certification/articleshow/137237081.cms"
+    }
+   ],
+   "id": "d20270102-028"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "New York frontier AI safety law takes effect with 72-hour reporting rule",
+   "category": "scitech",
+   "exams": [
+    "xat",
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "New York's Responsible AI Safety and Education Act has come into effect, compelling frontier artificial intelligence developers to report critical safety incidents within 72 hours. The law introduces mandatory safety frameworks, transparency reports, and state oversight for large model creators.",
+   "pointers": [
+    "The RAISE Act, signed by Governor Kathy Hochul, mandates frontier AI developers in New York to report critical safety incidents to the state within 72 hours.",
+    "A catastrophic risk is defined as an incident causing more than 50 deaths or serious injuries, or exceeding $1 billion in damage.",
+    "Developers with over $500 million in gross annual revenue must register with the Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT).",
+    "OpenAI, Microsoft, Alphabet's Google, Meta, Anthropic, and SpaceX have already completed registration under the law.",
+    "The New York Attorney General can seek civil penalties of up to $1 million for a first violation and up to $3 million for subsequent breaches."
+   ],
+   "examAngle": "UPSC Mains and management interviews focus on comparative technology governance, artificial intelligence regulation, and compliance mandates for large tech firms.",
+   "interviewQ": "How effective are sub-national regulations in policing global frontier AI models, and what risks of regulatory fragmentation do they create?",
+   "upsc": "GS3: Awareness in the fields of IT, computers, robotics.",
+   "keyTerms": [
+    {
+     "term": "Frontier AI",
+     "meaning": "Highly capable general-purpose artificial intelligence models that can perform a wide range of complex tasks and pose potential safety risks."
+    },
+    {
+     "term": "Model weights",
+     "meaning": "The learned parameters in a neural network that determine how incoming data is processed to generate outputs."
+    }
+   ],
+   "quiz": {
+    "q": "Under New York's RAISE Act, developers generating over $500 million in gross annual revenue must register with which regulatory body?",
+    "options": [
+     "Office of Technology Assessment",
+     "Digital Market Enforcement Board",
+     "Cybersecurity and Privacy Bureau",
+     "Office of Digital Innovation, Governance, Integrity, and Trust"
+    ],
+    "answer": 3,
+    "explain": "Qualifying large frontier developers must register with New York's Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT)."
+   },
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
+    }
+   ],
+   "id": "d20270102-029"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Parliamentary committee recommends dedicated law for women's cyber safety",
+   "category": "polity",
+   "exams": [
+    "interview",
+    "upsc"
+   ],
+   "importance": 2,
+   "summary": "A parliamentary committee has asked the Centre to examine enacting a standalone legislation addressing cybercrimes against women and children to replace scattered legal provisions. The recommendation aligns with broader central consultations reviewing the Information Technology Act and online harm regulations.",
+   "pointers": [
+    "The Committee on Empowerment of Women submitted a report titled 'Cyber Crimes and Cyber Safety of Women', recommending a single, streamlined statutory framework.",
+    "Current cyber offences are fragmented across the IT Act 2000, Bharatiya Nyaya Sanhita 2023, POCSO Act 2012, and the Indecent Representation of Women Act 1986.",
+    "The committee asked the Union Home Ministry to coordinate with MeitY and the Law Ministry to provide a time-bound assessment within three months.",
+    "A consultation paper released by the Centre on December 24 cited NCRB data showing over 1,200 annual cases of cyberstalking and bullying.",
+    "The consultation paper reported 66 lakh digital arrest fraud complaints resulting in financial losses of around Rs 55,000 crore over the past five years."
+   ],
+   "examAngle": "UPSC Mains GS2 regularly tests legal protection for vulnerable groups, statutory consolidation, and the reform of digital intermediary regulations.",
+   "interviewQ": "Does the fragmentation of cyber offences across multiple laws impede enforcement, and would a standalone cyber safety law for women improve conviction rates?",
+   "upsc": "GS2: Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+   "keyTerms": [
+    {
+     "term": "Intermediary accountability",
+     "meaning": "Legal obligations imposed on digital platforms and service providers to prevent, mitigate, and remove unlawful content."
+    },
+    {
+     "term": "Digital arrest scam",
+     "meaning": "A cyber fraud where impostors pose as law enforcement or judicial authorities via video calls to intimidate targets into transferring funds."
+    }
+   ],
+   "quiz": {
+    "q": "According to data cited in the Centre's online safety consultation paper, what was the estimated financial loss from digital arrest scams over five years?",
+    "options": [
+     "Rs 25,000 crore",
+     "Rs 40,000 crore",
+     "Rs 55,000 crore",
+     "Rs 70,000 crore"
+    ],
+    "answer": 2,
+    "explain": "The central government's consultation paper cited 66 lakh digital arrest scam complaints accounting for financial losses of about Rs 55,000 crore."
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/parliamentary-committee-asks-govt-to-consider-new-law-for-womens-online-safety/article71880369.ece"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece"
+    }
+   ],
+   "id": "d20270102-030"
+  }
+ ]
+}
